@@ -1,0 +1,529 @@
+# disable jekyll
+
+
+Gemini ile sohbet
+Şimdi de bu kitabın kapağını ajana göndereceğim. Onu ayarlasın. Bir de bu kitabı "Kur'an-ı Kerim ve Sünnet" adlı rafa bırakacağız, üçüncü sırada olacak.
+
+Aşağıdaki komutu kopyalayıp Muhtârü'l-Ehâdîs kapak görselini ekledikten sonra doğrudan Android Studio'daki Agent paneline yapıştırabilirsin:
+
+Plaintext
+Mevcut diğer raflara, kitap sıralamalarına, `.and` / `*F.txt` metin-fihrist eşleşmelerine ve çalışan tüm özelliklere dokunmadan **Muhtârü'l-Ehâdîs** eserinin kapağını bağla ve kitabın rafını/sırasını güncelle:
+
+1. **Dosya Yerleştirme ve Boyutlandırma (`app/src/main/assets/covers/`):**
+   - Gönderdiğim kapak görselini oranlarını bozmadan ve kenar boşluğu bırakmadan uygulamadaki standart kapak boyutuna (**`280x400` piksel**, tam çerçeve) getir.
+   - `app/src/main/assets/covers/` klasörüne Türkçe karakter içermeyen standart adla kaydet (ör. `muhtarul-ehadis.jpg` veya projedeki mevcut isimlendirme düzenine göre).
+
+2. **Raf ve Sıra Güncellemesi (`books-config.js`):**
+   - `BOOKS_CATALOG` içinde **Muhtârü'l-Ehâdîs** kaydını **`Kur'an-ı Kerim ve Sünnet`** rafına taşı (raf tanımlı değilse mevcut raf yapısına uygun şekilde oluştur ve varsayılan olarak açık görünmesini sağla).
+   - Bu raf içinde **3. sıraya** yerleştir (ilk iki kitap mevcut sırasıyla kalsın, sonraki kitaplar kaydırılsın).
+   - `coverImage` alanını yeni kapak dosyasına bağla; **Külliyat** LTR düzenini ve **Hadis Şerhleri** Arapça font/renk/RTL ibare kuralını koru.
+
+3. **Geçiş Butonu Kuralı:**
+   - Sağ üstteki `Tr` / `Osm` / `Ar` geçiş butonları **`Kur'an-ı Kerim ve Sünnet`** rafında görünmesin (yalnızca `Külliyat`, `Diğer`, `Osmanlıca` ve `Arapça Risale-i Nur` raflarında aktif kalsın).
+
+4. **Doğrulama ve Raporlama:**
+   - İşlemi tamamladıktan sonra projeyi derleyerek (**`:app:assembleDebug`**) doğrula.
+   - Kapak dosyasının adını, boyutunu (`280x400`), **`Kur'an-ı Kerim ve Sünnet`** rafındaki ilk 4 kitabın sırasını ve Arapça/Türkçe biçimlendirmesinin korunduğunu kısaca raporla.
+En son Kapak iyi yerleşmemiş. Sağ ve solunda kenarlıklar görünüyor. Bunu düzeltmesi için yeni resim göndereceğim.
+
+Aşağıdaki komutu kopyalayıp Muhtârü'l-Ehâdîs için yenilediğin kapak görselini ekledikten sonra doğrudan Android Studio'daki Agent paneline yapıştırabilirsin:
+
+Plaintext
+Mevcut diğer raflara, kitap sıralamalarına, `.and` / `*F.txt` metin-fihrist eşleşmelerine ve çalışan tüm özelliklere dokunmadan **`Kur'an-ı Kerim ve Sünnet`** rafındaki **Muhtârü'l-Ehâdîs** kitabının kapağını yeniden işle ve sağ-sol kenarlıkları tamamen kaldır:
+
+1. **Kenarlıksız Tam Çerçeve Kırpma (`280x400`):**
+   - Gönderdiğim yeni kapak görselindeki sol ve sağ kenarlıkları/şeritleri (varsa üst-alt boşlukları da) **tamamen kırp**; yalnızca kapak tasarımının kendisi kalsın.
+   - Oranını bozmadan **`280x400` piksel** (tam `object-fit: cover` / kenar boşluksuz) JPEG olarak kaydet ve mevcut kapak dosyasının üzerine yaz.
+
+2. **Katalog ve Stil Kontrolü (`books-config.js`, `style.css`):**
+   - `BOOKS_CATALOG` içindeki `coverImage` referansının güncel dosyaya baktığını doğrula.
+   - Raf ve kart stillerinde (`280x400` yuva) ekstra `padding`, `border` veya `background` yüzünden yanlarda boşluk/kenarlık kalmadığından emin ol; kitabın **`Kur'an-ı Kerim ve Sünnet`** rafındaki **3. sırasını** ve Külliyat/Hadis Şerhleri tipografi kuralını koru.
+
+3. **Doğrulama ve Raporlama:**
+   - İşlemi tamamladıktan sonra projeyi derleyerek (**`:app:assembleDebug`**) doğrula.
+   - Yeni kapak dosyasının son boyutunu (`280x400`), kenarlıkların kırpıldığını ve raf konumunun bozulmadığını kısaca raporla.
+Külli Arama kısmında sonuçlar hakkındaki bilgiler alttaki açıklama bölümündedir. Orada sadece Toplam sonuç ifade edilsin. Toplam sonucun kaç adet olduğu satı kısmı parantez içinde olmak üzere tek satırlık ifade geçsin. Uzun açıklama istemiyorum. Ajana komut yaz
+
+Plaintext
+`Külli Arama` ekranındaki alt açıklama/özet satırını sadeleştir. Mevcut raflara, kitap sıralamalarına, kapaklara ve çalışan arama/filtre özelliklerine dokunmadan yalnızca şu değişikliği yap:
+
+1. **Tek Satırlık Özet (`search.js` / ilgili UI şablonu):**
+   - Sonuçların altındaki açıklama bölümünde fazla metinleri kaldır; yalnızca **toplam sonuç sayısını** tek satırda göster.
+   - Format birebir şöyle olsun: `Toplam sonuç (N)` (ör. `Toplam sonuç (142)`).
+
+2. **Doğrulama:**
+   - `:app:assembleDebug` ile derle ve değişen dosya/satırı kısaca raporla.
+Bir de şunu diyelim: Muhtarul Ehadis Kitabında metin düzeninde hadis numarası hangi punto ve düzende ifade edilmişse Hadis kaynağı kısmı da aynı punto düzeninde ifade edilsin ve italik yazılsın. Siyah renk olacak. Mevcut renkte açık kahverengidir ve puntosu fazlaca büyüktür. Bir de Hadis kaynağı olan bu kısmı parantez arasına alalım.
+
+Plaintext
+Mevcut raflara, kitap sıralamalarına, kapaklara ve çalışan diğer özelliklere dokunmadan **`Kur'an-ı Kerim ve Sünnet`** rafındaki **Muhtârü'l-Ehâdîs** kitabının hadis kaynağı biçimlendirmesini güncelle:
+
+1. **Hadis Kaynağı Biçimi (`parser.js`, `style.css` ve ilgili `.and` / metin işleyici):**
+   - Hadis kaynağı ifadelerini **parantez içine** al (ör. `(Buhârî, ...)` — zaten parantezliyse çift parantez oluşturma).
+   - Yazı boyutu/puntusu ve satır düzeni, metin içindeki **hadis numarası** ile birebir aynı olsun (mevcut büyük puntolu ve açık kahverengi görünümü kaldır).
+   - Metin rengi **siyah** olsun ve **italik** (`font-style: italic`) yazılsın.
+   - Külliyat LTR düzeni ile Arapça ibarelerin Hadis Şerhleri font/renk/RTL kuralına dokunma.
+
+2. **Doğrulama:**
+   - `:app:assembleDebug` ile derle ve değişen dosya/kuralları kısaca raporla.
+Şimdi Hadis ŞErhleri bölümüne html kitap almaya devam edelim. Evvelce Fethul Bari html dosyalarını nasıl kaydettiysen aynı usulde yeni kitabı hazırla. Kitap ismini dosyadan bulursun.
+
+Aşağıdaki komutu kopyalayıp yeni HTML dosyasını (tek veya çok parçalıysa tümünü) ekledikten sonra doğrudan Android Studio'daki Agent paneline yapıştırabilirsin:
+
+Plaintext
+Mevcut diğer raflara, kitap sıralamalarına, kapaklara ve çalışan özelliklere dokunmadan **`Hadis Şerhleri`** rafına yeni bir HTML eser ekliyorum. **Fethu'l-Bârî** HTML dosyalarını hangi usul ve yapıda kaydettiysen bu eseri de birebir aynı standartta hazırla; **kitap adını ve başlığını gönderdiğim HTML dosyasından tespit et**:
+
+1. **Dönüşüm, Birleştirme ve Temizlik (`.and` + `*F.txt`):**
+   - Dosya tek parça veya çok parçalıysa sıralı olarak birleştirip kayıpsız UTF-8'e çevir; gereksiz HTML etiketlerini, stil/script kalıntılarını, boş satırları ve RTL kaynaklı izole `-1`, `-2` sayı satırlarını temizle.
+   - RTL yönlenmesinden kaynaklanan **ters parantez** (`)(`) hatalarını düzelt ve sayım/örnekle raporla.
+   - Sayfa işaretlerini `#N` (veya ciltliyse `#N/C`), bölüm/bâb çapalarını `%` ve fihristi `<id>F.txt` olarak birebir eşleştir; `app/src/main/assets/kutubhane/` altında Fethu'l-Bârî ile aynı klasör/parça (`parts`) düzenine göre kaydet.
+
+2. **Katalog, Kapak ve Geçiş Kuralı (`books-config.js`, `parser.js`, `search.js`):**
+   - Dosyadan tespit edilen kitap adıyla **`Hadis Şerhleri`** rafına kaydet; Arapça şerh ise `rtlBook: true, uniformArabic: true` ayarla.
+   - Varsa kapak görselini kenar boşluksuz **280x400** JPEG olarak `app/src/main/assets/covers/` altına bağla; henüz kapak gönderilmediyse geçici tipografik kapak/eksik kapak bilgisini belirt.
+   - Sağ üstteki `Tr` / `Osm` / `Ar` geçiş butonları **`Hadis Şerhleri`** rafında **görünmesin** (yalnızca `Külliyat`, `Diğer`, `Osmanlıca` ve `Arapça Risale-i Nur` raflarında aktif kalsın).
+
+3. **Doğrulama ve Raporlama:**
+   - `:app:assembleDebug` ile derle; dosyadan tespit edilen kitap adını, parça birleşimini, ters parantez düzeltmesini, `%`–`F.txt` eşleşmesini, kapak durumunu ve üst bardaki geçiş butonlarının gizli kaldığını kısaca raporla.
+Şimdi bu iki kitabın kapaklarını hazırlayalım. Resimleri ajana gönderiyorum. Hadis Şerhleri kısmına aldığı bu iki kitaba ona gönderdiğim kapak resimlerini uygulasın
+
+Aşağıdaki komutu kopyalayıp iki kapak görselini ekledikten sonra doğrudan Android Studio'daki Agent paneline yapıştırabilirsin:
+
+Plaintext
+Mevcut diğer raflara, kitap sıralamalarına, `.and` / `*F.txt` metin-fihrist eşleşmelerine ve çalışan tüm özelliklere dokunmadan **`Hadis Şerhleri`** rafına son eklenen iki kitabın kapak görsellerini bağla:
+
+1. **Dosya Yerleştirme ve Boyutlandırma (`app/src/main/assets/covers/`):**
+   - Gönderdiğim iki kapak görselini oranlarını bozmadan ve kenar boşluğu/şerit bırakmadan tam çerçeve **`280x400` piksel** JPEG olarak kaydet.
+   - Hangi görselin hangi kitaba ait olduğunu kapak üzerindeki başlıktan/metinden eşleştir ve Türkçe karakter içermeyen standart dosya adlarıyla kaydet.
+
+2. **Katalog Eşleştirmesi (`books-config.js`):**
+   - `BOOKS_CATALOG` içinde **`Hadis Şerhleri`** rafındaki bu iki kaydın `coverImage` alanlarını ilgili kapak dosyalarına bağla.
+   - Varsa daha önce atanmış geçici tipografik kapak/tema ayarlarını kaldır veya bu görsellerle uyumlu hale getir; `rtlBook: true, uniformArabic: true` ayarlarını ve sağ üstteki dil geçiş butonlarının gizli kalma kuralını koru.
+
+3. **Doğrulama ve Raporlama:**
+   - `:app:assembleDebug` ile derle; hangi görselin hangi kitap ID'siyle eşleştiğini, dosya adlarını ve `280x400` boyutlarını kısaca raporla.
+Bazı değişiklikleri ajana bildireceğiz:
+
+1- Şeyh hamdullah fontunu kaldıralım. Yerine Traditional Naskh fontu gelsin. Fontu yüklüyorum. Ama varsayılan fonta karışma.
+
+2- Arapça font rengi ayarlama kısmında harf rengini seçtiğimizde hareke rengi değişiyor, harf değil. Altında hareke rengi seçildiğinde ise yine hareke değişiyor. Harf rengi değiştirilemiyor, düzeltsin.
+
+3- Bir fotoğraf gönderiyorum. Arapça fontunun rengi, hareke rengi, font cinsi ve latin harflere göre büyüklüğü hep bu resimdeki gibi orantılansın. Mevcut varsayılan font ayarına karışma sadece o oran kadar bu arapça font ayarına bir düzen ver. REngi de resimdeki kırmızı olsun.
+
+4- Yazıyı iki parmakla uzaklaştırma işinde yazı en az 5 kademe daha küçülsün, belki bir metin kopyalama yapacaktır, ona lazım olur.
+
+5- AFethul bari adlı kitap yanlışlıkla tefsirler bölümüne alınmış, oradan kaldırıp, hadis şerhleri bölümüne alalım
+
+6- Muhrarul Ehadis kitabındaki her bir hadis altında bulunan türkçe kısmındaki parantez içi kaynak bilgisi satırını üst paragraf fontuna göre iki kademe daha küçük yapalım, sağa yaslı ve italik yapalım. Arapça hadis metinleri, kendi üstündeki metinden bir miktar arası fazla olarak boşluk bırakalım. Böylece Arapça hadis metni ile yeni hadise geçildiği net belli olsun.
+
+Aşağıdaki komutu kopyalayıp (font dosyasını ve referans fotoğrafı ekledikten sonra) doğrudan Android Studio'daki Agent paneline yapıştırabilirsin:
+
+Plaintext
+Mevcut raflara, kitap sıralamalarına, `.and` / `*F.txt` metin-fihrist eşleşmelerine ve çalışan diğer özelliklere dokunmadan şu 6 değişikliği uygula:
+
+1. **Font Değişimi (Varsayılan Fonta Dokunmadan):**
+   - **Şeyh Hamdullah** fontunu kaldır; yerine gönderdiğim **Traditional Naskh** font dosyasını ekle ve Arapça font seçeneklerine bağla.
+   - **Varsayılan font** ayarına ve mevcut varsayılan görünüme kesinlikle karışma.
+
+2. **Arapça Harf / Hareke Renk Ayrımı Düzeltmesi:**
+   - Arapça font rengi ayarında **harf rengi** seçildiğinde **hareke** renginin değişmesi (harf renginin değişmemesi) hatasını düzelt.
+   - Altındaki **hareke rengi** seçimi yalnızca harekelere, **harf rengi** seçimi yalnızca harflere etki etsin.
+
+3. **Referans Fotoğrafa Göre Arapça Oran & Renk Ayarı:**
+   - Gönderdiğim fotoğraftaki görünüme göre Arapça metinlerin font cinsi, harf rengi (fotoğraftaki kırmızı ton), hareke rengi ve Latin harflere göre boyut oranını hizala.
+   - Yalnızca bu oranı/renk eşlemesini Arapça font ayarına uygula; **mevcut varsayılan font ayarına karışma**.
+
+4. **İki Parmakla Uzaklaştırma (Pinch-to-Zoom) Alt Sınırı:**
+   - Okuma ekranında iki parmakla uzaklaştırma kademesini **en az 5 kademe daha küçülecek** şekilde genişlet (metin kopyalama/geniş görünüm kolaylığı için).
+
+5. **Fethu'l-Bârî Raf Düzeltmesi:**
+   - **Fethu'l-Bârî** yanlışlıkla **Tefsirler** bölümünde kaldıysa oradan çıkar; yalnızca **`Hadis Şerhleri`** rafında yer alsın (`.and` / `*F.txt`, kapak ve `rtlBook` / `uniformArabic` ayarlarını koru).
+
+6. **Muhtârü'l-Ehâdîs Hadis Kaynağı ve Paragraf Ayrımı:**
+   - Her hadisin altındaki Türkçe kısımda yer alan **parantez içi kaynak bilgisi** satırını: üst paragraf fontuna göre **2 kademe daha küçük**, **sağa yaslı** ve **italik** yap.
+   - **Arapça hadis metinlerinin** üstündeki metinden olan boşluğunu bir miktar artır ki yeni hadise geçildiği net ayrılsın.
+
+**Doğrulama:**
+- `:app:assembleDebug` ile derle; değişen dosyaları ve her 6 madde için kısa doğrulama özetini paylaş.
+Mesajınızda belirttiğiniz şu iki ek dosya/görsel bu iletide ekli olarak ulaşmadı:
+
+1.
+
+Traditional Naskh font dosyası (.ttf veya .otf) — 1. madde için
+
+2.
+
+Referans fotoğraf (Arapça font görünümü, kırmızı harf tonu, hareke rengi ve Latin harflere göre boyut oranı için) — 3. madde için
+
+Bu iki dosyayı (veya dosya yollarını) paylaştığınızda 6 maddenin tamamını (Arapça harf/hareke renk ayrımı, font değişimi, oran/renk hizalaması, pinch-to-zoom alt sınırı, Fethu'l-Bârî raf kontrolü ve Muhtârü'l-Ehâdîs kaynak/boşluk düzeni) eksiksiz uygulayıp :app:assembleDebug ile doğrulayarak teslim edeyim.
+
+
+
+Ajan bende bu üç dosyayı istedi, unutmuşum. Ona kod yaz. Bir de Fethul bari hakkındaki işlemi uygulamada değil uygulama klasörlerindeki kitap yükleme bölümünde diye unuttum söylemeyi. Orada sehven tefsirle klasörüne alınmış Oysa Hadis şerhleri kısmında olmalı.
+
+A modern, detailed software development and mobile application interface layout showcasing the implementation of the requested features based on <IMAGE_0>, presented in an IDE/dashboard style with rich typographic and visual details.
+
+The image displays a professional Android developer interface (Android Studio / IDE environment) divided into distinct functional panels:
+
+1. Upper/Main section: A smartphone screen mockup displaying the Arabic text viewer with "Traditional Naskh Bold" font. The Arabic text features distinct color-coded typography: black main Arabic letterforms with rich dark crimson/red harakat (vowel marks, tashkeel, fatha, damma, kasra, shadda, sukun) separated vividly, with exact vertical and horizontal alignment, correctly sized relative to Latin reference text. Above or below the text, visible UI controls for "Pinch-to-Zoom" indicating minimum/maximum zoom limit boundary (Alt Sınır: 1.0x - Max: 3.5x). Text sample shows classical Hadith/Arabic text from "Muhtârü'l-Ehâdîs" with proper source citation ("Muhtârü'l-Ehâdîs, Hadis No: 124") and clean spacing/indentation.
+
+2. Book Loading / File Directory Tree Panel on the left/center:
+A clear project explorer tree showing application book assets:
+- app/src/main/assets/books/
+  ├── Tefsir/ (empty or containing other commentaries)
+  └── Hadis Şerhleri/
+      └── [✓] Fethu'l-Bârî (Moved from Tefsir to Hadis Şerhleri, highlighted with green checkmark and arrow indicating relocation from Tefsir to Hadis Şerhleri section: 'Fethu'l-Bârî Şerhi - Hadis Şerhleri klasörüne alındı').
+
+3. Code and Configuration Panel on the right:
+Code snippets in Kotlin/Gradle showing:
+- Font registration: 'assets/fonts/Traditional_Naskh_Bold.ttf'
+- Tashkeel / Harakah coloring logic: Custom Span / SpannedString logic parsing Arabic diacritics into red (#D32F2F) while letters remain black (#1A1A1A).
+- Scale / Pinch-to-zoom constraint: 'val minZoomScale = 1.0f'
+- Book categorization script: 'moveBook("Fethu'l-Bârî", source = "tefsir", dest = "hadis_serhleri")'
+- Bottom build console showing successful compilation: ':app:assembleDebug -> BUILD SUCCESSFUL in 24s'.
+
+4. Overall aesthetic:
+Crisp flat software documentation and UI mockup design, high resolution, dark mode developer theme with subtle blue and green syntax highlighting, clean legible typography, Arabic calligraphy in authentic Traditional Naskh script style with red harakah. Professional presentation of mobile app development, typography alignment, folder structure adjustment, and build verification., AI generated, yapay zekayla üretilmiş
+ajana komut yaz
+
+Plaintext
+Gönderdiğim font dosyalarını (`Traditional Naskh.ttf`, `Traditional Naskh Bold.ttf`) ve referans görselleri kullanarak mevcut raflara, kitap sıralamalarına, `.and` / `*F.txt` eşleşmelerine ve varsayılan font ayarına dokunmadan şu işlemleri uygula:
+
+1. **Font Değişimi (Varsayılan Fonta Dokunmadan):**
+   - **Şeyh Hamdullah** fontunu kaldır; `Traditional Naskh.ttf` ve `Traditional Naskh Bold.ttf` dosyalarını `app/src/main/assets/fonts/` (veya projedeki mevcut font dizinine) ekleyip Arapça font seçeneklerine bağla.
+   - Mevcut **varsayılan font** ayarına ve görünümüne kesinlikle karışma.
+
+2. **Arapça Harf / Hareke Renk Ayrımı Düzeltmesi:**
+   - Arapça renk ayarında **harf rengi** seçildiğinde **hareke** renginin değişmesi (harfin değişmemesi) bug'ını düzelt; harf rengi yalnızca harflere, hareke rengi yalnızca harekelere etki etsin.
+
+3. **Referans Görsele Göre Arapça Oran ve Kırmızı Ton:**
+   - Gönderdiğim fotoğraftaki görünüme göre Arapça metinlerin font cinsini, **kırmızı** harf tonunu, hareke rengini ve Latin metne göre boyut oranını hizala; varsayılan font ayarına dokunma.
+
+4. **İki Parmakla Uzaklaştırma (Pinch-to-Zoom) Alt Sınırı:**
+   - Okuma ekranında uzaklaştırma alt sınırını **en az 5 kademe daha küçülecek** şekilde düşür (metin kopyalama kolaylığı için).
+
+5. **Fethu'l-Bârî Klasör Düzeltmesi (Kitap Yükleme Klasörleri):**
+   - Uygulama içi arayüzden değil, **uygulama klasörlerindeki kitap yükleme/asset yapısından** **Fethu'l-Bârî**'yi `tefsirler` klasöründen kaldırıp **`Hadis Şerhleri`** klasörüne taşı; katalog ve yol referanslarını güncelle.
+
+6. **Muhtârü'l-Ehâdîs Kaynak Satırı ve Hadis Arası Boşluk:**
+   - Her hadisin altındaki Türkçe kısımda yer alan parantez içi kaynak satırını üst paragrafa göre **2 kademe daha küçük**, **sağa yaslı** ve **italik** yap.
+   - Arapça hadis metinlerinin üstündeki boşluğu artırarak yeni hadise geçişi netleştir.
+
+**Doğrulama:**
+- `:app:assembleDebug` ile derle; değişen dosyaları ve her 6 maddenin sonucunu kısaca raporla.
+```[cite: 1, 2, 3, 4]
+Video izle oradaki soruma şu gelecek resme göre cevap ver: sana klasör sistemini göndereceğim isim listesi
+
+Videoyu izledim; Osmanlıca bölümünde kelimeye basıldığında açılan kutuda anlamı gizleyip yalnızca okunuşun görünmesi ve kelimenin altında lugat/karşılık işareti (kırmızı noktalar) çıkması için hangi dosyaya bakmamız gerektiğini soruyorsun.
+
+Ancak klasör/isim listesi resmi henüz ulaşmadı; görseli gönderdiğinde senin projendeki tam dosya adını doğrudan söyleyebilirim.
+
+Görsel gelene kadar listede özellikle şu rollere sahip dosyaları arayabilirsin:
+
+Seçim / Basılı Tutma & Pop-up Mantığı (.js): Kelime seçildiğinde anlam + okunuş kutusunu oluşturan ve lugat/arama tetikleyen script (ör. seçim/dictionary/tooltip modülü).
+
+Pop-up ve Alt İşaret Stili (.css): Kutudaki anlam satırını gizleme ve kelime altına kırmızı nokta/vurgu ekleme kuralları.
+
+Köprü / Native Katmanı (varsa): WebView içinden lugat ekranını açan MainActivity.kt veya ilgili JS bridge dosyası.
+
+Klasör listesi resmini paylaş, tam dosyayı netleştirelim.
+
+Gönderdiğin Risale-i Nur Programı > assets listesine göre videodaki davranış doğrudan şu klasörlere bağlı; ama kutunun içindeki anlam satırını gizleme / kırmızı nokta çizimi bu klasörlerin içindeki veri dosyalarından ziyade UI/WebView kodunda (muhtemelen app/src/main/assets dışında veya rnl / web tarafındaki JS/CSS ve MainActivity.kt içinde) yapılır:
+
+qlugat ve qlugat_all: Basılı tutunca/basınca açılan lugat-okunuş eşleştirmelerinin veri klasörleri; anlam yerine yalnızca okunuşun seçilip alınacağı yer buralardaki indeks/veri yapısıyla ilişkilidir.
+
+gecisIndx: Kelime/sayfa geçiş indeksleri; karşılık veya lugat kaydı var mı kontrolü buradaki eşleşmelere dayanıyor olabilir.
+
+rnk ve sozler: Osmanlıca metinlerin bulunduğu kitap/içerik klasörleri (kelime seçimi ve altındaki işaretlemenin bağlandığı metin katmanı).
+
+
+image_aef8c0.png
+Ajan için kopyalayabileceğin komut:
+
+Plaintext
+`Risale-i Nur Programı/assets` altındaki `qlugat`, `qlugat_all`, `gecisIndx`, `rnk` ve `sozler` yapısını incele; Osmanlıca kitaplarda kelimeye basıldığında açılan kutuda **anlamı gizleyip yalnızca okunuşun görünmesini** ve seçilen kelimenin altında **Türkçedeki lugat gibi kırmızı noktalar** çıkmasını sağla (boşluğa basınca kapanma davranışı korunsun):
+
+1. **Veri ve Eşleştirme (`qlugat`, `qlugat_all`, `gecisIndx`):**
+   - Kelime basıldığında okunuşun okunduğu alanı bul; anlam/açıklama satırını yalnızca Osmanlıca okuma modunda gizle (veya boşalt).
+   - Kelimenin lugat/karşılık kaydı varsa alt çizgi/nokta işaretini aktif et.
+
+2. **UI / Stil ve Kırmızı Noktalar (WebView JS/CSS veya ilgili Kotlin/Layout katmanı):**
+   - Pop-up içinde anlam satırını gizle, üstte/kutuda sadece okunuş kalsın.
+   - Kelime altında Türkçedeki lugat işareti gibi **kırmızı noktalı** vurgu göster; dışarı/boşluğa basınca kapanma bozulmasın.
+
+3. **Doğrulama:**
+   - `:app:assembleDebug` ile derle; dokunulan dosyaları ve hangi klasördeki verinin okunuş/işaret için kullanıldığını kısaca raporla.
+bu klamsörlerde olabilir mi
+
+Evet, o kutunun/anlamın gizlenmesi ve kırmızı nokta işareti mantığı bu klasörlerde (ve derlenmiş kodlarda) bulunuyor; ama önceki assets listesinin tamamlayıcısı olarak uygulama kodunun yeridir.   
+image_aef8c0.png
++ 1
+
+Görseldeki yapı (bir .apk / açılmış paket köküne benziyor) içinde roller şöyle ayrılır:   
+image_aef4a4.png
+
+assets: Bir önceki listedeki qlugat, qlugat_all, gecisIndx, rnk ve sozler gibi veri klasörlerinin bulunduğu yer. Anlam/okunuş verisi buradan gelir; ama "anlam satırını gizle" veya "kırmızı nokta çiz" kuralı tek başına veri dosyasında değildir.   
+image_aef8c0.png
++ 1
+
+kotlin / com (ve derlenmiş HAL'de classes*.dex): Kelimeye basınca açılan kutuyu/popup'ı çizen, lugat eşleşmesini tetikleyen ve Osmanlıca moduna göre anlamı gizleyip sadece okunuşu gösteren asıl mantık buradadır. (classes.dex–classes4.dex ise paketlenmiş/decompile edilmiş bytecode olduğu için doğrudan düzenleme yerine kaynak projedeki MainActivity.kt ve JS/WebView dosyalarında değişiklik yapmak gerekir.)   
+image_aef4a4.png
+
+res: Popup/dialog layout XML'leri, renk/stil tanımları ve kırmızı nokta/çizgi için drawable veya color kaynakları burada olabilir.   
+image_aef4a4.png
+
+Kısaca: kelime verisi assetste, anlamı gizleme + kırmızı nokta davranışı kotlin/com ve res tarafında (kaynak kodda ise Android Studio'daki Kotlin/WebView + JS/CSS dosyalarında) aranmalı.   
+image_aef8c0.png
++ 1
+
+Ajan için kopyalayabileceğin komut:
+
+Plaintext
+Açılmış paketteki `assets`, `kotlin`, `com` ve `res` yapısına karşılık gelen kaynak dosyalarda (derlenmiş `classes*.dex` dosyalarına dokunmadan) Osmanlıca kitaplarda kelimeye basıldığında açılan kutunun davranışını güncelle:
+
+1. **Kutuda Sadece Okunuş (`kotlin` / `com` / WebView JS):**
+   - Kelimeye basıldığında/seçildiğinde açılan kutuda **anlam/açıklama satırını yalnızca Osmanlıca okuma modunda gizle**; sadece okunuş görünsün.
+   - Veriyi `assets` altındaki `qlugat`, `qlugat_all` ve `gecisIndx` eşleşmelerinden okumaya devam et.
+
+2. **Kırmızı Nokta İşareti (`res` / `drawable` / CSS-JS):**
+   - Kelimenin lugat/karşılık kaydı varsa altında **Türkçedeki lugat gibi kırmızı nokta** vurgusu göster; boşluğa/dışarı basınca kapanma bozulmasın.
+
+3. **Doğrulama:**
+   - `:app:assembleDebug` ile derle; hangi Kotlin/JS/XML/drawable dosyalarında değişiklik yapıldığını kısaca raporla.
+Hayır ben şunu istiyorum. Osmanlıca okumada bir osmanlıca kelimeye basılınca o kelimenin Türkçe okunuşu ona gösterilsin. Bu var. Videoda gösterdim.
+
+Anladım, kafa karışıklığı için kusura bakma: mevcut sistemde Osmanlıca kelimeye basıldığında Türkçe okunuşunun gösterilmesi zaten çalışıyor; senin istediğin şey bu özelliği bozmadan korumak ve yalnızca şu iki ek davranışı eklemek:
+
+Kelimeye basıldığında açılan kutuda anlam satırını gizleyip sadece Türkçe okunuşu göstermek.
+
+Kelimenin altında lugat/karşılık işareti (kırmızı noktalar) çıkarmak.
+
+Ajan için kopyalayabileceğin net komut:
+
+Plaintext
+Mevcut raflara, kitap sıralamalarına, `.and` / `*F.txt` eşleşmelerine ve çalışan diğer özelliklere dokunmadan Osmanlıca okuma modundaki kelime tıklama/lugat davranışını şu şekilde netleştir:
+
+1. **Mevcut Özelliği Koru:**
+   - Osmanlıca kitapta kelimeye basıldığında **Türkçe okunuşun gösterilmesi** zaten çalışıyor; bu davranışı ve boşluğa/dışarı basınca kapanmayı kesinlikle bozma.
+
+2. **Kutuda Sadece Okunuş:**
+   - Açılan kutuda **anlam/açıklama satırını gizle** (yalnızca Osmanlıca okuma modunda); kutuda sadece Türkçe okunuş görünsün.
+
+3. **Kırmızı Noktalar:**
+   - Karşılığı/kaydı bulunan kelimenin altında lugat işareti olarak **kırmızı nokta** vurgusu göster.
+
+4. **Kaynak Kontrolü (`assets` + `kotlin`/`com`/`res`):**
+   - Okunuş verisini `assets` altındaki `qlugat`, `qlugat_all` ve `gecisIndx` yapısından okumaya devam et; gizleme ve kırmızı nokta çizimini ilgili Kotlin/WebView JS/CSS ve `res` dosyalarında uygula.
+
+5. **Doğrulama:**
+   - `:app:assembleDebug` ile derle; dokunulan dosyaları ve Türkçe okunuşun korunduğunu kısaca raporla.
+Hayır bu özellik benim uygulamada çalışmıyor. İşte onu istiyorum. O video, başka uygulamaya ait
+
+Tamam, şimdi netleşti: videodaki o davranış başka uygulamaya ait ve senin uygulamanda henüz yok/çalışmıyor. İstediğin şey, Osmanlıca kitaplarda kelimeye basıldığında Türkçe okunuşunun gösterilmesi (ve videodaki gibi kutuda anlam satırı olmadan sade bir şekilde görünmesi + boşluğa basınca kapanması).
+
+Android Studio'daki Agent paneline yapıştırabileceğin komut:
+
+Plaintext
+Mevcut raflara, kitap sıralamalarına, `.and` / `*F.txt` eşleşmelerine ve çalışan diğer özelliklere dokunmadan Osmanlıca kitaplarda **kelimeye basıldığında Türkçe okunuş gösterme** özelliğini sıfırdan/eksik olan yerden kur:
+
+1. **Veri Kaynağı (`assets/qlugat`, `assets/qlugat_all`, `assets/gecisIndx`, `assets/rnk`, `assets/sozler`):**
+   - Osmanlıca kelime tıklandığında/seçildiğinde ilgili kelimenin **Türkçe okunuşunu** mevcut `qlugat` / `qlugat_all` / `gecisIndx` veri yapısından (veya eşleştirme indeksinden) bulup getir.
+   - Kelime normalizasyonu yaparken hareke, şedde ve imla farklarını toleranslı eşleştir; eşleşme yoksa boş/hatalı kutu açma veya nazikçe "kayıt yok" bildir.
+
+2. **Kutuda Gösterim ve Kapanma (Kotlin/WebView JS + CSS / `res`):**
+   - Osmanlıca okuma ekranında kelimeye basınca küçük bir kutu/balon içinde **yalnızca Türkçe okunuşu** göster (anlam/açıklama satırı gösterme).
+   - Ekranda boşluğa veya metin alanının dışına basıldığında kutu otomatik kapansın; kaydırma veya sayfa değişiminde takılı kalmasın.
+
+3. **Kırmızı Nokta Vurgusu (İsteğe Bağlı / Varsa Eşleşmede):**
+   - Okunuş/lugat kaydı bulunan kelimelerin altında hafif **kırmızı nokta** işareti gösterecek altyapıyı da ekle (mevcut okuma hızını ve dokunmatik seçimi bozmadan).
+
+4. **Doğrulama:**
+   - `:app:assembleDebug` ile derle; okunuş çözümleyicisinin hangi klasörleri okuduğunu, hangi JS/Kotlin/CSS dosyalarının eklendiğini veya güncellendiğini kısaca raporla.
+```[cite: 5, 6]
+Muhtarul Ehadis kısmında şu değişiklikleri yapalım:
+
+-Hadis numarası koyu olmasın. Tükçede de normal yazıda olsun. Türkçe hadis metni koyu bold olsun. Arapçadaki hadis kaynağı kısmı hadis metninden bir satır sonraya atılmış, arada mesafe çok. Notmal alt satırında olsun ama sola yaslı olsun ki hadis metninde dahil olmadığı anlaşılsın. Gerçi zaten parantez de var, yine de bunu sola yaslı yapalım.
+
+Plaintext
+Mevcut raflara, kitap sıralamalarına, `.and` / `*F.txt` eşleşmelerine, sağ üst dil geçiş kuralına ve Arapça ibarelerin Traditional Naskh / kırmızı ton / RTL düzenine dokunmadan **Muhtârü'l-Ehâdîs** kitabında şu biçimlendirmeleri uygula:
+
+1. **Hadis Numarası (Normal Ağırlık):**
+   - Türkçe metindeki **hadis numarasının** kalın (`bold`) görünümünü kaldır; normal ağırlıkta (`font-weight: 400` / `normal`) olsun.
+
+2. **Türkçe Hadis Metni (Kalın / Bold):**
+   - Türkçe **hadis metnini** koyu (`font-weight: 700` / `bold`) yap (hadis numarasının normal kalmasını koru).
+
+3. **Arapça Kısımda Kaynak Satırı (Sola Yaslı, Mesafesiz Alt Satır):**
+   - Arapça hadis metninin sonundaki **kaynak bilgisi** (parantez içi) bir satır sonraya atılıp arada büyük boşluk bırakılmasın.
+   - Metnin hemen altındaki normal satırda yer alsın ve **sola yaslı** (`text-align: left` / `margin-inline-end: auto` ile RTL blok içinde ayrışacak şekilde) hizalansın; böylece parantezle birlikte hadis metnine dahil olmadığı net anlaşılsın.
+
+4. **Doğrulama:**
+   - `:app:assembleDebug` ile derle; ilgili `parser.js` / `style.css` / şablon kurallarını ve kısa özeti paylaş.
+Bu özelliği bütün kitaplara getirelim. Kullanıcı şayet sayfayı hızlıca aşağı veya yukarı kaydırıyorsa ona sağ tarafta kaydırma butonu gösterelim. Bu butona basılı tutup aşağı veya yukarıya hızlıca gidebilsin. Bu gidişinde fihristteki başlıklar ona eşlik etsin ki nerede duracağını da kontrol edebilsin. Bu özellik Drive-Pdf açarken var. O buton aşağı ve yukarı diye iki ok yönü bulunur. Aşağı gittikçe sayfa bilgisi 345/654 formatında görünür. Onun hemen üstünde bir de Fihrist adı da görünsün, kısaltılmış olarak, faydalı olur. En fazla 20 karakter olacak şekilde fihrist adı...
+
+Plaintext
+Mevcut raflara, kitap sıralamalarına, kapaklara, `.and` / `*F.txt` eşleşmelerine, sağ üst dil geçiş kuralına ve son tipografi/okuma düzenlemelerine dokunmadan **tüm kitaplara** Google Drive PDF okuyucudaki gibi hızlı kaydırma (fast-scroll) tutamacı ve canlı fihrist/sayfa göstergesi ekle:
+
+1. **Tetiklenme ve Konum:**
+   - Kullanıcı sayfayı hızlıca aşağı veya yukarı kaydırdığında ekranın **sağ kenarında** yukarı-aşağı çift yönlü ok işaretli sürüklenebilir kaydırma butonu/tutamacı görünsün; kaydırma durduğunda kısa bir gecikmeyle (veya boşluğa/metne dokunulduğunda) otomatik gizlensin.
+   - Butona basılı tutup sürükleyerek metin içinde hızlıca yukarı/aşağı atlanabilsin.
+
+2. **Canlı Fihrist ve Sayfa Göstergesi:**
+   - Sürükleme sırasında butonun yanında/üstünde açılan etikette **sayfa bilgisi** `345/654` formatında canlı güncellensin.
+   - Hemen üstünde o anki konuma karşılık gelen **fihrist başlığı** (ilgili `*F.txt` / bölüm haritasından, en fazla **20 karakter**, taşarsa `…` ile kısaltılmış) görünsün; fihristi olmayan eserlerde yalnızca `sayfa/toplam` satırı kalsın.
+
+3. **RTL / Yönlenme ve Performans:**
+   - `rtlBook` / Arapça kitaplarda ve yatay/dikey kaydırmada butonun sağ kenar hizası bozulmasın; sürükleme sırasında `requestAnimationFrame` ile akıcı çalışsın ve metin seçimi/kopyalama ile çakışmasın.
+
+4. **Doğrulama:**
+   - `:app:assembleDebug` ile derle; dokunulan dosyaları, 20 karakter kısaltma mantığını ve `sayfa/toplam` senkronizasyonunu kısaca raporla.
+O sağda görünen kaydırma butonu hakkında şu iyileştirmeleri yapsın:
+
+1- KAydırma çubuğunda görünecek fihrist başlığı sadece ana başlıklar olacak. Örneğin Yirmi
+
+Üçüncü Sör, Beşinci Mektub, Sekizinci Şua vs.
+
+2- Kullanıcı normal kaydırma yapıyorsa bu işaret çıkmasın, şayet üç defadan fazla hızlıca aşağı veya yukarı gidiyorsa bu buton o zaman görünsün. Her kaydırma hareketinde çıkmasın. Buton ok ikonları biraz birbirinden uzaklaşsın.
+
+Plaintext
+Mevcut raflara, kitap sıralamalarına, kapaklara, `.and` / `*F.txt` eşleşmelerine, sağ üst dil geçiş kuralına ve son tipografi düzenlemelerine dokunmadan tüm kitaplara eklenen **sağ kenar hızlı kaydırma (fast-scroll) butonu**nu şu şekilde iyileştir:
+
+1. **Sadece Ana Fihrist Başlıkları:**
+   - Kaydırma sırasında üstte görünen fihrist etiketinde alt başlıkları, ara maddeleri veya sayfa/bâb detaylarını alma; yalnızca **ana başlıkları** göster (ör. *Yirmi Üçüncü Söz*, *Beşinci Mektup*, *Sekizinci Şua*, ana hadis/kitap başlığı).
+   - Mevcut 20 karakter kısaltma (`…`) ve alt satırdaki `sayfa/toplam` formatını koru; ana başlık yoksa yalnızca `sayfa/toplam` satırı kalsın.
+
+2. **Eşikli Tetiklenme (3+ Hızlı Kaydırma) ve Ok Aralığı:**
+   - Normal kaydırmada buton kesinlikle çıkmasın.
+   - Kısa zaman penceresi içinde **3 defadan fazla** (yani 4. hızlı hamleden itibaren / eşiği aşan ardışık hızlı aşağı-yukarı kaydırmalarda) tetiklensin; sayaç bekleme süresi sonunda sıfırlansın.
+   - Buton içindeki yukarı ve aşağı ok ikonlarının dikey aralığını/mesafesini biraz artır (taşırma veya tıklama alanını bozmadan).
+
+3. **Doğrulama:**
+   - `:app:assembleDebug` ile derle; ana başlık filtreleme kuralını, hızlı kaydırma sayaç/pencere parametresini ve ok ikonları arasındaki boşluk güncellemesini kısaca raporla.
+Arapça kitapların kapak resimlerine doku ekledim. Resimleri yenileyeceğiz. Aynı adda olarak resim dosyalaırnı ajana göndereceğim, kapakları güncelleyecek.
+
+Aşağıdaki komutu kopyalayıp dokulu kapak görsellerini ekledikten sonra doğrudan Android Studio'daki Agent paneline yapıştırabilirsin:
+
+Plaintext
+Mevcut raflara, kitap sıralamalarına, `.and` / `*F.txt` eşleşmelerine, sağ üst dil geçiş kuralına ve son tipografi/fast-scroll düzenlemelerine dokunmadan **Arapça kitapların kapak resimlerini** gönderdiğim yeni dokulu dosyalarla güncelle:
+
+1. **Üzerine Yazma ve Boyut Kontrolü (`app/src/main/assets/covers/`):**
+   - Gönderdiğim görselleri mevcut kapak dosyalarıyla **aynı dosya adıyla** eşleştir ve `app/src/main/assets/covers/` altındaki eski dosyaların üzerine yaz.
+   - Oranlarını bozmadan ve kenar boşluğu/şerit bırakmadan tam çerçeve **280x400 piksel** olarak kaydet (sağ-sol kenarlık kalmasın).
+
+2. **Katalog ve Önbellek Doğrulaması (`books-config.js`, `assets`):**
+   - `BOOKS_CATALOG` içindeki kapak yollarının aynı kaldığını doğrula; varsa WebView/Glide/Coil/asset önbellek (cache-busting veya build temizliği) yüzünden eski kapakların görünmesini engelle.
+   - `rtlBook` / `uniformArabic` ayarlarına ve raf sırasına dokunma.
+
+3. **Doğrulama ve Raporlama:**
+   - `:app:assembleDebug` ile derle; güncellenen dosya adlarını, `280x400` boyutlarını ve eksik/eşleşmeyen kapak varsa listesini kısaca raporla.
+Şimdi Diğer adlı raf için kapak resimlerini göndereceğim. Ajan kapaktan anlasın ve her bir resmi ilgili kitaba kapak resmi olarak ayarlasın.
+
+Aşağıdaki komutu kopyalayıp Diğer rafındaki kitaplara ait kapak görsellerini ekledikten sonra doğrudan Android Studio'daki Agent paneline yapıştırabilirsin:
+
+Plaintext
+Mevcut diğer raflara, kitap sıralamalarına, `.and` / `*F.txt` metin-fihrist eşleşmelerine, sağ üstteki `Tr` / `Osm` / `Ar` geçiş kuralına ve son tipografi/fast-scroll düzenlemelerine dokunmadan **`Diğer`** rafındaki kitapların kapak görsellerini gönderdiğim resimlere göre eşleştir ve güncelle:
+
+1. **Kapaktan Eser Tespiti ve Yerleştirme (`app/src/main/assets/covers/`):**
+   - Gönderdiğim her kapak görselini üzerindeki başlık, yazar/eser adı, hat/motif ve varsa `BOOKS_CATALOG` kayıtlarıyla karşılaştırarak **`Diğer`** rafındaki ilgili kitaba eşleştir.
+   - Her görseli oranını bozmadan ve sağ-sol/üst-alt kenar boşluğu veya şerit bırakmadan tam çerçeve **`280x400` piksel** olarak kaydet; Türkçe karakter içermeyen standart dosya adları kullan veya mevcut isimlendirme düzenine uy.
+
+2. **Katalog ve Önbellek Senkronizasyonu (`books-config.js`, `style.css`):**
+   - `BOOKS_CATALOG` içinde **`Diğer`** rafındaki her eşleşen kaydın `coverImage` alanını yeni dosyaya bağla; varsa eski geçici tipografik kapak/tema ayarlarını kaldır veya bu görsellerle uyumlu hale getir.
+   - Kart yuvalarında (`280x400`) ekstra `padding`/`border`/kenarlık kalmadığından emin ol ve eski kapakların WebView/asset önbelleğinde takılı kalmasını önle.
+   - Emin olunamayan veya karşılığı bulunmayan görsel varsa üzerine yazmadan açıkça raporla.
+
+3. **Doğrulama ve Raporlama:**
+   - `:app:assembleDebug` ile derle; eşleşen `görsel -> kitap ID -> dosya adı (280x400)` tablosunu ve varsa eşleşmeyen/eksik kapakları kısaca raporla.
+Ama sadece Ayet ve Hadisler adlı kitap büyük boydur. Diğerleri küçük boydur. Ona göre de boyunu ayarlamışım. Komutu buna göre güncelle
+
+Plaintext
+Mevcut diğer raflara, kitap sıralamalarına, `.and` / `*F.txt` metin-fihrist eşleşmelerine, sağ üstteki `Tr` / `Osm` / `Ar` geçiş kuralına ve son tipografi/fast-scroll düzenlemelerine dokunmadan **`Diğer`** rafındaki kitapların kapak görsellerini gönderdiğim resimlere göre eşleştir ve güncelle:
+
+1. **Kapaktan Eser Tespiti ve Boyut Kuralı (`app/src/main/assets/covers/`):**
+   - Gönderdiğim her kapak görselini üzerindeki başlık, yazar/eser adı, hat/motif ve varsa `BOOKS_CATALOG` kayıtlarıyla karşılaştırarak **`Diğer`** rafındaki ilgili kitaba eşleştir.
+   - **Boyut kuralı:** Yalnızca **`Ayet ve Hadisler`** büyük boydur; onun görselini **kendi oranını bozmadan ve kenar boşluğu/şerit bırakmadan** (büyük boy formatında) kaydet. Rafdaki **diğer tüm kitaplar** küçük boydur; bunların görsellerini oranlarını bozmadan ve kenarlık bırakmadan tam çerçeve **`280x400` piksel** olarak kaydet.
+
+2. **Katalog ve Önbellek Senkronizasyonu (`books-config.js`, `style.css`):**
+   - `BOOKS_CATALOG` içinde **`Diğer`** rafındaki her eşleşen kaydın `coverImage` alanını yeni dosyaya bağla; varsa eski geçici tipografik kapak/tema ayarlarını kaldır veya bu görsellerle uyumlu hale getir.
+   - Kart yuvalarında (`Ayet ve Hadisler` için büyük boy, diğerleri için `280x400`) ekstra `padding`/`border`/kenarlık kalmadığından emin ol ve eski kapakların WebView/asset önbelleğinde takılı kalmasını önle.
+   - Emin olunamayan veya karşılığı bulunmayan görsel varsa üzerine yazmadan açıkça raporla.
+
+3. **Doğrulama ve Raporlama:**
+   - `:app:assembleDebug` ile derle; eşleşen `görsel -> kitap ID -> dosya adı (boyut)` tablosunu (`Ayet ve Hadisler` büyük boy, diğerleri `280x400`) ve varsa eşleşmeyen/eksik kapakları kısaca raporla.
+RisaleiNurAyetHadis_Web.zip dosyamı en güncel haliye hazırla diye komut vereceğiz. Öyle ki bu web klasörü hem play store hem de ios işletim sisteminde sorunsuz çalışacak.
+
+Aşağıdaki komutu kopyalayıp doğrudan Android Studio'daki Agent paneline (veya paketleme/hazırlık ajanına) yapıştırabilirsin:
+
+Plaintext
+Mevcut raflara, kitap sıralamalarına, `.and` / `*F.txt` metin-fihrist eşleşmelerine, `qlugat` / `qlugat_all` / `gecisIndx` lugat-okunuş altyapısına, sağ üstteki `Tr` / `Osm` / `Ar` geçiş kuralına ve son tipografi/fast-scroll düzenlemelerine dokunmadan **`RisaleiNurAyetHadis_Web.zip`** paketini en güncel haliyle üret; hem **Google Play (Android WebView)** hem de **iOS (WKWebView / TestFlight / App Store)** içinde sorunsuz çalışsın:
+
+1. **Güncel İçerik ve Kapak Senkronizasyonu:**
+   - **Diğer** rafındaki son kapak güncellemelerini dahil et: yalnızca **`Ayet ve Hadisler`** büyük boy (oranı korunmuş, kenarlıksız), rafdaki diğer kitaplar `280x400` kenar boşluksuz olsun; **Arapça** kitapların dokulu kapaklarını ve **Muhtârü'l-Ehâdîs**'in `Kur'an-ı Kerim ve Sünnet` rafındaki 3. sırasını koru.
+   - **Hadis Şerhleri** klasör/katalog düzenini ve **Fethu'l-Bârî**'nin doğru konumunu koru; `Tr` / `Osm` / `Ar` butonları yalnızca `Külliyat`, `Diğer`, `Osmanlıca` ve `Arapça Risale-i Nur` raflarında görünsün.
+
+2. **Tipografi, Renk ve Okuma Özellikleri:**
+   - `Traditional Naskh` ve `Traditional Naskh Bold` fontlarını göm/paketle (varsayılan font ayarına karışma), Arapça harf/hareke renk ayrımını ve referans kırmızı tonu koru.
+   - **Muhtârü'l-Ehâdîs** biçimlendirmesini (normal hadis numarası, kalın Türkçe metin, sola yaslı alt satır kaynak, Arapça metin öncesi boşluk), 5+ kademe küçülen pinch-to-zoom alt sınırını, `Toplam sonuç (N)` tek satır özetini ve 3+ hızlı kaydırmada açılan 20 karakter ana fihristli sağ fast-scroll butonunu koru.
+
+3. **Android WebView ve iOS WKWebView Uyumluluğu:**
+   - Tüm `fetch` / XHR / font / kapak / `.and` / `*F.txt` / lugat yollarını **göreli** yap; büyük-küçük harf (case-sensitive) eşleşmelerini iOS/Linux dosya sistemine göre düzelt.
+   - iOS `WKWebView` için `safe-area-inset` (`viewport-fit=cover`), dokunmatik seçim/kopyalama, çift dokunma/pinch çakışması ve `localStorage` / IndexedDB kalıcılığını kontrol et.
+   - Web paketinde Android'e özel güncelleme diyaloğu veya harici `file://` engeline takılan çağrı bırakma.
+
+4. **Arşivleme ve Doğrulama:**
+   - Gereksiz geçici dosyaları, `.git`, Gradle/build artıklarını ve gizli anahtarları hariç tutarak kök yapıyı bozmadan **`RisaleiNurAyetHadis_Web.zip`** olarak oluştur.
+   - `:app:assembleDebug` ile derle; ZIP boyutunu, eksik/kırık yol olup olmadığını ve Android + iOS uyumluluk kontrol özetini kısaca raporla.
+Tefsirler ve Hadis şerhleri kısmındaki Arapça fontu da diğer kitaplardaki (külliyat, Diğer vs.) Arapça fontuna entegre et. Oradaki fontlar değiştiyse buradakiler de değişsin.
+
+Plaintext
+Mevcut raflara, kitap sıralamalarına, kapaklara, `.and` / `*F.txt` eşleşmelerine, sağ üst `Tr` / `Osm` / `Ar` geçiş kuralına ve son tipografi/fast-scroll düzenlemelerine dokunmadan **`Tefsirler`** ve **`Hadis Şerhleri`** raflarındaki **Arapça font** ayarını diğer raflarla (**Külliyat**, **Diğer** vb.) tek merkezden entegre et:
+
+1. **Ortak Arapça Font Bağlantısı (`style.css`, ayarlar/tema yöneticisi):**
+   - `Tefsirler` ve `Hadis Şerhleri` içindeki sabit/ayrı tanımlanmış Arapça `font-family` kurallarını kaldır.
+   - Bu iki raftaki Arapça metinler de doğrudan **Külliyat / Diğer** raflarının kullandığı **aynı Arapça font değişkenine/ayarına** (ör. `Traditional Naskh` ve kullanıcı ayarından seçilen güncel Arapça fonta) bağlansın.
+   - Kullanıcı Arapça fontu değiştirdiğinde **Tefsirler** ve **Hadis Şerhleri** de anında aynı fonta geçsin; varsayılan font ayarına ve Arapça harf/hareke renk ayrımına dokunma.
+
+2. **RTL ve Görünüm Kontrolü:**
+   - `rtlBook: true` / `uniformArabic: true` ayarlarını, satır aralığını ve `Muhtârü'l-Ehâdîs` / `Fethu'l-Bârî` kaynak hizalarını bozmadan font entegrasyonunun tüm ilgili eserlerde uygulandığını doğrula.
+
+3. **Doğrulama:**
+   - `:app:assembleDebug` ile derle; kaldırılan ayrı font kurallarını ve bağlanan ortak CSS değişkeni/ayarı kısaca raporla.
+yen
+
+Mesajınız yarım kalmış görünüyor ("yen..."). Ne demek istemiştiniz?
+
+Eğer bir önceki komutu yeniden/güncelleyerek hazırlamamı ya da son font entegrasyonundan sonra RisaleiNurAyetHadis_Web.zip paketini yeniden üretme komutu yazmamı istiyorsanız belirtmeniz yeterli; hemen hazırlayayım.
+
+Yeni uygulama simgesi ve uygulama açılırken çıkan kısa süreli yuvarlak ikon için komut hazırla
+
+Aşağıdaki komutu kopyalayıp yeni ikon görselini/görsellerini ekledikten sonra doğrudan Android Studio'daki Agent paneline yapıştırabilirsin:
+
+Plaintext
+Mevcut raflara, kitap sıralamalarına, kapaklara, `.and` / `*F.txt` eşleşmelerine, `qlugat` / `qlugat_all` / `gecisIndx` lugat altyapısına, sağ üstteki `Tr` / `Osm` / `Ar` geçiş kuralına ve son tipografi/fast-scroll düzenlemelerine dokunmadan **yeni uygulama simgesini** ve **uygulama açılırken görünen kısa süreli yuvarlak ikonu** güncelle:
+
+1. **Uygulama Simgesi (`res/mipmap-*`, Adaptive Icon & `AndroidManifest.xml`):**
+   - Gönderdiğim yeni simge görselini `mipmap-mdpi`, `mipmap-hdpi`, `mipmap-xhdpi`, `mipmap-xxhdpi`, `mipmap-xxxhdpi` ve varsa `mipmap-anydpi-v26` (`ic_launcher.xml` / `ic_launcher_round.xml`) katmanlarına kenar boşluğu veya şerit bırakmadan yerleştir.
+   - `AndroidManifest.xml` içindeki `android:icon` ve `android:roundIcon` referanslarının yeni simgeye işaret ettiğini doğrula; gerekiyorsa **Hoca Abdullah** / mevcut yayıncı imzası ve paket yapısına dokunma.
+
+2. **Açılıştaki Kısa Süreli Yuvarlak İkon (Splash / WebView Preloader):**
+   - Uygulama açılırken kısa süreli beliren **yuvarlak ikonu** (Android `SplashScreen` / `windowSplashScreenAnimatedIcon`, açılış `Activity` layout'undaki `ImageView` veya WebView yükleme/splash ekranındaki yuvarlak ikon) yeni simgeyle birebir eşleştir.
+   - Dairesel kırpmada (`clipToOutline` / `CircleImageView` / `border-radius: 50%`) ikonun kenarlarının taşmadığını ve arka plan renginin mevcut krem/koyu tema ile uyumlu kaldığını kontrol et.
+   - İkonun açılış süresini uzatma; mevcut hızlı geçiş davranışını koru.
+
+3. **Önbellek ve Doğrulama:**
+   - Eski launcher/splash önbelleğini temizle, `:app:clean :app:assembleDebug` ile derle; güncellenen `mipmap` / `drawable` / `values` / `layout` / web dosyalarını ve yuvarlak ikonun hangi bileşenden geldiğini kısaca raporla.
+.nojekyll adlı dosya 0 bite olduğu için github onu almıyor. Önemli mi
+
+Evet, GitHub Pages kullanıyorsan önemli — özellikle tarayıcıdan sürükle-bırak yüklemede 0 baytlık dosyaların atlanabildiği durumlarda. .nojekyll zaten normalde içi boş (0 bayt) bir işaret dosyasıdır; GitHub Pages'e Jekyll derlemesini devre dışı bırakmasını söyler.
+
+Klasör yapına bakınca (covers, css, fonts, js, kutubhane, index.html) alt klasörlerinde veya dosyalarında _ ile başlayan bir yapı yoksa site çoğu zaman yine açılır; ama .nojekyll eksik kaldığında şu riskler doğar:   
+web - Dosya Gezgini.png
+
+_ ile başlayan klasör/dosya eklenirse GitHub Pages bunları yok sayar.
+
+Derin klasörlerdeki (özellikle kutubhane altındaki) çok sayıda metin/parça dosyasının işlenmesinde gereksiz gecikme veya kısmi atlama yaşanabilir.
+
+WebView / iOS paketinde doğrudan bir etkisi yoktur; yalnızca GitHub Pages yayınıyla ilgilidir.
+
+Hızlı çözüm
+Tarayıcı yüklemesinde atlanıyorsa: .nojekyll içine tek bir satır veya yorum yaz (ör. # disable jekyll
