@@ -72,8 +72,8 @@
     function normalizeArabic(str) {
         if (!str) return '';
         return str
-            // Harekeler, şedde, cezm, tenvin, üst elif, med, Kur'an işaretleri, tatvil
-            .replace(/[\u064B-\u065F\u0670\u06D6-\u06ED\u0640\u06DE]/g, '')
+            // Harekeler, şedde, cezm, tenvin, üst elif, med, Kur'an işaretleri, tatvil, ayırıcı
+            .replace(/[\u064B-\u065F\u0670\u06D6-\u06ED\u0640\u06DE\u273D]/g, '')
             // Elif, ye, hemze ve te-i merbuta birleştirme
             .replace(/[أإآٱ]/g, 'ا')
             .replace(/[ىئ]/g, 'ي')

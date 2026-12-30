@@ -381,7 +381,8 @@
             fihristPath: 'kutubhane/risaleler/hizbkuranF.txt',
             mealIndexPath: null,
             osmanlica: null,
-            coverTheme: 'emerald',
+            coverTheme: 'burgundy',
+            coverImage: 'covers/hizbul_kuran.jpg',
             spineText: "HİZBÜ'L-KUR'AN"
         },
         {
@@ -398,7 +399,8 @@
             fihristPath: 'kutubhane/risaleler/hizbulhakaikF.txt',
             mealIndexPath: null,
             osmanlica: null,
-            coverTheme: 'gold-brown',
+            coverTheme: 'burgundy',
+            coverImage: 'covers/hizbul_hakaik.jpg',
             spineText: "HİZBÜ'L-HAKAİK"
         },
         {
@@ -1061,7 +1063,8 @@
             fihristPath: 'kutubhane/risaleler/tesbihatF.txt',
             mealIndexPath: null,
             osmanlica: null,
-            coverTheme: 'gold-brown',
+            coverTheme: 'burgundy',
+            coverImage: 'covers/tesbihat.jpg',
             spineText: 'TESBİHAT'
         },
         {
@@ -1194,7 +1197,8 @@
             fihristPath: 'kutubhane/risaleler/cevsenF.txt',
             mealIndexPath: null,
             osmanlica: null,
-            coverTheme: 'emerald',
+            coverTheme: 'burgundy',
+            coverImage: 'covers/cevsenul_kebir.jpg',
             spineText: "CEVŞENÜ'L-KEBÎR"
         },
         {
@@ -1211,7 +1215,8 @@
             fihristPath: 'kutubhane/risaleler/cevsenmealF.txt',
             mealIndexPath: null,
             osmanlica: null,
-            coverTheme: 'teal',
+            coverTheme: 'burgundy',
+            coverImage: 'covers/mealli_cevsen.jpg',
             spineText: 'MEALLİ CEVŞEN'
         },
         {
@@ -1299,7 +1304,8 @@
             fihristPath: 'kutubhane/risaleler/celcelutiyeF.txt',
             mealIndexPath: null,
             osmanlica: null,
-            coverTheme: 'gold-brown',
+            coverTheme: 'burgundy',
+            coverImage: 'covers/celcelutiye.jpg',
             spineText: 'CELCELÛTİYE'
         },
         {
@@ -1316,7 +1322,8 @@
             fihristPath: 'kutubhane/risaleler/ayet_hadisF.txt',
             mealIndexPath: null,
             osmanlica: null,
-            coverTheme: 'gold-brown',
+            coverTheme: 'burgundy',
+            coverImage: 'covers/ayet_ve_hadisler.jpg',
             spineText: 'ÂYET VE HADİSLER'
         },
         {
@@ -1433,12 +1440,12 @@
             rtlBook: true,
             uniformArabic: true,
             parts: [
-                'kutubhane/tefsirler/fethulbari1.and',
-                'kutubhane/tefsirler/fethulbari2.and',
-                'kutubhane/tefsirler/fethulbari3.and',
-                'kutubhane/tefsirler/fethulbari4.and'
+                'kutubhane/hadis_serhleri/fethulbari1.and',
+                'kutubhane/hadis_serhleri/fethulbari2.and',
+                'kutubhane/hadis_serhleri/fethulbari3.and',
+                'kutubhane/hadis_serhleri/fethulbari4.and'
             ],
-            fihristPath: 'kutubhane/tefsirler/fethulbariF.txt',
+            fihristPath: 'kutubhane/hadis_serhleri/fethulbariF.txt',
             mealIndexPath: null,
             osmanlica: null,
             coverTheme: 'burgundy',

@@ -93,11 +93,11 @@
             dualLayer: true,
             baseWeight: 400
         },
-        'seyh-hamdullah': {
-            label: 'Şeyh Hamdullah',
-            family: '"HamdullahHarfler", "Amiri", "Noto Naskh Arabic", serif',
-            harakaFamily: '"HamdullahHarekeler"',
-            dualLayer: true,
+        'traditional-naskh': {
+            label: 'Traditional Naskh',
+            family: '"TraditionalNaskh", "Amiri", "Noto Naskh Arabic", serif',
+            harakaFamily: '',
+            dualLayer: false,
             baseWeight: 400
         },
         mumtaz: {
@@ -121,29 +121,32 @@
             label: 'Klasik',
             family: '"KlasikHarfler", "Amiri", "Noto Naskh Arabic", serif',
             harakaFamily: '"KlasikHarekeler"',
+            dualLayer: true,
             baseWeight: 400
         },
         'osman-taha': {
             label: 'Osman Taha',
             family: '"OsmanTahaHarfler", "Amiri", "Noto Naskh Arabic", serif',
             harakaFamily: '"OsmanTahaHarekeler"',
+            dualLayer: true,
             baseWeight: 400
         },
-        'seyh-hamdullah': {
-            label: 'Şeyh Hamdullah',
-            family: '"HamdullahHarfler", "Amiri", "Noto Naskh Arabic", serif',
-            harakaFamily: '"HamdullahHarekeler"',
+        'traditional-naskh': {
+            label: 'Traditional Naskh',
+            family: '"TraditionalNaskh", "Amiri", "Noto Naskh Arabic", serif',
+            harakaFamily: '',
+            dualLayer: false,
             baseWeight: 400
         }
     };
 
     const BG_PRESETS = {
-        cream: { bodyTheme: 'light', bg: '#f6f1de', defaultText: '#000000', defaultArabic: '#ff0000', defaultHasiye: '#1e6b3a', patternClass: 'bg-pattern-none' },
-        white: { bodyTheme: 'light', bg: '#ffffff', defaultText: '#000000', defaultArabic: '#ff0000', defaultHasiye: '#1e6b3a', patternClass: 'bg-pattern-none' },
-        sepia: { bodyTheme: 'sepia', bg: '#f3e8d2', defaultText: '#000000', defaultArabic: '#ff0000', defaultHasiye: '#1f6336', patternClass: 'bg-pattern-none' },
+        cream: { bodyTheme: 'light', bg: '#f6f1de', defaultText: '#000000', defaultArabic: '#ee0000', defaultHasiye: '#1e6b3a', patternClass: 'bg-pattern-none' },
+        white: { bodyTheme: 'light', bg: '#ffffff', defaultText: '#000000', defaultArabic: '#ee0000', defaultHasiye: '#1e6b3a', patternClass: 'bg-pattern-none' },
+        sepia: { bodyTheme: 'sepia', bg: '#f3e8d2', defaultText: '#000000', defaultArabic: '#ee0000', defaultHasiye: '#1f6336', patternClass: 'bg-pattern-none' },
         dark: { bodyTheme: 'dark', bg: '#161311', defaultText: '#e5dac9', defaultArabic: '#ff5a52', defaultHasiye: '#6fd194', patternClass: 'bg-pattern-none' },
-        pattern1: { bodyTheme: 'sepia', bg: '#f6eedc', defaultText: '#000000', defaultArabic: '#ff0000', defaultHasiye: '#1d6636', patternClass: 'bg-pattern-paper' },
-        pattern2: { bodyTheme: 'light', bg: '#f8f2e4', defaultText: '#000000', defaultArabic: '#ff0000', defaultHasiye: '#1c6939', patternClass: 'bg-pattern-ornament' },
+        pattern1: { bodyTheme: 'sepia', bg: '#f6eedc', defaultText: '#000000', defaultArabic: '#ee0000', defaultHasiye: '#1d6636', patternClass: 'bg-pattern-paper' },
+        pattern2: { bodyTheme: 'light', bg: '#f8f2e4', defaultText: '#000000', defaultArabic: '#ee0000', defaultHasiye: '#1c6939', patternClass: 'bg-pattern-ornament' },
         pattern3: { bodyTheme: 'dark', bg: '#191716', defaultText: '#e6dccb', defaultArabic: '#ff5a52', defaultHasiye: '#72d497', patternClass: 'bg-pattern-night' }
     };
 
@@ -155,19 +158,19 @@
             latinStyle: 'normal',     // 'normal' | 'bold' | 'italic'
             latinColor: '#000000',
             latinColorCustom: false,
-            latinSize: 27,            // 14..48
+            latinSize: 27,            // 8..48
             ottomanFont: 'klasik-nesih',
             ottomanStyle: 'normal',   // 'normal' | 'bold' | 'italic'
             ottomanColor: '#000000',
             ottomanColorCustom: false,
-            ottomanSize: 49,          // 22..76
+            ottomanSize: 42,          // 12..76 (Arabi font boyutu ile eşit ve senkron)
             arabicFont: 'klasik',
             arabicStyle: 'normal',    // 'normal' | 'bold' | 'italic'
-            arabicColor: '#ff0000',
+            arabicColor: '#ee0000',
             arabicColorCustom: false,
             harakaSameAsText: false,
-            harakaColor: '#0000ff',
-            arabicSize: 49,           // 22..76
+            harakaColor: '#0000cc',
+            arabicSize: 42,           // 12..76 (referans oran ~1.55x Latin)
             hasiyeStyle: 'italic',    // 'normal' | 'bold' | 'italic'
             hasiyeColor: '#1e6b3a',
             hasiyeColorCustom: false,
@@ -182,6 +185,8 @@
             layoutPresetV2: true,
             layoutPresetV3: true,
             ottomanPresetV1: true,
+            arabicRefPresetV1: true,
+            ottomanSyncArabicSizeV1: true,
             keepScreenOn: true        // Ekranı açık tut (FLAG_KEEP_SCREEN_ON)
         };
     }
@@ -244,10 +249,29 @@
                 migrated = true;
             }
             if (!parsed.ottomanPresetV1) {
-                if (merged.arabicSize === 42) {
+                merged.ottomanPresetV1 = true;
+                migrated = true;
+            }
+            if (!parsed.arabicRefPresetV1) {
+                if (merged.arabicSize === 49) {
                     merged.arabicSize = def.arabicSize;
                 }
-                merged.ottomanPresetV1 = true;
+                if (!merged.arabicColorCustom && merged.arabicColor === '#ff0000') {
+                    merged.arabicColor = def.arabicColor;
+                }
+                if (merged.harakaColor === '#0000ff') {
+                    merged.harakaColor = def.harakaColor;
+                }
+                merged.arabicRefPresetV1 = true;
+                migrated = true;
+            }
+            if (!parsed.ottomanSyncArabicSizeV1) {
+                merged.ottomanSize = merged.arabicSize;
+                merged.ottomanSyncArabicSizeV1 = true;
+                migrated = true;
+            }
+            if (merged.ottomanSize !== merged.arabicSize) {
+                merged.ottomanSize = merged.arabicSize;
                 migrated = true;
             }
             if (migrated) {
@@ -348,14 +372,15 @@
         root.style.setProperty('--reader-font-stretch', latinProfile.fontStretch);
         root.style.setProperty('--reader-text', latinColor);
 
-        // 4b. Osmanlıca Font Ayarları (Arabi/Ayet segmentlerinden bağımsız)
+        // 4b. Osmanlıca Font Ayarları (boyut Arabi font boyutuyla birebir eşit ve senkron)
+        prefs.ottomanSize = prefs.arabicSize;
         const ottomanProfile = OTTOMAN_FONT_PROFILES[prefs.ottomanFont] || OTTOMAN_FONT_PROFILES['klasik-nesih'];
         const ottomanColor = prefs.ottomanColorCustom ? prefs.ottomanColor : preset.defaultText;
         const effOttomanWeight = prefs.ottomanStyle === 'bold' ? 700 : ottomanProfile.baseWeight;
         const effOttomanStyle = prefs.ottomanStyle === 'italic' ? 'italic' : 'normal';
         root.style.setProperty('--reader-ottoman-family', ottomanProfile.family);
         root.style.setProperty('--reader-ottoman-haraka-family', ottomanProfile.harakaFamily || '"KlasikHarekeler"');
-        root.style.setProperty('--reader-ottoman-size', prefs.ottomanSize + 'px');
+        root.style.setProperty('--reader-ottoman-size', prefs.arabicSize + 'px');
         root.style.setProperty('--reader-ottoman-weight', String(effOttomanWeight));
         root.style.setProperty('--reader-ottoman-style', effOttomanStyle);
         root.style.setProperty('--reader-ottoman-color', ottomanColor);
@@ -515,11 +540,11 @@
     }
 
     const FONT_SIZE_BOUNDS = {
-        latinMin: 14,
+        latinMin: 8,
         latinMax: 48,
-        ottomanMin: 22,
+        ottomanMin: 12,
         ottomanMax: 76,
-        arabicMin: 22,
+        arabicMin: 12,
         arabicMax: 76
     };
 
@@ -541,23 +566,30 @@
     function setFontSizesLive(latinSize, arabicSize, persist) {
         const nextLatin = clampInt(latinSize, FONT_SIZE_BOUNDS.latinMin, FONT_SIZE_BOUNDS.latinMax);
         const nextArabic = clampInt(arabicSize, FONT_SIZE_BOUNDS.arabicMin, FONT_SIZE_BOUNDS.arabicMax);
-        const changed = (prefs.latinSize !== nextLatin || prefs.arabicSize !== nextArabic);
+        const changed = (prefs.latinSize !== nextLatin || prefs.arabicSize !== nextArabic || prefs.ottomanSize !== nextArabic);
 
         prefs.latinSize = nextLatin;
         prefs.arabicSize = nextArabic;
+        prefs.ottomanSize = nextArabic;
 
         if (changed) {
             const root = document.documentElement;
             const latinProfile = LATIN_FONT_PROFILES[prefs.latinFont] || LATIN_FONT_PROFILES.souvenir;
+            const ottomanProfile = OTTOMAN_FONT_PROFILES[prefs.ottomanFont] || OTTOMAN_FONT_PROFILES['klasik-nesih'];
             const arabicProfile = ARABIC_FONT_PROFILES[prefs.arabicFont] || ARABIC_FONT_PROFILES.klasik;
 
             root.style.setProperty('--reader-font-size', nextLatin + 'px');
+            root.style.setProperty('--reader-ottoman-size', nextArabic + 'px');
             root.style.setProperty('--reader-arabic-size', nextArabic + 'px');
 
             setVal('setLatinSize', nextLatin);
             setText('setLatinSizeVal', 'Büyüklük = ' + nextLatin);
             setText('accSummaryLatin', latinProfile.label + ' • ' + nextLatin);
 
+            setVal('setOttomanSize', nextArabic);
+            setText('setOttomanSizeVal', 'Büyüklük = ' + nextArabic);
+            setText('accSummaryOttoman', ottomanProfile.label + ' • ' + nextArabic);
+
             setVal('setArabicSize', nextArabic);
             setText('setArabicSizeVal', 'Büyüklük = ' + nextArabic);
             setText('accSummaryArabic', arabicProfile.label + ' • ' + nextArabic);
@@ -567,60 +599,72 @@
             savePrefs();
         }
 
-        return { latinSize: nextLatin, arabicSize: nextArabic, changed: changed };
+        return { latinSize: nextLatin, ottomanSize: nextArabic, arabicSize: nextArabic, changed: changed };
     }
 
     function setOttomanSizeLive(ottomanSize, persist) {
-        const nextOttoman = clampInt(ottomanSize, FONT_SIZE_BOUNDS.ottomanMin, FONT_SIZE_BOUNDS.ottomanMax);
-        const changed = prefs.ottomanSize !== nextOttoman;
-        prefs.ottomanSize = nextOttoman;
-
-        if (changed) {
-            const root = document.documentElement;
-            const ottomanProfile = OTTOMAN_FONT_PROFILES[prefs.ottomanFont] || OTTOMAN_FONT_PROFILES['klasik-nesih'];
-            root.style.setProperty('--reader-ottoman-size', nextOttoman + 'px');
-            setVal('setOttomanSize', nextOttoman);
-            setText('setOttomanSizeVal', 'Büyüklük = ' + nextOttoman);
-            setText('accSummaryOttoman', ottomanProfile.label + ' • ' + nextOttoman);
-        }
-
-        if (persist) {
-            savePrefs();
-        }
-
-        return { ottomanSize: nextOttoman, changed: changed };
-    }
-
-    function setOttomanAndArabicSizesLive(ottomanSize, arabicSize, persist) {
-        const nextOttoman = clampInt(ottomanSize, FONT_SIZE_BOUNDS.ottomanMin, FONT_SIZE_BOUNDS.ottomanMax);
-        const nextArabic = clampInt(arabicSize, FONT_SIZE_BOUNDS.arabicMin, FONT_SIZE_BOUNDS.arabicMax);
-        const changed = (prefs.ottomanSize !== nextOttoman || prefs.arabicSize !== nextArabic);
-
-        prefs.ottomanSize = nextOttoman;
-        prefs.arabicSize = nextArabic;
+        const nextSize = clampInt(ottomanSize, FONT_SIZE_BOUNDS.ottomanMin, FONT_SIZE_BOUNDS.ottomanMax);
+        const changed = (prefs.ottomanSize !== nextSize || prefs.arabicSize !== nextSize);
+        prefs.ottomanSize = nextSize;
+        prefs.arabicSize = nextSize;
 
         if (changed) {
             const root = document.documentElement;
             const ottomanProfile = OTTOMAN_FONT_PROFILES[prefs.ottomanFont] || OTTOMAN_FONT_PROFILES['klasik-nesih'];
             const arabicProfile = ARABIC_FONT_PROFILES[prefs.arabicFont] || ARABIC_FONT_PROFILES.klasik;
 
-            root.style.setProperty('--reader-ottoman-size', nextOttoman + 'px');
-            root.style.setProperty('--reader-arabic-size', nextArabic + 'px');
+            root.style.setProperty('--reader-ottoman-size', nextSize + 'px');
+            root.style.setProperty('--reader-arabic-size', nextSize + 'px');
 
-            setVal('setOttomanSize', nextOttoman);
-            setText('setOttomanSizeVal', 'Büyüklük = ' + nextOttoman);
-            setText('accSummaryOttoman', ottomanProfile.label + ' • ' + nextOttoman);
+            setVal('setOttomanSize', nextSize);
+            setText('setOttomanSizeVal', 'Büyüklük = ' + nextSize);
+            setText('accSummaryOttoman', ottomanProfile.label + ' • ' + nextSize);
 
-            setVal('setArabicSize', nextArabic);
-            setText('setArabicSizeVal', 'Büyüklük = ' + nextArabic);
-            setText('accSummaryArabic', arabicProfile.label + ' • ' + nextArabic);
+            setVal('setArabicSize', nextSize);
+            setText('setArabicSizeVal', 'Büyüklük = ' + nextSize);
+            setText('accSummaryArabic', arabicProfile.label + ' • ' + nextSize);
         }
 
         if (persist) {
             savePrefs();
         }
 
-        return { ottomanSize: nextOttoman, arabicSize: nextArabic, changed: changed };
+        return { ottomanSize: nextSize, arabicSize: nextSize, changed: changed };
+    }
+
+    function setOttomanAndArabicSizesLive(ottomanSize, arabicSize, persist) {
+        const nextSize = clampInt(
+            typeof ottomanSize === 'number' && !isNaN(ottomanSize) ? ottomanSize : arabicSize,
+            FONT_SIZE_BOUNDS.ottomanMin,
+            FONT_SIZE_BOUNDS.ottomanMax
+        );
+        const changed = (prefs.ottomanSize !== nextSize || prefs.arabicSize !== nextSize);
+
+        prefs.ottomanSize = nextSize;
+        prefs.arabicSize = nextSize;
+
+        if (changed) {
+            const root = document.documentElement;
+            const ottomanProfile = OTTOMAN_FONT_PROFILES[prefs.ottomanFont] || OTTOMAN_FONT_PROFILES['klasik-nesih'];
+            const arabicProfile = ARABIC_FONT_PROFILES[prefs.arabicFont] || ARABIC_FONT_PROFILES.klasik;
+
+            root.style.setProperty('--reader-ottoman-size', nextSize + 'px');
+            root.style.setProperty('--reader-arabic-size', nextSize + 'px');
+
+            setVal('setOttomanSize', nextSize);
+            setText('setOttomanSizeVal', 'Büyüklük = ' + nextSize);
+            setText('accSummaryOttoman', ottomanProfile.label + ' • ' + nextSize);
+
+            setVal('setArabicSize', nextSize);
+            setText('setArabicSizeVal', 'Büyüklük = ' + nextSize);
+            setText('accSummaryArabic', arabicProfile.label + ' • ' + nextSize);
+        }
+
+        if (persist) {
+            savePrefs();
+        }
+
+        return { ottomanSize: nextSize, arabicSize: nextSize, changed: changed };
     }
 
     function setQuickTheme(themeName) {

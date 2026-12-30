@@ -157,7 +157,7 @@
                 return;
             }
             const curY = sc.scrollTop || 0;
-            if (state.pinchActive || state.chapterAutoLoading || Date.now() < focusBarSuppressUntil) {
+            if (state.pinchActive || state.fastScrollDragging || state.chapterAutoLoading || Date.now() < focusBarSuppressUntil) {
                 focusBarLastY = curY;
                 focusBarAccMove = 0;
                 return;
@@ -295,10 +295,12 @@
                 state.folderViewOpen ||
                 state.bookmarkSaveOpen ||
                 state.folderFormOpen ||
-                state.pinchActive
+                state.pinchActive ||
+                state.fastScrollDragging
             ) {
                 return;
             }
+            if (ev.target && ev.target.closest && ev.target.closest('#readerFastScroll')) return;
             if (!ev.touches || ev.touches.length !== 1) return;
             const target = ev.target;
             if (!target) return;
@@ -465,7 +467,7 @@
             if (state.view !== 'reader' || state.quickSheetOpen || state.searchOpen || state.notesHlOpen || state.shareModalOpen || state.navOpen || state.noteModalOpen || state.gecisModalOpen || state.gecisViewerOpen || state.lugatSearchOpen || state.folderViewOpen || state.bookmarkSaveOpen || state.folderFormOpen) {
                 return;
             }
-            if (state.pinchActive || (state.lastPinchAt && Date.now() - state.lastPinchAt < 450)) {
+            if (state.pinchActive || state.fastScrollDragging || (state.lastPinchAt && Date.now() - state.lastPinchAt < 450)) {
                 return;
             }
             if (!ev.touches || ev.touches.length !== 1) {
@@ -473,7 +475,7 @@
             }
             if (
                 hasActiveTextSelection() ||
-                ev.target.closest('input, textarea, .lugat-variants-bar, .lugat-related-list, .selection-action-bar, #splitAyetPane, #splitResizeHandle, #mealPopup')
+                ev.target.closest('input, textarea, .lugat-variants-bar, .lugat-related-list, .selection-action-bar, #splitAyetPane, #splitResizeHandle, #mealPopup, #readerFastScroll')
             ) {
                 return;
             }
@@ -624,11 +626,11 @@
 
     function computeProportionalSizes(startPrimary, startArabic, rawScale, isOttoman) {
         const bounds = (global.RisaleSettings && global.RisaleSettings.FONT_SIZE_BOUNDS) || {
-            latinMin: 14,
+            latinMin: 8,
             latinMax: 48,
-            ottomanMin: 22,
+            ottomanMin: 12,
             ottomanMax: 76,
-            arabicMin: 22,
+            arabicMin: 12,
             arabicMax: 76
         };
         const pMin = isOttoman ? (bounds.ottomanMin || 22) : bounds.latinMin;
@@ -659,14 +661,14 @@
             isOttoman: false,
             startDist: 0,
             startPrimary: 27,
-            startArabic: 49,
+            startArabic: 42,
             lastPrimary: 27,
-            lastArabic: 49,
+            lastArabic: 42,
             scrollContainer: null,
             anchor: null,
             rafId: 0,
             pendingPrimary: 27,
-            pendingArabic: 49
+            pendingArabic: 42
         };
 
         function touchDistance(t0, t1) {
@@ -759,10 +761,12 @@
                 state.lugatSearchOpen ||
                 state.folderViewOpen ||
                 state.bookmarkSaveOpen ||
-                state.folderFormOpen
+                state.folderFormOpen ||
+                state.fastScrollDragging
             ) {
                 return;
             }
+            if (ev.target && ev.target.closest && ev.target.closest('#readerFastScroll')) return;
             if (!ev.touches || ev.touches.length !== 2) return;
             if (ev.target && ev.target.closest('#fihristPanel, #settingsSheet, #lugatPopup, #mealPopup, #selectionActionBar')) {
                 return;
@@ -771,7 +775,7 @@
             const t0 = ev.touches[0];
             const t1 = ev.touches[1];
             const dist = touchDistance(t0, t1);
-            const curPrefs = global.RisaleSettings ? global.RisaleSettings.getPrefs() : { latinSize: 27, ottomanSize: 49, arabicSize: 49 };
+            const curPrefs = global.RisaleSettings ? global.RisaleSettings.getPrefs() : { latinSize: 27, ottomanSize: 42, arabicSize: 42 };
 
             state.pinchActive = true;
             ctx.closeLugatPopup();
@@ -781,7 +785,7 @@
             const inSplit = !!(state.splitViewOpen && ev.target && ev.target.closest('#splitAyetPane'));
             const sc = inSplit ? els.splitScrollContainer : els.readerScrollContainer;
             const isOttoman = !!(state.activeBook && state.activeBook.meta && state.activeBook.meta.ottomanBook && !inSplit);
-            const initPrimary = isOttoman ? (curPrefs.ottomanSize || 49) : curPrefs.latinSize;
+            const initPrimary = isOttoman ? (curPrefs.arabicSize || 42) : curPrefs.latinSize;
 
             pinch.isOttoman = isOttoman;
             pinch.startDist = Math.max(dist, 24);
@@ -843,7 +847,7 @@
 
         const LONG_PRESS_MS = 450;
         const MOVE_CANCEL_PX = 12;
-        const EXCLUDED_EMPTY_LP_SELECTOR = 'a, button, input, textarea, select, label, h1, h2, h3, h4, h5, h6, .rn-h1, .rn-h2, .rn-h3, .rn-h4, .rn-os-h1, .rn-os-h2, .rn-lugat-hl, .rn-arabic-hl, .word, .icon-btn, #fihristPanel, #settingsSheet, #readerQuickSheet, #lugatPopup, #mealPopup, #selectionActionBar, #highlightColorPopover, #splitAyetPane, #splitResizeHandle, #autoScrollPill';
+        const EXCLUDED_EMPTY_LP_SELECTOR = 'a, button, input, textarea, select, label, h1, h2, h3, h4, h5, h6, .rn-h1, .rn-h2, .rn-h3, .rn-h4, .rn-os-h1, .rn-os-h2, .rn-lugat-hl, .rn-arabic-hl, .word, .icon-btn, #fihristPanel, #settingsSheet, #readerQuickSheet, #lugatPopup, #mealPopup, #ottomanReadingPopup, #readerFastScroll, #fastScrollThumb, #fastScrollBubble, #selectionActionBar, #highlightColorPopover, #splitAyetPane, #splitResizeHandle, #autoScrollPill';
 
         function isBlockedByModalOrSelection() {
             if (
@@ -862,7 +866,8 @@
                 state.folderViewOpen ||
                 state.bookmarkSaveOpen ||
                 state.folderFormOpen ||
-                state.pinchActive
+                state.pinchActive ||
+                state.fastScrollDragging
             ) {
                 return true;
             }
@@ -1150,6 +1155,427 @@
         });
     }
 
+    /* ==================== GOOGLE DRIVE TARZI HIZLI KAYDIRMA (FAST SCROLL) ==================== */
+    let fastScrollHideTimer = null;
+    let fastScrollHideImpl = null;
+
+    function formatFastScrollTitle(rawTitle) {
+        const clean = String(rawTitle || '').replace(/\s+/g, ' ').trim();
+        if (!clean) return '';
+        if (clean.length <= 20) return clean;
+        return clean.slice(0, 19).trimEnd() + '…';
+    }
+
+    function hideFastScroll(immediate) {
+        if (typeof fastScrollHideImpl === 'function') {
+            fastScrollHideImpl(!!immediate);
+        }
+    }
+
+    function bindReaderFastScroll() {
+        if (!ctx || !ctx.els.readerScrollContainer || !ctx.els.readerFastScroll || !ctx.els.fastScrollThumb) return;
+        const els = ctx.els;
+        const state = ctx.state;
+        const sc = els.readerScrollContainer;
+        const rootEl = els.readerFastScroll;
+        const thumbEl = els.fastScrollThumb;
+        const bubbleEl = els.fastScrollBubble;
+        const titleEl = els.fastScrollTitle;
+        const pageEl = els.fastScrollPage;
+
+        const TRACK_PAD_TOP = 10;
+        const TRACK_PAD_BOTTOM = 12;
+        const THUMB_H = 48;
+        const AUTO_HIDE_MS = 1600;
+        const FAST_JUMP_THROTTLE_MS = 110;
+        // Eşikli tetiklenme: kısa pencerede 3 defadan fazla (4. hızlı hamleden itibaren) görünür
+        const FAST_FLING_THRESHOLD = 4;      // > 3 hızlı kaydırma
+        const FAST_FLING_WINDOW_MS = 3500;   // Ardışık hızlı hamle zaman penceresi
+        const FAST_FLING_RESET_MS = 2800;    // Bekleme sonunda sayaç sıfırlama
+        const FAST_WHEEL_COOLDOWN_MS = 240;  // Masaüstü/tekerlek hızlı darbe aralığı
+
+        let visible = false;
+        let lastScrollTop = 0;
+        let lastScrollTs = 0;
+        let scrollSyncRaf = 0;
+        let fastFlingTimes = [];
+        let fastFlingResetTimer = null;
+        let touchFlingTrack = null;
+        let lastWheelPulseTs = 0;
+
+        let dragRaf = 0;
+        let dragPendingClientY = 0;
+        let dragLastPageIdx = 0;
+        let dragLastWithin = 0;
+        let dragLastDomJumpTs = 0;
+        let dragJumpTimer = null;
+        let mouseDragging = false;
+
+        function clearFlingCounter() {
+            fastFlingTimes = [];
+            if (fastFlingResetTimer) {
+                clearTimeout(fastFlingResetTimer);
+                fastFlingResetTimer = null;
+            }
+        }
+
+        function recordFastScrollGesture(now) {
+            const cutoff = now - FAST_FLING_WINDOW_MS;
+            fastFlingTimes = fastFlingTimes.filter(function (ts) { return ts >= cutoff; });
+            fastFlingTimes.push(now);
+
+            if (fastFlingResetTimer) clearTimeout(fastFlingResetTimer);
+            fastFlingResetTimer = setTimeout(function () {
+                fastFlingResetTimer = null;
+                fastFlingTimes = [];
+            }, FAST_FLING_RESET_MS);
+
+            if (fastFlingTimes.length >= FAST_FLING_THRESHOLD) {
+                const idx = typeof ctx.ensureBookPageIndex === 'function' ? ctx.ensureBookPageIndex(state.activeBook) : null;
+                if (!idx || !idx.pages || idx.pages.length <= 1) return;
+                showHandle();
+                scheduleAutoHide();
+                syncThumbFromViewport(false);
+            }
+        }
+
+        function clearHideTimer() {
+            if (fastScrollHideTimer) {
+                clearTimeout(fastScrollHideTimer);
+                fastScrollHideTimer = null;
+            }
+        }
+
+        function doHide(immediate) {
+            clearHideTimer();
+            clearFlingCounter();
+            if (dragJumpTimer) {
+                clearTimeout(dragJumpTimer);
+                dragJumpTimer = null;
+            }
+            if (state.fastScrollDragging && !immediate) return;
+            state.fastScrollDragging = false;
+            mouseDragging = false;
+            visible = false;
+            rootEl.classList.remove('is-visible', 'is-dragging');
+            if (bubbleEl) bubbleEl.classList.add('hidden');
+            if (immediate) {
+                rootEl.classList.add('hidden');
+            } else {
+                setTimeout(function () {
+                    if (!visible && !state.fastScrollDragging) {
+                        rootEl.classList.add('hidden');
+                    }
+                }, 220);
+            }
+        }
+        fastScrollHideImpl = doHide;
+
+        function scheduleAutoHide() {
+            clearHideTimer();
+            if (state.fastScrollDragging) return;
+            fastScrollHideTimer = setTimeout(function () {
+                fastScrollHideTimer = null;
+                doHide(false);
+            }, AUTO_HIDE_MS);
+        }
+
+        function getTrackMetrics() {
+            const scRect = sc.getBoundingClientRect();
+            const colRect = els.readerMainColumn ? els.readerMainColumn.getBoundingClientRect() : scRect;
+            const offsetTop = Math.max(0, scRect.top - colRect.top);
+            const trackH = Math.max(120, scRect.height || sc.clientHeight || 300);
+            const minTop = offsetTop + TRACK_PAD_TOP;
+            const maxTop = Math.max(minTop, offsetTop + trackH - THUMB_H - TRACK_PAD_BOTTOM);
+            return { scTop: scRect.top, minTop: minTop, maxTop: maxTop, span: Math.max(1, maxTop - minTop) };
+        }
+
+        function positionThumbAndBubble(ratio, pageIdx, totalPages, fihristTitle, showBubble) {
+            const clampedRatio = Math.max(0, Math.min(1, ratio));
+            const m = getTrackMetrics();
+            const thumbTop = Math.round(m.minTop + clampedRatio * m.span);
+            thumbEl.style.top = thumbTop + 'px';
+
+            if (!bubbleEl || !pageEl) return;
+            if (!showBubble) {
+                bubbleEl.classList.add('hidden');
+                return;
+            }
+
+            const shortTitle = formatFastScrollTitle(fihristTitle);
+            if (titleEl) {
+                if (shortTitle) {
+                    titleEl.textContent = shortTitle;
+                    titleEl.classList.remove('hidden');
+                } else {
+                    titleEl.textContent = '';
+                    titleEl.classList.add('hidden');
+                }
+            }
+            pageEl.textContent = (pageIdx + 1) + '/' + totalPages;
+            bubbleEl.classList.remove('hidden');
+
+            const bH = bubbleEl.offsetHeight || (shortTitle ? 48 : 34);
+            const desiredBubbleTop = Math.round(thumbTop + (THUMB_H - bH) / 2);
+            const clampedBubbleTop = Math.max(m.minTop, Math.min(m.maxTop + THUMB_H - bH, desiredBubbleTop));
+            bubbleEl.style.top = clampedBubbleTop + 'px';
+        }
+
+        function showHandle() {
+            if (!visible) {
+                visible = true;
+                rootEl.classList.remove('hidden');
+                // Bir kare sonra is-visible vererek geçiş animasyonunu tetikle
+                requestAnimationFrame(function () {
+                    if (visible) rootEl.classList.add('is-visible');
+                });
+            }
+        }
+
+        function syncThumbFromViewport(showBubble) {
+            if (state.view !== 'reader' || !state.activeBook || typeof ctx.getFastScrollSnapshot !== 'function') return;
+            const snap = ctx.getFastScrollSnapshot();
+            if (!snap || snap.totalPages <= 1) return;
+            const denom = Math.max(1, snap.totalPages - 1);
+            const ratio = (snap.pageIdx + snap.withinRatio * 0.85) / denom;
+            positionThumbAndBubble(ratio, snap.pageIdx, snap.totalPages, snap.fihristTitle, !!showBubble);
+        }
+
+        // Dokunmatik hızlı kaydırma hamlelerini say (normal okumada asla tetiklenmez; >3 hızlı hamlede açılır)
+        sc.addEventListener('touchstart', function (ev) {
+            if (ev.target && ev.target.closest('#readerFastScroll')) return;
+            if (state.view !== 'reader' || !state.activeBook || state.pinchActive || state.fastScrollDragging) {
+                touchFlingTrack = null;
+                return;
+            }
+            if (!ev.touches || ev.touches.length !== 1) {
+                touchFlingTrack = null;
+                return;
+            }
+            const t = ev.touches[0];
+            touchFlingTrack = {
+                startX: t.clientX,
+                startY: t.clientY,
+                startTs: Date.now(),
+                startScrollTop: sc.scrollTop || 0
+            };
+        }, { passive: true });
+
+        sc.addEventListener('touchend', function (ev) {
+            const tr = touchFlingTrack;
+            touchFlingTrack = null;
+            if (!tr || state.view !== 'reader' || !state.activeBook || state.pinchActive || state.fastScrollDragging) return;
+            const t = ev.changedTouches && ev.changedTouches[0];
+            if (!t) return;
+            const now = Date.now();
+            const dx = Math.abs(t.clientX - tr.startX);
+            const dy = Math.abs(t.clientY - tr.startY);
+            const dt = Math.max(1, now - tr.startTs);
+            const velocity = (dy / dt) * 1000;
+            const scrollDelta = Math.abs((sc.scrollTop || 0) - tr.startScrollTop);
+
+            // Kısa dokunuş (metne/boşluğa tıklama) ise görünür tutamacı hemen gizle
+            if (dx < 14 && dy < 14 && scrollDelta < 8) {
+                if (visible && !state.fastScrollDragging) {
+                    doHide(false);
+                }
+                return;
+            }
+
+            // Belirgin hızlı dikey fırlatma (fling): dikey baskın, >= 70px hareket, >= 420 px/sn hız, >= 60px gerçek kayma
+            if (dy >= 70 && dy > dx * 1.4 && dt <= 420 && velocity >= 420 && scrollDelta >= 60) {
+                recordFastScrollGesture(now);
+            }
+        }, { passive: true });
+
+        sc.addEventListener('touchcancel', function () {
+            touchFlingTrack = null;
+        }, { passive: true });
+
+        // Masaüstü fare tekerleği için hızlı ardışık kaydırma sayacı (>3 hızlı darbe)
+        sc.addEventListener('wheel', function (ev) {
+            if (state.view !== 'reader' || !state.activeBook || state.fastScrollDragging) return;
+            const now = Date.now();
+            if (Math.abs(ev.deltaY) >= 85 && (now - lastWheelPulseTs) >= FAST_WHEEL_COOLDOWN_MS) {
+                lastWheelPulseTs = now;
+                recordFastScrollGesture(now);
+            }
+        }, { passive: true });
+
+        sc.addEventListener('scroll', function () {
+            if (state.view !== 'reader' || !state.activeBook) return;
+            if (state.fastScrollDragging || state.chapterAutoLoading || state.pinchActive) {
+                lastScrollTop = sc.scrollTop || 0;
+                lastScrollTs = Date.now();
+                return;
+            }
+            const now = Date.now();
+            const curTop = sc.scrollTop || 0;
+            const absDy = Math.abs(curTop - lastScrollTop);
+            lastScrollTop = curTop;
+            lastScrollTs = now;
+
+            if (absDy < 2 || !visible) return;
+
+            scheduleAutoHide();
+            if (!scrollSyncRaf) {
+                scrollSyncRaf = requestAnimationFrame(function () {
+                    scrollSyncRaf = 0;
+                    if (visible && !state.fastScrollDragging) {
+                        syncThumbFromViewport(false);
+                    }
+                });
+            }
+        }, { passive: true });
+
+        sc.addEventListener('mousedown', function (ev) {
+            if (visible && !state.fastScrollDragging && (!ev.target || !ev.target.closest('#readerFastScroll'))) {
+                doHide(false);
+            }
+        });
+
+        function applyDragAtClientY(clientY) {
+            if (!state.activeBook || typeof ctx.ensureBookPageIndex !== 'function') return;
+            const idx = ctx.ensureBookPageIndex(state.activeBook);
+            const pages = idx.pages;
+            if (!pages || pages.length <= 1) return;
+
+            const colRect = els.readerMainColumn ? els.readerMainColumn.getBoundingClientRect() : sc.getBoundingClientRect();
+            const m = getTrackMetrics();
+            const localY = clientY - colRect.top - (THUMB_H / 2);
+            const ratio = Math.max(0, Math.min(1, (localY - m.minTop) / m.span));
+
+            const exactFloat = ratio * (pages.length - 1);
+            const targetIdx = Math.max(0, Math.min(pages.length - 1, Math.floor(exactFloat)));
+            const within = targetIdx >= pages.length - 1 ? 0 : Math.max(0, Math.min(0.92, exactFloat - targetIdx));
+            const unit = pages[targetIdx];
+
+            dragLastPageIdx = targetIdx;
+            dragLastWithin = within;
+            positionThumbAndBubble(ratio, targetIdx, pages.length, unit ? unit.fihristTitle : '', true);
+
+            const inLoadedDom = targetIdx >= state.loadedPageStart && targetIdx <= state.loadedPageEnd;
+            const now = Date.now();
+            if (inLoadedDom) {
+                if (typeof ctx.jumpToFastScrollPage === 'function') {
+                    ctx.jumpToFastScrollPage(targetIdx, within, false);
+                }
+                dragLastDomJumpTs = now;
+            } else if (now - dragLastDomJumpTs >= FAST_JUMP_THROTTLE_MS) {
+                dragLastDomJumpTs = now;
+                if (typeof ctx.jumpToFastScrollPage === 'function') {
+                    ctx.jumpToFastScrollPage(targetIdx, within, false);
+                }
+            } else if (!dragJumpTimer) {
+                dragJumpTimer = setTimeout(function () {
+                    dragJumpTimer = null;
+                    if (!state.fastScrollDragging) return;
+                    dragLastDomJumpTs = Date.now();
+                    if (typeof ctx.jumpToFastScrollPage === 'function') {
+                        ctx.jumpToFastScrollPage(dragLastPageIdx, dragLastWithin, false);
+                    }
+                }, FAST_JUMP_THROTTLE_MS);
+            }
+        }
+
+        function startDrag(clientY) {
+            if (state.view !== 'reader' || !state.activeBook) return;
+            clearHideTimer();
+            ctx.closeLugatPopup();
+            const sel = window.getSelection();
+            if (sel && !sel.isCollapsed) {
+                try { sel.removeAllRanges(); } catch (e) {}
+            }
+            state.fastScrollDragging = true;
+            showHandle();
+            rootEl.classList.add('is-dragging');
+            dragPendingClientY = clientY;
+            applyDragAtClientY(clientY);
+        }
+
+        function moveDrag(clientY) {
+            if (!state.fastScrollDragging) return;
+            dragPendingClientY = clientY;
+            if (!dragRaf) {
+                dragRaf = requestAnimationFrame(function () {
+                    dragRaf = 0;
+                    if (state.fastScrollDragging) {
+                        applyDragAtClientY(dragPendingClientY);
+                    }
+                });
+            }
+        }
+
+        function endDrag() {
+            if (!state.fastScrollDragging) return;
+            if (dragRaf) {
+                cancelAnimationFrame(dragRaf);
+                dragRaf = 0;
+            }
+            if (dragJumpTimer) {
+                clearTimeout(dragJumpTimer);
+                dragJumpTimer = null;
+            }
+            state.fastScrollDragging = false;
+            mouseDragging = false;
+            rootEl.classList.remove('is-dragging');
+
+            if (typeof ctx.jumpToFastScrollPage === 'function') {
+                ctx.jumpToFastScrollPage(dragLastPageIdx, dragLastWithin, true);
+            }
+            lastScrollTop = sc.scrollTop || 0;
+            lastScrollTs = Date.now();
+            if (bubbleEl) bubbleEl.classList.add('hidden');
+            scheduleAutoHide();
+        }
+
+        // Dokunmatik (mobil WebView)
+        thumbEl.addEventListener('touchstart', function (ev) {
+            if (!ev.touches || ev.touches.length !== 1) return;
+            ev.preventDefault();
+            ev.stopPropagation();
+            startDrag(ev.touches[0].clientY);
+        }, { passive: false });
+
+        thumbEl.addEventListener('touchmove', function (ev) {
+            if (!state.fastScrollDragging || !ev.touches || ev.touches.length !== 1) return;
+            ev.preventDefault();
+            ev.stopPropagation();
+            moveDrag(ev.touches[0].clientY);
+        }, { passive: false });
+
+        thumbEl.addEventListener('touchend', function (ev) {
+            if (!state.fastScrollDragging) return;
+            ev.preventDefault();
+            ev.stopPropagation();
+            endDrag();
+        }, { passive: false });
+
+        thumbEl.addEventListener('touchcancel', function () {
+            if (state.fastScrollDragging) endDrag();
+        }, { passive: true });
+
+        // Masaüstü / fare desteği
+        thumbEl.addEventListener('mousedown', function (ev) {
+            if (ev.button !== 0) return;
+            ev.preventDefault();
+            ev.stopPropagation();
+            mouseDragging = true;
+            startDrag(ev.clientY);
+        });
+
+        window.addEventListener('mousemove', function (ev) {
+            if (!mouseDragging || !state.fastScrollDragging) return;
+            ev.preventDefault();
+            moveDrag(ev.clientY);
+        });
+
+        window.addEventListener('mouseup', function () {
+            if (!mouseDragging) return;
+            endDrag();
+        });
+    }
+
     function bindAll() {
         bindReaderPinchZoom();
         bindReaderLongPressAndSelection();
@@ -1158,6 +1584,7 @@
         bindReaderDoubleTapFullscreen();
         bindSplitPaneResizer();
         bindFocusModeAppBar();
+        bindReaderFastScroll();
     }
 
     function init(context) {
@@ -1169,6 +1596,8 @@
         bindAll: bindAll,
         applySavedSplitRatio: applySavedSplitRatio,
         clearSplitPaneSizing: clearSplitPaneSizing,
-        setAppBarHidden: setAppBarHidden
+        setAppBarHidden: setAppBarHidden,
+        hideFastScroll: hideFastScroll,
+        formatFastScrollTitle: formatFastScrollTitle
     };
 })(window);

@@ -58,6 +58,7 @@
     const osBookCache = new Map();
     const indxFileCache = new Map(); // fileCode ('16') -> Map<normLatin, string[]>
     const indxReverseCache = new Map(); // fileCode ('16') -> { exactMap: Map, looseMap: Map }
+    const indxReadingCache = new Map(); // fileCode ('16') -> { exactMap, looseMap, phraseExactMap, phraseLooseMap }
 
     /**
      * Osmanlıca baş harf -> karşılık gelen osm_indx_XX.and dosya numaraları (ters senkron).
@@ -158,7 +159,7 @@
     function normalizeOttoman(str) {
         if (!str) return '';
         return str
-            .replace(/[\u064B-\u065F\u0670\u06D6-\u06ED\u0640\u06DE\u200C\u200D]/g, '')
+            .replace(/[\u064B-\u065F\u0670\u06D6-\u06ED\u0640\u06DE\u273D\u200C\u200D]/g, '')
             .replace(/[أإآٱ]/g, 'ا')
             .replace(/[ىئ]/g, 'ي')
             .replace(/ة/g, 'ه')
@@ -175,7 +176,7 @@
     function normalizeOttomanExactLetters(str) {
         if (!str) return '';
         return str
-            .replace(/[\u064B-\u065F\u0670\u06D6-\u06ED\u0640\u06DE\u200C\u200D]/g, '')
+            .replace(/[\u064B-\u065F\u0670\u06D6-\u06ED\u0640\u06DE\u273D\u200C\u200D]/g, '')
             .replace(/[أإآٱ]/g, 'ا')
             .replace(/[ىئ]/g, 'ي')
             .replace(/ة/g, 'ه')
@@ -351,9 +352,9 @@
             const plain = stripOttomanMarkupToPlain(rawText);
             const s = Math.max(0, Math.min(highlightSpan.start, plain.length));
             const e = Math.max(s, Math.min(highlightSpan.end, plain.length));
-            return escapeHtml(plain.slice(0, s)) +
+            return (escapeHtml(plain.slice(0, s)) +
                 '<mark class="rn-os-sync-hl">' + escapeHtml(plain.slice(s, e)) + '</mark>' +
-                escapeHtml(plain.slice(e));
+                escapeHtml(plain.slice(e))).replace(/\s*[۞✽]\s*/g, ' <span class="rn-ar-sep">✽</span> ');
         }
 
         // Normal render: §A...§E kırmızı Arapça ayet, \...> koyu vurgu
@@ -391,7 +392,7 @@
             out += escapeHtml(rawText[i]);
             i++;
         }
-        return out;
+        return out.replace(/\s*[۞✽]\s*/g, ' <span class="rn-ar-sep">✽</span> ');
     }
 
     function tokenizeOttomanWords(plainText) {
@@ -529,7 +530,7 @@
                 blockType = 'center';
                 cleaned = cleaned.slice(2).trim();
                 if (cleaned.endsWith('>')) cleaned = cleaned.slice(0, -1).trim();
-                if (/^[۞\*\-\s]+$/.test(cleaned)) blockType = 'divider';
+                if (/^[۞✽\*\-\s]+$/.test(cleaned)) blockType = 'divider';
             } else if (cleaned.startsWith('§R')) {
                 blockType = 'right';
                 cleaned = cleaned.slice(2).trim();
@@ -829,7 +830,7 @@
                 continue;
             }
             if (b.type === 'divider') {
-                html += '<div class="rn-divider" aria-hidden="true">۞ ۞ ۞</div>';
+                html += '<div class="rn-divider" aria-hidden="true">✽ ✽ ✽</div>';
                 prevContentBlock = b;
                 sawPageBreak = false;
                 continue;
@@ -1131,10 +1132,344 @@
         return best;
     }
 
+    /**
+     * osmIndx satırındaki Türkçe okunuşu (şapka, kesme ve tireleri koruyarak)
+     * doğal Türkçe küçük harfe çevirir (örn. "BÂBDAKİ" -> "bâbdaki", "Bİ'R-İ" -> "bi'r-i").
+     */
+    function formatTurkishReading(rawLat) {
+        if (!rawLat) return '';
+        let out = '';
+        for (let i = 0; i < rawLat.length; i++) {
+            const ch = rawLat[i];
+            if (ch === '\u0307') continue;
+            switch (ch) {
+                case 'İ': out += 'i'; break;
+                case 'I': out += 'ı'; break;
+                case 'Ş': out += 'ş'; break;
+                case 'Ğ': out += 'ğ'; break;
+                case 'Ü': out += 'ü'; break;
+                case 'Ö': out += 'ö'; break;
+                case 'Ç': out += 'ç'; break;
+                case 'Â': out += 'â'; break;
+                case 'Î': out += 'î'; break;
+                case 'Û': out += 'û'; break;
+                default: out += ch.toLowerCase(); break;
+            }
+        }
+        return out.replace(/\s+/g, ' ').trim();
+    }
+
+    function normalizeOttomanPhraseKey(str, loose) {
+        const parts = (str || '').trim().split(/\s+/).filter(Boolean);
+        if (parts.length === 0) return '';
+        const fn = loose ? normalizeOttoman : normalizeOttomanExactLetters;
+        const mapped = [];
+        for (let i = 0; i < parts.length; i++) {
+            const k = fn(parts[i]);
+            if (k) mapped.push(k);
+        }
+        return mapped.join(' ');
+    }
+
+    function getIndxCodesForOttomanWord(ottomanWord) {
+        const cleaned = (ottomanWord || '')
+            .replace(/[\u064B-\u065F\u0670\u06D6-\u06ED\u0640\u06DE\u273D\u200C\u200D\s]/g, '');
+        if (!cleaned) return [];
+        const codes = [];
+        function addCodes(ch) {
+            const arr = OSM_INIT_TO_INDX[ch];
+            if (!arr) return;
+            for (let i = 0; i < arr.length; i++) {
+                if (codes.indexOf(arr[i]) === -1) codes.push(arr[i]);
+            }
+        }
+        addCodes(cleaned[0]);
+        const exactFirst = normalizeOttomanExactLetters(cleaned)[0];
+        if (exactFirst && exactFirst !== cleaned[0]) addCodes(exactFirst);
+        // "ال..." ile başlayan kelimelerde hem Elif indeksini hem "ال" sonrası ilk harfi de kontrol et
+        if (cleaned.length >= 4 && (cleaned[0] === 'ا' || cleaned[0] === 'أ' || cleaned[0] === 'إ' || cleaned[0] === 'ٱ') && cleaned[1] === 'ل') {
+            addCodes(cleaned[2]);
+        }
+        return codes.length > 0 ? codes : ['02'];
+    }
+
+    /**
+     * Osmanlıca -> Türkçe okunuş haritasını (şapka/imla korunmuş olarak) yükler.
+     * Veri kaynağı: kutubhane/osmIndx/osm_indx_01.and .. osm_indx_32.and
+     */
+    async function loadIndxReadingFile(code) {
+        if (indxReadingCache.has(code)) {
+            return indxReadingCache.get(code);
+        }
+
+        const promise = (async function () {
+            const text = await fetchText(OSM_INDX_BASE + code + '.and');
+            const exactMap = new Map();
+            const looseMap = new Map();
+            const phraseExactMap = new Map();
+            const phraseLooseMap = new Map();
+            const lines = text.replace(/\r/g, '').split('\n');
+
+            function pushReading(map, key, reading) {
+                if (!key || !reading) return;
+                let arr = map.get(key);
+                if (!arr) {
+                    arr = [];
+                    map.set(key, arr);
+                }
+                if (arr.length >= 6) return;
+                const normNew = normalizeLatinWord(reading);
+                for (let i = 0; i < arr.length; i++) {
+                    if (arr[i] === reading) return;
+                    if (normNew && normalizeLatinWord(arr[i]) === normNew) return;
+                }
+                arr.push(reading);
+            }
+
+            for (let i = 0; i < lines.length; i++) {
+                const ln = lines[i];
+                const tab = ln.indexOf('\t');
+                if (tab === -1) continue;
+                const osmRaw = ln.slice(0, tab).trim();
+                const latRaw = ln.slice(tab + 1).trim();
+                if (!osmRaw || !latRaw) continue;
+
+                const reading = formatTurkishReading(latRaw);
+                if (!reading) continue;
+
+                if (osmRaw.indexOf(' ') !== -1) {
+                    const pe = normalizeOttomanPhraseKey(osmRaw, false);
+                    const pl = normalizeOttomanPhraseKey(osmRaw, true);
+                    if (pe) pushReading(phraseExactMap, pe, reading);
+                    if (pl) pushReading(phraseLooseMap, pl, reading);
+                } else {
+                    const ke = normalizeOttomanExactLetters(osmRaw);
+                    const kl = normalizeOttoman(osmRaw);
+                    if (ke) pushReading(exactMap, ke, reading);
+                    if (kl) pushReading(looseMap, kl, reading);
+                }
+            }
+
+            return {
+                exactMap: exactMap,
+                looseMap: looseMap,
+                phraseExactMap: phraseExactMap,
+                phraseLooseMap: phraseLooseMap
+            };
+        })();
+
+        indxReadingCache.set(code, promise);
+        try {
+            const parsed = await promise;
+            indxReadingCache.set(code, parsed);
+            return parsed;
+        } catch (err) {
+            indxReadingCache.delete(code);
+            return {
+                exactMap: new Map(),
+                looseMap: new Map(),
+                phraseExactMap: new Map(),
+                phraseLooseMap: new Map()
+            };
+        }
+    }
+
+    function formatReadingCandidates(list, rawOttomanWord) {
+        if (!list || list.length === 0) return '';
+        const hasTrailingKasra = /\u0650$/.test((rawOttomanWord || '').trim());
+        const izafetEndRe = /-[ıiuü]$/;
+
+        const unique = [];
+        const seen = new Set();
+        for (let i = 0; i < list.length; i++) {
+            const r = list[i];
+            const key = normalizeLatinWord(r);
+            if (!r || seen.has(key)) continue;
+            seen.add(key);
+            unique.push(r);
+        }
+        if (unique.length === 0) return '';
+
+        // Kelime sonunda izafet kesresi (ـِ) yoksa "-ı/-i" izafet ekli tekrarları arkaya at
+        const preferred = unique.filter(function (r) {
+            return hasTrailingKasra ? izafetEndRe.test(r) : !izafetEndRe.test(r);
+        });
+        const ordered = preferred.length > 0 ? preferred : unique;
+
+        // Aynı kökün sadece izafet/kesme varyantlarını tekrar etme
+        const out = [];
+        const baseSeen = new Set();
+        for (let i = 0; i < ordered.length; i++) {
+            const r = ordered[i];
+            const baseKey = normalizeLatinWord(r.replace(izafetEndRe, ''));
+            if (baseSeen.has(baseKey)) continue;
+            baseSeen.add(baseKey);
+            out.push(r);
+            if (out.length >= 2) break;
+        }
+        return out.join(' / ');
+    }
+
+    /**
+     * Osmanlıca metinde dokunulan kelimenin Türkçe okunuşunu döndürür.
+     * Harekeleri, şeddeyi ve imla varyantlarını (گ/ك، پ/ب، چ/ج، ڭ/ن، ى/ي، ة/ه/ت) tolere eder.
+     * Eşleşme yoksa null döner (boş/hatalı balon açılmaz).
+     */
+    async function lookupOttomanReading(ottomanWord, opts) {
+        const cleanExact = normalizeOttomanExactLetters(ottomanWord);
+        const cleanLoose = normalizeOttoman(ottomanWord);
+        if (!cleanLoose || cleanLoose.length < 1) return null;
+
+        const codes = getIndxCodesForOttomanWord(ottomanWord);
+        const maps = await Promise.all(codes.map(loadIndxReadingFile));
+
+        function collectFromMaps(targetMaps, exactKey, looseKey) {
+            let found = [];
+            for (let i = 0; i < targetMaps.length; i++) {
+                const a1 = exactKey ? targetMaps[i].exactMap.get(exactKey) : null;
+                if (a1 && a1.length > 0) found = found.concat(a1);
+            }
+            if (found.length > 0) return found;
+            for (let i = 0; i < targetMaps.length; i++) {
+                const a2 = looseKey ? targetMaps[i].looseMap.get(looseKey) : null;
+                if (a2 && a2.length > 0) found = found.concat(a2);
+            }
+            return found;
+        }
+
+        // 1. Tek kelimede tam / toleranslı harf eşleşmesi
+        let hits = collectFromMaps(maps, cleanExact, cleanLoose);
+        if (hits.length > 0) {
+            return { reading: formatReadingCandidates(hits, ottomanWord), matchType: 'exact', spanCount: 1 };
+        }
+
+        // 2. Tâ-i merbûta (ة/ه -> ت) Osmanlıca imla eşleşmesi (örn. حقيقه -> حقيقت)
+        if (cleanLoose.length >= 3 && cleanLoose.endsWith('ه')) {
+            const taExact = cleanExact.endsWith('ه') ? cleanExact.slice(0, -1) + 'ت' : '';
+            const taLoose = cleanLoose.slice(0, -1) + 'ت';
+            hits = collectFromMaps(maps, taExact, taLoose);
+            if (hits.length > 0) {
+                return { reading: formatReadingCandidates(hits, ottomanWord), matchType: 'ta-marbuta', spanCount: 1 };
+            }
+        }
+
+        // 3. İki kelimelik tamlama/ibare kontrolü (mevcut + sonraki / önceki + mevcut)
+        const nextWord = opts && opts.nextWord ? opts.nextWord : '';
+        const prevWord = opts && opts.prevWord ? opts.prevWord : '';
+        if (nextWord) {
+            const pExact = normalizeOttomanPhraseKey(ottomanWord + ' ' + nextWord, false);
+            const pLoose = normalizeOttomanPhraseKey(ottomanWord + ' ' + nextWord, true);
+            for (let i = 0; i < maps.length; i++) {
+                const a1 = maps[i].phraseExactMap.get(pExact);
+                if (a1 && a1.length > 0) hits = hits.concat(a1);
+                else {
+                    const a2 = maps[i].phraseLooseMap.get(pLoose);
+                    if (a2 && a2.length > 0) hits = hits.concat(a2);
+                }
+            }
+            if (hits.length > 0) {
+                return { reading: formatReadingCandidates(hits, nextWord), matchType: 'phrase-next', spanCount: 2 };
+            }
+        }
+        if (prevWord) {
+            const prevCodes = getIndxCodesForOttomanWord(prevWord);
+            const prevMaps = await Promise.all(prevCodes.map(loadIndxReadingFile));
+            const pExact = normalizeOttomanPhraseKey(prevWord + ' ' + ottomanWord, false);
+            const pLoose = normalizeOttomanPhraseKey(prevWord + ' ' + ottomanWord, true);
+            for (let i = 0; i < prevMaps.length; i++) {
+                const a1 = prevMaps[i].phraseExactMap.get(pExact);
+                if (a1 && a1.length > 0) hits = hits.concat(a1);
+                else {
+                    const a2 = prevMaps[i].phraseLooseMap.get(pLoose);
+                    if (a2 && a2.length > 0) hits = hits.concat(a2);
+                }
+            }
+            if (hits.length > 0) {
+                return { reading: formatReadingCandidates(hits, ottomanWord), matchType: 'phrase-prev', spanCount: 2 };
+            }
+        }
+
+        // 4. Başta "ال" takısı varsa soyup kökü ve tâ-i merbûta (ه->ت) varyantını ara (örn. الطريقه -> طريقت)
+        if (cleanLoose.length >= 4 && cleanLoose.indexOf('ال') === 0) {
+            const noAlExact = cleanExact.indexOf('ال') === 0 ? cleanExact.slice(2) : cleanLoose.slice(2);
+            const noAlLoose = cleanLoose.slice(2);
+            hits = collectFromMaps(maps, noAlExact, noAlLoose);
+            if (hits.length === 0 && noAlLoose.length >= 3 && noAlLoose.endsWith('ه')) {
+                hits = collectFromMaps(maps, noAlExact.slice(0, -1) + 'ت', noAlLoose.slice(0, -1) + 'ت');
+            }
+            if (hits.length > 0) {
+                return { reading: formatReadingCandidates(hits, ottomanWord), matchType: 'al-stem', spanCount: 1 };
+            }
+        }
+
+        // 5. Yaygın Osmanlıca ekleri soyarak kök okunuşunu bul
+        const readingSuffixes = OSM_SUFFIXES.concat(['يله', 'له', 'ڭ']);
+        for (let si = 0; si < readingSuffixes.length; si++) {
+            const suf = readingSuffixes[si];
+            if (cleanLoose.length > suf.length + 2 && cleanLoose.endsWith(suf)) {
+                const stemLoose = cleanLoose.slice(0, cleanLoose.length - suf.length);
+                const stemExact = cleanExact.length > suf.length + 2 && cleanExact.endsWith(suf)
+                    ? cleanExact.slice(0, cleanExact.length - suf.length)
+                    : stemLoose;
+                hits = collectFromMaps(maps, stemExact, stemLoose);
+                if (hits.length > 0) {
+                    return { reading: formatReadingCandidates(hits, ottomanWord), matchType: 'stem', spanCount: 1 };
+                }
+            }
+        }
+
+        return null;
+    }
+
+    /**
+     * Bir sayfa bloğundaki Osmanlıca kelimelerin gerektirdiği osmIndx dosyalarını
+     * paralel önyükler (kırmızı nokta vurgusu için).
+     */
+    async function preloadReadingIndexesForWords(words) {
+        if (!words || words.length === 0) return;
+        const needed = new Set();
+        for (let i = 0; i < words.length; i++) {
+            const codes = getIndxCodesForOttomanWord(words[i]);
+            for (let k = 0; k < codes.length; k++) {
+                const cached = indxReadingCache.get(codes[k]);
+                if (!cached || typeof cached.then === 'function') {
+                    needed.add(codes[k]);
+                }
+            }
+        }
+        if (needed.size === 0) return;
+        await Promise.all(Array.from(needed).map(loadIndxReadingFile));
+    }
+
+    /**
+     * Önbellekteki osmIndx haritalarında kelimenin okunuş kaydı olup olmadığını O(1) hızda kontrol eder.
+     */
+    function hasOttomanReadingSync(ottomanWord) {
+        const cleanExact = normalizeOttomanExactLetters(ottomanWord);
+        const cleanLoose = normalizeOttoman(ottomanWord);
+        if (!cleanLoose || cleanLoose.length < 2) return false;
+        const codes = getIndxCodesForOttomanWord(ottomanWord);
+        for (let i = 0; i < codes.length; i++) {
+            const rm = indxReadingCache.get(codes[i]);
+            if (!rm || !rm.exactMap) continue;
+            if (rm.exactMap.has(cleanExact) || rm.looseMap.has(cleanLoose)) {
+                return true;
+            }
+            if (cleanLoose.length >= 4 && cleanLoose.indexOf('ال') === 0) {
+                const noAl = cleanLoose.slice(2);
+                if (rm.looseMap.has(noAl)) return true;
+            }
+        }
+        return false;
+    }
+
     global.RisaleOsmanlica = {
         loadOttomanBook: loadOttomanBook,
         lookupOttomanEquivalents: lookupOttomanEquivalents,
         lookupLatinEquivalents: lookupLatinEquivalents,
+        lookupOttomanReading: lookupOttomanReading,
+        preloadReadingIndexesForWords: preloadReadingIndexesForWords,
+        hasOttomanReadingSync: hasOttomanReadingSync,
         findSyncMatch: findSyncMatch,
         findReverseSyncMatch: findReverseSyncMatch,
         renderOttomanChapterHtml: renderOttomanChapterHtml,

@@ -1,26 +1,111 @@
 /* ============================================================================
- * Risale-i Nur; Ayet Hadis — Web Tarayıcı & GitHub Pages Uyumluluk Köprüsü
- * AndroidBridge'in tüm işlevlerini standart Web API'leri ile sağlar:
- * - Sesli Not Kaydı & Oynatma: MediaRecorder + IndexedDB + HTML5 Audio
- * - Paylaşım: Web Share API (Metin + PNG Alıntı Kartı) + Pano/İndirme yedeği
- * - Yedekleme & Geri Yükleme: Blob indirme + FileReader JSON içe aktarma
- * - Ekranı Açık Tutma: Screen Wake Lock API
- * - Tam Ekran: HTML5 Fullscreen API
- * - Sistem Çubuğu Teması: Dinamik <meta name="theme-color">
- * - Klavye & Yaşam Döngüsü: Escape -> geri, pagehide -> okuma konumu kaydı
+ * Risale-i Nur; Ayet Hadis — Web, Android WebView & iOS WKWebView Köprüsü
+ * - Gerçek Android WebView ortamında (window.AndroidBridge mevcutsa) yerel
+ *   köprüye dokunmaz; yalnızca iOS WKWebView / Web ortamında devreye girer.
+ * - iOS WKWebView (loadFileURL / WKURLSchemeHandler) için file:// XHR yedeği,
+ *   safe-area, gesturestart/pinch çakışma koruması, audio/mp4 kayıt desteği
+ *   ve IndexedDB/localStorage kalıcılık isteği içerir.
  * ============================================================================ */
 (function (global) {
     'use strict';
 
-    // Gerçek Android WebView ortamında çalışıyorsa yerel köprüye dokunma
+    const isIOS = /iP(hone|ad|od)/.test(navigator.userAgent || '') ||
+        (navigator.platform === 'MacIntel' && (navigator.maxTouchPoints || 0) > 1);
+
+    /* ==================== iOS WKWebView file:// FETCH YEDEĞİ ==================== */
+    if (global.location && global.location.protocol === 'file:' && typeof global.fetch === 'function') {
+        const nativeFetch = global.fetch.bind(global);
+        global.fetch = function (input, init) {
+            return nativeFetch(input, init).catch(function (origErr) {
+                const url = typeof input === 'string' ? input : (input && input.url ? input.url : '');
+                if (!url || /^https?:/i.test(url)) {
+                    throw origErr;
+                }
+                return new Promise(function (resolve, reject) {
+                    try {
+                        const xhr = new XMLHttpRequest();
+                        xhr.open((init && init.method) || 'GET', url, true);
+                        xhr.responseType = 'arraybuffer';
+                        xhr.onload = function () {
+                            if (xhr.status === 0 || (xhr.status >= 200 && xhr.status < 300)) {
+                                const buf = xhr.response || new ArrayBuffer(0);
+                                resolve({
+                                    ok: true,
+                                    status: xhr.status || 200,
+                                    url: url,
+                                    arrayBuffer: function () { return Promise.resolve(buf); },
+                                    text: function () {
+                                        try {
+                                            return Promise.resolve(new TextDecoder('utf-8').decode(new Uint8Array(buf)));
+                                        } catch (e) {
+                                            return Promise.reject(e);
+                                        }
+                                    },
+                                    json: function () {
+                                        try {
+                                            const txt = new TextDecoder('utf-8').decode(new Uint8Array(buf));
+                                            return Promise.resolve(JSON.parse(txt));
+                                        } catch (e) {
+                                            return Promise.reject(e);
+                                        }
+                                    }
+                                });
+                            } else {
+                                reject(new Error('HTTP ' + xhr.status + ': ' + url));
+                            }
+                        };
+                        xhr.onerror = function () { reject(origErr); };
+                        xhr.send();
+                    } catch (e) {
+                        reject(origErr);
+                    }
+                });
+            });
+        };
+    }
+
+    /* ==================== iOS PINCH / DOUBLE-TAP ÇAKIŞMA KORUMASI ==================== */
+    if (isIOS) {
+        // Okuyucu ekranında Safari'nin yerel sayfa yakınlaştırmasını engelleyip
+        // uygulamanın iki parmak punto ölçeklemesini koru
+        document.addEventListener('gesturestart', function (ev) {
+            if (ev.target && ev.target.closest && ev.target.closest('#readerView')) {
+                ev.preventDefault();
+            }
+        }, { passive: false });
+        document.addEventListener('gesturechange', function (ev) {
+            if (ev.target && ev.target.closest && ev.target.closest('#readerView')) {
+                ev.preventDefault();
+            }
+        }, { passive: false });
+    }
+
+    // Kalıcı depolama (iOS Safari / WKWebView / Chromium) için izin iste
+    try {
+        if (navigator.storage && typeof navigator.storage.persist === 'function') {
+            navigator.storage.persist().catch(function () {});
+        }
+    } catch (e) {}
+
+    // Gerçek Android WebView ortamında çalışıyorsa yerel AndroidBridge'e dokunma
     if (global.AndroidBridge) return;
+
+    function postToIosHandler(action, payload) {
+        try {
+            const h = global.webkit && global.webkit.messageHandlers && global.webkit.messageHandlers.iosBridge;
+            if (h && typeof h.postMessage === 'function') {
+                h.postMessage(Object.assign({ action: action }, payload || {}));
+                return true;
+            }
+        } catch (e) {}
+        return false;
+    }
 
     const AUDIO_DB_NAME = 'rn_web_note_audio_v1';
     const AUDIO_STORE_NAME = 'note_audios';
     const audioIdCache = new Set();
     let dbPromise = null;
 
-    // Tekil (global) ses kaydı ve oynatma durumu
     let mediaRecorder = null;
     let mediaStream = null;
     let recordedChunks = [];
@@ -31,7 +116,6 @@
     let activeAudioUrl = null;
     let playingNoteId = null;
 
-    // Wake Lock durumu
     let keepScreenOnWanted = false;
     let wakeLockSentinel = null;
 
@@ -95,7 +179,7 @@
                 tx.objectStore(AUDIO_STORE_NAME).put({
                     noteId: String(noteId),
                     blob: blob,
-                    mimeType: mimeType || blob.type || 'audio/webm',
+                    mimeType: mimeType || blob.type || (isIOS ? 'audio/mp4' : 'audio/webm'),
                     durationSec: durationSec,
                     updatedAt: Date.now()
                 });
@@ -166,12 +250,9 @@
         if (typeof global.MediaRecorder === 'undefined' || typeof global.MediaRecorder.isTypeSupported !== 'function') {
             return '';
         }
-        const candidates = [
-            'audio/webm;codecs=opus',
-            'audio/webm',
-            'audio/mp4',
-            'audio/ogg;codecs=opus'
-        ];
+        const candidates = isIOS
+            ? ['audio/mp4', 'audio/aac', 'audio/webm;codecs=opus', 'audio/webm']
+            : ['audio/webm;codecs=opus', 'audio/webm', 'audio/mp4', 'audio/ogg;codecs=opus'];
         for (let i = 0; i < candidates.length; i++) {
             if (global.MediaRecorder.isTypeSupported(candidates[i])) {
                 return candidates[i];
@@ -185,17 +266,12 @@
         if (!id) return;
 
         if (!navigator.mediaDevices || typeof navigator.mediaDevices.getUserMedia !== 'function' || typeof global.MediaRecorder === 'undefined') {
-            const msg = location.protocol === 'file:' || (location.protocol !== 'https:' && location.hostname !== 'localhost' && location.hostname !== '127.0.0.1')
-                ? 'Tarayıcıda ses kaydı için güvenli HTTPS bağlantısı (GitHub Pages) gerekir.'
-                : 'Bu tarayıcı mikrofonla ses kaydını desteklemiyor.';
-            emitNoteAudioEvent('record_error', id, msg);
+            emitNoteAudioEvent('record_error', id, 'Bu ortamda mikrofonla ses kaydı desteklenmiyor.');
             return;
         }
 
-        // Aktif oynatmayı durdur
         stopPlaybackInternal(true);
 
-        // Başka bir not kaydediliyorsa önce onu kaydet/durdur
         if (mediaRecorder && mediaRecorder.state === 'recording') {
             stopNoteAudioRecordWeb();
         }
@@ -231,7 +307,7 @@
             mediaRecorder.onstop = function () {
                 const savedId = recordingNoteId || id;
                 const durSec = Math.max(1, Math.round((Date.now() - recordingStartedAt) / 1000));
-                const actualMime = (mediaRecorder && mediaRecorder.mimeType) || mimeType || 'audio/webm';
+                const actualMime = (mediaRecorder && mediaRecorder.mimeType) || mimeType || (isIOS ? 'audio/mp4' : 'audio/webm');
                 const chunks = recordedChunks.slice();
 
                 recordingNoteId = null;
@@ -249,7 +325,7 @@
                 saveAudioRecord(savedId, blob, actualMime, durSec).then(function () {
                     emitNoteAudioEvent('record_saved', savedId, String(durSec));
                 }).catch(function () {
-                    emitNoteAudioEvent('record_error', savedId, 'Ses kaydı tarayıcı deposuna yazılamadı');
+                    emitNoteAudioEvent('record_error', savedId, 'Ses kaydı cihaza yazılamadı');
                 });
             };
 
@@ -302,6 +378,7 @@
             }
             const url = URL.createObjectURL(rec.blob);
             const audio = new Audio(url);
+            audio.setAttribute('playsinline', '');
             activeAudioEl = audio;
             activeAudioUrl = url;
             playingNoteId = id;
@@ -322,7 +399,7 @@
             if (playPromise && typeof playPromise.catch === 'function') {
                 playPromise.catch(function () {
                     stopPlaybackInternal(true);
-                    showFallbackToast('Tarayıcı ses oynatmayı engelledi; tekrar dokunun');
+                    showFallbackToast('Ses oynatma engellendi; tekrar dokunun');
                 });
             }
         }).catch(function () {
@@ -351,7 +428,9 @@
         ta.style.opacity = '0';
         ta.style.left = '-9999px';
         document.body.appendChild(ta);
+        ta.focus();
         ta.select();
+        try { ta.setSelectionRange(0, value.length); } catch (e) {}
         try { document.execCommand('copy'); } catch (e) {}
         document.body.removeChild(ta);
     }
@@ -403,13 +482,14 @@
         }
     });
 
-    /* ==================== ANDROIDBRIDGE WEB KARŞILIĞI ==================== */
+    /* ==================== ANDROIDBRIDGE WEB & iOS KARŞILIĞI ==================== */
     global.AndroidBridge = {
         __isWebBridge: true,
 
         shareText: function (title, text) {
             const payloadText = String(text || '');
             const payloadTitle = String(title || 'Risale-i Nur; Ayet Hadis');
+            if (postToIosHandler('shareText', { title: payloadTitle, text: payloadText })) return;
             if (navigator.share) {
                 navigator.share({ title: payloadTitle, text: payloadText }).catch(function (err) {
                     if (err && err.name === 'AbortError') return;
@@ -423,6 +503,7 @@
         },
 
         shareImageBase64: function (base64Png, title, caption) {
+            if (postToIosHandler('shareImageBase64', { base64Png: base64Png, title: String(title || ''), caption: String(caption || '') })) return;
             const fallbackDownload = function () {
                 try {
                     const a = document.createElement('a');
@@ -460,6 +541,7 @@
         },
 
         setSystemBarTheme: function (isLight) {
+            postToIosHandler('setSystemBarTheme', { isLight: !!isLight });
             let meta = document.querySelector('meta[name="theme-color"]');
             if (!meta) {
                 meta = document.createElement('meta');
@@ -467,14 +549,17 @@
                 document.head.appendChild(meta);
             }
             meta.setAttribute('content', isLight ? '#f4efe6' : '#12100e');
+            const appleMeta = document.querySelector('meta[name="apple-mobile-web-app-status-bar-style"]');
+            if (appleMeta) {
+                appleMeta.setAttribute('content', isLight ? 'default' : 'black-translucent');
+            }
         },
 
-        setSuppressNativeSelectionMenu: function () {
-            // Web tarayıcısında yerel metin seçimi menüsü tarayıcı tarafından yönetilir
-        },
+        setSuppressNativeSelectionMenu: function () {},
 
         setKeepScreenOn: function (enabled) {
             keepScreenOnWanted = !!enabled;
+            postToIosHandler('setKeepScreenOn', { enabled: keepScreenOnWanted });
             if (keepScreenOnWanted) {
                 acquireWakeLock();
             } else {
@@ -484,6 +569,7 @@
 
         setFullscreenMode: function (enabled) {
             const want = !!enabled;
+            if (postToIosHandler('setFullscreenMode', { enabled: want })) return;
             try {
                 const docEl = document.documentElement;
                 if (want) {
@@ -502,13 +588,12 @@
             } catch (e) {}
         },
 
-        setHomeZoomEnabled: function () {
-            // Mobil tarayıcıda yakınlaştırma index.html viewport meta etiketiyle yönetilir
-        },
+        setHomeZoomEnabled: function () {},
 
         openExternalUrl: function (url) {
             const target = String(url || '').trim();
             if (!target) return false;
+            if (postToIosHandler('openExternalUrl', { url: target })) return true;
             try {
                 const w = global.open(target, '_blank', 'noopener,noreferrer');
                 if (!w) {
@@ -526,9 +611,10 @@
             }
         },
 
-        exportBackupJson: function (filename, jsonContent) {
+        requestExportBackupJson: function (jsonText, filename) {
+            if (postToIosHandler('exportBackupJson', { jsonText: String(jsonText || '{}'), filename: filename || 'risale-yedek.json' })) return;
             try {
-                const blob = new Blob([String(jsonContent || '')], { type: 'application/json;charset=utf-8' });
+                const blob = new Blob([String(jsonText || '{}')], { type: 'application/json;charset=utf-8' });
                 const url = URL.createObjectURL(blob);
                 const a = document.createElement('a');
                 a.href = url;
@@ -608,7 +694,7 @@
         }
     };
 
-    /* ==================== WEB YAŞAM DÖNGÜSÜ & KLAVYE ==================== */
+    /* ==================== WEB & iOS YAŞAM DÖNGÜSÜ ==================== */
     hydrateAudioIdCache();
 
     global.addEventListener('pagehide', function () {
@@ -621,7 +707,6 @@
         if (ev.key !== 'Escape') return;
         const active = document.activeElement;
         const tag = active && active.tagName ? active.tagName.toLowerCase() : '';
-        // Input içinde Escape sadece modal açıksa kapatmaya geçsin
         if ((tag === 'input' || tag === 'textarea') && typeof global.handleAndroidBack === 'function') {
             active.blur();
         }
@@ -631,15 +716,4 @@
             }
         }
     });
-
-    // file:// protokolü ile doğrudan çift tıklanarak açılırsa kullanıcıyı bilgilendir
-    if (location.protocol === 'file:') {
-        document.addEventListener('DOMContentLoaded', function () {
-            const banner = document.createElement('div');
-            banner.style.cssText = 'position:fixed;bottom:12px;left:12px;right:12px;z-index:99999;background:#2c1810;color:#f8ecd9;padding:12px 16px;border-radius:10px;font-family:system-ui,sans-serif;font-size:13px;line-height:1.45;box-shadow:0 8px 24px rgba(0,0,0,0.35);display:flex;align-items:center;justify-content:space-between;gap:12px;';
-            banner.innerHTML = '<span><strong>Bilgi:</strong> Tarayıcı güvenlik kısıtı nedeniyle kitap dosyaları <code>file://</code> üzerinden yüklenemez. Lütfen <strong>GitHub Pages (https://)</strong> veya yerel bir HTTP sunucusu (örn. <code>python -m http.server</code>) üzerinden açın.</span><button type="button" style="background:#c99a45;color:#1a1008;border:none;border-radius:6px;padding:6px 10px;font-weight:600;cursor:pointer;flex-shrink:0;">Kapat</button>';
-            banner.querySelector('button').onclick = function () { banner.remove(); };
-            document.body.appendChild(banner);
-        });
-    }
 })(window);

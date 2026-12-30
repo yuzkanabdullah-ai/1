@@ -191,18 +191,18 @@
 }
 
 @font-face {
-    font-family: "HamdullahHarfler";
-    src: url("../fonts/hamdullah_font_harfler.ttf") format("truetype");
+    font-family: "TraditionalNaskh";
+    src: url("../fonts/traditional_naskh.ttf") format("truetype");
     font-weight: 400;
     font-style: normal;
-    font-display: block;
+    font-display: swap;
 }
 @font-face {
-    font-family: "HamdullahHarekeler";
-    src: url("../fonts/hamdullah_font_harekeler.ttf") format("truetype");
-    font-weight: 400;
+    font-family: "TraditionalNaskh";
+    src: url("../fonts/traditional_naskh_bold.ttf") format("truetype");
+    font-weight: 700;
     font-style: normal;
-    font-display: block;
+    font-display: swap;
 }
 
 /* Osmanlıca Tek Katmanlı Hat Fontları (res/font/) */
@@ -222,8 +222,10 @@
 }
 
 :root {
-    --safe-top: 0px;
-    --safe-bottom: 0px;
+    --safe-top: env(safe-area-inset-top, 0px);
+    --safe-bottom: env(safe-area-inset-bottom, 0px);
+    --safe-left: env(safe-area-inset-left, 0px);
+    --safe-right: env(safe-area-inset-right, 0px);
     --reader-font-family: "RnSouvenir", "ITC Souvenir", Georgia, serif;
     --reader-font-size: 27px;
     --reader-font-weight: 400;
@@ -232,16 +234,16 @@
     --reader-font-stretch: normal;
     --reader-ottoman-family: "KlasikHarfler", "Amiri", "Noto Naskh Arabic", serif;
     --reader-ottoman-haraka-family: "KlasikHarekeler";
-    --reader-ottoman-size: 49px;
+    --reader-ottoman-size: 42px;
     --reader-ottoman-weight: 400;
     --reader-ottoman-style: normal;
     --reader-ottoman-color: #000000;
     --reader-arabic-family: "KlasikHarfler", "Amiri", "Noto Naskh Arabic", serif;
     --reader-arabic-haraka-family: "KlasikHarekeler";
-    --reader-arabic-size: 49px;
+    --reader-arabic-size: 42px;
     --reader-arabic-weight: 400;
     --reader-arabic-style: normal;
-    --reader-haraka-color: #0000ff;
+    --reader-haraka-color: #0000cc;
     --reader-hasiye-color: #1e6b3a;
     --reader-hasiye-weight: 400;
     --reader-hasiye-style: italic;
@@ -278,7 +280,7 @@
     --reader-text: #000000;
     --reader-em-color: #000000;
     --reader-em-bg: transparent;
-    --reader-arabic-color: #ff0000;
+    --reader-arabic-color: #ee0000;
     --reader-arabic-bg: transparent;
     --hit-bg: #fde073;
     --hit-text: #241608;
@@ -288,11 +290,8 @@ body.theme-sepia {
     --bg-app: #eadec9;
     --bg-surface: #f4ead6;
     --bg-elevated: #efe2ca;
-    --reader-bg: #f3e8d2;
-    --reader-text: #2e2217;
     --reader-em-color: #000000;
     --reader-em-bg: transparent;
-    --reader-arabic-color: #a61e17;
     --text-primary: #2e2217;
     --text-secondary: #6c5742;
 }
@@ -311,11 +310,8 @@ body.theme-dark {
     --wood-top: #6c4627;
     --wood-face-start: #4a2c17;
     --wood-face-end: #2b180b;
-    --reader-bg: #161311;
-    --reader-text: #e5dac9;
     --reader-em-color: var(--text-primary);
     --reader-em-bg: transparent;
-    --reader-arabic-color: #9ad1b3;
     --reader-arabic-bg: transparent;
     --hit-bg: #9c6b10;
     --hit-text: #fff8e6;
@@ -356,14 +352,14 @@ body {
     align-items: center;
     justify-content: space-between;
     gap: 8px;
-    padding: 8px 10px 10px;
+    padding: calc(var(--safe-top) + 8px) calc(var(--safe-right, 0px) + 10px) 10px calc(var(--safe-left, 0px) + 10px);
     background: var(--bg-surface);
     color: var(--text-primary);
     border-bottom: 1px solid var(--border-subtle);
     box-shadow: 0 2px 8px rgba(38, 22, 10, 0.08);
     z-index: 30;
     flex-shrink: 0;
-    max-height: 110px;
+    max-height: calc(110px + var(--safe-top));
     overflow: hidden;
     transition: max-height 0.24s ease, padding 0.24s ease, opacity 0.2s ease, border-color 0.2s ease;
 }
@@ -1256,12 +1252,140 @@ body.theme-dark .fihrist-tree.fihrist-rtl .fihrist-node-row.active .fihrist-item
 
 /* Okuma Ana Sütunu (Normal veya Yatay Bölünmüş) */
 .reader-main-column {
+    position: relative;
+    direction: ltr;
     flex: 1;
     min-width: 0;
     height: 100%;
     display: flex;
     flex-direction: column;
     overflow: hidden;
+}
+
+/* ==================== GOOGLE DRIVE TARZI HIZLI KAYDIRMA TUTAMACI ==================== */
+.reader-fast-scroll {
+    position: absolute;
+    right: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    direction: ltr;
+    pointer-events: none;
+    z-index: 44;
+    user-select: none;
+    -webkit-user-select: none;
+    opacity: 0;
+    transition: opacity 0.2s ease;
+}
+
+.reader-fast-scroll.is-visible {
+    opacity: 1;
+}
+
+.fast-scroll-thumb {
+    position: absolute;
+    right: 0;
+    top: 12px;
+    width: 38px;
+    height: 48px;
+    border-radius: 24px 0 0 24px;
+    background: rgba(255, 253, 248, 0.96);
+    color: #5c3a21;
+    border: 1px solid rgba(92, 58, 33, 0.22);
+    border-right: none;
+    box-shadow: -2px 3px 12px rgba(44, 24, 16, 0.22);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-left: 3px;
+    pointer-events: auto;
+    touch-action: none;
+    cursor: grab;
+    transform: translate3d(100%, 0, 0);
+    transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.15s ease, color 0.15s ease;
+    will-change: transform, top;
+}
+
+.reader-fast-scroll.is-visible .fast-scroll-thumb {
+    transform: translate3d(0, 0, 0);
+}
+
+.reader-fast-scroll.is-dragging .fast-scroll-thumb {
+    background: #8b1e24;
+    color: #fffaf0;
+    border-color: rgba(201, 154, 69, 0.55);
+    box-shadow: -3px 4px 16px rgba(139, 30, 36, 0.36);
+    cursor: grabbing;
+}
+
+body.theme-dark .fast-scroll-thumb {
+    background: rgba(42, 35, 30, 0.96);
+    color: #ecdcb9;
+    border-color: rgba(235, 210, 175, 0.22);
+    box-shadow: -2px 3px 14px rgba(0, 0, 0, 0.5);
+}
+
+body.theme-dark .reader-fast-scroll.is-dragging .fast-scroll-thumb {
+    background: #c99a45;
+    color: #1a120b;
+    border-color: rgba(255, 232, 185, 0.55);
+}
+
+.fast-scroll-bubble {
+    position: absolute;
+    right: 48px;
+    top: 12px;
+    max-width: min(64vw, 232px);
+    min-width: 78px;
+    padding: 7px 12px;
+    border-radius: 12px;
+    background: rgba(34, 24, 18, 0.94);
+    color: #fdf6e7;
+    border: 1px solid rgba(201, 154, 69, 0.42);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2px;
+    direction: ltr;
+    text-align: center;
+    pointer-events: none;
+    will-change: top;
+}
+
+body.theme-light .fast-scroll-bubble,
+body.theme-sepia .fast-scroll-bubble {
+    background: rgba(44, 24, 16, 0.94);
+    color: #fdf6e7;
+}
+
+body.theme-dark .fast-scroll-bubble {
+    background: rgba(28, 23, 19, 0.97);
+    color: #f4ead6;
+    border-color: rgba(201, 154, 69, 0.5);
+}
+
+.fast-scroll-title {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    font-size: 12px;
+    font-weight: 500;
+    line-height: 1.25;
+    color: #f3d28c;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 100%;
+    unicode-bidi: plaintext;
+}
+
+.fast-scroll-page {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    font-size: 13.5px;
+    font-weight: 700;
+    line-height: 1.2;
+    font-variant-numeric: tabular-nums;
+    letter-spacing: 0.2px;
 }
 
 /* Okuma İçerik Alanı */
@@ -1398,14 +1522,14 @@ body.theme-dark .rn-h4 {
     text-indent: 0 !important;
 }
 
-/* Arapça Tefsir Okuma Modu (RTL, Tek Tip Siyah Punto ve Kalınlık) */
+/* Arapça Tefsir & Hadis Şerhi Okuma Modu (RTL, ortak Arabi Font Ayarı'na bağlı) */
 .reader-content.rn-tefsir-mode {
     direction: rtl;
     text-align: right;
-    font-family: 'Noto Naskh Arabic', 'Amiri', 'Traditional Arabic', 'Droid Arabic Naskh', serif;
-    font-size: var(--reader-font-size, 27px);
-    font-weight: 400;
-    font-style: normal;
+    font-family: var(--reader-arabic-family);
+    font-size: var(--reader-arabic-size);
+    font-weight: var(--reader-arabic-weight);
+    font-style: var(--reader-arabic-style);
     letter-spacing: 0;
     word-spacing: normal;
     line-height: 1.78;
@@ -1423,12 +1547,13 @@ body.theme-dark .reader-content.rn-tefsir-mode {
     text-indent: 0;
     font-family: inherit;
     font-size: inherit;
-    font-weight: 400 !important;
-    font-style: normal !important;
+    font-weight: inherit;
+    font-style: inherit;
     color: inherit;
     background: transparent;
     margin: 0 0 10px;
     font-variant-ligatures: normal;
+    font-feature-settings: "liga" 1, "calt" 1, "mark" 1, "mkmk" 1;
 }
 
 .reader-content.rn-tefsir-mode .rn-bookmarked-block {
@@ -1442,40 +1567,100 @@ body.theme-dark .reader-content.rn-tefsir-mode {
     direction: ltr;
 }
 
-/* Karma Türkçe (Külliyat düzeni) + Arapça Hadis İbareleri (Hadis Şerhleri font/renk/RTL) */
+/* Karma Türkçe (Külliyat düzeni) + Arapça Hadis İbareleri (Osmanlıca hadis tipografisi, çift katmanlı harf/hareke, RTL) */
 .reader-content.rn-hadis-arabic-style .rn-arabic,
 .reader-content.rn-hadis-arabic-style .rn-arabic-seg,
 .reader-content.rn-hadis-arabic-style .rn-arabic-inline {
     direction: rtl;
     unicode-bidi: isolate;
-    font-family: 'Noto Naskh Arabic', 'Amiri', 'Traditional Arabic', 'Droid Arabic Naskh', serif;
-    font-size: var(--reader-font-size, 27px);
-    font-weight: 400;
-    font-style: normal;
+    font-family: var(--reader-ottoman-family);
+    font-size: calc(var(--reader-font-size, 27px) * 1.78);
+    font-weight: var(--reader-ottoman-weight, 400);
+    font-style: var(--reader-ottoman-style, normal);
     letter-spacing: 0;
     word-spacing: normal;
-    line-height: 1.78;
-    color: #000000;
+    line-height: 1.82;
+    color: var(--reader-ottoman-color, #000000);
     background: transparent;
     font-variant-ligatures: normal;
+    font-feature-settings: "liga" 1, "calt" 1, "mark" 1, "mkmk" 1;
 }
 
 .reader-content.rn-hadis-arabic-style .rn-arabic {
     text-align: right;
     text-indent: 0;
-    margin: 0.75em 0 0.25em;
-    padding: 0;
+    margin: 1.45em 0 0;
+    padding: 0.12em 0;
 }
 
+.reader-content.rn-hadis-arabic-style .rn-arabic:first-child {
+    margin-top: 0.45em;
+}
+
+/* Ardışık hadisler arası ince çizgili ✽ görsel ayracı */
+.reader-content.rn-hadis-arabic-style .rn-hadis-sep {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: 70%;
+    margin: 18px auto;
+    color: #b8a98e;
+    font-size: 13px;
+    line-height: 1;
+    direction: ltr;
+    user-select: none;
+    -webkit-user-select: none;
+}
+
+.reader-content.rn-hadis-arabic-style .rn-hadis-sep::before,
+.reader-content.rn-hadis-arabic-style .rn-hadis-sep::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background-color: currentColor;
+    opacity: 0.7;
+}
+
+.reader-content.rn-hadis-arabic-style .rn-hadis-sep + .rn-arabic {
+    margin-top: 0;
+}
+
+body.theme-dark .reader-content.rn-hadis-arabic-style .rn-hadis-sep {
+    color: rgba(229, 218, 201, 0.35);
+}
+
+.reader-content.rn-hadis-arabic-style .rn-hadis-ar-source {
+    direction: rtl;
+    unicode-bidi: isolate;
+    text-align: left;
+    text-indent: 0;
+    margin: 0 0 0.45em;
+    padding: 0.08em 0;
+    font-size: calc(var(--reader-font-size, 27px) * 1.38);
+    line-height: 1.62;
+}
+
+.reader-content.rn-hadis-arabic-style .rn-hadis-tr {
+    font-weight: 700;
+}
+
+.reader-content.rn-hadis-arabic-style .rn-hadis-tr .rn-hadis-num,
+.reader-content.rn-hadis-arabic-style .rn-hadis-tr > .rn-em:first-child {
+    font-weight: 400;
+}
+
+.reader-content.rn-hadis-arabic-style .rn-os-w::after,
 .reader-content.rn-hadis-arabic-style .rn-arabic .rn-ar-harakat,
 .reader-content.rn-hadis-arabic-style .rn-arabic-seg .rn-ar-harakat,
 .reader-content.rn-hadis-arabic-style .rn-arabic-inline .rn-ar-harakat {
-    color: #000000;
+    color: inherit;
 }
 
 body.theme-dark .reader-content.rn-hadis-arabic-style .rn-arabic,
 body.theme-dark .reader-content.rn-hadis-arabic-style .rn-arabic-seg,
 body.theme-dark .reader-content.rn-hadis-arabic-style .rn-arabic-inline,
+body.theme-dark .reader-content.rn-hadis-arabic-style .rn-os-w::after,
 body.theme-dark .reader-content.rn-hadis-arabic-style .rn-arabic .rn-ar-harakat,
 body.theme-dark .reader-content.rn-hadis-arabic-style .rn-arabic-seg .rn-ar-harakat,
 body.theme-dark .reader-content.rn-hadis-arabic-style .rn-arabic-inline .rn-ar-harakat {
@@ -1485,12 +1670,12 @@ body.theme-dark .reader-content.rn-hadis-arabic-style .rn-arabic-inline .rn-ar-h
 .reader-content.rn-hadis-arabic-style .rn-right,
 .reader-content.rn-hadis-arabic-style .rn-hadis-source {
     font-family: var(--reader-font-family);
-    font-size: var(--reader-font-size);
+    font-size: max(9px, calc(var(--reader-font-size, 27px) - 4px));
     font-weight: var(--reader-font-weight, 400);
     font-style: italic;
     line-height: var(--reader-line-height);
     letter-spacing: var(--reader-font-letter-spacing);
-    text-align: var(--reader-text-align, left);
+    text-align: right;
     text-indent: 0;
     color: #000000;
     margin: 0.15em 0 var(--reader-para-gap, 9px);
@@ -1797,6 +1982,7 @@ html[data-ottoman-dual="false"] .rn-os-w::after {
     -webkit-user-select: none;
 }
 
+html[data-arabic-dual="false"] .rn-ar-w::after,
 html[data-arabic-dual="false"] .rn-ar-body-w::after {
     display: none;
 }
@@ -1853,6 +2039,29 @@ html[data-arabic-dual="false"] .rn-ar-body-w::after {
     color: var(--reader-haraka-color, inherit);
 }
 
+/* Arapça metin ve beyit ayırıcı simgesi (✽ U+273D) — yalnızca ayırıcı span'a özel font, renk ve orantılı boyut */
+.rn-ar-sep {
+    display: inline-block;
+    color: #b8a98e;
+    font-size: 0.7em;
+    font-weight: 400;
+    font-style: normal;
+    line-height: 1;
+    margin: 0 0.22em;
+    vertical-align: middle;
+    font-family: var(--reader-font-family), -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans", sans-serif;
+    unicode-bidi: isolate;
+}
+
+.rn-ar-sep-inline {
+    font-size: calc(var(--reader-arabic-size) * 0.7);
+}
+
+body.theme-dark .rn-ar-sep,
+body.theme-dark .rn-ar-sep-inline {
+    color: rgba(229, 218, 201, 0.35);
+}
+
 /* Çift katmanlı Arapça kelime (taban: *_harfler.ttf, ::after: *_harekeler.ttf) */
 .rn-ar-w {
     position: relative;
@@ -1863,6 +2072,7 @@ html[data-arabic-dual="false"] .rn-ar-body-w::after {
     font-family: var(--reader-arabic-family);
     font-weight: var(--reader-arabic-weight);
     font-style: var(--reader-arabic-style);
+    color: var(--reader-arabic-color);
     letter-spacing: 0;
     word-spacing: normal;
     white-space: nowrap;
@@ -2900,6 +3110,22 @@ body.theme-dark .rn-tap-dotted {
     text-decoration-color: #ef4444;
 }
 
+/* Osmanlıca aktif kelime okunuşu: Latin lügat ile aynı kırmızı noktalı alt çizgi + RTL harf koruması */
+.reader-content.rn-ottoman-mode .rn-tap-dotted {
+    text-decoration: underline dotted #dc2626;
+    text-decoration-thickness: 2.5px;
+    text-underline-offset: 5px;
+    text-decoration-skip-ink: none;
+    direction: rtl;
+    unicode-bidi: isolate;
+    font-variant-ligatures: normal;
+    font-feature-settings: "liga" 1, "calt" 1, "mark" 1, "mkmk" 1;
+}
+
+body.theme-dark .reader-content.rn-ottoman-mode .rn-tap-dotted {
+    text-decoration-color: #ef4444;
+}
+
 /* Uzun basma (Long Press): yeşil arka plan yok, doğal sistem seçimi görünümü */
 .rn-lugat-hl {
     background: transparent;
@@ -3461,6 +3687,42 @@ body.theme-dark .rn-arabic-hl-active {
     line-height: 1.56;
     color: #f4f4f6;
     white-space: pre-line;
+}
+
+/* Osmanlıca Kelime Türkçe Okunuş Balonu (Yalnızca Okunuş) */
+.os-reading-popup {
+    position: fixed;
+    left: 12px;
+    top: 12px;
+    max-width: min(86vw, 340px);
+    padding: 7px 14px;
+    border-radius: 10px;
+    background: rgba(30, 24, 20, 0.95);
+    color: #fdf6e7;
+    border: 1px solid rgba(201, 154, 69, 0.45);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.32);
+    z-index: 84;
+    direction: ltr;
+    text-align: center;
+    animation: lugatSlideIn 0.13s ease-out;
+}
+
+body.theme-light .os-reading-popup,
+body.theme-sepia .os-reading-popup {
+    background: #fffdf8;
+    color: #24170f;
+    border: 1px solid rgba(139, 30, 36, 0.24);
+    box-shadow: 0 8px 24px rgba(44, 24, 16, 0.18);
+}
+
+.os-reading-text {
+    display: inline-block;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Serif", serif;
+    font-size: 15.5px;
+    font-weight: 600;
+    line-height: 1.3;
+    letter-spacing: 0.15px;
+    word-break: break-word;
 }
 
 .meal-popup-empty {
@@ -6665,3 +6927,20 @@ body.theme-dark .gecis-viewer-open-full-btn {
 
 
 
+
+/* ==================== iOS WKWebView & Web Dokunma / Seçim Uyumu ==================== */
+.app-bar,
+.icon-btn,
+.book-card,
+.fast-scroll-thumb,
+.reader-quick-sheet,
+.selection-action-bar {
+    -webkit-touch-callout: none;
+    touch-action: manipulation;
+}
+
+.reader-content {
+    -webkit-user-select: text;
+    user-select: text;
+    -webkit-touch-callout: default;
+}

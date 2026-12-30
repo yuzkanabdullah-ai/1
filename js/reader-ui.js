@@ -389,18 +389,113 @@
         }
     }
 
+    function closeOttomanReadingPopup() {
+        if (!ctx) return;
+        ctx.state.ottomanReadingOpen = false;
+        if (ctx.els.ottomanReadingPopup) {
+            ctx.els.ottomanReadingPopup.classList.add('hidden');
+        }
+    }
+
+    function openOttomanReadingPopup(readingText, anchorEls) {
+        if (!ctx || !readingText) return;
+        const els = ctx.els;
+        const state = ctx.state;
+        const popup = els.ottomanReadingPopup;
+        const textEl = els.ottomanReadingText;
+        if (!popup || !textEl) return;
+
+        if (els.lugatPopup) els.lugatPopup.classList.add('hidden');
+        if (els.mealPopup) els.mealPopup.classList.add('hidden');
+        if (els.selectionActionBar) els.selectionActionBar.classList.add('hidden');
+        if (global.RisaleHighlights) global.RisaleHighlights.closeHighlightColorPopover();
+        state.lugatOpen = false;
+        state.mealPopupOpen = false;
+        state.actionBarOpen = false;
+        state.ottomanReadingOpen = true;
+
+        textEl.textContent = readingText;
+
+        const vw = window.innerWidth || 360;
+        const vh = window.innerHeight || 640;
+        const margin = 12;
+        const headerEl = document.querySelector('.app-bar');
+        const headerRect = headerEl && !document.body.classList.contains('reader-bar-hidden')
+            ? headerEl.getBoundingClientRect()
+            : null;
+        const safeTop = Math.max(margin, headerRect ? Math.ceil(headerRect.bottom + 6) : margin);
+        const safeBottom = vh - margin;
+
+        popup.style.visibility = 'hidden';
+        popup.style.left = margin + 'px';
+        popup.style.top = safeTop + 'px';
+        popup.classList.remove('hidden');
+
+        const pRect = popup.getBoundingClientRect();
+        const pw = Math.min(pRect.width || 120, vw - margin * 2);
+        const ph = pRect.height || 38;
+
+        const rects = [];
+        if (anchorEls && anchorEls.length > 0) {
+            for (let i = 0; i < anchorEls.length; i++) {
+                const list = anchorEls[i].getClientRects();
+                for (let j = 0; j < list.length; j++) {
+                    if (list[j].width > 0 && list[j].height > 0) rects.push(list[j]);
+                }
+            }
+        }
+
+        if (rects.length === 0) {
+            popup.style.left = Math.round((vw - pw) / 2) + 'px';
+            popup.style.top = Math.round(safeTop + 12) + 'px';
+            popup.style.visibility = 'visible';
+            return;
+        }
+
+        let minTop = rects[0].top;
+        let maxBottom = rects[0].bottom;
+        let minLeft = rects[0].left;
+        let maxRight = rects[0].right;
+        for (let i = 1; i < rects.length; i++) {
+            const r = rects[i];
+            if (r.top < minTop) minTop = r.top;
+            if (r.bottom > maxBottom) maxBottom = r.bottom;
+            if (r.left < minLeft) minLeft = r.left;
+            if (r.right > maxRight) maxRight = r.right;
+        }
+
+        const anchorCenterX = (minLeft + maxRight) / 2;
+        const left = Math.max(margin, Math.min(Math.round(anchorCenterX - pw / 2), vw - pw - margin));
+        const gap = 8;
+
+        let top;
+        if (minTop - gap - ph >= safeTop) {
+            top = Math.round(minTop - ph - gap);
+        } else if (maxBottom + gap + ph <= safeBottom) {
+            top = Math.round(maxBottom + gap);
+        } else {
+            top = Math.max(safeTop, Math.round(safeBottom - ph));
+        }
+
+        popup.style.left = left + 'px';
+        popup.style.top = top + 'px';
+        popup.style.visibility = 'visible';
+    }
+
     function closeLugatPopup() {
         if (!ctx) return;
         const state = ctx.state;
         const els = ctx.els;
         state.lugatOpen = false;
         state.mealPopupOpen = false;
+        state.ottomanReadingOpen = false;
         state.actionBarOpen = false;
         state.activeSelection = null;
         if (global.RisaleHighlights) global.RisaleHighlights.closeHighlightColorPopover();
         clearLugatHighlight();
         if (els.lugatPopup) els.lugatPopup.classList.add('hidden');
         if (els.mealPopup) els.mealPopup.classList.add('hidden');
+        if (els.ottomanReadingPopup) els.ottomanReadingPopup.classList.add('hidden');
         if (els.selectionActionBar) els.selectionActionBar.classList.add('hidden');
     }
 
@@ -795,7 +890,7 @@
         c2d.font = '56px Georgia, serif';
         c2d.textAlign = 'center';
         c2d.textBaseline = 'middle';
-        c2d.fillText('۞', W / 2, 148);
+        c2d.fillText('✽', W / 2, 148);
 
         // Üst çizgi
         c2d.strokeStyle = theme.border;
@@ -2486,6 +2581,8 @@
         applyLugatHighlight: applyLugatHighlight,
         openLugatPopup: openLugatPopup,
         openMealPopup: openMealPopup,
+        openOttomanReadingPopup: openOttomanReadingPopup,
+        closeOttomanReadingPopup: closeOttomanReadingPopup,
         closeLugatPopup: closeLugatPopup,
         openLugatSearchModal: openLugatSearchModal,
         closeLugatSearchModal: closeLugatSearchModal,

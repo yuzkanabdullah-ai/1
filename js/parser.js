@@ -12,7 +12,14 @@
             .replace(/"/g, '&quot;');
     }
 
-    const ARABIC_INLINE_RUN_REGEX = /([\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF](?:[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF\u06DE\u060C\u061B«»—\s]*[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF])?)/g;
+    const ARABIC_INLINE_RUN_REGEX = /([\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF](?:[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF\u06DE\u273D\u060C\u061B«»—\s]*[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF])?)/g;
+    const ARABIC_SEP_HTML = ' <span class="rn-ar-sep">✽</span> ';
+    const ARABIC_SEP_INLINE_HTML = ' <span class="rn-ar-sep rn-ar-sep-inline">✽</span> ';
+
+    function replaceArabicSepHtml(str) {
+        if (!str || (str.indexOf('۞') === -1 && str.indexOf('✽') === -1)) return str;
+        return str.replace(/\s*[۞✽]\s*/g, ARABIC_SEP_HTML);
+    }
 
     /**
      * Arapça kelimeleri çift katmanlı (harf + hareke TTF) eşleşmeyle sarar.
@@ -22,40 +29,40 @@
     function wrapDualLayerArabicHtml(escapedArabic) {
         if (!escapedArabic) return '';
         const normalized = escapedArabic.replace(/[\s\u00A0]+/g, ' ');
-        return normalized.replace(/([^\s۞]+)/g, function (word) {
+        const wrapped = normalized.replace(/([^\s۞✽]+)/g, function (word) {
             return '<span class="rn-ar-w" data-ar-text="' + word + '">' + word + '</span>';
         });
+        return replaceArabicSepHtml(wrapped);
     }
 
     /**
-     * Bağımsız Arapça bloğu (varsa ۞ ayırıcılarıyla) tek parça vurgulanabilir
+     * Bağımsız Arapça bloğu (varsa ۞/✽ ayırıcılarıyla) tek parça vurgulanabilir
      * .rn-arabic-seg kapsayıcılarına böler; harf/hareke arasına kesinlikle bölme yapmaz.
      */
     function wrapArabicBlockSegmentsHtml(escapedArabic) {
-        if (escapedArabic.indexOf('۞') === -1) {
+        if (escapedArabic.indexOf('۞') === -1 && escapedArabic.indexOf('✽') === -1) {
             return '<span class="rn-arabic-seg" dir="rtl">' + wrapDualLayerArabicHtml(escapedArabic) + '</span>';
         }
-        const parts = escapedArabic.split('۞');
+        const parts = escapedArabic.split(/[۞✽]/);
         return parts.map(function (part) {
-            const lead = part.match(/^\s*/)[0];
-            const trail = part.match(/\s*$/)[0];
-            const core = part.slice(lead.length, part.length - trail.length);
-            if (!core) return part;
-            return lead + '<span class="rn-arabic-seg" dir="rtl">' + wrapDualLayerArabicHtml(core) + '</span>' + trail;
-        }).join('۞');
+            const core = part.trim();
+            if (!core) return '';
+            return '<span class="rn-arabic-seg" dir="rtl">' + wrapDualLayerArabicHtml(core) + '</span>';
+        }).join(ARABIC_SEP_HTML).trim();
     }
 
     function wrapInlineArabicHtml(escapedText) {
         if (!ARABIC_REGEX.test(escapedText)) return escapedText;
         return escapedText.replace(ARABIC_INLINE_RUN_REGEX, function (match) {
-            if (match.indexOf('۞') !== -1) {
-                return match.split('۞').map(function (part) {
-                    const lead = part.match(/^\s*/)[0];
-                    const trail = part.match(/\s*$/)[0];
-                    const core = part.slice(lead.length, part.length - trail.length);
-                    if (!core) return part;
-                    return lead + '<span class="rn-arabic-inline" dir="rtl">' + wrapDualLayerArabicHtml(core) + '</span>' + trail;
-                }).join('۞');
+            if (match.indexOf('۞') !== -1 || match.indexOf('✽') !== -1) {
+                const leadAll = match.match(/^\s*/)[0];
+                const trailAll = match.match(/\s*$/)[0];
+                const joined = match.trim().split(/[۞✽]/).map(function (part) {
+                    const core = part.trim();
+                    if (!core) return '';
+                    return '<span class="rn-arabic-inline" dir="rtl">' + wrapDualLayerArabicHtml(core) + '</span>';
+                }).join(ARABIC_SEP_INLINE_HTML);
+                return leadAll + joined + trailAll;
             }
             const lead = match.match(/^\s*/)[0];
             const trail = match.match(/\s*$/)[0];
@@ -139,8 +146,8 @@
         return out;
     }
 
-    const OTTOMAN_MARK_WORD_REGEX = /([\u0621-\u064A\u0671-\u06D3\u0640\u064B-\u065F\u0670\u06D6-\u06ED]+)/g;
-    const HAS_DIACRITIC_REGEX = /[\u064B-\u065F\u0670\u06D6-\u06ED]/;
+    const OTTOMAN_MARK_WORD_REGEX = /([\u0621-\u064A\u0671-\u06D3\u0640\u064B-\u065F\u0670\u06D6-\u06DD\u06DF-\u06ED]+)/g;
+    const HAS_DIACRITIC_REGEX = /[\u064B-\u065F\u0670\u06D6-\u06DD\u06DF-\u06ED]/;
     const ORNATE_VERSE_REGEX = /(﴿[^﴾]+﴾)/g;
 
     /**
@@ -175,10 +182,10 @@
                 if (part.charAt(0) === '﴿' && part.charAt(part.length - 1) === '﴾') {
                     return '<span class="rn-arabic-inline" dir="rtl">' + wrapDualLayerArabicHtml(escapeHtml(part)) + '</span>';
                 }
-                return markWrap(escapeHtml(part));
+                return replaceArabicSepHtml(markWrap(escapeHtml(part)));
             }).join('');
         }
-        return markWrap(escapeHtml(segText));
+        return replaceArabicSepHtml(markWrap(escapeHtml(segText)));
     }
 
     function formatOttomanTextChunk(chunkText, asHtml, isArabicBody) {
@@ -539,7 +546,7 @@
                             scanPos += 2;
                             continue;
                         }
-                        if (!stateAr && !/[\s۞]/.test(workLine[scanPos])) {
+                        if (!stateAr && !/[\s۞✽]/.test(workLine[scanPos])) {
                             hasNonArabicOutside = true;
                         }
                         scanPos++;
@@ -617,7 +624,11 @@
                     }
                 } else if (ARABIC_REGEX.test(cleaned) && !/[a-zA-ZçğıöşüÇĞİÖŞÜ]/.test(cleaned)) {
                     inQuranNoteBlock = false;
-                    blockType = 'arabic';
+                    if (bookMeta.hadisArabicStyle && (/^\[.*\]$/.test(cleaned) || /^\(.*\)$/.test(cleaned))) {
+                        blockType = 'hadis-ar-source';
+                    } else {
+                        blockType = 'arabic';
+                    }
                 } else {
                     inQuranNoteBlock = false;
                 }
@@ -673,6 +684,14 @@
                 )
             );
 
+            const hasLeadingHadisSep = !!(
+                bookMeta.hadisArabicStyle &&
+                blockType === 'arabic' &&
+                !sawPageSinceLastBlock &&
+                lastContentBlock &&
+                lastContentBlock.type === 'right'
+            );
+
             const block = {
                 id: 'b-' + allBlocks.length,
                 type: blockType,
@@ -680,6 +699,7 @@
                 isOttoman: isOttomanBook,
                 isArabicBook: isArabicBook,
                 hadisArabicStyle: !!bookMeta.hadisArabicStyle,
+                hasLeadingHadisSep: hasLeadingHadisSep,
                 isContinued: isContinuedAfterPage || isContinuedAfterArabic,
                 anchorIndex: anchorIndex,
                 chapterIndex: currentChapter.index,
@@ -943,16 +963,21 @@
         let innerHtml;
         if (highlightRanges && highlightRanges.length > 0) {
             // Arama sonucundan atlanıldığında eşleşen metni tam olarak vurgula
-            innerHtml = buildHighlightedHtml(block.plainText, highlightRanges);
+            innerHtml = replaceArabicSepHtml(buildHighlightedHtml(block.plainText, highlightRanges));
         } else if (block.type === 'tefsir-p') {
-            innerHtml = escapeHtml(block.plainText || block.rawText);
-        } else if (block.type === 'arabic') {
-            // Hadis/ karma eserlerde Hadis Şerhleri tarzı yalın RTL Arapça çiz; Külliyat'ta çift katmanlı Arapça korunsun
+            innerHtml = replaceArabicSepHtml(wrapArabicBodyMarksHtml(escapeHtml(block.plainText || block.rawText)));
+        } else if (block.type === 'arabic' || block.type === 'hadis-ar-source') {
+            // Muhtârü'l-Ehâdîs hadis bloklarında Osmanlıca çift katmanlı harf+hareke yapısını kullan (tüm harekeler korunur)
             innerHtml = block.hadisArabicStyle
-                ? escapeHtml(block.plainText || block.rawText)
+                ? replaceArabicSepHtml(wrapOttomanMarksHtml(escapeHtml(block.plainText || block.rawText)))
                 : wrapArabicBlockSegmentsHtml(escapeHtml(block.plainText || block.rawText));
         } else if (block.isOttoman || block.isArabicBook) {
             innerHtml = formatOttomanInlineText(block.rawText, true, !!block.isArabicBook);
+        } else if (block.hadisArabicStyle && block.type === 'p' && /^\\(\d+\s*-)>/.test(block.rawText)) {
+            const hm = block.rawText.match(/^\\(\d+\s*-)>([\s\S]*)$/);
+            const numPart = hm ? hm[1] : '';
+            const restPart = hm ? hm[2] : block.rawText;
+            innerHtml = '<span class="rn-hadis-num">' + escapeHtml(numPart) + '</span>' + formatInlineText(restPart, true);
         } else {
             innerHtml = formatInlineText(block.rawText, true);
         }
@@ -988,12 +1013,20 @@
                 return '<p class="rn-right' + boldCls + '"' + anchorAttr + blockIdAttr + '>' + innerHtml + '</p>';
             case 'hasiye':
                 return '<p class="rn-hasiye' + boldCls + contCls + '"' + anchorAttr + blockIdAttr + '>' + innerHtml + '</p>';
+            case 'hadis-ar-source':
+                return '<p class="rn-arabic rn-hadis-ar-source" dir="rtl" lang="ar"' + anchorAttr + blockIdAttr + '>' + innerHtml + '</p>';
             case 'arabic':
                 if (block.hadisArabicStyle) {
-                    return '<p class="rn-arabic rn-hadis-ar" dir="rtl" lang="ar"' + anchorAttr + blockIdAttr + '>' + innerHtml + '</p>';
+                    const sepHtml = block.hasLeadingHadisSep
+                        ? '<div class="rn-hadis-sep" aria-hidden="true"><span>✽</span></div>'
+                        : '';
+                    return sepHtml + '<p class="rn-arabic rn-hadis-ar" dir="rtl" lang="ar"' + anchorAttr + blockIdAttr + '>' + innerHtml + '</p>';
                 }
                 return '<div class="rn-arabic"' + anchorAttr + blockIdAttr + '>' + innerHtml + '</div>';
             default:
+                if (block.hadisArabicStyle) {
+                    return '<p class="rn-p rn-hadis-tr' + boldCls + contCls + '"' + anchorAttr + blockIdAttr + '>' + innerHtml + '</p>';
+                }
                 return '<p class="rn-p' + boldCls + contCls + '"' + anchorAttr + blockIdAttr + '>' + innerHtml + '</p>';
         }
     }

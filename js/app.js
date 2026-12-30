@@ -45,6 +45,7 @@
         lugatSearchTimer: null,
         lugatSearchSeq: 0,
         mealPopupOpen: false,
+        ottomanReadingOpen: false,
         actionBarOpen: false,
         hlPopoverOpen: false,
         hlPopoverTarget: null,
@@ -100,6 +101,7 @@
         gecisSelectionSnapshot: null,
         toastTimer: null,
         pinchActive: false,
+        fastScrollDragging: false,
         lastPinchAt: 0,
         lastLibraryPinchAt: 0,
         pinchHudTimer: null,
@@ -337,6 +339,7 @@
             'fihristPanel', 'fihristBackdrop', 'fihristBookTitle', 'fihristStats', 'fihristTabsBar',
             'btnCloseFihrist', 'fihristFilterInput', 'fihristPageForm', 'fihristPageInput', 'btnFihristGoPage', 'fihristTree',
             'readerMainColumn', 'readerSwipeHint', 'readerScrollContainer', 'readerLoading', 'readerContent',
+            'readerFastScroll', 'fastScrollBubble', 'fastScrollTitle', 'fastScrollPage', 'fastScrollThumb',
             'splitResizeHandle', 'splitAyetPane', 'splitAyetTitle', 'splitAyetSubtitle', 'btnCloseSplitAyet',
             'splitScrollContainer', 'splitAyetContent',
             'navDrawer', 'navDrawerBackdrop', 'navFolderList', 'btnAddFolder', 'btnNavBookmarkCurrent', 'btnNavSettings',
@@ -376,6 +379,7 @@
             'shareModalBackdrop', 'shareQuoteModal', 'btnCloseShareModal',
             'quoteCardCanvas', 'btnSharePlainText', 'btnShareQuotePng',
             'mealPopup', 'mealPopupText',
+            'ottomanReadingPopup', 'ottomanReadingText',
             'gecisModalBackdrop', 'gecisModal', 'gecisModalList', 'btnCloseGecisModal',
             'gecisViewerBackdrop', 'gecisViewerModal', 'gecisViewerTitle', 'gecisViewerSubtitle',
             'btnGecisOpenFull', 'btnCloseGecisViewer', 'gecisViewerScroll', 'gecisViewerContent',
@@ -458,7 +462,7 @@
                 cardsHtml += '<button class="book-card' + sizeCls + '" type="button" data-open-book="' + book.id + '" aria-label="' + esc(book.title) + '">' +
                     '<div class="book-cover' + ottomanCoverCls + ' theme-' + coverTheme + '">' +
                     badge +
-                    '<div class="book-cover-emblem">۞</div>' +
+                    '<div class="book-cover-emblem">✽</div>' +
                     '<div class="book-cover-title"' + titleDirAttr + '>' + esc(coverTitle) + '</div>' +
                     '<div class="book-cover-author">' + esc(coverAuthor) + '</div>' +
                     '</div>' +
@@ -793,6 +797,9 @@
         closeSettingsSheet();
         closeQuickSheet();
         stopAutoScroll();
+        if (global.RisaleGestures && typeof global.RisaleGestures.hideFastScroll === 'function') {
+            global.RisaleGestures.hideFastScroll(true);
+        }
         closeAskQuestionModal();
         closeLiveStreamModal();
         closeLugatPopup();
@@ -979,12 +986,53 @@
         const byPageLabel = new Map();
         const blockById = new Map();
         const MAX_UNPAGED_BLOCKS = 28;
+        const fihristFlat = (book.fihrist && Array.isArray(book.fihrist.flat)) ? book.fihrist.flat : [];
+        const hasFihrist = fihristFlat.length > 0;
+
+        // Sadece ANA fihrist başlıklarını belirle (alt başlık / ara madde / bâb detayları hariç):
+        // - Külliyat/Risaleler (level 0 tek kitap adı, level 1 ana risaleler: Yirmi Üçüncü Söz vb.) -> level 1
+        // - Ciltli Hadis Şerhleri (level 0 "الجزء ..." ciltleri, level 1 ana Kitâb/Ebvâb başlıkları) -> level 1 (girişte level 0 fallback)
+        // - Düz fihristler (Tefsirler/Sûreler, Muhtârü'l-Ehâdîs harfleri) -> level 0
+        let level0Count = 0;
+        let level1Count = 0;
+        let volRootCount = 0;
+        for (let fi = 0; fi < fihristFlat.length; fi++) {
+            const fn = fihristFlat[fi];
+            if (!fn) continue;
+            if (fn.level === 0) {
+                level0Count++;
+                if (/^(?:الجزء|المجلد|المقدمة)/.test(String(fn.title || '').trim())) {
+                    volRootCount++;
+                }
+            } else if (fn.level === 1) {
+                level1Count++;
+            }
+        }
+        const useLevel1AsMain = level1Count > 0 && (level0Count <= 1 || volRootCount >= Math.max(2, Math.floor(level0Count * 0.6)));
+        const mainFihristLevel = useLevel1AsMain ? 1 : 0;
+
+        function isMainFihristNode(node) {
+            if (!node || !node.title) return false;
+            return node.level === mainFihristLevel;
+        }
+
+        let activeMainTitle = '';
 
         const chapters = book.chapters || [];
         for (let ci = 0; ci < chapters.length; ci++) {
             const ch = chapters[ci];
             const blocks = (ch && ch.blocks) ? ch.blocks : [];
             byChapterStart[ci] = pages.length;
+
+            if (hasFihrist && typeof ch.startFihristIndex === 'number' && ch.startFihristIndex >= 0) {
+                const startNode = fihristFlat[ch.startFihristIndex];
+                if (isMainFihristNode(startNode)) {
+                    activeMainTitle = String(startNode.title).trim();
+                } else if (!activeMainTitle && startNode && startNode.level === 0 && volRootCount >= 2 && startNode.title) {
+                    // Ciltli eserlerde ilk Kitâb'tan önceki Mukaddime sayfaları için
+                    activeMainTitle = String(startNode.title).trim();
+                }
+            }
 
             let curUnit = null;
             let contentCount = 0;
@@ -995,6 +1043,7 @@
                     chapterIndex: ci,
                     isChapterStart: !!isChapterStart,
                     pageLabel: pageLabel || '',
+                    fihristTitle: hasFihrist ? activeMainTitle : '',
                     blocks: []
                 };
                 pages.push(curUnit);
@@ -1008,6 +1057,18 @@
                 const b = blocks[bi];
                 if (!b) continue;
                 if (b.id) blockById.set(b.id, b);
+
+                let blockMainHit = false;
+                if (hasFihrist && typeof b.anchorIndex === 'number' && b.anchorIndex >= 0) {
+                    const node = fihristFlat[b.anchorIndex];
+                    if (isMainFihristNode(node)) {
+                        activeMainTitle = String(node.title).trim();
+                        blockMainHit = true;
+                    } else if (!activeMainTitle && node && node.level === 0 && volRootCount >= 2 && node.title) {
+                        activeMainTitle = String(node.title).trim();
+                        blockMainHit = true;
+                    }
+                }
 
                 if (b.type === 'page') {
                     if (!curUnit || contentCount > 0) {
@@ -1027,6 +1088,10 @@
                     startUnit(b.page || '', bi === 0);
                 } else if (contentCount >= MAX_UNPAGED_BLOCKS) {
                     startUnit(b.page || curUnit.pageLabel || '', false);
+                }
+
+                if (blockMainHit && activeMainTitle && (!curUnit.fihristTitle || contentCount === 0)) {
+                    curUnit.fihristTitle = activeMainTitle;
                 }
 
                 curUnit.blocks.push(b);
@@ -1293,6 +1358,9 @@
         const pages = idx.pages;
         if (pages.length === 0) return 0;
 
+        if (typeof options.targetPageIdx === 'number' && options.targetPageIdx >= 0 && options.targetPageIdx < pages.length) {
+            return options.targetPageIdx;
+        }
         if (options.targetBlockId && idx.byBlockId.has(options.targetBlockId)) {
             return idx.byBlockId.get(options.targetBlockId);
         }
@@ -1325,7 +1393,9 @@
 
         closeLugatPopup();
         disconnectPageChunkObserver();
-        if (global.RisaleGestures) global.RisaleGestures.setAppBarHidden(false);
+        if (global.RisaleGestures && !options.skipAppBarReveal) {
+            global.RisaleGestures.setAppBarHidden(false);
+        }
 
         const idx = ensureBookPageIndex(book);
         const pages = idx.pages;
@@ -1664,11 +1734,108 @@
         }
     }
 
+    function getFastScrollSnapshot() {
+        const book = state.activeBook;
+        const sc = els.readerScrollContainer;
+        if (!book || !els.readerContent || !sc) return null;
+        const idx = ensureBookPageIndex(book);
+        const pages = idx.pages;
+        if (!pages || pages.length === 0) return null;
+
+        const chunks = els.readerContent.querySelectorAll('.rn-page-chunk[data-page-idx]');
+        let curPageIdx = Math.max(0, Math.min(pages.length - 1, state.loadedPageStart || 0));
+        let withinRatio = 0;
+
+        if (chunks && chunks.length > 0) {
+            const scRect = sc.getBoundingClientRect();
+            const refY = scRect.top + Math.min(64, sc.clientHeight * 0.18);
+            let chosen = chunks[0];
+            for (let i = 0; i < chunks.length; i++) {
+                const r = chunks[i].getBoundingClientRect();
+                if (r.top <= refY) {
+                    chosen = chunks[i];
+                } else {
+                    if (i === 0) chosen = chunks[0];
+                    break;
+                }
+            }
+            const pi = parseInt(chosen.dataset.pageIdx, 10);
+            if (!isNaN(pi) && pi >= 0 && pi < pages.length) {
+                curPageIdx = pi;
+                const cr = chosen.getBoundingClientRect();
+                if (cr.height > 1) {
+                    withinRatio = Math.max(0, Math.min(0.99, (refY - cr.top) / cr.height));
+                }
+            }
+        }
+
+        const unit = pages[curPageIdx];
+        return {
+            pageIdx: curPageIdx,
+            withinRatio: withinRatio,
+            totalPages: pages.length,
+            fihristTitle: unit ? (unit.fihristTitle || '') : ''
+        };
+    }
+
+    function jumpToFastScrollPage(targetPageIdx, withinRatio, isFinal) {
+        const book = state.activeBook;
+        const sc = els.readerScrollContainer;
+        if (!book || !els.readerContent || !sc) return;
+        const idx = ensureBookPageIndex(book);
+        const pages = idx.pages;
+        if (!pages || pages.length === 0) return;
+
+        const safeIdx = Math.max(0, Math.min(pages.length - 1, Math.round(targetPageIdx)));
+        const clampedWithin = Math.max(0, Math.min(0.95, Number(withinRatio) || 0));
+
+        // Hedef sayfa halihazırda yüklü 10'luk DOM penceresi içindeyse yeniden çizmeden anında kaydır
+        if (safeIdx >= state.loadedPageStart && safeIdx <= state.loadedPageEnd) {
+            const chunk = els.readerContent.querySelector('.rn-page-chunk[data-page-idx="' + safeIdx + '"]');
+            if (chunk) {
+                const scRect = sc.getBoundingClientRect();
+                const cRect = chunk.getBoundingClientRect();
+                const targetTop = sc.scrollTop + (cRect.top - scRect.top) + (cRect.height * clampedWithin);
+                sc.scrollTop = Math.max(0, Math.round(targetTop));
+                syncActiveChapterFromViewport();
+                if (isFinal) {
+                    fillPagesIfShortViewport();
+                    saveCurrentBookPosition();
+                }
+                return;
+            }
+        }
+
+        const unit = pages[safeIdx];
+        if (!unit) return;
+        renderChapter(unit.chapterIndex, {
+            targetPageIdx: safeIdx,
+            skipAppBarReveal: !isFinal
+        });
+        if (clampedWithin > 0.02) {
+            const chunk = els.readerContent.querySelector('.rn-page-chunk[data-page-idx="' + safeIdx + '"]');
+            if (chunk) {
+                const scRect = sc.getBoundingClientRect();
+                const cRect = chunk.getBoundingClientRect();
+                sc.scrollTop = Math.max(0, Math.round(sc.scrollTop + (cRect.top - scRect.top) + (cRect.height * clampedWithin)));
+            }
+        }
+        syncActiveChapterFromViewport();
+        if (isFinal) {
+            saveCurrentBookPosition();
+        }
+    }
+
     function backToLibrary() {
         flushBookPositionNow();
         disconnectPageChunkObserver();
         state.view = 'library';
-        if (global.RisaleGestures) global.RisaleGestures.setAppBarHidden(false);
+        if (global.RisaleGestures) {
+            global.RisaleGestures.setAppBarHidden(false);
+            if (typeof global.RisaleGestures.hideFastScroll === 'function') {
+                global.RisaleGestures.hideFastScroll(true);
+            }
+        }
         hideReaderSwipeHint();
         closeFihristPanel();
         closeSettingsSheet();
@@ -1917,7 +2084,7 @@
     }
 
     function handleEmptyReaderTap(isLongPress) {
-        if (state.lugatOpen || state.mealPopupOpen || state.actionBarOpen || state.hlPopoverOpen) {
+        if (state.lugatOpen || state.mealPopupOpen || state.ottomanReadingOpen || state.actionBarOpen || state.hlPopoverOpen) {
             closeLugatPopup();
         }
         if (!isLongPress && global.RisaleGestures) {
@@ -1942,9 +2109,14 @@
 
         let segStart = 0;
         let segEnd = fullArabic.length;
-        if (fullArabic.indexOf('۞') !== -1) {
-            const leftSep = fullArabic.lastIndexOf('۞', Math.max(0, charOffset - 1));
-            const rightSep = fullArabic.indexOf('۞', charOffset);
+        if (fullArabic.indexOf('✽') !== -1 || fullArabic.indexOf('۞') !== -1) {
+            const leftSep = Math.max(
+                fullArabic.lastIndexOf('✽', Math.max(0, charOffset - 1)),
+                fullArabic.lastIndexOf('۞', Math.max(0, charOffset - 1))
+            );
+            const r1 = fullArabic.indexOf('✽', charOffset);
+            const r2 = fullArabic.indexOf('۞', charOffset);
+            const rightSep = r1 === -1 ? r2 : (r2 === -1 ? r1 : Math.min(r1, r2));
             segStart = leftSep === -1 ? 0 : leftSep + 1;
             segEnd = rightSep === -1 ? fullArabic.length : rightSep;
         }
@@ -2120,6 +2292,48 @@
             const existingUserHlColor = existingUserHlSpan ? (existingUserHlSpan.dataset.userHlColor || '') : '';
 
             if (!isLongPress) {
+                if (state.activeBook.meta.ottomanBook && global.RisaleOsmanlica && typeof global.RisaleOsmanlica.lookupOttomanReading === 'function') {
+                    const osOffset = getDirectTextOffsetInBlock(blockEl, clientX, clientY);
+                    if (osOffset >= 0) {
+                        const fullOsText = blockEl.textContent || '';
+                        const osTokens = [];
+                        const osRegex = /[\u0621-\u06FF\u200C]+/g;
+                        let osM;
+                        let hitIdx = -1;
+                        while ((osM = osRegex.exec(fullOsText)) !== null) {
+                            const st = osM.index;
+                            const en = st + osM[0].length;
+                            const tok = { start: st, end: en, text: osM[0] };
+                            if (hitIdx === -1 && osOffset >= st && osOffset <= en && isPointDirectlyOnWord(blockEl, st, en, clientX, clientY)) {
+                                hitIdx = osTokens.length;
+                            }
+                            osTokens.push(tok);
+                        }
+                        if (hitIdx !== -1) {
+                            const curTok = osTokens[hitIdx];
+                            const prevTok = hitIdx > 0 ? osTokens[hitIdx - 1] : null;
+                            const nextTok = hitIdx + 1 < osTokens.length ? osTokens[hitIdx + 1] : null;
+                            const readingRes = await global.RisaleOsmanlica.lookupOttomanReading(curTok.text, {
+                                prevWord: prevTok ? prevTok.text : '',
+                                nextWord: nextTok ? nextTok.text : ''
+                            });
+                            if (readingRes && readingRes.reading) {
+                                let hlStart = curTok.start;
+                                let hlEnd = curTok.end;
+                                if (readingRes.matchType === 'phrase-next' && nextTok) {
+                                    hlEnd = nextTok.end;
+                                } else if (readingRes.matchType === 'phrase-prev' && prevTok) {
+                                    hlStart = prevTok.start;
+                                }
+                                const hlSpansOs = applyLugatHighlight(blockEl, hlStart, hlEnd, false);
+                                if (global.RisaleReaderUi && typeof global.RisaleReaderUi.openOttomanReadingPopup === 'function') {
+                                    global.RisaleReaderUi.openOttomanReadingPopup(readingRes.reading, hlSpansOs);
+                                }
+                                return;
+                            }
+                        }
+                    }
+                }
                 if (existingUserHlId) {
                     const blockMeta0 = findBlockMetaById(blockEl.dataset.blockId);
                     const savedMatch = getBookUserHighlights(state.activeBook.meta.id).find(function (h) {
@@ -2679,8 +2893,8 @@
             const cleanQuery = String(rawQuery)
                 .replace(/\s+/g, ' ')
                 .trim()
-                .replace(/^[\s.,:;!?…"“”'’‘ʼ`«»()\[\]{}<>\-–—/\\۞*]+/, '')
-                .replace(/[\s.,:;!?…"“”'’‘ʼ`«»()\[\]{}<>\-–—/\\۞*]+$/, '')
+                .replace(/^[\s.,:;!?…"“”'’‘ʼ`«»()\[\]{}<>\-–—/\\۞✽*]+/, '')
+                .replace(/[\s.,:;!?…"“”'’‘ʼ`«»()\[\]{}<>\-–—/\\۞✽*]+$/, '')
                 .trim();
             if (!cleanQuery) {
                 showToast('Lügatta bulunamadı');
@@ -2791,7 +3005,7 @@
         document.body.removeChild(ta);
     }
 
-    const PAGE_MARKER_SELECTOR = '.rn-page-marker, .rn-divider, .page-divider, .page-marker, .page-number, [data-page-label]';
+    const PAGE_MARKER_SELECTOR = '.rn-page-marker, .rn-divider, .rn-hadis-sep, .page-divider, .page-marker, .page-number, [data-page-label]';
 
     function stripStrayPageLabelText(text) {
         return String(text || '')
@@ -3895,8 +4109,14 @@
         els.btnCloseSearch.addEventListener('click', closeSearchOverlay);
 
         els.readerScrollContainer.addEventListener('click', handleReaderTextTap);
+        document.addEventListener('click', function (ev) {
+            if (!state.ottomanReadingOpen) return;
+            if (els.ottomanReadingPopup && els.ottomanReadingPopup.contains(ev.target)) return;
+            if (els.readerScrollContainer && els.readerScrollContainer.contains(ev.target)) return;
+            closeLugatPopup();
+        }, true);
         els.readerScrollContainer.addEventListener('scroll', function () {
-            if ((state.mealPopupOpen || state.lugatOpen || state.hlPopoverOpen) && !state.lugatSearchOpen) {
+            if ((state.mealPopupOpen || state.lugatOpen || state.ottomanReadingOpen || state.hlPopoverOpen) && !state.lugatSearchOpen) {
                 closeLugatPopup();
             }
             handleContinuousChapterScroll();
@@ -4422,7 +4642,7 @@
             closeLugatPopup();
             return true;
         }
-        if (state.lugatOpen || state.mealPopupOpen || state.actionBarOpen || state.hlPopoverOpen) {
+        if (state.lugatOpen || state.mealPopupOpen || state.ottomanReadingOpen || state.actionBarOpen || state.hlPopoverOpen) {
             closeLugatPopup();
             return true;
         }
@@ -4501,6 +4721,9 @@
             renderLibraryShelves: renderLibraryShelves,
             openBook: openBook,
             renderChapter: renderChapter,
+            ensureBookPageIndex: ensureBookPageIndex,
+            getFastScrollSnapshot: getFastScrollSnapshot,
+            jumpToFastScrollPage: jumpToFastScrollPage,
             openFihristPanel: openFihristPanel,
             closeFihristPanel: closeFihristPanel,
             closeNavDrawer: closeNavDrawer,
