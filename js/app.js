@@ -389,7 +389,7 @@
             'quickSheetBackdrop', 'readerQuickSheet', 'quickAutoScrollBar', 'btnQuickScrollSlower',
             'quickScrollSpeedVal', 'btnQuickScrollFaster', 'btnQuickScrollToggle',
             'quickGoPageBar', 'quickGoPageInput', 'btnQuickGoPageSubmit',
-            'btnQuickAutoScroll', 'btnQuickGoPage', 'btnQuickFullscreen',
+            'btnQuickAutoScroll', 'btnQuickGoPage', 'btnQuickFullscreen', 'btnQuickSettings',
             'autoScrollPill', 'btnPillSlower', 'pillSpeedVal', 'btnPillFaster', 'btnPillStop',
             'highlightColorPopover', 'pinchZoomHud', 'appToast'
         ];
@@ -2782,6 +2782,11 @@
         if (action === 'fihrist') {
             closeQuickSheet();
             openFihristPanel();
+            return;
+        }
+        if (action === 'settings') {
+            closeQuickSheet();
+            openSettingsSheet();
             return;
         }
     }
