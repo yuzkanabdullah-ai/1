@@ -1,0 +1,1350 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8" />
+    <meta id="appViewportMeta" name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=4.0, user-scalable=yes, viewport-fit=cover" />
+    <meta name="theme-color" content="#f4efe6" />
+    <link rel="icon" type="image/png" href="favicon.png" />
+    <title>Risale-i Nur; Ayet Hadis</title>
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="theme-light">
+    <div id="app" class="app-shell">
+        <!-- Üst Çubuk -->
+        <header class="app-bar">
+            <div class="app-bar-left">
+                <button id="btnMenu" class="icon-btn" type="button" aria-label="Menü">
+                    <span class="icon-hamburger" aria-hidden="true">☰</span>
+                </button>
+                <button id="btnBackLibrary" class="icon-btn hidden" type="button" aria-label="Kütüphaneye Dön">
+                    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M15 18l-6-6 6-6" />
+                    </svg>
+                </button>
+            </div>
+
+            <div class="app-bar-center">
+                <h1 id="appBarTitle" class="app-bar-title">Risale-i Nur; Ayet Hadis</h1>
+                <span id="appBarSubtitle" class="app-bar-subtitle hidden"></span>
+            </div>
+
+            <div class="app-bar-right">
+                <button id="btnAskQuestion" class="icon-btn" type="button" aria-label="Soru Sor" title="Soru Sor">
+                    <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+                        <path d="M9.75 9.5a2.25 2.25 0 0 1 4.35.75c0 1.4-2.1 1.9-2.1 2.9" />
+                        <circle cx="12" cy="16" r="0.65" fill="currentColor" stroke="none" />
+                    </svg>
+                </button>
+                <button id="btnLiveStream" class="icon-btn" type="button" aria-label="Canlı Ders ve Yayın" title="Canlı Ders ve Yayın">
+                    <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <circle cx="12" cy="12" r="2" fill="currentColor" stroke="none" />
+                        <path d="M16.24 7.76a6 6 0 0 1 0 8.49" />
+                        <path d="M7.76 16.24a6 6 0 0 1 0-8.49" />
+                        <path d="M19.07 4.93a10 10 0 0 1 0 14.14" />
+                        <path d="M4.93 19.07a10 10 0 0 1 0-14.14" />
+                    </svg>
+                </button>
+                <div id="readerLangButtons" class="reader-lang-actions hidden" role="group" aria-label="Paralel Dil Geçişi">
+                    <button id="btnReaderOsm" class="reader-lang-btn" type="button" data-target-lang="os" aria-label="Osmanlıca Metne Geç" title="Osmanlıca Paralel Geçiş">Osm</button>
+                    <button id="btnReaderAr" class="reader-lang-btn" type="button" data-target-lang="ar" aria-label="Arapça Metne Geç" title="Arapça Paralel Geçiş">Ar</button>
+                </div>
+            </div>
+        </header>
+
+        <!-- Ana İçerik -->
+        <main class="main-container">
+            <!-- 1. Sanal Kütüphane Rafları Görünümü -->
+            <section id="libraryView" class="view library-view active">
+                <!-- Birleşik Ahşap Kitaplık Rafları (Dikey Başlıklı, Arada Yalnızca Raf Tahtası) -->
+                <div class="bookcase-stack">
+                    <!-- 1. Raf: Kur'an-ı Kerim ve Sünnet -->
+                    <div class="shelf-section" data-section="kuran-sunnet" aria-label="Kur'an-ı Kerim ve Sünnet">
+                        <div id="kuranSunnetShelves" class="shelf-section-body"></div>
+                    </div>
+
+                    <!-- 2. Raf: Külliyat -->
+                    <div class="shelf-section" data-section="kulliyat" aria-label="Külliyat">
+                        <div id="kulliyatShelves" class="shelf-section-body"></div>
+                    </div>
+
+                    <!-- 3. Raf: Tefsirler -->
+                    <div class="shelf-section" data-section="tefsirler" aria-label="Tefsirler">
+                        <div id="tefsirlerShelves" class="shelf-section-body"></div>
+                    </div>
+
+                    <!-- 4. Raf: Hadis Şerhleri (Akordeon - Varsayılan Açık) -->
+                    <div class="shelf-section" data-section="hadis-serhler" data-collapsible="true" aria-label="Hadis Şerhleri">
+                        <div id="hadisSerhlerShelves" class="shelf-section-body"></div>
+                    </div>
+
+                    <!-- 5. Raf: İslam Fıkhı (Akordeon - Varsayılan Açık) -->
+                    <div class="shelf-section" data-section="islam-fikhi" data-collapsible="true" aria-label="İslam Fıkhı">
+                        <div id="islamFikhiShelves" class="shelf-section-body"></div>
+                    </div>
+
+                    <!-- 6. Raf: Diğer (Akordeon - Varsayılan Açık) -->
+                    <div class="shelf-section" data-section="diger" data-collapsible="true" aria-label="Diğer">
+                        <div id="digerShelves" class="shelf-section-body"></div>
+                    </div>
+
+                    <!-- 7. Raf: Osmanlıca (Akordeon - Varsayılan Açık) -->
+                    <div class="shelf-section" data-section="osmanlica" data-collapsible="true" aria-label="Osmanlıca">
+                        <div id="osmanlicaShelves" class="shelf-section-body"></div>
+                    </div>
+
+                    <!-- 8. Raf: Arapça Risale-i Nur (Akordeon - Varsayılan Açık) -->
+                    <div class="shelf-section" data-section="arapca" data-collapsible="true" aria-label="Arapça Risale-i Nur">
+                        <div id="arapcaShelves" class="shelf-section-body"></div>
+                    </div>
+
+                    <!-- 9. Raf: Ezkar (Akordeon - Varsayılan Açık) -->
+                    <div class="shelf-section" data-section="ezkar" data-collapsible="true" aria-label="Ezkar">
+                        <div id="ezkarShelves" class="shelf-section-body"></div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 2. Okuma Ekranı Görünümü -->
+            <section id="readerView" class="view reader-view hidden">
+                <div class="reader-layout">
+                    <!-- Fihrist Paneli (Geniş ekranda yan panel, mobilde çekmece) -->
+                    <aside id="fihristPanel" class="fihrist-panel hidden" aria-label="Kitap Fihristi">
+                        <div class="fihrist-header">
+                            <div>
+                                <div id="fihristBookTitle" class="fihrist-book-title">Fihrist</div>
+                                <div id="fihristStats" class="fihrist-stats">Bölümler</div>
+                            </div>
+                            <button id="btnCloseFihrist" class="icon-btn icon-btn-sm" type="button" aria-label="Fihristi Kapat">✕</button>
+                        </div>
+                        <!-- 3 Sekmeli Kur'an Fihrist Çubuğu (Kur'an Sırası / Harf Sırası / Cüz-Hizb) -->
+                        <div id="fihristTabsBar" class="fihrist-tabs-bar hidden" role="tablist" aria-label="Fihrist Sekmeleri"></div>
+                        <div class="fihrist-filter-wrap">
+                            <input id="fihristFilterInput" class="fihrist-filter-input" type="search" aria-label="Fihristte başlık filtrele" placeholder="Fihristte başlık filtrele..." autocomplete="off" />
+                            <form id="fihristPageForm" class="fihrist-page-form">
+                                <input id="fihristPageInput" class="fihrist-page-input" type="number" min="1" inputmode="numeric" aria-label="Sayfa numarasına git" placeholder="Sayfaya git (no)..." autocomplete="off" />
+                                <button id="btnFihristGoPage" class="fihrist-page-go-btn" type="submit">Git</button>
+                            </form>
+                        </div>
+                        <div id="fihristTree" class="fihrist-tree"></div>
+                    </aside>
+                    <div id="fihristBackdrop" class="backdrop hidden"></div>
+
+                    <!-- Metin Okuma Alanı + Ayet-Hadis Bölünmüş Ekran -->
+                    <div id="readerMainColumn" class="reader-main-column">
+                        <div id="readerSwipeHint" class="reader-swipe-hint hidden" role="status" aria-live="polite">
+                            <span>‹ Soldan kaydır: Fihrist</span>
+                            <span class="swipe-hint-dot" aria-hidden="true">•</span>
+                            <span>Sağdan kaydır: Ayarlar ›</span>
+                        </div>
+                        <div id="readerScrollContainer" class="reader-scroll">
+                            <div id="readerLoading" class="reader-loading hidden">
+                                <div class="spinner"></div>
+                                <span>Eser yükleniyor...</span>
+                            </div>
+                            <article id="readerContent" class="reader-content"></article>
+                        </div>
+
+                        <!-- Bölünmüş Ekran Sürüklenebilir Yükseklik Tutamacı -->
+                        <div id="splitResizeHandle" class="split-resize-handle hidden" role="separator" aria-orientation="horizontal" aria-label="Bölünmüş ekran boyutunu ayarla">
+                            <span class="split-resize-grip" aria-hidden="true"></span>
+                        </div>
+
+                        <!-- Ayet-Hadis / Osmanlıca Alt Bölünmüş Panel -->
+                        <section id="splitAyetPane" class="split-ayet-pane hidden" aria-label="Ayet-Hadis Meali Paneli">
+                            <div class="split-ayet-header">
+                                <div class="split-ayet-title-wrap">
+                                    <div id="splitAyetTitle" class="split-ayet-title">Ayet-Hadis</div>
+                                    <div id="splitAyetSubtitle" class="split-ayet-subtitle"></div>
+                                </div>
+                                <button id="btnCloseSplitAyet" class="split-close-btn" type="button" aria-label="Bölünmüş Ekrandan Çık" title="Kapat">✕</button>
+                            </div>
+                            <div id="splitScrollContainer" class="split-scroll">
+                                <div id="splitAyetContent" class="split-ayet-content"></div>
+                            </div>
+                        </section>
+                    </div>
+                </div>
+                <!-- Paralel Dil Geçişi Sol Alt Geri Dönüş Butonu -->
+                <button id="btnParallelBack" class="parallel-back-fab hidden" type="button" aria-label="Önceki okuma diline dön" title="Önceki okuma diline ve sayfaya dön">
+                    <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M15 18l-6-6 6-6" />
+                    </svg>
+                    <span id="parallelBackLabel" class="parallel-back-label">Geri</span>
+                </button>
+            </section>
+        </main>
+
+        <!-- Sol Yan Menü Çekmecesi (☰) -->
+        <div id="navDrawerBackdrop" class="backdrop hidden"></div>
+        <aside id="navDrawer" class="nav-drawer hidden" aria-label="Ana Menü">
+            <div class="nav-drawer-header">
+                <button id="btnNavSettings" class="icon-btn nav-settings-btn" type="button" aria-label="Ayarlar" title="Okuma Ayarları">
+                    <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <circle cx="12" cy="12" r="3" />
+                        <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h.08a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51h.08a1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v.08a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z" />
+                    </svg>
+                </button>
+                <div class="nav-brand-title">
+                    <span class="nav-brand-line-top">Kur'an-ı Kerim ve Sünnet'e Göre</span>
+                    <span class="nav-brand-line-main">Risale-i Nur</span>
+                </div>
+            </div>
+            <nav class="nav-drawer-list">
+                <button class="nav-item" type="button" data-nav="search">
+                    <span class="nav-item-icon">🔍</span>
+                    <span>Gelişmiş Arama</span>
+                </button>
+                <button id="btnNavBookmarkCurrent" class="nav-item nav-item-accent hidden" type="button" data-nav="bookmark-current">
+                    <span class="nav-item-icon">🔖</span>
+                    <span>Bulunduğum Yeri Kaydet</span>
+                </button>
+                <div class="nav-divider"></div>
+                <div class="nav-group-header">
+                    <div class="nav-group-label">KLASÖRLER</div>
+                    <button id="btnAddFolder" class="nav-add-folder-btn" type="button">+ Yeni Klasör</button>
+                </div>
+                <div id="navFolderList" class="nav-folder-list"></div>
+                <button id="btnNavNotesHighlights" class="nav-item nav-item-between" type="button" data-nav="notes-highlights">
+                    <span class="nav-item-left-group">
+                        <span class="nav-item-icon">📝</span>
+                        <span>Notlarım</span>
+                    </span>
+                    <span id="navNotesHlCount" class="nav-count-pill">0</span>
+                </button>
+                <div class="nav-divider"></div>
+                <div class="nav-accordion-section">
+                    <button class="nav-accordion-toggle" type="button" aria-expanded="false" aria-controls="navBackupBody" data-nav-accordion="navBackupBody">
+                        <span class="nav-accordion-label">VERİ YEDEKLEME</span>
+                        <span class="nav-accordion-chevron" aria-hidden="true">▾</span>
+                    </button>
+                    <div id="navBackupBody" class="nav-accordion-body hidden">
+                        <div class="nav-backup-actions">
+                            <button id="btnExportBackup" class="nav-item" type="button">
+                                <span class="nav-item-icon">📤</span>
+                                <span>Yedekle (Dışa Aktar .json)</span>
+                            </button>
+                            <button id="btnImportBackup" class="nav-item" type="button">
+                                <span class="nav-item-icon">📥</span>
+                                <span>Yedeği Geri Yükle (İçe Aktar)</span>
+                            </button>
+                            <input id="backupFileInput" type="file" accept=".json,application/json" class="hidden" />
+                        </div>
+                    </div>
+                </div>
+                <div class="nav-divider"></div>
+                <div class="nav-accordion-section">
+                    <button class="nav-accordion-toggle" type="button" aria-expanded="false" aria-controls="navThemeBody" data-nav-accordion="navThemeBody">
+                        <span class="nav-accordion-label">GÖRÜNÜM TEMASI</span>
+                        <span class="nav-accordion-chevron" aria-hidden="true">▾</span>
+                    </button>
+                    <div id="navThemeBody" class="nav-accordion-body hidden">
+                        <div class="theme-switcher">
+                            <button class="theme-pill" type="button" data-theme="light">Gündüz</button>
+                            <button class="theme-pill" type="button" data-theme="sepia">Sepya</button>
+                            <button class="theme-pill" type="button" data-theme="dark">Gece</button>
+                        </div>
+                    </div>
+                </div>
+            </nav>
+        </aside>
+
+        <!-- Modern Okuma Ayarları Sağ Yan Paneli (Tam Boy Çekmece + Alt Sayfa Geçişli) -->
+        <div id="settingsSheetBackdrop" class="backdrop backdrop-subtle hidden"></div>
+        <aside id="settingsSheet" class="settings-sheet hidden" aria-label="Okuma Ayarları">
+            <!-- Sabit Üst Başlık Çubuğu (Ana Menüde Başlık + X, Alt Sayfada ← Geri + Alt Sayfa Başlığı + X) -->
+            <div class="settings-drawer-header">
+                <button id="btnSettingsBack" class="settings-back-btn hidden" type="button" aria-label="Ayarlar listesine dön">
+                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M15 18l-6-6 6-6" />
+                    </svg>
+                    <span>Geri</span>
+                </button>
+                <span id="settingsHeaderTitle" class="settings-panel-title">Okuma Ayarları</span>
+                <button id="btnCloseSettings" class="lugat-close-btn" type="button" aria-label="Ayarları Kapat">✕</button>
+            </div>
+
+            <!-- Kaymalı Sayfa Geçiş Alanı -->
+            <div class="settings-pages-viewport">
+                <!-- Ana Ayarlar Ekranı (Root Page) -->
+                <div id="settingsPageRoot" class="settings-page settings-page-root active">
+                    <!-- Sabit Hızlı Işık ve Işık Tonu Şeridi (+/- Butonlu Kompakt Kontrol) -->
+                    <div class="settings-top-strip">
+                        <div class="settings-strip-caption">Ekran Işığı ve Tonu</div>
+                        <!-- Işık Ayarı (Parlaklık) -->
+                        <div class="quick-stepper-row">
+                            <div class="quick-stepper-lead">
+                                <button id="btnAutoBrightness" class="auto-light-btn active" type="button" title="Otomatik Parlaklık (100%)" aria-label="Otomatik Işık">A</button>
+                                <span class="quick-slider-icon" aria-hidden="true">
+                                    <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                                        <circle cx="12" cy="12" r="4" />
+                                        <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" />
+                                    </svg>
+                                </span>
+                            </div>
+                            <div class="quick-stepper-group" role="group" aria-label="Işık Ayarı">
+                                <button id="btnBrightnessMinus" class="quick-step-btn" type="button" aria-label="Işığı Azalt">−</button>
+                                <span id="setBrightnessVal" class="quick-step-val">100%</span>
+                                <button id="btnBrightnessPlus" class="quick-step-btn" type="button" aria-label="Işığı Artır">+</button>
+                            </div>
+                        </div>
+
+                        <!-- Işık Tonu (Mavi Işık / Sıcaklık Filtresi) -->
+                        <div class="quick-stepper-row">
+                            <div class="quick-stepper-lead">
+                                <span class="quick-slider-tag" title="Işık Tonu">Ton</span>
+                                <span class="quick-slider-icon quick-icon-warm" aria-hidden="true">
+                                    <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+                                    </svg>
+                                </span>
+                            </div>
+                            <div class="quick-stepper-group" role="group" aria-label="Işık Tonu">
+                                <button id="btnWarmthMinus" class="quick-step-btn" type="button" aria-label="Işık Tonunu Azalt">−</button>
+                                <span id="setWarmthVal" class="quick-step-val">0%</span>
+                                <button id="btnWarmthPlus" class="quick-step-btn" type="button" aria-label="Işık Tonunu Artır">+</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Ayar Kategorileri Listesi (Drill-Down) -->
+                    <nav class="settings-menu-list" aria-label="Ayar Kategorileri">
+                        <button class="settings-menu-item" type="button" data-settings-open="latin">
+                            <span class="settings-menu-left">
+                                <span class="acc-icon">Aa</span>
+                                <span class="settings-menu-text">
+                                    <span class="acc-title">Latin Font Ayarı</span>
+                                    <span id="accSummaryLatin" class="settings-menu-sub">Souvenir • 27</span>
+                                </span>
+                            </span>
+                            <span class="settings-menu-arrow" aria-hidden="true">›</span>
+                        </button>
+
+                        <button class="settings-menu-item" type="button" data-settings-open="ottoman">
+                            <span class="settings-menu-left">
+                                <span class="acc-icon acc-icon-os">عث</span>
+                                <span class="settings-menu-text">
+                                    <span class="acc-title">Osmanlıca Font Ayarı</span>
+                                    <span id="accSummaryOttoman" class="settings-menu-sub">Klasik (Nesih) • 49</span>
+                                </span>
+                            </span>
+                            <span class="settings-menu-arrow" aria-hidden="true">›</span>
+                        </button>
+
+                        <button class="settings-menu-item" type="button" data-settings-open="arabic">
+                            <span class="settings-menu-left">
+                                <span class="acc-icon acc-icon-ar">ع</span>
+                                <span class="settings-menu-text">
+                                    <span class="acc-title">Arabi Font Ayarı</span>
+                                    <span id="accSummaryArabic" class="settings-menu-sub">Klasik • 49</span>
+                                </span>
+                            </span>
+                            <span class="settings-menu-arrow" aria-hidden="true">›</span>
+                        </button>
+
+                        <button class="settings-menu-item" type="button" data-settings-open="hasiye">
+                            <span class="settings-menu-left">
+                                <span class="acc-icon acc-icon-green">H</span>
+                                <span class="settings-menu-text">
+                                    <span class="acc-title">Haşiye Font Ayarı</span>
+                                    <span id="accSummaryHasiye" class="settings-menu-sub">İtalik • Yeşil</span>
+                                </span>
+                            </span>
+                            <span class="settings-menu-arrow" aria-hidden="true">›</span>
+                        </button>
+
+                        <button class="settings-menu-item" type="button" data-settings-open="bg">
+                            <span class="settings-menu-left">
+                                <span class="acc-icon">
+                                    <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
+                                        <rect x="3" y="3" width="18" height="18" rx="3" />
+                                        <path d="M3 15l5-5 4 4 5-6 4 4" />
+                                    </svg>
+                                </span>
+                                <span class="settings-menu-text">
+                                    <span class="acc-title">Arka Alan Ayarı</span>
+                                    <span id="accSummaryBg" class="settings-menu-sub">Krem • Desen Açık</span>
+                                </span>
+                            </span>
+                            <span class="settings-menu-arrow" aria-hidden="true">›</span>
+                        </button>
+
+                        <button class="settings-menu-item" type="button" data-settings-open="layout">
+                            <span class="settings-menu-left">
+                                <span class="acc-icon">
+                                    <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                                        <line x1="3" y1="6" x2="21" y2="6" />
+                                        <line x1="3" y1="12" x2="17" y2="12" />
+                                        <line x1="3" y1="18" x2="21" y2="18" />
+                                    </svg>
+                                </span>
+                                <span class="settings-menu-text">
+                                    <span class="acc-title">Görünüm Ayarları</span>
+                                    <span id="accSummaryLayout" class="settings-menu-sub">Sol • Satır 1.28</span>
+                                </span>
+                            </span>
+                            <span class="settings-menu-arrow" aria-hidden="true">›</span>
+                        </button>
+
+                        <div class="settings-menu-item settings-toggle-item">
+                            <span class="settings-menu-left">
+                                <span class="acc-icon">
+                                    <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <circle cx="12" cy="12" r="4" />
+                                        <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" />
+                                    </svg>
+                                </span>
+                                <span class="settings-menu-text">
+                                    <span class="acc-title">Ekranı Açık Tut</span>
+                                    <span class="settings-menu-sub">Okurken ekran kararmasın</span>
+                                </span>
+                            </span>
+                            <label class="toggle-switch">
+                                <input id="setKeepScreenOn" type="checkbox" checked aria-label="Ekranı Açık Tut" />
+                                <span class="toggle-track"></span>
+                            </label>
+                        </div>
+                    </nav>
+                </div>
+
+                <!-- Alt Sayfa 1: Latin Font Ayarı -->
+                <div class="settings-page settings-subpage" data-settings-page="latin" data-page-title="Latin Font Ayarı">
+                    <div class="settings-subpage-card">
+                        <div class="set-row">
+                            <label class="set-lbl" for="setLatinFont">Font</label>
+                            <select id="setLatinFont" class="modern-select">
+                                <option value="times">TimesNewRoman</option>
+                                <option value="serif">Serif</option>
+                                <option value="arial">Arial</option>
+                                <option value="verdana">Verdana</option>
+                                <option value="corsiva">Corsiva</option>
+                                <option value="souvenir" selected>Souvenir</option>
+                                <option value="sanserif">SanSerif</option>
+                                <option value="sanserif-light">SanSerif-İnceltilmiş</option>
+                                <option value="sanserif-condensed">SanSerif-Sıklaştırılmış</option>
+                            </select>
+                        </div>
+                        <div class="set-row">
+                            <span class="set-lbl">Stil</span>
+                            <div class="seg-group">
+                                <button class="seg-btn active" type="button" data-latin-style="normal">A Normal</button>
+                                <button class="seg-btn" type="button" data-latin-style="bold"><strong>A</strong> Kalın</button>
+                                <button class="seg-btn" type="button" data-latin-style="italic"><em>A</em> İtalik</button>
+                            </div>
+                        </div>
+                        <div class="set-row">
+                            <span class="set-lbl">Renk</span>
+                            <div class="color-row">
+                                <button class="color-swatch active" type="button" data-latin-swatch="#000000" style="background:#000000" aria-label="Siyah"></button>
+                                <button class="color-swatch" type="button" data-latin-swatch="#3b2618" style="background:#3b2618" aria-label="Kahverengi"></button>
+                                <button class="color-swatch" type="button" data-latin-swatch="#374151" style="background:#374151" aria-label="Antrasit"></button>
+                                <button class="color-swatch" type="button" data-latin-swatch="#e5dac9" style="background:#e5dac9" aria-label="Açık Krem"></button>
+                                <input id="setLatinColor" class="color-picker-input" type="color" value="#000000" aria-label="Özel Latin metin rengi" />
+                            </div>
+                        </div>
+                        <div class="set-row set-row-col">
+                            <div class="set-row-top">
+                                <label id="setLatinSizeVal" class="set-lbl set-size-label" for="setLatinSize">Büyüklük = 27</label>
+                            </div>
+                            <input id="setLatinSize" class="modern-range" type="range" min="14" max="48" step="1" value="27" />
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Alt Sayfa 2: Osmanlıca Font Ayarı -->
+                <div class="settings-page settings-subpage" data-settings-page="ottoman" data-page-title="Osmanlıca Font Ayarı">
+                    <div class="settings-subpage-card">
+                        <div class="set-row">
+                            <label class="set-lbl" for="setOttomanFont">Font</label>
+                            <select id="setOttomanFont" class="modern-select">
+                                <option value="klasik-nesih" selected>Klasik (Nesih)</option>
+                                <option value="osman-taha">Osman Taha</option>
+                                <option value="seyh-hamdullah">Şeyh Hamdullah</option>
+                                <option value="mumtaz">Mümtaz (Nesih)</option>
+                                <option value="rika">Maarif Rika</option>
+                            </select>
+                        </div>
+                        <div class="set-row">
+                            <span class="set-lbl">Stil</span>
+                            <div class="seg-group">
+                                <button class="seg-btn active" type="button" data-ottoman-style="normal">عث Normal</button>
+                                <button class="seg-btn" type="button" data-ottoman-style="bold"><strong>عث</strong> Kalın</button>
+                                <button class="seg-btn" type="button" data-ottoman-style="italic"><em>عث</em> İtalik</button>
+                            </div>
+                        </div>
+                        <div class="set-row">
+                            <span class="set-lbl">Renk</span>
+                            <div class="color-row">
+                                <button class="color-swatch active" type="button" data-ottoman-swatch="#000000" style="background:#000000" aria-label="Siyah"></button>
+                                <button class="color-swatch" type="button" data-ottoman-swatch="#2c1810" style="background:#2c1810" aria-label="Koyu Kahve"></button>
+                                <button class="color-swatch" type="button" data-ottoman-swatch="#1e3a8a" style="background:#1e3a8a" aria-label="Lacivert"></button>
+                                <button class="color-swatch" type="button" data-ottoman-swatch="#165b41" style="background:#165b41" aria-label="Zümrüt"></button>
+                                <input id="setOttomanColor" class="color-picker-input" type="color" value="#000000" aria-label="Özel Osmanlıca metin rengi" />
+                            </div>
+                        </div>
+                        <div class="set-row set-row-col">
+                            <div class="set-row-top">
+                                <label id="setOttomanSizeVal" class="set-lbl set-size-label" for="setOttomanSize">Büyüklük = 49</label>
+                            </div>
+                            <input id="setOttomanSize" class="modern-range" type="range" min="22" max="76" step="1" value="49" />
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Alt Sayfa 3: Arabi Font Ayarı -->
+                <div class="settings-page settings-subpage" data-settings-page="arabic" data-page-title="Arabi Font Ayarı">
+                    <div class="settings-subpage-card">
+                        <div class="set-row">
+                            <label class="set-lbl" for="setArabicFont">Font</label>
+                            <select id="setArabicFont" class="modern-select">
+                                <option value="klasik" selected>Klasik</option>
+                                <option value="osman-taha">Osman Taha</option>
+                                <option value="seyh-hamdullah">Şeyh Hamdullah</option>
+                            </select>
+                        </div>
+                        <div class="set-row">
+                            <span class="set-lbl">Stil</span>
+                            <div class="seg-group">
+                                <button class="seg-btn active" type="button" data-arabic-style="normal">ع Normal</button>
+                                <button class="seg-btn" type="button" data-arabic-style="bold"><strong>ع</strong> Kalın</button>
+                                <button class="seg-btn" type="button" data-arabic-style="italic"><em>ع</em> İtalik</button>
+                            </div>
+                        </div>
+                        <div class="set-row">
+                            <span class="set-lbl">Renk</span>
+                            <div class="color-row">
+                                <button class="color-swatch active" type="button" data-arabic-swatch="#ff0000" style="background:#ff0000" aria-label="Kırmızı"></button>
+                                <button class="color-swatch" type="button" data-arabic-swatch="#b5231b" style="background:#b5231b" aria-label="Bordo"></button>
+                                <button class="color-swatch" type="button" data-arabic-swatch="#165b41" style="background:#165b41" aria-label="Zümrüt"></button>
+                                <button class="color-swatch" type="button" data-arabic-swatch="#1e3a8a" style="background:#1e3a8a" aria-label="Lacivert"></button>
+                                <input id="setArabicColor" class="color-picker-input" type="color" value="#ff0000" aria-label="Özel Arapça metin rengi" />
+                            </div>
+                        </div>
+                        <div class="set-row">
+                            <span class="set-lbl">Hareke</span>
+                            <div class="color-row">
+                                <label class="mini-check-pill">
+                                    <input id="setHarakaSame" type="checkbox" />
+                                    <span>Aynı</span>
+                                </label>
+                                <button class="color-swatch active" type="button" data-haraka-swatch="#0000ff" style="background:#0000ff" aria-label="Mavi Hareke"></button>
+                                <button class="color-swatch" type="button" data-haraka-swatch="#1e6fd9" style="background:#1e6fd9" aria-label="Açık Mavi Hareke"></button>
+                                <button class="color-swatch" type="button" data-haraka-swatch="#d97706" style="background:#d97706" aria-label="Altın Hareke"></button>
+                                <input id="setHarakaColor" class="color-picker-input" type="color" value="#0000ff" aria-label="Özel Hareke rengi" />
+                            </div>
+                        </div>
+                        <div class="set-row set-row-col">
+                            <div class="set-row-top">
+                                <label id="setArabicSizeVal" class="set-lbl set-size-label" for="setArabicSize">Büyüklük = 49</label>
+                            </div>
+                            <input id="setArabicSize" class="modern-range" type="range" min="22" max="76" step="1" value="49" />
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Alt Sayfa 3: Haşiye Font Ayarı -->
+                <div class="settings-page settings-subpage" data-settings-page="hasiye" data-page-title="Haşiye Font Ayarı">
+                    <div class="settings-subpage-card">
+                        <div class="set-row">
+                            <span class="set-lbl">Stil</span>
+                            <div class="seg-group">
+                                <button class="seg-btn" type="button" data-hasiye-style="normal">A Normal</button>
+                                <button class="seg-btn" type="button" data-hasiye-style="bold"><strong>A</strong> Kalın</button>
+                                <button class="seg-btn active" type="button" data-hasiye-style="italic"><em>A</em> İtalik</button>
+                            </div>
+                        </div>
+                        <div class="set-row">
+                            <span class="set-lbl">Haşiye Rengi</span>
+                            <div class="color-row">
+                                <button class="color-swatch" type="button" data-hasiye-swatch="#1e6b3a" style="background:#1e6b3a" aria-label="Klasik Yeşil"></button>
+                                <button class="color-swatch" type="button" data-hasiye-swatch="#0f766e" style="background:#0f766e" aria-label="Turkuaz Yeşil"></button>
+                                <button class="color-swatch" type="button" data-hasiye-swatch="#7c2d12" style="background:#7c2d12" aria-label="Koyu Kahve"></button>
+                                <button class="color-swatch" type="button" data-hasiye-swatch="#6fd194" style="background:#6fd194" aria-label="Gece Yeşili"></button>
+                                <input id="setHasiyeColor" class="color-picker-input" type="color" value="#1e6b3a" aria-label="Özel Haşiye rengi" />
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Alt Sayfa 4: Arka Alan Ayarı -->
+                <div class="settings-page settings-subpage" data-settings-page="bg" data-page-title="Arka Alan Ayarı">
+                    <div class="settings-subpage-card">
+                        <div class="set-row">
+                            <span class="set-lbl">Arka Alan Desen</span>
+                            <label class="toggle-switch">
+                                <input id="setBgPatternToggle" type="checkbox" checked aria-label="Arka Alan Desenini Aç/Kapat" />
+                                <span class="toggle-track"></span>
+                            </label>
+                        </div>
+                        <div class="bg-preset-grid">
+                            <button class="bg-preset-card" type="button" data-bg-preset="white">
+                                <span class="bg-preset-preview prev-white"></span>
+                                <span>Düz Beyaz</span>
+                            </button>
+                            <button class="bg-preset-card active" type="button" data-bg-preset="cream">
+                                <span class="bg-preset-preview prev-cream"></span>
+                                <span>Krem</span>
+                            </button>
+                            <button class="bg-preset-card" type="button" data-bg-preset="sepia">
+                                <span class="bg-preset-preview prev-sepia"></span>
+                                <span>Sepya</span>
+                            </button>
+                            <button class="bg-preset-card" type="button" data-bg-preset="dark">
+                                <span class="bg-preset-preview prev-dark"></span>
+                                <span>Koyu / Gece</span>
+                            </button>
+                            <button class="bg-preset-card" type="button" data-bg-preset="pattern1">
+                                <span class="bg-preset-preview prev-pat1"></span>
+                                <span>Desen 1</span>
+                            </button>
+                            <button class="bg-preset-card" type="button" data-bg-preset="pattern2">
+                                <span class="bg-preset-preview prev-pat2"></span>
+                                <span>Desen 2</span>
+                            </button>
+                            <button class="bg-preset-card" type="button" data-bg-preset="pattern3">
+                                <span class="bg-preset-preview prev-pat3"></span>
+                                <span>Gece Desen</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Alt Sayfa 5: Görünüm Ayarları -->
+                <div class="settings-page settings-subpage" data-settings-page="layout" data-page-title="Görünüm Ayarları">
+                    <div class="settings-subpage-card">
+                        <div class="set-row">
+                            <span class="set-lbl">Hizalama</span>
+                            <div class="seg-group">
+                                <button class="seg-btn active" type="button" data-align-val="left">Sola</button>
+                                <button class="seg-btn" type="button" data-align-val="justify">Yasla</button>
+                                <button class="seg-btn" type="button" data-align-val="center">Ortala</button>
+                            </div>
+                        </div>
+                        <div class="set-row set-row-col">
+                            <div class="set-row-top">
+                                <label class="set-lbl" for="setLineHeight">Satır Arası</label>
+                                <span id="setLineHeightVal" class="range-readout">1.28</span>
+                            </div>
+                            <input id="setLineHeight" class="modern-range" type="range" min="1.15" max="2.20" step="0.02" value="1.28" />
+                        </div>
+                        <div class="set-row set-row-col">
+                            <div class="set-row-top">
+                                <label class="set-lbl" for="setParaGap">Paragraf Arası</label>
+                                <span id="setParaGapVal" class="range-readout">9 px</span>
+                            </div>
+                            <input id="setParaGap" class="modern-range" type="range" min="2" max="30" step="1" value="9" />
+                        </div>
+                        <div class="set-row set-row-col">
+                            <div class="set-row-top">
+                                <label class="set-lbl" for="setMarginStart">Satır Başı (Sol)</label>
+                                <span id="setMarginStartVal" class="range-readout">7 px</span>
+                            </div>
+                            <input id="setMarginStart" class="modern-range" type="range" min="2" max="40" step="1" value="7" />
+                        </div>
+                        <div class="set-row set-row-col">
+                            <div class="set-row-top">
+                                <label class="set-lbl" for="setMarginEnd">Satır Sonu (Sağ)</label>
+                                <span id="setMarginEndVal" class="range-readout">7 px</span>
+                            </div>
+                            <input id="setMarginEnd" class="modern-range" type="range" min="2" max="40" step="1" value="7" />
+                        </div>
+                        <div class="set-row set-row-col">
+                            <div class="set-row-top">
+                                <label class="set-lbl" for="setMarginTop">Üst Mesafe</label>
+                                <span id="setMarginTopVal" class="range-readout">12 px</span>
+                            </div>
+                            <input id="setMarginTop" class="modern-range" type="range" min="4" max="64" step="1" value="12" />
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Alt Sıfırlama Butonu -->
+            <div class="settings-footer">
+                <button id="btnResetThemeSettings" class="reset-theme-btn" type="button">Tema Ayarlarını Sıfırla</button>
+            </div>
+        </aside>
+
+        <!-- Gelişmiş Arama Ekranı (3 Sekmeli) -->
+        <section id="searchOverlay" class="search-overlay hidden" role="dialog" aria-label="Gelişmiş Arama">
+            <header class="search-header">
+                <button id="btnCloseSearch" class="icon-btn" type="button" aria-label="Aramayı Kapat">
+                    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M15 18l-6-6 6-6" />
+                    </svg>
+                </button>
+                <h2 class="search-header-title">Gelişmiş Arama</h2>
+                <div style="width:40px"></div>
+            </header>
+
+            <!-- 3 Sekme: Arama, Arapça Ara, Osmanlıca Ara -->
+            <div class="search-tabs" role="tablist">
+                <button class="search-tab active" type="button" role="tab" aria-selected="true" data-search-tab="turkish">Arama</button>
+                <button class="search-tab" type="button" role="tab" aria-selected="false" data-search-tab="arabic">Arapça Ara</button>
+                <button class="search-tab" type="button" role="tab" aria-selected="false" data-search-tab="ottoman">Osmanlıca Ara</button>
+            </div>
+
+            <!-- Sekme 1: Türkçe Arama -->
+            <div id="searchTabTurkish" class="search-tab-panel active">
+                <div class="search-controls">
+                    <form id="searchForm" class="search-input-row">
+                        <input id="searchQueryInput" class="search-input" type="search" aria-label="Aranacak kelime veya cümle" placeholder="Kelime veya cümle yazın (örn: Bismillah, Kur'an)..." autocomplete="off" />
+                        <button id="btnRunSearch" class="search-submit-btn" type="submit">Ara</button>
+                    </form>
+
+                    <!-- Kapsam Seçimi: Açık Kitapta Ara / Küllî Arama Yap -->
+                    <div class="search-scope-group" role="radiogroup" aria-label="Arama Kapsamı">
+                        <label class="scope-option" id="scopeActiveLabel">
+                            <input type="radio" name="searchScope" value="active" id="scopeActiveRadio" />
+                            <span id="scopeActiveText">Açık Kitapta Ara</span>
+                        </label>
+                        <label class="scope-option">
+                            <input type="radio" name="searchScope" value="all" id="scopeAllRadio" checked />
+                            <span>Küllî Arama Yap</span>
+                        </label>
+                    </div>
+
+                    <!-- Filtreler -->
+                    <div class="search-filters">
+                        <label class="filter-chip">
+                            <input type="checkbox" id="chkIgnoreCircumflex" checked />
+                            <span>Takkeli Harfleri İhmal Et</span>
+                        </label>
+                        <label class="filter-chip">
+                            <input type="checkbox" id="chkIgnoreApostrophe" checked />
+                            <span>Kesme İşaretini İhmal Et</span>
+                        </label>
+                        <label class="filter-chip">
+                            <input type="checkbox" id="chkWholeWord" />
+                            <span>Tam Kelime</span>
+                        </label>
+                        <label class="filter-chip">
+                            <input type="checkbox" id="chkCountSpaces" />
+                            <span>Boşluğu Say</span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Arama Durumu & Sonuçlar (KitapListesi) -->
+                <div id="searchStatus" class="search-status"></div>
+                <div id="searchResultsContainer" class="search-results-container">
+                    <div class="search-empty-state">
+                        <div class="search-empty-icon">🔎</div>
+                        <div class="search-empty-title">Külliyatta Arama Yapın</div>
+                        <div class="search-empty-desc">
+                            Türkçe karakter, şapkalı (â, î, û) harf ve kesme işareti filtreleriyle tüm Külliyat eserlerinde anında arama yapabilirsiniz.
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sekme 2: Arapça Ara -->
+            <div id="searchTabArabic" class="search-tab-panel hidden">
+                <div class="search-controls">
+                    <form id="arabicSearchForm" class="search-input-row">
+                        <input id="arabicSearchInput" class="search-input search-input-rtl" type="search" inputmode="text" dir="rtl" aria-label="Arapça aranacak ibare" placeholder="Arapça ibare yazın (örn: كن فيكون, بسم الله)..." autocomplete="off" />
+                        <button id="btnToggleArabicKb" class="search-kb-toggle-btn" type="button" aria-label="Arapça Açılır Klavye" aria-pressed="false" title="Açılır Klavye">
+                            <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <rect x="2" y="5" width="20" height="14" rx="2.5" />
+                                <line x1="6" y1="9" x2="6.01" y2="9" />
+                                <line x1="10" y1="9" x2="10.01" y2="9" />
+                                <line x1="14" y1="9" x2="14.01" y2="9" />
+                                <line x1="18" y1="9" x2="18.01" y2="9" />
+                                <line x1="6" y1="13" x2="6.01" y2="13" />
+                                <line x1="10" y1="13" x2="10.01" y2="13" />
+                                <line x1="14" y1="13" x2="14.01" y2="13" />
+                                <line x1="18" y1="13" x2="18.01" y2="13" />
+                                <line x1="8" y1="16" x2="16" y2="16" />
+                            </svg>
+                            <span>Klavye</span>
+                        </button>
+                        <button id="btnRunArabicSearch" class="search-submit-btn" type="submit">Ara</button>
+                    </form>
+
+                    <div class="search-scope-group" role="radiogroup" aria-label="Arapça Arama Kapsamı">
+                        <label class="scope-option" id="arabicScopeActiveLabel">
+                            <input type="radio" name="arabicSearchScope" value="active" id="arabicScopeActiveRadio" />
+                            <span id="arabicScopeActiveText">Açık Kitapta Ara</span>
+                        </label>
+                        <label class="scope-option">
+                            <input type="radio" name="arabicSearchScope" value="all" id="arabicScopeAllRadio" checked />
+                            <span>Küllî Arama Yap</span>
+                        </label>
+                    </div>
+
+                    <div class="search-filters">
+                        <label class="filter-chip">
+                            <input type="checkbox" id="chkArabicIgnoreHarakat" checked />
+                            <span>Harekeleri İhmal Et</span>
+                        </label>
+                        <label class="filter-chip">
+                            <input type="checkbox" id="chkArabicWholeWord" />
+                            <span>Tam Kelime</span>
+                        </label>
+                        <label class="filter-chip">
+                            <input type="checkbox" id="chkArabicCountSpaces" />
+                            <span>Boşluğu Say</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div id="arabicSearchStatus" class="search-status"></div>
+                <div id="arabicSearchResults" class="search-results-container">
+                    <div class="search-empty-state">
+                        <div class="search-empty-arabic" dir="rtl">بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيمِ</div>
+                        <div class="search-empty-title">Arapça Âyet, Hadis ve İbare Ara</div>
+                        <div class="search-empty-desc">
+                            Harekeli veya harekesiz Arapça ibareleri tüm Risale-i Nur metinleri ile Âyet ve Hadisler kitabında tarayabilirsiniz.
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sekme 3: Osmanlıca Ara -->
+            <div id="searchTabOttoman" class="search-tab-panel hidden">
+                <div class="search-controls">
+                    <form id="ottomanSearchForm" class="search-input-row">
+                        <input id="ottomanSearchInput" class="search-input search-input-osmanli" type="search" inputmode="text" dir="auto" aria-label="Osmanlıca veya Türkçe aranacak kelime" placeholder="Osmanlıca (شكر) veya Türkçe (şükür) yazın..." autocomplete="off" />
+                        <button id="btnToggleOttomanKb" class="search-kb-toggle-btn" type="button" aria-label="Osmanlıca Açılır Klavye" aria-pressed="false" title="Açılır Klavye">
+                            <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <rect x="2" y="5" width="20" height="14" rx="2.5" />
+                                <line x1="6" y1="9" x2="6.01" y2="9" />
+                                <line x1="10" y1="9" x2="10.01" y2="9" />
+                                <line x1="14" y1="9" x2="14.01" y2="9" />
+                                <line x1="18" y1="9" x2="18.01" y2="9" />
+                                <line x1="6" y1="13" x2="6.01" y2="13" />
+                                <line x1="10" y1="13" x2="10.01" y2="13" />
+                                <line x1="14" y1="13" x2="14.01" y2="13" />
+                                <line x1="18" y1="13" x2="18.01" y2="13" />
+                                <line x1="8" y1="16" x2="16" y2="16" />
+                            </svg>
+                            <span>Klavye</span>
+                        </button>
+                        <button id="btnRunOttomanSearch" class="search-submit-btn" type="submit">Ara</button>
+                    </form>
+
+                    <div class="search-scope-group" role="radiogroup" aria-label="Osmanlıca Arama Kapsamı">
+                        <label class="scope-option" id="ottomanScopeActiveLabel">
+                            <input type="radio" name="ottomanSearchScope" value="active" id="ottomanScopeActiveRadio" />
+                            <span id="ottomanScopeActiveText">Açık Kitapta Ara</span>
+                        </label>
+                        <label class="scope-option">
+                            <input type="radio" name="ottomanSearchScope" value="all" id="ottomanScopeAllRadio" checked />
+                            <span>Küllî Arama Yap</span>
+                        </label>
+                    </div>
+
+                    <div class="search-filters">
+                        <label class="filter-chip">
+                            <input type="checkbox" id="chkOttomanExactLetters" />
+                            <span>Tam Harf (پ/چ/گ/ڭ)</span>
+                        </label>
+                        <label class="filter-chip">
+                            <input type="checkbox" id="chkOttomanWholeWord" />
+                            <span>Tam Kelime</span>
+                        </label>
+                        <label class="filter-chip">
+                            <input type="checkbox" id="chkOttomanCountSpaces" />
+                            <span>Boşluğu Say</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div id="ottomanSearchStatus" class="search-status"></div>
+                <div id="ottomanSearchResults" class="search-results-container">
+                    <div class="search-empty-state">
+                        <div class="search-empty-arabic" dir="rtl">رِسَالَهٔ نُورْ كُلِّيَّاتِى</div>
+                        <div class="search-empty-title">Osmanlıca Metinlerde Ara</div>
+                        <div class="search-empty-desc">
+                            Doğrudan Osmanlıca harflerle veya Türkçe kelime yazarak (otomatik osmIndx dönüşümüyle) Osmanlıca Külliyat eserlerinde arama yapabilirsiniz.
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Açılır Arapça / Osmanlıca Sanal Klavye Paneli -->
+            <div id="searchVirtualKeyboard" class="search-vk-panel hidden" role="region" aria-label="Açılır Sanal Klavye">
+                <div class="search-vk-header">
+                    <span id="searchVkTitle" class="search-vk-title">Arapça Klavye</span>
+                    <button id="btnCloseSearchVk" class="search-vk-close" type="button" aria-label="Klavyeyi Kapat">✕</button>
+                </div>
+                <div id="searchVkRows" class="search-vk-rows" dir="rtl"></div>
+            </div>
+        </section>
+
+        <!-- Notlarım Merkezi Ekranı -->
+        <section id="notesHighlightsOverlay" class="search-overlay nh-overlay hidden" role="dialog" aria-label="Notlarım">
+            <header class="search-header">
+                <button id="btnCloseNotesHl" class="icon-btn" type="button" aria-label="Notlarımı Kapat">
+                    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M15 18l-6-6 6-6" />
+                    </svg>
+                </button>
+                <h2 class="search-header-title">Notlarım</h2>
+                <span id="nhTotalBadge" class="nh-total-badge">0</span>
+            </header>
+
+            <div class="nh-filters-bar">
+                <select id="nhBookFilter" class="nh-book-select" aria-label="Kitaba göre filtrele">
+                    <option value="all">Tüm Kitaplar</option>
+                </select>
+            </div>
+
+            <div id="nhItemsList" class="nh-items-list"></div>
+        </section>
+
+        <!-- Üst Yüzer Lügat Popup -->
+        <div id="lugatPopup" class="lugat-popup hidden" role="dialog" aria-label="Lügat Anlamı">
+            <div class="lugat-popup-top">
+                <div class="lugat-popup-header-text">
+                    <span id="lugatHeadword" class="lugat-headword"></span>
+                    <span id="lugatArabic" class="lugat-arabic" dir="rtl"></span>
+                </div>
+                <span class="lugat-popup-search-hint" aria-hidden="true" title="Lügat'ta Ara">🔍</span>
+                <button id="btnCloseLugat" class="lugat-close-btn" type="button" aria-label="Lügatı Kapat">✕</button>
+            </div>
+            <div id="lugatVariantsBar" class="lugat-variants-bar hidden"></div>
+            <div id="lugatMeaning" class="lugat-meaning"></div>
+            <div id="lugatRelatedWrap" class="lugat-related-wrap hidden">
+                <div class="lugat-related-label">İlgili Tamlamalar</div>
+                <div id="lugatRelatedList" class="lugat-related-list"></div>
+            </div>
+        </div>
+
+        <!-- Alt Koyu Seçim Çubuğu -->
+        <div id="selectionActionBar" class="selection-action-bar hidden" role="toolbar" aria-label="Metin Seçim İşlemleri">
+            <button class="sel-action-btn" type="button" data-sel-action="ara">Ara</button>
+            <button class="sel-action-btn" type="button" data-sel-action="vurgu">Vurgu</button>
+            <button class="sel-action-btn" type="button" data-sel-action="isaret" id="btnSelIsaret">İşaret</button>
+            <button class="sel-action-btn" type="button" data-sel-action="not">Not</button>
+            <button class="sel-action-btn" type="button" data-sel-action="gecis">Geçiş</button>
+            <button class="sel-action-btn" type="button" data-sel-action="lugat">Lügat</button>
+            <button class="sel-action-btn" type="button" data-sel-action="kopyala">Kopyala</button>
+            <button class="sel-action-btn sel-action-accent" type="button" data-sel-action="paylas">Paylaş</button>
+        </div>
+
+        <!-- Lügat Arama Modalı -->
+        <div id="lugatSearchBackdrop" class="backdrop hidden"></div>
+        <div id="lugatSearchModal" class="lugat-search-modal hidden" role="dialog" aria-label="Lügat Arama">
+            <div class="lugat-search-header">
+                <div class="lugat-search-title-wrap">
+                    <span class="lugat-search-icon" aria-hidden="true">🔍</span>
+                    <span class="lugat-search-title">Lügat Arama</span>
+                </div>
+                <button id="btnCloseLugatSearch" class="lugat-close-btn" type="button" aria-label="Lügat Aramasını Kapat">✕</button>
+            </div>
+            <div class="lugat-search-input-wrap">
+                <input id="lugatSearchInput" class="lugat-search-input" type="search" aria-label="Lügatte kelime veya tamlama ara" placeholder="Kelime veya tamlama yazın..." autocomplete="off" />
+                <button id="btnClearLugatSearch" class="lugat-search-clear-btn hidden" type="button" aria-label="Aramayı Temizle">✕</button>
+            </div>
+            <div class="lugat-search-options-row">
+                <label class="lugat-opt-check">
+                    <input id="chkLugatSearchMeaning" type="checkbox" />
+                    <span>Anlamda Ara</span>
+                </label>
+            </div>
+            <div id="lugatRecentWrap" class="lugat-recent-wrap hidden">
+                <div class="lugat-recent-header">
+                    <span class="lugat-recent-title">Son Arananlar</span>
+                    <button id="btnClearLugatRecent" class="lugat-recent-clear" type="button">Temizle</button>
+                </div>
+                <div id="lugatRecentList" class="lugat-recent-list"></div>
+            </div>
+            <div id="lugatSearchStatus" class="lugat-search-status"></div>
+            <div id="lugatSearchResults" class="lugat-search-results"></div>
+        </div>
+
+        <!-- Paylaş & Görsel Alıntı Kartı (PNG) Modalı -->
+        <div id="shareModalBackdrop" class="backdrop hidden"></div>
+        <div id="shareQuoteModal" class="folder-modal share-quote-modal hidden" role="dialog" aria-label="Paylaşım Seçenekleri">
+            <div class="folder-modal-header">
+                <span class="folder-modal-title">Alıntıyı Paylaş</span>
+                <button id="btnCloseShareModal" class="lugat-close-btn" type="button" aria-label="Kapat">✕</button>
+            </div>
+            <div class="quote-card-preview-wrap">
+                <canvas id="quoteCardCanvas" class="quote-card-canvas" width="1080" height="1350"></canvas>
+            </div>
+            <div class="quote-theme-pills" role="group" aria-label="Kart Teması">
+                <button class="quote-theme-pill active" type="button" data-card-theme="cream">Krem</button>
+                <button class="quote-theme-pill" type="button" data-card-theme="night">Gece</button>
+                <button class="quote-theme-pill" type="button" data-card-theme="burgundy">Bordo</button>
+            </div>
+            <div class="share-modal-actions">
+                <button id="btnSharePlainText" class="note-btn share-action-btn" type="button">Metin Paylaş</button>
+                <button id="btnShareQuotePng" class="note-btn note-btn-primary share-action-btn" type="button">PNG Kartı Paylaş</button>
+            </div>
+        </div>
+
+        <!-- Not Ekleme / Düzenleme Modalı -->
+        <div id="noteModalBackdrop" class="backdrop hidden"></div>
+        <div id="noteModal" class="note-modal hidden" role="dialog" aria-label="Not Ekle">
+            <div class="note-modal-header">
+                <span id="noteModalTitle" class="note-modal-title">Not Ekle</span>
+                <button id="btnCloseNoteModal" class="lugat-close-btn" type="button" aria-label="Kapat">✕</button>
+            </div>
+            <div id="noteModalQuote" class="note-modal-quote"></div>
+            <textarea id="noteModalInput" class="note-modal-textarea" rows="4" aria-label="Notunuz" placeholder="Bu kelime veya bölüm için notunuzu yazın..."></textarea>
+            <div class="note-modal-actions">
+                <button id="btnDeleteNote" class="note-btn note-btn-danger hidden" type="button">Sil</button>
+                <div style="flex:1"></div>
+                <button id="btnCancelNote" class="note-btn" type="button">İptal</button>
+                <button id="btnSaveNote" class="note-btn note-btn-primary" type="button">Kaydet</button>
+            </div>
+        </div>
+
+        <!-- Arapça İfade Meali Konumlu Popup -->
+        <div id="mealPopup" class="meal-popup hidden" role="dialog" aria-label="Arapça İfade Meali">
+            <div id="mealPopupText" class="meal-popup-text"></div>
+        </div>
+
+        <!-- Geçiş Yap Modalı (Aktif Dil Dışındaki İki Paralel Dil) -->
+        <div id="gecisModalBackdrop" class="backdrop hidden"></div>
+        <div id="gecisModal" class="gecis-modal hidden" role="dialog" aria-label="Geçiş Yap">
+            <div class="gecis-modal-header">
+                <span class="gecis-modal-title">Geçiş Yap</span>
+                <button id="btnCloseGecisModal" class="lugat-close-btn" type="button" aria-label="Kapat">✕</button>
+            </div>
+            <div id="gecisModalList" class="gecis-modal-list">
+                <button class="gecis-option-btn gecis-option-active" type="button" data-gecis-target="os">
+                    <span>Osmanlıca</span>
+                    <span class="gecis-option-arrow">›</span>
+                </button>
+                <button class="gecis-option-btn gecis-option-active" type="button" data-gecis-target="ar">
+                    <span>Arapça</span>
+                    <span class="gecis-option-arrow">›</span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Geçiş Görünümü Açılır Penceresi (Osmanlıca / Arapça Karşılık Modalı) -->
+        <div id="gecisViewerBackdrop" class="backdrop gecis-viewer-backdrop hidden"></div>
+        <section id="gecisViewerModal" class="gecis-viewer-modal hidden" role="dialog" aria-modal="true" aria-labelledby="gecisViewerTitle">
+            <div class="gecis-viewer-header">
+                <div class="gecis-viewer-title-wrap">
+                    <div id="gecisViewerTitle" class="gecis-viewer-title">Osmanlıca</div>
+                    <div id="gecisViewerSubtitle" class="gecis-viewer-subtitle"></div>
+                </div>
+                <div class="gecis-viewer-actions">
+                    <button id="btnGecisOpenFull" class="gecis-viewer-open-full-btn hidden" type="button" title="Tam Okuma Ekranında Aç">Tam Ekran</button>
+                    <button id="btnCloseGecisViewer" class="gecis-viewer-close-btn" type="button" aria-label="Kapat" title="Kapat">×</button>
+                </div>
+            </div>
+            <div id="gecisViewerScroll" class="gecis-viewer-scroll">
+                <div id="gecisViewerContent" class="gecis-viewer-content"></div>
+            </div>
+        </section>
+
+        <!-- Klasör İçeriği (Yer İşaretleri) Modalı -->
+        <div id="folderViewBackdrop" class="backdrop hidden"></div>
+        <div id="folderViewModal" class="folder-modal hidden" role="dialog" aria-label="Klasör Yer İşaretleri">
+            <div class="folder-modal-header">
+                <div class="folder-modal-title-wrap">
+                    <span class="folder-modal-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z" />
+                        </svg>
+                    </span>
+                    <span id="folderViewTitle" class="folder-modal-title">Klasör</span>
+                </div>
+                <div class="folder-modal-header-actions">
+                    <button id="btnRenameFolder" class="folder-icon-btn" type="button" aria-label="Klasörü Yeniden Adlandır" title="Yeniden Adlandır">✎</button>
+                    <button id="btnDeleteFolder" class="folder-icon-btn folder-icon-danger" type="button" aria-label="Klasörü Sil" title="Klasörü Sil">🗑</button>
+                    <button id="btnCloseFolderView" class="lugat-close-btn" type="button" aria-label="Kapat">✕</button>
+                </div>
+            </div>
+            <div id="folderBookmarksList" class="folder-bookmarks-list"></div>
+        </div>
+
+        <!-- Yer İşareti Klasöre Kaydetme Modalı -->
+        <div id="bookmarkSaveBackdrop" class="backdrop hidden"></div>
+        <div id="bookmarkSaveModal" class="folder-modal folder-modal-compact hidden" role="dialog" aria-label="Klasöre Yer İşareti Kaydet">
+            <div class="folder-modal-header">
+                <span class="folder-modal-title">Klasöre Yer İşareti Kaydet</span>
+                <button id="btnCloseBookmarkSave" class="lugat-close-btn" type="button" aria-label="Kapat">✕</button>
+            </div>
+            <div id="bmLocationSummary" class="bm-location-summary"></div>
+            <div class="bm-section-row">
+                <span class="bm-field-label">Klasör Seçin</span>
+                <button id="btnBmNewFolderInline" class="bm-inline-add-btn" type="button">+ Yeni Klasör</button>
+            </div>
+            <div id="bmFolderPickerList" class="bm-folder-picker-list"></div>
+            <div id="bmDuplicateModeRow" class="bm-duplicate-row hidden">
+                <span class="bm-field-label">Bu klasörde bu kitap için kayıt var:</span>
+                <div class="bm-mode-pills">
+                    <button class="bm-mode-pill active" type="button" data-bm-mode="update">Mevcut Kaydı Güncelle</button>
+                    <button class="bm-mode-pill" type="button" data-bm-mode="new">Yeni Kayıt Ekle</button>
+                </div>
+            </div>
+            <div class="bm-note-wrap">
+                <label class="bm-field-label" for="bmNoteInput">Not / Etiket (İsteğe bağlı)</label>
+                <input id="bmNoteInput" class="bm-text-input" type="text" maxlength="100" placeholder="Örn. Yedinci Söz - 2. paragraf" autocomplete="off" />
+            </div>
+            <div class="note-modal-actions">
+                <div style="flex:1"></div>
+                <button id="btnCancelBookmarkSave" class="note-btn" type="button">İptal</button>
+                <button id="btnConfirmBookmarkSave" class="note-btn note-btn-primary" type="button">Kaydet</button>
+            </div>
+        </div>
+
+        <!-- Yeni Klasör / Yeniden Adlandırma Modalı -->
+        <div id="folderFormBackdrop" class="backdrop hidden"></div>
+        <div id="folderFormModal" class="note-modal folder-form-modal hidden" role="dialog" aria-label="Klasör Adı">
+            <div class="note-modal-header">
+                <span id="folderFormTitle" class="note-modal-title">Yeni Klasör</span>
+                <button id="btnCloseFolderForm" class="lugat-close-btn" type="button" aria-label="Kapat">✕</button>
+            </div>
+            <input id="folderNameInput" class="bm-text-input" type="text" maxlength="48" aria-label="Klasör adı" placeholder="Klasör adı yazın..." autocomplete="off" />
+            <div class="note-modal-actions">
+                <div style="flex:1"></div>
+                <button id="btnCancelFolderForm" class="note-btn" type="button">İptal</button>
+                <button id="btnSaveFolderForm" class="note-btn note-btn-primary" type="button">Kaydet</button>
+            </div>
+        </div>
+
+        <!-- Soru Sor & Cevaplar Modalı -->
+        <div id="askQuestionBackdrop" class="backdrop hidden"></div>
+        <div id="askQuestionModal" class="note-modal ask-question-modal hidden" role="dialog" aria-modal="true" aria-labelledby="askQuestionModalTitle">
+            <div class="note-modal-header">
+                <div class="ask-modal-title-wrap">
+                    <span class="ask-modal-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+                            <path d="M9.75 9.5a2.25 2.25 0 0 1 4.35.75c0 1.4-2.1 1.9-2.1 2.9" />
+                            <circle cx="12" cy="16" r="0.65" fill="currentColor" stroke="none" />
+                        </svg>
+                    </span>
+                    <span id="askQuestionModalTitle" class="note-modal-title">Soru Sor &amp; Cevaplar</span>
+                </div>
+                <button id="btnCloseAskQuestion" class="lugat-close-btn" type="button" aria-label="Kapat">✕</button>
+            </div>
+            <div class="ask-modal-body">
+                <p class="ask-modal-message">Burada aklınıza takılan her soruyu sorabilirsiniz. Aşağıdaki bağlantıdan formu doldurup gönderdiğinizde, cevabını yine aynı bağlantıdaki "Cevaplar" bölümünden okuyabilirsiniz.</p>
+            </div>
+            <div class="note-modal-actions live-modal-actions">
+                <button id="btnAskQuestionForm" class="note-btn note-btn-primary live-register-btn" type="button">
+                    <span>Soru Formuna Git</span>
+                    <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                        <polyline points="15 3 21 3 21 9" />
+                        <line x1="10" y1="14" x2="21" y2="3" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Canlı Ders & Yayın Duyurusu Modalı -->
+        <div id="liveStreamBackdrop" class="backdrop hidden"></div>
+        <div id="liveStreamModal" class="note-modal live-stream-modal hidden" role="dialog" aria-modal="true" aria-labelledby="liveStreamModalTitle">
+            <div class="note-modal-header">
+                <div class="ask-modal-title-wrap">
+                    <span class="ask-modal-icon live-modal-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="2" fill="currentColor" stroke="none" />
+                            <path d="M16.24 7.76a6 6 0 0 1 0 8.49" />
+                            <path d="M7.76 16.24a6 6 0 0 1 0-8.49" />
+                            <path d="M19.07 4.93a10 10 0 0 1 0 14.14" />
+                            <path d="M4.93 19.07a10 10 0 0 1 0-14.14" />
+                        </svg>
+                    </span>
+                    <span id="liveStreamModalTitle" class="note-modal-title">Canlı Ders &amp; Yayın Duyurusu</span>
+                </div>
+                <button id="btnCloseLiveStream" class="lugat-close-btn" type="button" aria-label="Kapat">✕</button>
+            </div>
+            <div class="live-modal-body">
+                <p class="live-modal-message">Kitapları birlikte okumak ve canlı yayın derslerimize katılmak için kayıt formunu doldurabilirsiniz. Canlı dersler, form üzerinden gelen taleplere göre planlanacaktır. Canlı yayın bağlantısı, dersten 5 dakika önce yine aşağıdaki bağlantıda yer alan "Canlı Yayın" bölümünde paylaşılacaktır. Bu bağlantıya tıklayarak online derse katılabilirsiniz.</p>
+            </div>
+            <div class="note-modal-actions live-modal-actions">
+                <button id="btnLiveStreamRegister" class="note-btn note-btn-primary live-register-btn" type="button">
+                    <span>Kayıt Formuna Git</span>
+                    <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                        <polyline points="15 3 21 3 21 9" />
+                        <line x1="10" y1="14" x2="21" y2="3" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Gelişmiş Arama: Çoklu Raf Seçim Menüsü (Modal) -->
+        <div id="searchShelfBackdrop" class="backdrop search-shelf-backdrop hidden"></div>
+        <div id="searchShelfModal" class="search-shelf-modal hidden" role="dialog" aria-modal="true" aria-labelledby="searchShelfModalTitle">
+            <div class="search-shelf-header">
+                <div class="search-shelf-header-text">
+                    <span id="searchShelfModalTitle" class="search-shelf-title">Aranacak Rafları Seçin</span>
+                    <span id="searchShelfModeBadge" class="search-shelf-mode-badge">Küllî Arama</span>
+                </div>
+                <button id="btnCloseSearchShelfModal" class="search-shelf-close-btn" type="button" aria-label="Raf Seçimini Kapat">✕</button>
+            </div>
+            <div class="search-shelf-toolbar">
+                <span id="searchShelfSummary" class="search-shelf-summary">0 raf seçili</span>
+                <div class="search-shelf-quick-btns">
+                    <button id="btnSearchShelfSelectAll" class="search-shelf-quick-btn" type="button">Tümünü Seç</button>
+                    <button id="btnSearchShelfClearAll" class="search-shelf-quick-btn" type="button">Temizle</button>
+                </div>
+            </div>
+            <div id="searchShelfList" class="search-shelf-list" role="group" aria-label="Aranacak Raflar"></div>
+            <div id="searchShelfWarning" class="search-shelf-warning hidden" role="alert">Lütfen en az bir raf seçin.</div>
+            <div class="search-shelf-actions">
+                <button id="btnCancelSearchShelf" class="search-shelf-btn search-shelf-btn-cancel" type="button">İptal</button>
+                <button id="btnStartShelfSearch" class="search-shelf-btn search-shelf-btn-start" type="button">Aramayı Başlat</button>
+            </div>
+        </div>
+
+        <!-- Metin Vurgulama (Fosforlu Kalem) Renk Paleti Popover -->
+        <div id="highlightColorPopover" class="hl-color-popover hidden" role="toolbar" aria-label="Metin Vurgulama Renkleri">
+            <button class="hl-color-dot" type="button" data-hl-color="purple" style="background:#E9D5FF" aria-label="Açık Mor Vurgu" title="Açık Mor"></button>
+            <button class="hl-color-dot" type="button" data-hl-color="orange" style="background:#FFEDD5" aria-label="Açık Turuncu Vurgu" title="Açık Turuncu"></button>
+            <button class="hl-color-dot" type="button" data-hl-color="green" style="background:#DCFCE7" aria-label="Açık Yeşil Vurgu" title="Açık Yeşil"></button>
+            <button class="hl-color-dot" type="button" data-hl-color="teal" style="background:#CCFBF1" aria-label="Açık Turkuaz Vurgu" title="Açık Turkuaz"></button>
+            <button class="hl-color-dot" type="button" data-hl-color="rose" style="background:#FEE2E2" aria-label="Yumuşak Kırmızı Vurgu" title="Yumuşak Kırmızı"></button>
+            <button class="hl-color-dot" type="button" data-hl-color="blue" style="background:#DBEAFE" aria-label="Açık Mavi Vurgu" title="Açık Mavi"></button>
+            <span class="hl-popover-divider" aria-hidden="true"></span>
+            <button class="hl-color-clear-btn" type="button" data-hl-color="clear" aria-label="Vurguyu Kaldır" title="Vurguyu Kaldır">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+                    <circle cx="12" cy="12" r="8.5" />
+                    <line x1="6.2" y1="17.8" x2="17.8" y2="6.2" />
+                </svg>
+            </button>
+        </div>
+
+        <!-- Alt Hızlı Okuma Menüsü (Bottom Sheet — Çift Dokunma) -->
+        <div id="quickSheetBackdrop" class="backdrop quick-sheet-backdrop hidden"></div>
+        <section id="readerQuickSheet" class="reader-quick-sheet hidden" role="dialog" aria-modal="true" aria-label="Hızlı Okuma Menüsü">
+            <div class="quick-sheet-handle-bar" aria-hidden="true">
+                <span class="quick-sheet-handle"></span>
+            </div>
+
+            <!-- Otomatik Kaydırma Kontrol Şeridi -->
+            <div id="quickAutoScrollBar" class="quick-sub-bar hidden">
+                <span class="quick-sub-label">Otomatik Kaydırma</span>
+                <div class="quick-sub-controls">
+                    <button id="btnQuickScrollSlower" class="quick-mini-btn" type="button" aria-label="Yavaşlat">−</button>
+                    <span id="quickScrollSpeedVal" class="quick-speed-val">Hız 3</span>
+                    <button id="btnQuickScrollFaster" class="quick-mini-btn" type="button" aria-label="Hızlandır">+</button>
+                    <button id="btnQuickScrollToggle" class="quick-mini-btn quick-mini-primary" type="button">Başlat</button>
+                </div>
+            </div>
+
+            <!-- Sayfaya Git Hızlı Formu -->
+            <form id="quickGoPageBar" class="quick-sub-bar hidden">
+                <input id="quickGoPageInput" class="quick-page-input" type="text" inputmode="numeric" placeholder="Sayfa no (örn. 42 veya 2/15)..." autocomplete="off" aria-label="Sayfa numarası" />
+                <button id="btnQuickGoPageSubmit" class="quick-mini-btn quick-mini-primary" type="submit">Git</button>
+            </form>
+
+            <!-- 7 Hızlı İşlem Butonu -->
+            <div class="quick-sheet-grid">
+                <button id="btnQuickAutoScroll" class="quick-sheet-btn" type="button" data-quick-action="autoscroll">
+                    <span class="quick-sheet-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="12" y1="4" x2="12" y2="19" />
+                            <polyline points="7 14 12 19 17 14" />
+                            <line x1="6" y1="22" x2="18" y2="22" />
+                        </svg>
+                    </span>
+                    <span class="quick-sheet-label">Kaydır</span>
+                </button>
+
+                <button id="btnQuickGoPage" class="quick-sheet-btn" type="button" data-quick-action="gopage">
+                    <span class="quick-sheet-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                            <polyline points="14 2 14 8 20 8" />
+                            <line x1="9" y1="14" x2="15" y2="14" />
+                            <polyline points="12 11 15 14 12 17" />
+                        </svg>
+                    </span>
+                    <span class="quick-sheet-label">Sayfaya Git</span>
+                </button>
+
+                <button id="btnQuickFullscreen" class="quick-sheet-btn" type="button" data-quick-action="fullscreen">
+                    <span class="quick-sheet-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="15 3 21 3 21 9" />
+                            <polyline points="9 21 3 21 3 15" />
+                            <line x1="21" y1="3" x2="14" y2="10" />
+                            <line x1="3" y1="21" x2="10" y2="14" />
+                        </svg>
+                    </span>
+                    <span class="quick-sheet-label">Tam Ekran</span>
+                </button>
+
+                <button id="btnQuickBookmark" class="quick-sheet-btn" type="button" data-quick-action="bookmark">
+                    <span class="quick-sheet-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z" />
+                        </svg>
+                    </span>
+                    <span class="quick-sheet-label">İşaret Bırak</span>
+                </button>
+
+                <button id="btnQuickNotes" class="quick-sheet-btn" type="button" data-quick-action="notes">
+                    <span class="quick-sheet-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7" />
+                            <path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z" />
+                        </svg>
+                    </span>
+                    <span class="quick-sheet-label">Notlar</span>
+                </button>
+
+                <button id="btnQuickSearch" class="quick-sheet-btn" type="button" data-quick-action="search">
+                    <span class="quick-sheet-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="11" cy="11" r="7" />
+                            <line x1="21" y1="21" x2="16.65" y2="16.65" />
+                        </svg>
+                    </span>
+                    <span class="quick-sheet-label">Arama</span>
+                </button>
+
+                <button id="btnQuickFihrist" class="quick-sheet-btn" type="button" data-quick-action="fihrist">
+                    <span class="quick-sheet-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="8" y1="6" x2="21" y2="6" />
+                            <line x1="8" y1="12" x2="21" y2="12" />
+                            <line x1="8" y1="18" x2="21" y2="18" />
+                            <circle cx="4" cy="6" r="1.2" fill="currentColor" stroke="none" />
+                            <circle cx="4" cy="12" r="1.2" fill="currentColor" stroke="none" />
+                            <circle cx="4" cy="18" r="1.2" fill="currentColor" stroke="none" />
+                        </svg>
+                    </span>
+                    <span class="quick-sheet-label">Fihrist</span>
+                </button>
+            </div>
+        </section>
+
+        <!-- Otomatik Kaydırma Yüzer Kontrol Hapı -->
+        <div id="autoScrollPill" class="auto-scroll-pill hidden" role="region" aria-label="Otomatik kaydırma kontrolleri">
+            <button id="btnPillSlower" class="auto-scroll-pill-btn" type="button" aria-label="Yavaşlat">−</button>
+            <span id="pillSpeedVal" class="auto-scroll-pill-speed">3</span>
+            <button id="btnPillFaster" class="auto-scroll-pill-btn" type="button" aria-label="Hızlandır">+</button>
+            <button id="btnPillStop" class="auto-scroll-pill-stop" type="button" aria-label="Kaydırmayı Durdur">✕</button>
+        </div>
+
+        <!-- İki Parmakla Yakınlaştırma Punto Göstergesi -->
+        <div id="pinchZoomHud" class="pinch-zoom-hud hidden" role="status" aria-live="polite"></div>
+
+        <!-- Bildirim (Toast) -->
+        <div id="appToast" class="app-toast hidden" role="status" aria-live="polite"></div>
+
+        <!-- Ekran Işık Tonu (Mavi Işık) ve Parlaklık Katmanları -->
+        <div id="screenWarmthOverlay" class="screen-filter-overlay screen-warmth-overlay" aria-hidden="true"></div>
+        <div id="screenDimOverlay" class="screen-filter-overlay screen-dim-overlay" aria-hidden="true"></div>
+    </div>
+
+    <script src="js/web-bridge.js"></script>
+    <script src="js/books-config.js"></script>
+    <script src="js/parser.js"></script>
+    <script src="js/search.js"></script>
+    <script src="js/lugat.js"></script>
+    <script src="js/ayet-hadis.js"></script>
+    <script src="js/meal-index.js"></script>
+    <script src="js/osmanlica.js"></script>
+    <script src="js/settings.js"></script>
+    <script src="js/folders.js"></script>
+    <script src="js/highlights.js"></script>
+    <script src="js/gestures.js"></script>
+    <script src="js/reader-ui.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
