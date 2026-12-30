@@ -1,0 +1,4906 @@
+#BD: 	Ebediler, sosuz geljek zamanlar.
+#B: 	Ata-babalar.
+#B: 	Suw.
+#ABBAS: 	Pygamber (A.S.M)-y kakasyny dogany bolan hz. Abbasy neslinden ya-da ol nebereden gelenleri guran dwletine degili bolan.
+#ABD: 	Gul, Allahy guly. Ynsan. Hyzmaty.
+#ABDEST: 	Tret.
+#ABES: 	Pedasyz we bo amal.Gerek dl we maksatsyz i.
+#ABESYET: 	Pedasyzlyk, maksatsyzlyk, bidereklik.
+#BD: 	Ybadat ediji.Kp ybadat eden.
+#ABLUKA: 	Guramak. Gurap alyp da twerek bilen baglanyygy kesmek.
+#ACABA: 	Ge galyp sorag bermekligi aladan sz (esem, ogsada aly).
+#ACB: 	Ourgany aaky ujundaky sk. Trre.
+#ACELE: 	Howlukma, basym.
+#ACEM: 	grenje, tejribesiz. I oarmaan.
+#ACB: 	Haran galdyryjy ge zat.
+#ACIMAK: 	Nebsi agyrmak, gynanmak.
+#CL: 	Howlukma.
+#CZ: 	Ejiz bolan.
+#ACUBE: 	rn haran galdyryjy, gaty ge zat.
+#ACZ: 	Ejizlik, gsizlik, kuwwatsyzlyk.
+#A'DA: 	Dumanlar.
+#DB: 	Edepler, ahlak we edep-tertip dzgnleri.
+#ADALETULLAH: 	Allahy adalaty.
+#DT: 	Adatlar, dp-dessurlar.
+#ADAVET: 	Dumanlyk.
+#ADED: 	San, mukdar, sany.
+#ADEM: 	oklyk, hilik.
+#DEM: 	Adam. Ilkinji ynsan we pygamberi ady.
+#ADET: 	San, mukdar, sany.
+#DET: 	Adat, dp-dessur.wreniilen hereketler.
+#DETA: 	Adatda boly aly, hemieki boly aly.
+#DETULLAH: 	Barlyklary aradylyynda Allahy (j.j.) goan kanunlary.
+#D: 	neke, bir aratynlygy bolmaan.
+#DL: 	Adalatly,adalat eden.
+#DLANE: 	Adalatly adama gelin ekilde.
+#DYAT: 	1.Hemie gatalanyp durany in ynsanlar tarapyndan neke hasaplanan, hakykatynda tsin hadysalar.2. Gadyr-gymmaty bolmaan zatlar.
+#ADL: 	Adalatly bolmak.
+#ADLYE: 	Kazyet. Kazyet binasy.
+#ADVV: 	Duman.
+#FK: 	Gzetimler. (garizontlar). Btin barlyklar.
+#FK: 	lem we ony iindki hadysalara degili. zden daardaky leme degili. Biderek szler we meseleler.
+#FT: 	Apatlar. Zyan bern hadysalar.
+#FERN: 	"Bir zady halanyda adylan sz. ""Tweleme"" aly".
+#AFFOLUNMAK: 	Bagylanmak. Gnsi geilmek.
+#FL: 	Batan, grnmen, geiji, dowamsyz.
+#FYET: 	Sag-salamatlyk.
+#AFV: 	Bagylamak.
+#AFVETMEK: 	Bagylamak, kemiligi we gnni bagylamak.
+#AFYON: 	Trkiede bir heri ady.
+#Z: 	Balamak, ie girimek.
+#ADYE: 	Azyk nmleri.
+#ALEB: 	Aglaba, kplen.
+#ASAN: 	ahalar, agajy ahalary.
+#AU: 	Gujak. Sygynylan er.
+#AHALi: 	Halk, ynsanlar, kplik.
+#AHBAB: 	Dost, ar.
+#AHBAR: 	Habarlar.
+#AHD: 	htetmek, wada bermek, sz bermek.
+#AHENK: 	he. Tertipli ekil we akyjylyk.
+#HER: 	Baga, beleki.
+#AHiD: 	ht edilen bir zat, wada berilen zat.
+#HZE: 	Alan, kabul eden. Ses kabul ediji enjam.
+#AHKM: 	Hkmler, kanunlar.
+#AHKEM: 	I berk, i kuwwatly.
+#AHLAF: 	kileri erine geenler. Nesil. Perzendi perzentleri.
+#AHMAK: 	Akmak.
+#AHMAKANE: 	Akmak aly.
+#AHSEN: 	I gzel, i gowy. rn gzel.
+#AHVAL: 	Hallar, agdalar.
+#AHYAR: 	Hayrlylar. agylygy snler.
+#AHYA: 	Diriler, janlylar.
+#AHZ: 	Almak, kabul etmek.
+#AHZETMEK: 	Almak, kabul etmek.
+#AD: 	Birine degili, degili.
+#ALE: 	Magala.
+#AT: 	Degili.
+#AKABNDE: 	Yz anyndan.
+#AKAD: 	Akydalar (bak. AKiDE).
+#AKAMET: 	Netijesizlik.
+#AKARIB: 	Dogan-garyndalar.
+#AKE: 	Pul.
+#AKD: 	ertnama baglamak. Baglamak.
+#AKDES: 	I mukaddes.
+#AKIBET: 	Bir zady soy. Netije.
+#AKDE: 	Ynanylan we ynan bolan esas. Iman. Hakyda.
+#AKK: 	Gymmat bahaly da.
+#KL: 	Iiji, ien.
+#AKM: 	Netijesiz,soy ok. Biderek.
+#AKS: 	(bak AKS).
+#AKL: 	Akyl.
+#AKRABA: 	Garynda.
+#AKREBYET: 	Allahy (j.j.) ynsana bolan akynlygy. rn akynlyk.
+#AKREP: 	Yan.
+#AKS: 	Ters. Serpikmek, sesi ada yyk aly zatlary bir ere degip yzyna serpikmesi.
+#AKSAM: 	Blmler, paralar, kysymlar.
+#AKSA: 	I soky.
+#AKTAB: 	Kutuplar. Hak tarykatlary i uly piri, gurujysy.
+#AKTAR: 	1.Her tarap 2.yzyklar.
+#AKVAL: 	Szler, kelimeler, pikirler.
+#AKVAM: 	Kowumlar, milletler.
+#A'L: 	Has gowy, rn gowy.I beik .
+#ALK: 	1.Baglanyyklar. 2.Psgelilikler.
+#ALKA: 	Baglanyyk.
+#ALKADAR: 	Baglanyykly.
+#ALKLLHAL: 	Her bir halda, i-soy, islese-islemese.
+#LM: 	Elemler (bak ELEM).
+#LT: 	Gurallar, enjamlar.
+#ALAY: 	Esgerler toplumy. Polk.
+#ALAK: 	1.Pes, peslik 2.Pes derejeli, adamkriligi pes kii.
+#ALE-L-ITLAK: 	Hi bir ksiz we anyk. Umumylyk bilen.
+#LEM-MUL: 	lemi gurap alan. Dn ginde.
+#LET: 	Bir ide ada bir sungatda ulanylan gural. Sebp,wesile.
+#ALEVYE: 	Hz. Aly (r.a)-a degili we baglanyykly.
+#ALEHDAR: 	Garyda, ters bolan, bir pikirde bolmaan, pikirde dl.
+#ALEYHTAR: 	Gary bolan. ol bir dnjede bolmaan.
+#L: 	I beik, i uly, i stin, i gowy.
+#L: 	rn beik. Uly. stn. Mehur.
+#LHE: 	Butlar. Aal hekel butlar.
+#ALM: 	Herbir zady biliji.Ylymy ebedi we ezeli bolan Allah (j.j.).
+#ALLAHAISMARLADIK: 	Allaha tabyrdyk.
+#ALLAHEKBER: 	Allah (j.j.) beikdir.
+#ALLM: 	I kp biln, herbir zady biln (Allaha (j.j. ) degili bir sypat bolup, baga zatlara diilmer).
+#ALLME: 	Her bir ylymdan gii we uur ylymy bolan beik alym.
+#ALMAN: 	Germanya, germanyaly.
+#ALT: 	Ast, aak.
+#ALTINDA: 	Aagynda.
+#LD: 	Bir zada bulaan, garylyan, bulayk.
+#LFTE: 	Haasyzlyga wrenen we namysyny goramaan zenan.
+#A'MA: 	Kr. Magnawy krlk, jahyllyk.
+#A'MAL: 	Amallar, iler.
+#ML: 	Arzuwlar, islegler. Maksatlar.
+#AMEL: 	Amal, i, hereket.Dini bir emri erine etirmek.
+#AMELE: 	Ii.
+#MENN: 	Ynandyk, iman etdik.
+#MENT: 	,,iman etdim,, dimek.
+#M: 	Okap-azyp bilmen. Sada synpdan bolan adam.
+#ML: 	erine etiren. Ilen. Tsir edn.
+#MN: 	E Rabbim kabul ele! (manysynda bolup, dogadan so adylar).
+#MR: 	Emir eden, I buuran.
+#MRYET: 	Emir edijilik. Szni diletdirip biljek gje ee bolmaklyk.
+#MM: 	Umumy.
+#AMMA: 	Emma.
+#MME: 	Umumy. Hemme ki degili.
+#ANAHTAR: 	Aar.
+#AN'ANE: 	1.Adat, dp. 2.Ondan-oa, agyzdan-agyza adylyp gelen sz, habar.
+#ANARSTLK: 	Anarhia.Tertip-dzgnsiz eden-etdilik, ykgynylyk.
+#ANASIR: 	Elementler, maddalar.
+#ANBAR: 	Ammar.
+#ANCAK: 	Die.
+#ANDA: 	ol wagt.
+#ANDELB: 	Bilbil.
+#AN: 	Wagt, zaman.
+#ANDIRAN: 	atladan, atladan.
+#ANGARYA: 	Garylyksyz i. Badan sowma edilen i.
+#N: 	Birden, derrew.
+#ANKEBUT: 	M.
+#ANTKA: 	Kne zamandan galan gymmat eser.
+#APTAL: 	G, akmak.
+#ARAB: 	Arapa.
+#ARAMAK: 	Gzlemek.
+#ARASIRA: 	Kwagt, aram-aram.
+#ARATIRMAK: 	Agtarmak, gzledirmek.
+#ARAZ: 	er, toprak. Ekin ekiln er.
+#ARDI: 	Yzy, arkasy.
+#RF: 	Bilgi, uur bilim eesi. Mehur alym.
+#ARSTO: 	Aristotel.
+#RIZ: 	apyan, bulaan.
+#RIZA: 	Kemilik, psgelilik, bozulmak. Daky tsiri netijesinde ze ykan.
+#RIZ: 	Soradan bolan, dayndan gelen.
+#AR: 	Asmany i okary derejesi. Allahy (j.j.) gudratyny tejelli eri.
+#AR: 	1.Ara degili. 2.Mantykda bir delil.
+#ARZ: 	1.er zi, er ary, dn. 2.Bir zady dndirmek, arz etmek.
+#ARZETMEK: 	Bir zady bir adama bildirmek, alatmak.
+#ARZ: 	Dn bilen baglanyykly.
+#ARZU: 	Arzuw.
+#AS: 	Taakdan hasa.
+#A'SAB: 	Nerw damarlary. Damarlar.
+#ASAB: 	Gyzma, gaharja.
+#ASABYET: 	Gyzmalyk, gaharjalyk.
+#ASAMM: 	Ker. Gaty.
+#ASAN: 	Asat, kynylyksyz.
+#ASANSR: 	Lift.
+#A'SAR: 	Asyrlar.
+#SR: 	Eserler.
+#ASAY: 	Parahatylyk, asudalyk.
+#AERE: 	On. Onluk san.
+#ASFYA: 	Takwa we kmillik eesi we Pygamber (A.S.M) relgelerini we maksatlaryny erine etiren alymlar.
+#ASGAR: 	I kii, has kii.
+#ASHAB: 	Eeler. Dostlar. Sahabalar.
+#S: 	Emirlere boun bolmaan. Gn ilen. Hyanat eden.
+#AKR: 	gr.
+#AI: 	Howply hassalyklary ni almak in ediln sanjym. Sanjym.
+#RE: 	Ondan biri.
+#ARET: 	Tapa, tire.
+#ASKER: 	Esger.
+#ASL: 	Asyl, esas, dp balangi.
+#ASR: 	1.Asyr 2. Ikindi wagty.
+#ASR: 	1.ewropadan alynan we Yslam ahlagyna layk gelmeyn aay. 2.Asra degili.
+#SUMAN: 	Asman.
+#ASVAT: 	Sesler.
+#ASYA: 	Azia.
+#AT: 	Bag etmek. Ihsan. Gowulyk.
+#ATALET: 	1.Bo durmak. Isizlik. 2.altalyk.
+#ATY: 	Sowgatlar, ihsanlar, gowulyklar.
+#ATE: 	Ata, angyn, ot.
+#ATEPARE: 	Ot parasy.
+#T: 	Geljek zaman, de, sora.
+#ATLAMAK: 	tlemek.
+#ATF: 	rn merhemetli, rn rehimdar.
+#AVAK: 	Psgelilikler, kynylyklar.
+#AVALM: 	lemler.
+#AVAM: 	Sowatsyz ada sowady az adamlar.Garyp-gasar.
+#VN: 	Zamanlar, wagtlar.
+#VZ: 	Ses, owazlar.
+#AVENE: 	Kmeki, ardamy.
+#A'VER: 	Bir gzli. Bir gzi kr.
+#AVLU: 	Howlu.
+#AVU: 	Eli aasy, owu.
+#AVUKAT: 	Adwokat, aklowjy.
+#Y: 	Esem, ogsa-da.
+#AYAR: 	leg, sazlamak.
+#YT: 	Aatlar.
+#AYILMAK: 	Oyanmak. ze gelmek.
+#YNE: 	Ana.
+#AYN: 	1.Gz 2.Edil zi, hut zi.
+#AYNELYAKN: 	Gz bilen grn derejede, aatlyk bilen bilmek.
+#AYNEN: 	Edil onu aly.
+#AYNYET: 	Doly mezelik. Edil zne mezemek.
+#AYYA: 	Serho.
+#A'Z: 	Agza. Bedeni bir agzasy.
+#A'ZAM: 	I uly, i beik.
+#AZAMET: 	Ululyk. Allahy(j.j.) ululygy, beikligi.
+#AZM: 	Uly, beik.
+#AZMET: 	1.Allahy (j.j.) emirlerini doly we kmil erine etirmek 2.Anyk karar bermek 3.ola ykmak, gitmek.
+#AZMAN: 	any beik, ady beik.
+#AZL: 	Bir zady erinden ayrmak. Birini wezipesinden ya-da iinden ayrmak.
+#AZM: 	Kasd, niet. Anyk karar. Durnuklylyk.
+#AZRAL: 	Ezrail.
+#SAM: 	Gnler.
+#BB: 	1.Gapy 2.Blm. Para. Kysym.
+#BACAK: 	Aak.
+#BD: 	el, emal.
+#BA'DE: 	Sora.
+#BADEM: 	Badam (mindal).
+#BG: 	Zalym. Garaky. Hak oldan ykan.
+#BAIRMAK: 	Gygyrmak.
+#BAGY: 	Azgynlyk.
+#BHEM: 	Birlikde, bilelikde.
+#BAHR: 	Ap-ayk, gr.
+#BAHS: 	Grr. Bir temadan gr etmek.
+#BAHR: 	Deiz.
+#BAH: 	Bag, bermek.
+#BAHT: 	Bagt.
+#BAHUSUS: 	Hususan-da.
+#BAD: 	1.Uzak 2.Umyt edilmedik, garaylmadyk.
+#BS: 	lleri direlden we pygamber iberen manysynda Allahy (j.j.) bir ady.
+#BAKARA: 	Sygyr.
+#BAKAR: 	kz. Gle. Sygyr.
+#BAKARPERESTLK: 	kze ybadat etmeklik.
+#BAKIR: 	Brn. Med metaly.
+#BKYAT: 	Bakylar.
+#BAKYYE: 	Artan. Soundan galan. Artykma.
+#BL: 	Beik, okary. okary mertebe.
+#BAL: 	eten, etien. Kmilleen. Akyly kmillik ayna eten.
+#BALNA: 	Kit.
+#BN: 	Bina eden. Guran, aaan.
+#BR: 	k, kynylyk, ezet.
+#BARBAR: 	Warwar.
+#BRGH: 	1.Rugsat bilen girip bolan beik mertebeli er. 2.Doga ediln er.
+#BR': 	Tertipli we gzel aradan Allah (j.j.).
+#BRD: 	Sowuk. Nho.
+#BRKA: 	yldyrym.
+#BARIMAK: 	aramak, ylalamak.
+#BARUT: 	araglarda ok in ulanylan kkrt we kmrden asalan dri.
+#BA'S: 	1.Ibermek, iberilmek. 2.Direlmek, tzeden direldilmek.
+#BASAMAK: 	Basganak.
+#BASR: 	Hemme zady grn Allah (j.j.).
+#BASRANE: 	Grp, grn aly.
+#BASRET: 	1.dengrjilik 2.Kalp bilen duup alamak.
+#BASTANE: 	nekeje.
+#BAST: 	Sada. neke.
+#BAST: 	Giemek. Amak. aramak.
+#BTIL: 	Bozuk, aly, nadogry, alan, hakykatsyz.
+#BTIN: 	I, iki. Gizlin. Syr.
+#BATMAN: 	Agyrlyk leg birligi. 8 kg.
+#BATN: 	I. Garyn.
+#BATTAL: 	1.Bozulan, pedasyz 2.Bo, isiz. Ulanyp bolmaan.
+#BAYRAK: 	Badak.
+#BAYTAR: 	Weterinar.
+#BAZAN: 	Kwagt.
+#BAZI: 	Kwagt, kbir.
+#BECAY: 	tgemek. Birini berip bagasyny almak.
+#BEDAAT: 	Gzellik, tzelik, zbolulylyk.
+#BEDAHET: 	gr, ap-ayk.
+#BEDAVET: 	arwalyk.
+#BEDAY': 	Grlmedik gzellikdki zatlar.
+#BEDBN: 	Erbet nazarly, umytsyz.
+#BEDEL: 	Deregine. Garylyk. Bir zady deregine erini tutan zat.
+#BEDEV: 	arwa.
+#BEDEVYET: 	arwalyk.
+#BED: 	Dei-tay bolmaan. Haran galdyryjy gzellikde bolan.
+#BEDH: 	gr, ap-ayk.
+#BEDZZAMAN: 	Zamanynda dei-tay bolmadyk. Said Nursi hz.-i lakamy.
+#BEDR: 	1.Dolan a. 2.Mekke bilen Medinni arasynda erlen bir eri ady.
+#BEHMAT: 	Hawanlar.
+#BEHM: 	Hawany.
+#BES: 	Zyan. Erbetlik.
+#BEKA: 	Dowamlylyk, dowam etmek, hemielik.
+#BEK: 	Garawul.
+#BEKLEMEK: 	Garamak.
+#BEL': 	1.uwutmak. 2.Aradan ayrmak.
+#BELGAT: 	zleniln adama gr layk, erinde, dnkli we hakykatly gzel sz szlemek sungaty.
+#BELHET: 	Akmaklyk. Pikirsizlik.
+#BELG: 	Belagatly (bak BELAGAT).
+#BELYYAT: 	Belalar, kynylyklar.
+#BELYYE: 	Bela-beter.
+#BELKIS: 	Bir zenan hkmdar.
+#BENDEGANE: 	Hyzmaty aly.
+#BENDE: 	Gul. Hyzmaty. esir.
+#BEND: 	Baglanan, bag.
+#BEN: 	Ogullar, perzentler.
+#BEN-DEM: 	Adam ogullary. Ynsan.
+#BEN-BEER: 	Adam ogullary. Ynsan.
+#BEN-SRAL: 	Ysrayl ogullary. ahudylar.
+#BENZEMEK: 	Mezemek.
+#BERAAT: 	Gzellik, gzellikde salanmak. stn bolmak.
+#BERABER: 	Bilelikde, birlikde.
+#BERAET: 	1.Tmizlik, tmizlenmek 2.Bir dawada gnsizligi belli bolmak.
+#BERAHME: 	Batyl we bozuk Mejusy (otparaz) dindkileri olbaylary.
+#BERAHN: 	Brhanlar, deliller, aatlyklar.
+#BERAT: 	Nyan. Dereje. Tapawutlylyk in berilen hat.
+#BERBAD: 	Harap. Perian.
+#BERD: 	Sowuk, sowuklyk.
+#BER-ENDAZ: 	Terezini stne gomak. lemek.
+#BERHEM: 	1.Bulayk. 2.Birlikde, bilelikde. Toplanan.
+#BER: 	Tmiz. Hi bir kemiligi bolmaan.
+#BERK: 	yldyrym akmasy.
+#BERR: 	Toprak. er zi.
+#BERRAK: 	Dury, arassa, sap.
+#BERR: 	Topraga, ere degili.
+#BERTARAF: 	ykarylyp bir tarapa zyylan, arylyp bir tarapa goylan.
+#BERZAH: 	Iki lemi arasy. Gabyr. Dn bilen ahyreti arasy.
+#BEARAT: 	Buluklar.
+#BESATET: 	nekelik, sadalyk.
+#BESATN: 	Bossanlar. Miweli agalar.
+#BEER: 	Ynsan, adamzat.
+#BEK: 	Sallanak.
+#BESLEMEK: 	Imitlemek, etidirmek, terbielemek.
+#BESMELE: 	Bismillhirrahmanirrahim szni gysgaldylyp adyly.
+#BEVL: 	Peew.
+#BEYANAT: 	Beanlar, dndiriler.
+#BEYAZ: 	Ak, aklyk.
+#BEYDER: 	Harman.
+#BEYHUDE: 	Biderek. Pedasyz.
+#BEYN: 	Arasy, arasynda, aralyk. Iki zady arasy.
+#BEYNE-BEYNE: 	Ikisini aralygynda. Ne gowy ne erbet.
+#BEYT: 	1.. 2.Iki setirlik ygyr.
+#BEYYNAT: 	Anyk deliller, ap-ayk.
+#BEYZA: 	Ak. alpyldawuk.
+#BEZR: 	Tohum. Dneli tohum.
+#BAT: 	Birine baglydygyy we wepalydygyy bildirmek, gr etmek.
+#BBEHRE: 	Nesibesiz, mahrum.
+#BIAK: 	Pyak.
+#BD'AKRANE: 	Dine ters bolan aramaz zatlary dine salmak.
+#BD'A: 	So ze ykan adatlar, Dini aslynda bolman sora ze ykan we dine gabat gelmen dnje we aay ekli.
+#BIDAET: 	Balangy.
+#BFASAL: 	Pursat bermen. Uly mahluk.
+#BHAKKIN: 	Dolulygyna, birkemsiz.
+#BHAR: 	Deizler.
+#BHEMTA: 	Mezei bolmaan.
+#BHCAB: 	Perdesiz, gizlemn.
+#BTBAH: 	bhesiz.
+#BL-ADDN: 	Sansyz.
+#BL-FASILA: 	Arakesmesiz, durman.
+#BL-HADDN: 	ksiz.
+#BL-HCAB: 	ekinmn, darykman.
+#BLAKS: 	Tersine.
+#BL-PERVA: 	Gorkman, gorkusyz.
+#BL'ASALE: 	Araysyz.
+#BL-EK: 	eksiz-bhesiz.
+#BL-TEREDDD: 	Hi bhelenmn, anyk.
+#BLBEDAHE: 	gr, ap-ayk.
+#BLCMLE: 	Hemmesi, hlisi.
+#BLE: 	Bolsa-da, bolsa hem, eger bolsa.
+#BLFARZ: 	eledigini kabul edeli. Mysal in.
+#BLFL: 	zni erine etirmeginde, gnden-gni.
+#BLHADS: 	Basym a etirmek bilen.
+#BLHSSA: 	Hususan-da, mahsus, aratynlykda.
+#BL'CMA': 	Pikirleri jemlemesi bilen. Bir meselede alymlary pikirlerini jemlemesi.
+#BL'HTYAR: 	z islegi bilen.
+#BL-STHKAK: 	Hakly bolup, layk bolup.
+#BL'TTFAK: 	Bilelikde, agzybirlik bilen.
+#BLKABUL: 	Kabul etmek bilen.
+#BLKUVVE: 	Ukyp halynda, maddy hala gelmn, niet we dnje halynda.
+#BLMECBURYE: 	Mejbur bolup, islese-islemese.
+#BLMAHEDE: 	Grmek bilen, grp.
+#BLVASITA: 	Aray bilen. Birini araylygy bilen.
+#BLVCUB: 	Mejburiet bilen, hkmany.
+#BLYAKN: 	bhesiz we anyklyk bilen.
+#BN: 	M.
+#BNAEN: 	... den aa, ol sebpli, daanyp.
+#BNAENALEYH: 	u sebpli, unu in.
+#BNBAI: 	Maor.
+#BNBR: 	Mbir.
+#BNEFSH: 	zi bilen, zi.
+#BNEK: 	Ulag.
+#BNHAYE: 	Sosuz, ksiz.
+#BNP: 	Minip.
+#BNSYAN: 	Unutmazlyk.
+#BNNEFS: 	Nebsi bilen, zi bilen.
+#BRADER: 	Dogan, garda.
+#BRADERZADE: 	Dogany ya-da jigi ogly, ini.
+#BIRAKMAK: 	Talamak, zymak, gomak.
+#BRER: 	Bir-birden.
+#BRKA: 	Birne.
+#BREY: 	Bir zat.
+#BS-SYUF: 	Gylylar bilen, g bilen.
+#BTAMAMHA: 	Dolylygyna, btinligine, btinle.
+#BTTECRBE: 	Tejribe bilen.
+#BZEVAL: 	Soy ok, tkenmez, gutarmaan.
+#BZZARURE: 	Hkman, zerur bolan.
+#BZZT: 	zi, gnden-gni zi.
+#BCEK: 	Mr-mjek.
+#BLK: 	Blm. Rota.
+#BONCUK: 	Monjuk.
+#BOR: 	Bergi.
+#BORU: 	Turba, surna.
+#BOBOAZ: 	Samahyldamak, biderek zatlary grlemek.
+#BOSTAN: 	Bossan. Ir-imi bern aga.
+#BU'D: 	Uzaklyk.
+#BUDAK: 	Pudak.
+#BUDAMAK: 	Pudarlamak.
+#BUHAR: 	Bug.
+#BUHL: 	Husytlyk, gysganlyk.
+#BUL: 	Tap.
+#BULANTI: 	Bulayklyk.
+#BULARAK: 	Tapyp.
+#BLEGA: 	Belagat ylmyna ee bolanlar. Edebiatylar.
+#BLEND: 	Belent, beik.
+#BULGUR: 	Bugda dnesi.
+#BULMAK: 	Tapmak.
+#BLU: 	Oglan a-da gyz agany jynsy tadan etien dwri. etginjeklik.
+#BULUNMAK: 	Bar bolmak, Bir erde bolmak. Tapylmak.
+#BULUMAK: 	Tapymak, biri-birii tapmak.
+#BUNA: 	Mua, ua.
+#BUNU: 	Muny, uny.
+#BNYE: 	Bir zady strukturasy, guruluy. Beden.
+#BURADA: 	Bu erde, u erde.
+#BURAK: 	1.stne mnln ulag. 2.Muhammed (asm)-y magradaky ulagy.
+#BUR: 	1.Bur 2.Belli bir ekile a-da bir zada mezen yldyzlar toplumy.
+#BRHAN: 	Delil, anyk delil. Subutnama.
+#BRUC: 	Burlar (bak BUR).
+#BRUDET: 	Sowuklyk.
+#BUTLAN: 	Haksyzlyk. Biderek bolmak, hak bolmazlyk.
+#BYMEK: 	smek, ulalmak.
+#ABALAMAK: 	Bir zat in garat etmek, g sarp etmek.
+#ABUK: 	alt, basym.
+#CADDE: 	Gi ol, uly ol.
+#H: 	Guy. ukur.
+#CAHL: 	Ylymsyz. Habarsyz. Tejribesiz.
+#CAZ: 	1.Mmkin, bolup biler 2.erine etirilmesine rugsat berilen amal.
+#ALMAK: 	1.Ogurlamak 2.Kakmak.
+#ALGI: 	Saz guraly.
+#ALIMAK: 	Ilemek, zhmet ekmek.
+#ALITIRMAK: 	Iletdirmek.
+#ALKANAN: 	akanan.
+#ALMADIM: 	Kakmadym.
+#CM: 	Ana.
+#AM: 	Sosna agajy.
+#CM: 	Metjit.
+#CM': 	Jem ediji, toplajy, gurap alyjy.
+#CMA: 	Kp aratynlyklary znde jemln. Jemagat.
+#CAMD: 	Jansyz. Ruhsuz. Gaty madda.
+#CAMDAT: 	Jansyz zatlar.
+#CMYET: 	Kp zatlary we kp aratynlyklary znde jemln we rn gii bolmak.
+#AMUR: 	Palyk, lay.
+#CAMUS: 	Gwm, zubr.
+#CANAN: 	Sgli, owadan.
+#CANAVAR: 	yrtyjy haywan.
+#CANHIRA: 	ydap bolmajak derejede gynandyran.
+#CN: 	Jenaat ilen, jenaatkr.
+#CANB: 	Tarap, ugur.
+#CNN: 	Jynlar.
+#CANSPERANE: 	Janyny gurban etjek ekilde.
+#ANTA: 	Torba, sumka.
+#ARK: 	arh.
+#ARPIMAK: 	Kakymak, ssmek, aknymak.
+#ARPMAK: 	Kakmak, ssmek, urmak.
+#ARAF: 	organ-dek rtln mata. aglyk, Zenanlary rtnn matasy.
+#ARI: 	Bazar.
+#CASUS: 	Ialy.
+#AVU: 	1.Serjant 2.Iileri olbaysy.
+#CY: 	er. Mekan.
+#CAYMAK: 	Szden dnmek, kararyndan dnmek.
+#CAZB: 	zne ekiji, ho grnli bolup dykgaty zne eken.
+#CAZBE: 	zne ekiji g.
+#CAZBEDAR: 	zne ekiji, aldatyjy.
+#CEBANET: 	Gorkaklyk.
+#CEBBAR: 	1.Her islen zadyny erine etirden Allah (j.j.) 2.Stem eden.
+#CEBEL: 	Dag.
+#CEBERUT: 	Islen zadyny etdirip bilmeklik gji.
+#CEBHE: 	1.Swe medany. Garyda tarap. 2.z. Malay.  tarap.
+#CEBN: 	1.Gorkak. 2.Mala.
+#CEBR: 	Jebir, zorluk.
+#CEBREN: 	Zorluk bilen.
+#CEBR: 	1.Ynsany iradesini inkr edn bozuk mezhep 2.Jebr bilen, zorluk bilen.
+#CEDD: 	Tze.
+#CEDVEL: 	1.Lineka 2.Tablisa.
+#CEHALET: 	Ylymsyzlyk.
+#CEHD: 	Artykma isleg. G-kuwwat sarp etmek.
+#CEHL: 	Ylymsyzlyk, tejribesizlik.
+#CEHL: 	Ylymsyzlyk, tejribesizlik.
+#EHRE: 	z.
+#CEHR: 	Ayk ses bilen, eidiln ses bilen.
+#EKRDEK: 	igit.
+#EKRGE: 	ekirtge.
+#CELAL: 	So derejede ululyk, beiklik. Azamat. Gaharlylyk. Habatlylyk.
+#CELALET: 	Beiklik, ululyk.
+#CELB: 	zne ekmek.
+#CELBETMEK: 	zne ekmek.
+#CELEVAT: 	Jilweler, grnmeler (bak CILVE).
+#ELK: 	Polat.
+#CELL: 	Beiklik eesi.
+#CELLE: 	Belent we Beik boldy manysyny aladar.
+#CEMADAT: 	Jansyz zatlar, gaty, do zatlar.
+#CEMAHR: 	Respublikalar. Dwletler.
+#CEMAL: 	Gzellik, owadanlyk.
+#CEML: 	Gzel. Allahy (j.j.) bir ady.
+#CEM'YAT: 	Jemgyetler.
+#CEM'YET: 	Jemgyet, Jemagat.
+#CENAH: 	Tarap, ugur.
+#CENAN: 	Kalb bilen duulan, kalba degili.
+#CENAZE: 	li jeset.
+#ENDAN: 	Dogrusy, her ne.
+#CENGVER: 	Sweje, kde swen.
+#CEP: 	Jwi.
+#CEPHE: 	(bak CEBHE).
+#CEREYAN: 	Akym. Hereket.
+#CERH: 	1.ara, aralamak. Sz bilen gwn ynjytmak. 2.Birini pikirini redip kabul etmezlik.
+#CERHEDLMEZ: 	Inkr edip bolmajak, yredip bolmajak.
+#CESAMET: 	Iri, iri gwre.
+#CESARET: 	Batyrlyk.
+#CESM: 	Iri gwreli, uly.
+#ET: 	Grn.
+#EM: 	Gz.
+#CESUR: 	Batyrga.
+#CEVAB: 	Jogap.
+#CEVAHR: 	Gymmat bahaly dalar.
+#CEVANB: 	Taraplar, ugurlar.
+#CEVARH: 	Organlar.
+#CEVELAN: 	erinde durman gezmek. Alanmak.
+#CEVF: 	Boluk, o, ukur.
+#CEVHER: 	Jwher, gymmat da. Bir zady zeni, esasy.
+#EVRMEK: 	wrmek, ugruny tgetmek.
+#CEVZ: 	Hoz.
+#CEVV: 	er bilen asmany arasy. Asman bolugy.
+#CEVVAD: 	rn jomart, rn kp yhsan eden.
+#CEZALET: 	Sakowlaman, sginmn bean etmek. Azym, beik.
+#CEZB: 	zne tarap ekmek.
+#CEZBE: 	zine ekijilik. Allaha (j.j.) bolan sgisinden aa zni itiren bir hal.
+#CEZRE: 	Ada.
+#CBAL: 	Daglar.
+#EK: 	Gl.
+#CDAL: 	Jedel. Swe. Dawa.
+#CDDEN: 	ynlaka, oun etmn, agraslyk bilen.
+#CDD: 	yndan, hakykat, agras adam. Mhm.
+#CDDYET: 	1.Agraslyk 2.hmiet, bir ie hmietli garamak.
+#CFE: 	L, maslyk.
+#CFR: 	Harplary san garylygy bilen gelejege a-da gemie degili yaratlar ykarmak.
+#FT: 	Jbt.
+#FT: 	Dahan.
+#FTLK: 	Ekin we maldarylyk eri.
+#NEMEK: 	enemek.
+#CHAD: 	Swe, gre.
+#CHAN: 	Jahan.
+#CHANGR: 	Dnni kp blegini eeln.
+#CHANPESEND: 	Btn jahana d geren.
+#CHANMUL: 	lem-jahany gurap alan, jahan giiliginde.
+#CHAT: 	Jhtler, taraplar, ugurlar.
+#CHAZ: 	Gural, abzal, enjam.
+#CHAZAT: 	Maddy we magnawy gurallar, abzallar.
+#CHET: 	Jht, tarap, ugur. Sebp.
+#CLLANDIRMAK: 	alpyldatmak.
+#CLD: 	1.Deri, ten 2.Blmlere blnen uly kitaplary her bir blmi. Tom.
+#LEHANE: 	zbaya alyz galyp ybadat ediln er.
+#CLVE: 	Bir zady grnmegi, bilinmegi. Ylahy gudraty ze ykmagy, grnmegi.
+#CN: 	Hyta.
+#CNAN: 	Jennetler.
+#CNN: 	Jyn.
+#CNN: 	Jynlar tapasyndan.
+#IPLAK: 	alaa.
+#CRM: 	Gwre, beden. yldyz.
+#RKN: 	Betnyan, geliksiz.
+#CRM: 	Gwre, beden. yldyz.
+#CSMANYET: 	Jisim haly.
+#CVAR: 	Twerek, etrap.
+#CVCV: 	Jje.
+#OCUK: 	aga.
+#OALTMAK: 	Kpeltmek.
+#CORAFYA: 	Geografia.
+#OK: 	Kp.
+#OLUK-OCUK: 	aga-uga.
+#UBUK: 	ybyk.
+#CD: 	Jomartlyk, sahylyk, eli ayklyk.
+#CHUD: 	Bilip inkr etmek, bilse-de aly atmak. Jhid.
+#CUMHUR: 	1.Halk toplumy. Topar 2.Alymlary aglabasy.
+#CUMHURYET: 	Respublika.
+#CMLE: 	Szlem. Hemme, btin, doly.
+#CMUD: 	1.Do. Gaty 2.Jansyz.
+#CND: 	Esger. Goun.
+#CNUD: 	Esgerler. Goun.
+#CR'ETKR: 	Batyrga, batyr.
+#CRM: 	Gn. Jenaat. Kanuny tersine hereket etmek.
+#C: 	Jomak, joup ogmak.
+#CZ: 	Blek, kysym, para. Bir zady bir blegi.
+#CZDAN: 	1.ahsyetii tanadan dokument 2.Gapjyk.
+#CZ': 	Azajyk, kiijek, blege degili, umumy bolmaan.
+#CZ'YAT: 	Jzi bolan zatlar, kii, az, ownuk zatlar.
+#CZ'YET: 	Azlyk, kiilik.
+#D': 	Hassalyk, kesel. Dert.
+#DAAVAT: 	Dogalar.
+#DAFA: 	zni sowan, yzyna gataran. Iti gji.
+#DADAA: 	Goh-galmagal.
+#DAHA: 	ene-de, entek, has-da,.
+#DAH: 	Hem.
+#DH: 	Serek du geln iti zehinli, uur dnjeli adam.
+#DHL: 	Iinde, degili.
+#D: 	Doga eden, agyran.
+#DAM: 	Dowam eden, hemie.
+#DAMA: 	Hemie.
+#DAR: 	Belli bir zat hakynda, bir zada degili.
+#DARE: 	Resmi dwlet edaralary. , ja. Belli bir gi ii. Twerek.
+#DAKK: 	rn ine (kplen magnawy manylarda ulanylar).
+#DAKKA: 	Minut.
+#DAL: 	Agajy ahasy, aha.
+#DALALET: 	Imandan we Yslamyetden arylmak. Azmak.
+#DALAN: 	men.
+#DALGALANMAK: 	Tolkun atmak.
+#DALGA: 	Tolkun.
+#DALKAVUKLUK: 	Pedasy in ho grnmge alyan, allaky.
+#DLLE: 	Hak oldan azaan.
+#DLLN: 	Hak oldan ykanlar. Muslumanlykdan arylanlar.
+#DALMAK: 	mmek.
+#DAM: 	ek (krya).
+#DMEN: 	Etek.
+#DAMGA: 	Mhr. Alamat, yarat.
+#DAMLA: 	Damja.
+#DR: 	Mekan, er.
+#DARB: 	Urmak. Gomak.
+#DARBE: 	Urgy. Bela-beter.
+#DREYN: 	Iki dn.
+#DAR': 	Ajy we tikenli bir aga.
+#DRLFNUN: 	Uniwersitet.
+#DRSSELM: 	Salamatlyk eri. Jennet.
+#DAVET: 	agyrmak, akylyk.
+#DAVRANMAK: 	Hereket etmek. zi alyp barmak.
+#DAVUL: 	Deprek.
+#DAYE: 	aga bakyjysy, terbiei.
+#DEBRETMEK: 	Gymyldatmak, herekete getirmek, onatmak.
+#DECCAL: 	Yslam dinini ykyjy.
+#DEF: 	Ayrmak, sowmak, psgel bolmak.
+#DEFA: 	Bir gezek, gezek.
+#DEFAAT: 	Birne gezek.
+#DEF'ATEN: 	Birden, birden-k, dudansyz.
+#DEF': 	Birden, birden-k.
+#DEFNE: 	Hazyna.
+#DEFNETMEK: 	Depin etmek, jalamak.
+#DEFOL: 	Git ok bol (kowmak).
+#DEER: 	Gymmaty, gadyr-gymmat. Mertebe.
+#DEL: 	Dl.
+#DEMEK: 	tgemek.
+#DETRMEK: 	tgetmek.
+#DEH: 	rn iti zehinli, iti akyllylyk.
+#DEHALET: 	Sygynmak, yardam islemek.
+#DEHR: 	Zaman, uzyn zaman, m yllyk zaman. Dn.
+#DEHRYYUN: 	Dnni sosuzlygyna ynanan pelsepeiler.
+#DEHET: 	Ge galmak. Gorky we gagyda bolmak.
+#DEKAK: 	1.Minutlar 2.Inelikler.
+#DELAL: 	Deliller.
+#DELALET: 	Delil bolmak. Yarat.
+#DELK: 	Deik.
+#DELMEK: 	Demek.
+#DELLL: 	Yglan ediji. Uly ses bilen bildiriji. Jary.
+#DEM: 	Gan, wagt, zaman, tema.
+#DEMDEME: 	Gaharly, goh-galmagally ses.
+#DEN: 	Ahlaksyz, pes.
+#DENYET: 	Ahlaksyzlyk, peslik.
+#DENK: 	Delik, deagramlylyk.
+#DEPO: 	Ammar.
+#DEPRENMEK: 	Titremek, sarsmak.
+#DER-AKAB: 	Derrew, yz anyndan.
+#DERC: 	Iine erletirmek, salmak, iine gomak.
+#DERCAN: 	Janyy bermek. Jan iinde.
+#DERE: 	Iki dagy arasyndan akan eme. Jlge.
+#DERECAT: 	Derejeler, mertebeler.
+#DEREKAT: 	I aaky mertebeler, i aaky derejeler.
+#DEREKE: 	Aaklygyna inn basganak. Aaky mertebe, peselmek.
+#DERGH: 	Allaha (j.j.) ybadat ediln er. Huzura giriln gapy.
+#DERHAL: 	Derrew, basym.
+#DERHATIR: 	atda.
+#DERN: 	u.
+#DERNLK: 	uluk.
+#DERK: 	Dnmek, alamak.
+#DERKETMEK: 	Dnmek, alamak, a etirmek.
+#DESAS: 	Gizlin hileler, waswasalar.
+#DESATR: 	Desturlar, kadalar.
+#DESSE: 	Gizlin hile.
+#DESSAS: 	rn hilegr, rn aldawy.
+#DEST: 	El.
+#DESTE: 	Desse.
+#DESTEKLEMEK: 	Gollamak, yardam etmek.
+#DESTGH: 	Bir zady nn eri, i er.
+#DEVA: 	Derman, re.
+#DEVAR: 	Daireler. Resmi ileri erine etiriln eri(bak.daire).
+#DEVE: 	De.
+#DEVEKUU: 	Deguy.
+#DEVERAN: 	Alanyp dolanmak. Bir erde durmazlyk.
+#DEVR: 	1.Alanmak, dayndan alanmak 2.Zaman, dwr.
+#DEVRE: 	Dwr.
+#DEVRETMEK: 	Birini garamatyndan bagasyna geirmek.
+#DEVVAR: 	Alanyp duran. Alanyp gezen.
+#DEYYAN: 	Her kiini hasabyny we hakyny i gowy biln we bern Allah (j.j.).
+#DCLE: 	Derany ady.
+#DER: 	Baka, beleki.
+#DIHYE: 	Bir sahabany ady.
+#DK: 	Darlyk, kynylyk.
+#DLENC: 	Dilegi.
+#DLENCLK: 	Dilegilik.
+#DMA: 	Beni. Kellni ii, akyl.
+#DP: 	Dp.
+#DREK: 	Direg, seg.
+#DRHEM: 	Agramy leg birligi. 3 gr.
+#DRTNOT: 	Harby gmi.
+#DYANET: 	Dindarlyk. Din ileri.
+#DZGN: 	Jylaw.
+#DOKUNMAK: 	Ellemek, degmek.
+#DOLAYI: 	ol sebpli.
+#DOLAYISIYLA: 	oa gr, netijesinde, ol sebpli.
+#DONATMAK: 	Bezemek. pjn etmek.
+#DME: 	Dgme, ilik.
+#DUHAN: 	Tsse.
+#DUHL: 	Iine girmek, degili bolmak.
+#DLGER: 	Aga ussasy.
+#DMENC: 	Gmini srjisi.
+#DN: 	Pes, peslik. Aakda.
+#DN-HMMETLK: 	Garatsyzlyk.
+#DRBN: 	Drbi, uzakdan grn.
+#DRR: 	Dr (emuina).
+#DKN: 	Bir zada ykgyn, bir zady aa gowy grn.
+#DMEK: 	ykylmak.
+#DSTUR: 	Dessur.
+#DNMEK: 	Olanmak, pikirlenmek.
+#DUT: 	Tut agajy.
+#DUVAR: 	Diwar.
+#DZGN: 	Tekiz.
+#EAMM: 	rn umumy we gii.
+#EAZIM: 	e salanan beik ahsyetler.
+#EBCED: 	Arapa kne Sami elipbiinde harplary tertibini san garylygana gr tertiplenmeginden drn birinji sz.
+#EBDAL: 	wliyleri i nuranylary.
+#EBLA: 	erinde we adama gr gzel sz szlemekligi i stni.
+#EBLEH: 	Akmak, akylsyz.
+#EBRAR: 	agylar, hayrlylar, gowular.
+#EBVAB: 	Gapylar, blmler.
+#EBYAZ: 	Ak, parlak. alpyldawuk.
+#ECDAD: 	Ata-babalar.
+#ECELL: 	I beik, i stn, i jelil.
+#ECHEL: 	rn jahyl, rn sowatsyz.
+#ECR: 	Edilen ii garylygy.
+#ECMEL: 	I owadan, i gzel.
+#ECNAS: 	Jynslar, grnler.
+#ECNEB: 	Baga milletden bolan.
+#ECRAM: 	yldyzlar. Jansyz jisimler.
+#ECSAD: 	Jesedler, bedenler.
+#ECSAM: 	Jisimler.
+#ECZA: 	Blekler, paralar, elementler.
+#ED: 	1.erine etirmek. Bergii bermek 2.Hal-hereket, dndiri usuly.
+#EDD: 	Sizi in doga eden.
+#EDB: 	Edebiaty.
+#EDNA: 	I pes, i aaky, i az.
+#EDVAR: 	Dwrler, zamanlar.
+#EDVYE: 	Dermanlar, derman-driler.
+#EDYAN: 	Dinler.
+#EF'AL: 	Iler, amallar, hereketler.
+#EFAZIL: 	Aratyn bilimli we artykma wasplara ee bolan ahsyetler.
+#EFDAL: 	rn artykma, rn layk, has gowy.
+#EFEND: 	Sylanan, hormatlanan adam. Hkim, kazy, molla.
+#EFHM: 	Dnjeler, zehinler.
+#EFKR: 	Pikirler, olanmalar.
+#EFLK: 	lemler, dnler. Asmanlar.
+#EFLATUN: 	Pluton.
+#EFRAD: 	ahsyetler, agzalar. Esgerler.
+#ELENCE: 	Gmenje.
+#EHAD: 	Bir bolan, eke-tk.
+#EHADS: 	Hadyslar, hz. Pygamberi (asm) szleri we hereketleri.
+#EHADYET: 	Allahy (j.j.) her bir zatta zne degili birlik tejillisi.
+#EHAK: 	I hakly, has-da hakly, has dogrusy.
+#EHEMM: 	rn hmietli, rn mhm, rn gerekli.
+#EHEMMYET: 	hmiet, mhm.
+#EHL: 	1.Dost, ee, agza 2.Perzentler, magala 3.wrenilen  4.Ussa, baarja, bir ii has oat biln, baaran.
+#EHLULLAH: 	Allahy (j.j.) sgsine ee bolan weli. wliy.
+#EHRAM: 	Piramida eklindki faraony mazary.
+#EHVAL: 	Gorkular. Gorkun hallar.
+#EHVEN: 	1.I az zyanly 2.Has asat.
+#EKALL: 	I azy.
+#EKALLYET: 	Azlyk.
+#EKBER: 	I beik, i uly, has beik, has uly.
+#EKL: 	Iymek.
+#EKMEK: 	rek, nan.
+#EKMEL: 	I kmil, kemiliksiz.
+#EKREM: 	rn jomart, i kerim, has kerim.
+#EKSER: 	rn kp, kpligi bolan, i kp, aglaba.
+#EKSERYA: 	Kplen agdada, kplen, aglaba.
+#EKSERYET: 	1.I uly blm, kplk 2.Bir jemgyeti a-da topary arysyndan kpsi.
+#EK: 	Tury.
+#EKSK: 	etmezilik, egsik, az.
+#EKVAN: 	lemler. Barlyklar. Mahluklar.
+#EL-N: 	u wagt, entegem. Hzir.
+#ELBSE: 	Lybas, egin-eik.
+#ELCEVAB: 	Jogaby udyr.
+#EL: 	Ili.
+#ELEM: 	Agyry, sanjy, dert, gynan, gagy-gam.
+#ELHAK: 	Doly hakykaty, i dogrusy.
+#ELHASIL: 	Hasyly, sz netijesi, adylan zady netijesi, gysgaasy.
+#ELF: 	Arap elipbiini birinji harpy.
+#ELM: 	Gli agyry, agyrdan, gynandyran.
+#ELMAS: 	Almaz.
+#ELSNE: 	Diller.
+#ELTAF: 	rn ho, rn nzik, lutuflar, agylyklar.
+#ELVAH: 	azgy azylyp ya-da surat ekilip diwara asylan kagyzlar.
+#ELVAN: 	Rekler.
+#ELYAK: 	rn layk, rn mynasyp.
+#ELYEVM: 	Bu gn. Henizem, entegem.
+#ELZEM: 	rn gerekli, has-da gerekli.
+#EMAM: 	Bir zady  tarapy.
+#EMAN: 	Meded. Yardam islemek. Bagylanmagyy islemek. Parahatlyk.
+#EMANET: 	Amanat.
+#EMARAT: 	Alamatlar, yaratlar.
+#EMARE: 	Alamat, yarat, yz.
+#EMEK: 	Zhmet, i.
+#EMEL: 	Umyt, isleg, arzuw. Maksat.
+#EMN: 	1.Kalbynda gorky we gagy bolman rahat bolan 2.zne ynanylan, bil baglanan.
+#EMR: 	Emir ediji. olbay. Bir urdu, bir tapany olbaysy.
+#EMRBER: 	Emri dilen.
+#EMMARE: 	Emir edn, jebir edn.
+#EMN: 	Eminlik, gorkusyzlyk, rahatlyk, bir zada bil baglamak.
+#EMNYET: 	Parahatylyk, gorkysyzlyk, rahatlyk.
+#EMR: 	I buurmak, buruk, i.
+#EMSAL: 	Meze, misil.
+#EMTAR: 	agmyrlar, agylar.
+#EMVAC: 	Tolkunlar.
+#EMVAT: 	ller.
+#EMZRMEK: 	Emdirmek.
+#ENAM: 	aradylan zatlar, barlyklar.
+#ENANYET: 	Men-menlik, ulumsylyk. Die zi bilmek. Her eden iini znden bilmek.
+#ENBYA: 	Pygamberler.
+#ENDER: 	1.rn serek, rn az 2.Iinde.
+#ENDE: 	Gorky, gagy etmek.
+#ENE: 	Men.
+#ENFAS: 	Demler, nepesler.
+#ENFS: 	Ynsany zne, iki lemine degili. Nebsi bilen baglanyykly.
+#ENGEL: 	Psgelilik.
+#ENHAR: 	Deralar.
+#ENN: 	Agyry we ynjydan aa yyldamak.
+#ENNDAR: 	Agyry we ynjydan aa yyldaan.
+#ENS: 	Dost, arkada.
+#ENKAZ: 	ykylyp umrulan zady galyndylary. Harabany galyndylary.
+#ENMUZEC: 	Nusga, mysal.
+#ENNE: 	Anyklygy aladan we sz nden geln arapa goulma.
+#ENSEB: 	Has mynasyp, rn layk.
+#ENTRKA: 	Hile, gizlin hile gurnamak.
+#ENVA': 	Grnler.
+#ENVR: 	Nurlar, yyklar.
+#ENVER: 	rn nurly, rn ady.
+#ENZAR: 	Nazarlar, bakylar.
+#EPEY: 	Epesli, esli, kp.
+#ERBAB: 	1.Hnrmen, bir ii oat baaran 2.Rablar, batyl ylahlar.
+#ERHAMRRHMN: 	Merhemetlileri merhemetlisi. Allahy (j.j.) sypatlaryndan.
+#ERMEK: 	etimek, kmillemek, bimek.
+#ERKN: 	Stnler. Esaslar. e salanan ahsyetler.
+#ERVAH: 	Ruhlar.
+#ERZAK: 	Ryzyklar, azyklar, mtlikler.
+#ESALB: 	Bean etmegi usullary.
+#ESARET: 	esirlik, tussaglyk.
+#E'AR: 	Ygtykatda hak mezhep we ol mezhebi ymamyny ady.
+#ESASAT: 	Esaslar.
+#ESBAB: 	Sebpler.
+#ESBABPEREST: 	Allahy (j.j.) unudyp sebplere aradyjylyk hsietini beren.
+#ECAR: 	Agalar.
+#EEDD: 	Has beter, has stemli.
+#ESEF: 	Gynan, gam-gussa. Darykmak.
+#EEFF: 	rn alpyldawuk. Has dury, yygy rn gowy geirn.
+#ESFEL: 	rn pes, rn pes mertebe.
+#EHAS: 	ahslar, kiiler.
+#ESHEL: 	Has asat, rn asat.
+#ES'LE: 	Sowallar, soraglar.
+#E: 	1.Bir zady mezei, tay 2.an-olda.
+#ESR: 	esir.
+#ESR: 	Btin lemi gurap alan gze grnmen bir madda.
+#ESRGEMEK: 	Bir zady aamak, goramak, gysganmak.
+#EKL: 	ekiller.
+#ESK: 	Kne, ki.
+#EKYA: 	Garakylar, galtamanlar.
+#ESLAF: 	Owwalkylar, geenler.
+#ESLEM: 	Has berk, i ygtybarly.
+#ESLHA: 	arag esbaplar.
+#ESMA: 	Atlar.
+#EMEL: 	rn kp zatlary gurap alan.
+#ESMEK: 	wsmek, emaly wsmegi.
+#ESNAF: 	Synplar.
+#ESNAM: 	Butlar. Suratlar. Sanemler.
+#ENE: 	I erbet, i aramaz.
+#ERAF: 	Abraly kiiler, de baryjylar.
+#ESRAR: 	Syrlar, gizlin hakykatlar, bilinmen zatlar.
+#ERAR: 	Erbet adamlar, aramaz kiiler.
+#EREF: 	I abraly, has abraly, sylag-hormatly. I gowy, i gzel.
+#EYA: 	Zatlar, barlyklar, nrseler.
+#ETBA: 	Tabyn bolanlar, emrine boun bolanlar.
+#ETEMM: 	Doly kmil, kemiliksiz.
+#ET'ME: 	Tagamlar, naharlar, iiln zatlar.
+#ETKIYA: 	rn takwalar. Gn ilemekden saklananlar.
+#ETRAF: 	Taraplar,twerekler, anlar.
+#ETVAR: 	Hal-hereketler.
+#EVAMR: 	Emirler, buruklar, wezipeler.
+#EVC: 	Bir zady i soky nokady, i beik mertebesi.
+#EVET: 	Hawa.
+#EVFAK: 	rn mynasyp, i layk.
+#EVHAM: 	Bolmajak bir zatdan bolar dp gagy etmek. Zyanlylyk htimallygy rn az bolan zatdan gagylanmak.
+#EV: 	.
+#EVKAT: 	Wagtlar.
+#EVL: 	Has gowy, has oat.
+#EVLD: 	Perzentler.
+#EVLYA: 	Weliler. Hemie Alahy (j.j.) razylygyna tabyn bolmaga alyan, ybadatda we takwalykda beik mertebelere ykan Allahy (j.j.) sen gullary.
+#EVRAD: 	1.ygy-ygy we dowamly okalan doga 2.Kurandan her gnde okalmaly edilen blm.
+#EVRDE: 	Gan damarlary (arteria damarlar).
+#EVSAF: 	Wasplar, sypatlar, aratynlyklar.
+#EVVEL: 	Owwal, ilki, bada.
+#EYVAH: 	Wah-e, gynanjy, nrazylygy aladan sz.
+#EYYAM: 	Gnler. Dwrler.
+#EZBERLEMEK: 	at tutmak.
+#EZCMLE: 	Bu jmleden, mysal in, unu aly.
+#EZDAD: 	Bir-birine ters bolanlar, tersler.
+#EZEL: 	Balangyjy bolmaan, hemie bar bolan.
+#EZHAN: 	Zehinler. Alamaklyk dugulary.
+#EZHAR: 	Gller.
+#EZHER: 	1.rn alpyldawuk we parlak 2.Msrde erlen uly uniwersiteti ady.
+#EZMEK: 	Dwmek, mynjyratmak, pytratmak.
+#EZKR: 	Zikirler, Allahy (j.j.) belli atlary bilen gatalap-gatalap atlamak.
+#EZMAN: 	Zamanlar.
+#EZVAC: 	Nikalanan aallar, jbtleenler, r-aallar.
+#EZVAK: 	Lezzetler. Kepler.
+#FAAL: 	Kp ilen, durman hereket edn, durman ilen.
+#FAALYET: 	I erine etirmek, ilemek, bo durmazlyk.
+#FCR: 	Hakdan azaan, gn ilen.
+#FAHEHANE: 	Zyna ediln er.
+#FAHL: 	Hawanlary erkegi.
+#FAHM: 	Kmr.
+#FAHR: 	wnmek.
+#FAHR: 	Hi bir garylyksyz, pul in dl.
+#FADE: 	Peda.
+#FAK: 	stn. Bagalardan has stn.
+#FL: 	erine etiriji. Hereketi erine etiriji.
+#FAKAT: 	ne weli, emma welin.
+#FAKD: 	Tapylmazlyk, bir zady itirmek.
+#FAKR: 	Mt, garyp.
+#FAKR: 	Mtlik, garyplyk.
+#FAKLTE: 	Fakultet.
+#FALAKA: 	Urgy bilen jeza beriln gural.
+#FN: 	Pany, wagtlayn, geiji.
+#FANTAZYE: 	Fantastika.
+#FARAB: 	Aristoteli filosofiasyny Yslam lemine aramagyna ol aan bir filosof.
+#FARAZ: 	Mysal in, ele diip kabul edeli, gz ne getireli.
+#FARAZ: 	Mysaly, hyaly, g bar aly kabul etmek.
+#FARE: 	Syan.
+#FARKA: 	Biri-birinden ayran tapawut, aratynlyk.
+#FARS: 	Pars dili, Parslar bilen baglanyykly.
+#FARZA: 	Allahy (j.j.) emir eden we erine etirilmeli wezipe. Bor.
+#FARK: 	Tapawut, tapawutlylyk.
+#FARKETMEK: 	Tapawutlandyrmak, arasyny amak.
+#FART: 	Ifrat. te gemek.
+#FARZETMEK: 	Gz ne getirmek.
+#FASD: 	Bozgun, bozujy. Dogru dl, aly bolan.
+#FSIK: 	Gnkr. Hak oldan ykan. Gn ileri edn adam.
+#FSILA: 	Arany aan er, aralyk. Blm.
+#FASL: 	Blm. Mwsm, pasyl.
+#FTH: 	1.Ayjy, aan 2.Swede bir urdy a-da heri eip eeln.
+#FATHA: 	Kurany birinji sresi.
+#FATN: 	iti zehinli, rn pahasly.
+#FTIR: 	aradyjy Allah (j.j.).
+#FAYDA: 	Peda.
+#FAYSAL: 	Hak bilen batyly arasyny aan.
+#FZIL: 	Artykmalyk eesi, stn. Fazylatly.
+#FAZLET: 	Gowylyk, ylym we iman jhtinden beik dereje, artykmalyk. Dini we ahlaky wezipelerini erine etiri derejesi.
+#FAZL: 	Artykmalyk. Alymlara gelin kmillik.
+#FAZLA: 	Artykma.
+#FECAAT: 	Helkilik. Erbet agda.
+#FEC': 	rn gynandyryjy, rn erbet.
+#FECR: 	Dadan. Gn dogmaka peda bolan agtylyk. apak.
+#FECR: 	Dadan. Gn dogmaka peda bolan agtylyk. apak.
+#FEDA: 	Pida. Gurban.
+#FEDA: 	Pidakr.
+#FEDAKR: 	Pidakr. Her hili kynylyklara gws gerip dawasyny dowam eden.
+#FEHM: 	Alamak, a.
+#FEHMETMEK: 	Alamak, dnmek.
+#FELAH: 	Balangy.
+#FELH: 	Salamatlyk, bagtyarlyk. Halas bolmak.
+#FELAHAT: 	Ekeranylyk, dahanylyk.
+#FELKET: 	Apat, betbagtylyk. Bela-beter.
+#FELASFE: 	Filosoflar.
+#FELEK: 	1.Pelek, dwr, zaman 2.Asman, asman gatlary. Dn. azgyt.
+#FELLLAHLHAMD: 	Allaha (j.j.) kr, Allaha (j.j.) hamd bolsun.
+#FELSEFE: 	Filosofia.
+#FELSEFES: 	Filosifia degili.
+#FEN: 	Takyk ylymlar (fizika, himia, biologoa aly).
+#FENA: 	1.okluk. ok bolmak 2.Erbet.
+#FENER: 	Fonarik, el yrasy.
+#FENN: 	bak (fen).
+#FER': 	Pudak, blm, gol. Ikinji derejedki.
+#FERAH: 	Rahatlyk, regii gieldiji, rekgysgyn bolmaan.
+#FERAZ: 	Parzlar. Allahy (j.j.) emirleri.
+#FERASET: 	alt alamaklyk, alt dnmeklik ukyby.
+#FERC: 	Jaryk, aryk. Aallary nesil organy.
+#FERD: 	eke, bir, eke-tk. ahsyet.
+#FERDANYET: 	eke-tklik. ekelik.
+#FERH: 	Jje, guu agasy.
+#FERD: 	Baga mezei bolmaan eke-tk.
+#FERK: 	General.
+#FERMAN: 	Perman, buruk.
+#FER: 	er, dn.
+#FERYAD: 	Perad, gygyryp ardam islemek, aglamak.
+#FESAD: 	Bozgunylyk, zyan, arabozujylyk. Erbetlik.
+#FESAHAT: 	Tertip-dzgnli we gzel sz szlemek.
+#FETANET: 	alt alamak, zehin durulygy.
+#FETH: 	1.Amak, zmek 2.Eelemek.
+#FETH: 	1.Amak, zmek 2.Eelemek.
+#FETVA: 	Bir meselni dindki hkmi hakynda berilen karar.
+#FEV: 	1.Tolkun 2.Adamzat jemgyeti, jemagat.
+#FEVK: 	okary, st tarap.
+#FEVKALDE: 	Adatdan daary, rn stn.
+#FEVKALHAD: 	te, aa, hetdinden geen, ksiz.
+#FEVT: 	itmek, itirmek. lmek.
+#FEYZ: 	Bereket, boluluk. Magnawy, ruhy imit.
+#FEYLESOF: 	Filosof.
+#FEYYAZ: 	rn kp fez beren, kp bereket, boluluk beren (bak FEYZ).
+#FEYZ: 	Bereket, boluluk. Magnawy, ruhy imit.
+#FEZA: 	Gk zndki boluk, lem giiligi, gii er.
+#FEZAL: 	Fazyletler, artykmalyklar, stnlikler.
+#FEZLEKE: 	Gysgaa mazmun, netije.
+#FAT: 	Baha, nyrh.
+#FDAN: 	itil, nahal.
+#FGAN: 	Aglamak, ylamak.
+#FHRST: 	Bir dkany a-da bir kitaby iindkilerini tertip bilen azylan listi (katalog).
+#FHRSTE: 	Temalary tertibi we gysgaa mazmuny.
+#FL: 	I etmek, hereket etmek, hereket.
+#FLEN: 	Hereket bilen.
+#FIKIH: 	1.erigata degili hkmleri ylymy 2.uur we ine dnje. Bilmek. Alamak.
+#FKR: 	Pikir, olanmak.
+#FIKRA: 	Blm, blek. Bir blm azgy, paragraf.
+#FKRET: 	Olanmak.
+#FIL: 	Pil.
+#FLHAKKA: 	Hakykatda.
+#FLLAH: 	Allah (j.j.) in.
+#FRAK: 	Aralyk, arylmak.
+#FIRAT: 	Derany ady.
+#FRAVUN: 	Faraon.
+#FIRA: 	otka, kist.
+#FRDEVS: 	Jennet. Jenneti altynjy gaty.
+#FRENG: 	ewropa degili, gnbatara degili.
+#FIRKA: 	1.Topar, partia 2.Harby birikme.
+#FRKAT: 	Aralyk.
+#FIRLAMAK: 	Zymak, zyylmak.
+#FIRSAT: 	Pursat.
+#FIRTINA: 	Gli emal, twele.
+#FEK: 	Ok, salut.
+#FISK: 	Gn, dini emirlerinden ykmak, hetden amak.
+#FIKIRMAK: 	Atylmak, ogup ykmak.
+#FSTAN: 	Lybas. Zenanlary bilinden aagyna gen knegi.
+#FTNE: 	Pitne, bozgunylyk, azgyn adamlary jemgyeti bozup gn ilere itermeleri.
+#FITRAT: 	aradyly, ynsanay aradyly aratynlygy.
+#FITR: 	aradylyyndan bar bolan aratynlyk.
+#FZR: 	Aglap ylamak. Sesli aglamak.
+#FONORAF: 	Gromofony ilkinji grni. Ses enjamy.
+#FUAD: 	Kalb, kl. Adamy ady.
+#FCCAR: 	gr gn i edanlar.
+#FC'ETEN: 	Garylmadyk agdada, birden.
+#FUHYAT: 	Bikanun nika gatnayklary. Zyna iler.
+#FUKARA: 	Garyplar, mal-mlki oklar.
+#FNUN: 	Fenler (bak. fen).
+#FRCE: 	Girer aly er, boluk, jaryk.
+#FURKAN: 	Hak bilen batyly, dogry bilen alyy biri-birinden aran manysynda Kurany bir ady.
+#FUSUS: 	zgi dalary.
+#FTUHAT: 	1.Dumany eip, stn bolmak 2.Dini aratmakda ii ugruna bolmasy.
+#FTUR: 	Irmek, gowamak, umytsuzlyk.
+#FYUZAT: 	Magnawy bereketler, ruhy imitler.
+#FUZUL: 	Pedasyz, biderek, erliksiz.
+#GABAVET: 	Akmaklyk, dnjesizlik. Akyl etmeziligi.
+#GAB: 	Ay pes, dnjesiz.
+#GADDAR: 	Merhemetsiz, kp haksyzlyk eden.
+#GADR: 	Merhemetsizlik, haksyzlyk, zulum etmek.
+#GADR: 	Merhemetsizlik, haksyzlyk, zulum etmek.
+#GAFL: 	Gapyl. Edn alylyklaryny bilmean.
+#GAFLET: 	Gapyllyk. Allahy we ahyreti unutmak. Edilen alylyklary bilmezlik.
+#GAGA: 	Guu ki.
+#GAB: 	Gayp bolan. Grnmen lem.
+#GAL: 	1.Gymmat bahalylyk 2.Hetden amak.
+#GALEBE: 	emek, stn ykmak.
+#GALEYAN: 	Jomak, ganamak.
+#GL: 	Gymmat bahaly. Gadyr-gymmatly.
+#GALB: 	eiji. stn ykan.
+#GALBA: 	ak bilen, dn.
+#GALBEN: 	Kplen, aglaba. ak edilii aly.
+#GALZ: 	Terbiesiz, gdek, betnyan.
+#GAMIZA: 	A etirilmegi kyn bolan ine mesele.
+#GAN: 	Ba, hi kime mt bolmaan.
+#GANMET: 	Olja.
+#GARABET: 	Ge, tsin.
+#GARAB: 	Gelik, tsinlikler.
+#GARAT: 	Galtamanlar, talaylar.
+#GARAZ: 	Erbet niet, dumanlyk, maksat, niet.
+#GARB: 	Gnbatar.
+#GARDYAN: 	Trmede goragy esger.
+#GARET: 	Galtaman, apawul.
+#GARB: 	Ge, tsin.
+#GARZYE: 	aradylya degili, aamaga degili, doguludan bar bolan.
+#GARRA: 	alpyldaan, gze iln, owadan.
+#GASB: 	Baga birini zadyny zor bilen almak.
+#GAVS: 	Beik weli, wlia, Hz. Abdulkadyr Gelany.
+#GVUR: 	Ynansyz, imansyz, merhemetsiz.
+#GAYAT: 	Maksatlar, etilmek isleniln netijeler.
+#GAYB: 	Gayp, Bilinmen we grnmen hakykatlar, gr bilinmen.
+#GAYB-ANA: 	Gayby biln.
+#GAYB-BN: 	Gayby gren.
+#GAYBUBET: 	Grnmezlik, gayp bilmaklyk.
+#GAYE: 	Maksat, etilmek isleniln netije.
+#GAYET: 	rn, so dereje.
+#GAYETSZ: 	ksiz.
+#GAYR: 	Baga, beleki.
+#GAYRET: 	Garat.
+#GAYZ: 	Gahar-gazap.
+#GAZAT: 	Gazlar.
+#GAZ: 	Din in dinsizler bilen ediln swe.
+#GAZEVAT: 	Din in edilen sweler.
+#GAZ: 	Din olunda sweip we sweden sora diri galan.
+#GEBERMEK: 	lmek, ksenip lmek.
+#GET: 	Gei.
+#GEDA: 	Geda, hossarsyz.
+#GELM: 	sen, zgeren.
+#GEM: 	Gmi.
+#GEMLEMEK: 	Jylawlamak.
+#GEN: 	a, etginjek.
+#GENLK: 	alyk, etginjeklik.
+#GEN: 	Gii, gi.
+#GER: 	Eger.
+#GER: 	ele bolsa-da, her ne.
+#GERGEDAN: 	Kerk (nasarog).
+#GER: 	Yza, yzyna.
+#GEVEZE: 	Kp grlen, samahyldaan adam.
+#GB: 	aly, kimin.
+#GIBTA: 	1.Bahyllyk etmek, grbilmezilik 2.Bir zada gz gitmek.
+#GIDA: 	Imit, azyk.
+#GILAF: 	Gylyjy gyny. Bir zady dayny gaby.
+#GINA: 	1.Balyk, dokgzli bolmak 2.Adym atmak.
+#GRFT: 	Biri-birini iine giren, olaan.
+#GRFTAR: 	Duar, satamak.
+#GIYAS: 	Medetkr. ardamy. Dadyna etien.
+#GLGE: 	Klege.
+#GL: 	Kl.
+#GMLEK: 	Knek.
+#GNDERMEK: 	Ibermek, ollamak.
+#GNL: 	Kl.
+#GRENEK: 	Adata wrlen zat, biri-birinden grp wrenilen zat.
+#GSTER: 	Gz in edilen hereket.
+#GSTERMEK: 	Grkezmek.
+#GTRMEK: 	Alyp gitmek.
+#GVDE: 	Gwre.
+#GZBEBE: 	Gz greji.
+#GZETMEK: 	Gzi ayrman seretmek, yzarlamak. Kontrol etmek.
+#GLK: 	Kynylyk.
+#GUFRAN: 	Allahy (j.j.) gnleri bagylamasy.
+#GMLEMEK: 	Hrdemek.
+#GMRAH: 	Hak oldan azaan, Gnkr.
+#GNA-GN: 	Drli-drli, grn-grn.
+#GURBET: 	at er, z urdudan arylyp baga erde bolmak.
+#GURUB: 	Gn batmasy, amasy. Batmak, gzden itmek.
+#GRUH: 	Topar. Mhelle. Jemagat.
+#GRLT: 	Goh-galmagal. Gmmrdi.
+#GURUR: 	Ulumsuluk, z-ze guwanmak.
+#GVAH: 	Gw, aat, gren.
+#GVEN: 	1.Bil baglamak, ynam 2.Gorag.
+#GVENMEK: 	Birine bil baglamak, ynanmak, arkayn bolmak.
+#GVERCN: 	Ggerin, kepderi.
+#GYA: 	G.
+#GUYUB: 	Gayplar, grmenler, gizlinler.
+#GZDE: 	Salanan, halanan.
+#HB: 	Uky, d.
+#HABBE: 	Tohum, dne.
+#HABB: 	Sgli, dost.
+#HABBULLAH: 	Allahy (j.j.) sgli guly Muhammet (asm).
+#HABS: 	Erbet ahlakly, aramaz. Hapa, kirli.
+#HACALET: 	Utanmak, utan.
+#HACALETVER: 	Utandyryjy zat.
+#HACAT: 	Mtlikler, gerekli zatlar.
+#HACET: 	Mtlik, gerek zat.
+#HAD: 	1.k, so, serhet 2.Yslam kanunlary bilen berlen jeza.
+#HADD: 	1.k, so, serhet 2.Yslam kanunlary bilen berlen jeza.
+#HADEME: 	Hyzmaty.
+#HADD: 	Demir.
+#HADKA: 	Bag-bakjalyk.
+#HDM: 	Hyzmatkr.
+#HADS: 	Pygamberimizi (a.s.m) szleri, hereketleri.
+#HDS: 	Sora ze ykan, sora drn.
+#HDSAT: 	Hadysalar.
+#HD: 	1.Hak ola, hakykata etien 2.Hidaet beren, hak ola gowuturan Allah (j.j.).
+#HADREVAT: 	smlikler.
+#HADS: 	Bir zada rn alt a etirmek, alt dnmek. Olanyp etimn dnmek.
+#HAFA: 	Gizlinlik.
+#HAF: 	Gizlin, grnmen.
+#HAFF: 	eil, asat.
+#HAFYE: 	Gizlin zatlary agtaryjy. Ialy. Polisia.
+#HAFZ: 	Gorajy (Allahy (j.j.) bir sypaty). Maddy we magnawy hemme barlyklary hal-hereketlerini magnawy filmleri alynyp, ok bolmakdan goralyp saklanmagy.
+#HFIZ: 	1.Gorajy (Allahy (j.j.) bir sypaty 2.Kurany at tutan adam. Kary.
+#HFIZA: 	at tutmak dugusy. atkelik.
+#HAFTA: 	Hepde.
+#HHGER: 	Arzuw edn.
+#HF: 	Gorkan, gorkak.
+#HAL: 	Perde.
+#HAN: 	Dnklik eden, amanada hyanat eden.
+#HAZ: 	Ee, z iine alan.
+#HK: 	Toprak.
+#HAKAK: 	Hakykatlar.
+#HAKARET: 	Peseltmek, kemsidiji sz atmak.
+#HAKEM: 	Hakly we haksyzy arasyny aan (Allahy (j.j.) bir ady).
+#HAKEND: 	Hakykaty olanan, hakykaty gagy edn.
+#HKEZA: 	ua meze, we .m.
+#HAKKATBN: 	Hakykaty gren.
+#HAKM: 	Hikmet eesi, her bir zady maksada layk we pedaly eden (Allahy (j.j.) bir ady).
+#HKM: 	1.Adalet bilen hkm eden Allah (j.j.) 2.Bir urdy dolandyran. 3.Kazy.
+#HAKR: 	Kiijek. hmietsiz. Gsiz. Gymmatsyz.
+#HAKK: 	1.Allahy (j.j.) ady 2.Dogry, hakykat.
+#HAKKALYAKN: 	Hakykaty grp we iine girip btn aratynlyklary bilmek we alamak.
+#HAKKAN: 	Hakykatdanam, dogrudanam.
+#HAKKANYET: 	Haklylyk, dogrulyk.
+#HAKPEREST: 	Hakykatyl, dogruyl, hakparaz.
+#HL: 	Hzirki zaman.
+#HL: 	Entegem, henizem.
+#HLT: 	Hallar, agdalar.
+#HALAVET: 	Sjilik, irinlik.
+#HALBUK: 	Hakykat udur, dogrusy udur.
+#HALE: 	A we gn twereginde kwagt grnn togalak agtylyk.
+#HALECAN: 	Hejan, rek grsldisi.
+#HALEL: 	Zyan, kemilik.
+#HALEN: 	u wagt hem, hzirki wagtda.
+#HALET: 	Halat, agda.
+#HALF: 	Arka tarap. znden sora gelen.
+#HL: 	1.Bo, boluk 2.Dugular bilen bilinn.
+#HALE: 	Haly, palas.
+#HALFE: 	Btin musulmanlary bilelikde dolandyry merkezini olbaysy.
+#HLIK: 	hli barlyklary okdan aradan Allah (j.j.). aradyjy.
+#HLIKIYET: 	aradyjylyk.
+#HALL: 	Dost.
+#HALM: 	umak hsietli.
+#HALME: 	umak hsetli zenan. Pygamberimizi (ASM) st enesini ady.
+#HLS: 	Die Allahy (j.j.) razylygy in hereket edn.
+#HALTA: 	Garylyan. Iki a-da birne maddalardan garylyp asalan.
+#HALK: 	1.aratmak 2.Ynsanlar, ynsanlar jemgyeti.
+#HALKETMEK: 	aratmak.
+#HALL: 	zmek, bir meselni zmek.
+#HALLAK: 	aradyjy Allah (j.j.).
+#HALLAKIYET: 	aradyjylyk.
+#HALT: 	Hata, aly. Buladyrmak.
+#HALVET: 	alyzlyk. Hi kimi ok erinde eke bolmak.
+#HAMAKAT: 	Akmaklyk, akylsyzlyk.
+#HAMASET: 	Gahrymanlyk.
+#HAMD: 	Allahy (j.j.) nygmatlaryna kr etmek.
+#HME: 	Galam.
+#HAMELE: 	Daayjylar. klenilenler. Gterijiler.
+#HM: 	Hemaat ediji. Gorayjy.
+#HMD: 	Allaha (j.j.) hamd-u-sena eden. Allaha (j.j.) kr eden.
+#HAMD: 	wg-sena edilmge layk bolan Allah (j.j.).
+#HML: 	k gteriji, daayjy.
+#HMSEN: 	Binji, binjilik.
+#HAMYET: 	Garat. Iman we Yslamyet we pygamberimizi (ASM) snnetini goramaga we dowam ettirmge garat etmek.
+#HMIZ: 	Turulyk, kislota.
+#HAML: 	klenmek, klemek.
+#HAMRA: 	Gyzyl.
+#HAMSE: 	B.
+#HAN: 	Kne zamanlary myhmanhanasy.
+#HANE: 	.
+#HANEDAN: 	Asylly we dpli magala.
+#HANEF: 	Drt sany hak mezhebi biri we ol mezhepde bolanlar.
+#HANG: 	Hasy.
+#HANIM: 	Zenan.
+#HANNAN: 	rn merhemetli bolan Allah (j.j.).
+#HAPS: 	Tussaglyk.
+#HAPSHANE: 	Tussaghana, trme.
+#HAPS: 	Bir ere gabap saklamak. Tussaglyk.
+#HARAB: 	ykylan, harap bolan.
+#HARABYET: 	ykan-umranlyk, paralanyp pytramak.
+#HARARET: 	ylylyk, gyzgynlyk.
+#HARARET-BRUDET: 	Gyzgynlyk-sowuklyk.
+#HARB: 	Swe, uru.
+#HARDAL: 	rn kiijek tohumly we apraklary iiln smlik (gorisa).
+#HAREC: 	Kynylyk, zorluk.
+#HAREKT: 	Hereketler.
+#HAREKE: 	Arapa harplary u, e, i edip okadan yaratlar. (olara zamma, fethe, kesre diilr).
+#HAREMM: 	Magalam, erkegi aaly, an-olda.
+#HARF: 	Harp.
+#HAR: 	Daary, daardaky.
+#HARC: 	Daarky, iki dl, daky.
+#HRKA: 	Tsin, ge galdyryjy.
+#HRKA-PE: 	Tsin eserler dredn.
+#HRIK: 	Adatdan daary, rn tsin.
+#HARS: 	Hyrsly. Bir zada agzlik edn.
+#HARTA: 	Karta.
+#H: 	Asla bele dl, Allah (j.j.) gorasyn...(manysynda adylar).
+#HASAS: 	Hususyetler, aratynlyklar.
+#HASARET: 	Zyan.
+#HASB: 	Hi bir garylyk islemn, die Allah (j.j.) razylygy in.
+#HASED: 	Griplik, grbilmezilik.
+#HASEN: 	Gzel, gzellik. Owadan.
+#HASENAT: 	Gowulyklar, sogaplar, gzellikler.
+#HASENE: 	Gowulyk, gzellik, agylyk.
+#HAERAT: 	Zyanly mr-mjekler, ylan we ian aly hawanlar.
+#HASF: 	Grnmen hala gelmek, batmak, kmek.
+#HAHA: 	Kp tohumly bir smlik.
+#HSD: 	Grip.
+#HM: 	Pygamberimiz hz. Muhammet (asm) neberesine degili bolan.
+#HASIM: 	Duman, garyda.
+#HAN: 	regii ynjytyjy, gdek, gaty.
+#HAR: 	Ahyretde tzeden direlmek.
+#HSR: 	Zyana den, zyana galan.
+#HASS: 	1.Erbet hsiet 2.Kiijek, gymmatsyz 3.Gysgan.
+#HAYE: 	Sahypany aagynda dndiri in azylan bellik.
+#HSYET: 	Hsiet, aratynlyk.
+#HASLET: 	Hsiet, ahlak.
+#HASM: 	Duman, garyda.
+#HAMET: 	Beiklik, ululyk. Habat.
+#HASN: 	Owadan zenan.
+#HAR: 	bak (hair).
+#HSSA: 	Bir zatda bar bolup baga zatda bolmaan aratynlyk.
+#HASSAS: 	Dugur, azajyk zatdan dugulanan.
+#HAYET: 	Gorky, gorkmak.
+#HATA: 	alylyk, ndogrylyk.
+#HATAR: 	Howp, gorky.
+#HTEM: 	Mhr.
+#HATAT: 	alylyklar, hatalar.
+#HATB: 	zleniji, sz szlen. Metjitde jemagata wagyz-nesihat etmek bilen wezipeli adam.
+#HTIF: 	Gz gamadyryjy.
+#HATME: 	Solama.
+#HATIRA: 	atlamak, adya dmek.
+#HATIRAT: 	atlamalar.
+#HATM: 	Gutarmak.
+#HATT: 	azgy, el azgysy. yzyk, arak.
+#HATVE: 	dim, blm.
+#HAVAC: 	Mtlikler.
+#HAVALE: 	Bir zady a-da bir ii baga birine tabyrmak.
+#HAVAL: 	Twerek, etrap, tarap, akyn erler.
+#HAVARIK: 	Tsinlikler, ge galdyryjy zatlar.
+#HAVAS: 	1.Dugular, ukyplar, dugy organlary 2.Jemgyeti mertebeli adamlary, balar.
+#HAVF: 	Gorky, howp.
+#HAVFULLAH: 	Allah (j.j.) gorkusy.
+#HV: 	Gurap alan, iine alan.
+#HAVL: 	Kuwwat, g. Gorky.
+#HAVZ: 	Howuz.
+#HAY: 	Utan.
+#HAYAL: 	Hyal.
+#HAYALAT: 	Hyallar.
+#HAYAL: 	Hyaly.
+#HAYAT: 	Dirilik, janlylyk. aay, durmu.
+#HAYATDAR: 	Janly, diri.
+#HAYBET: 	Mahrum bolmak, maksadyna etimezlik.
+#HAY: 	Janly, jan eesi, diri.
+#HAYEVAN: 	Hawan. Dirilik eesi, janly.
+#HAYIR: 	Hayr, agy i, dine layk hereket.
+#HYIR: 	ok, bele dl.
+#HAYKIRI: 	Habatly ses.
+#HAYLAZ: 	Garagol.
+#HAYLULET: 	Ara girmek, perde bolmak, apylmak.
+#HAYME: 	adyr.
+#HAYME-NN: 	adyrda aaan.
+#HAYR: 	Hayr, agy i, dine layk hereket.
+#HAYRAT: 	Hayrlar, gowulyklar, agylyklar.
+#HAYRET: 	Haranlyk, gel galmak.
+#HAYSYET: 	Abra. Gadyr-gymmat. Mertebe. Dereje.
+#HAYT: 	p. Iki zady biri-birine baglaan zat.
+#HAYY: 	Janly, jan eesi. Allahy (j.j.) atlaryny biri.
+#HAZAN: 	Hazynalar.
+#HAZER: 	ekilmek. Zyan geljek zatlardan goranmak.
+#HAZF: 	ykarmak, bozmak.
+#HAZN: 	Gynanly, gynandyran.
+#HAZNANE: 	Gynanly agdada.
+#HAZNE: 	Hazyna.
+#HAZIR: 	1.Hzirki wagt 2.Tayn, taar.
+#HAZIRANE: 	anynda we gzni nde duran aly.
+#HAZIRLAMAK: 	Taarlamak, taynlamak.
+#HAZIRLANMAK: 	Taarlanmak, taynlanmak.
+#HAZM: 	Sidirmek. Agazandaky iilen zatlary sidirmek.
+#HAZRET: 	Hormaty aladan sz.
+#HAZREVAT: 	smlik.
+#HEBA: 	Pedasyz, biderek.
+#HEBAEN: 	Biderek ere, pedasyz ere.
+#HEDYA: 	Sowgatlar, lutuflar, ihsanlar.
+#HEDEF: 	etilmek isleniln netije, maksat.
+#HEDER: 	Pedasyz bolmak, biderek bolmak.
+#HEDYE: 	Sowgat.
+#HEDM: 	ykmak, pozmak, skp talamak.
+#HELKET: 	Helkilik.
+#HELL: 	Halal.
+#HELE: 	Aratynam, hususanam.
+#HELVA: 	Halwa.
+#HEMCNS: 	ol bir jynsdan.
+#HEMEN: 	Derrew, basym.
+#HEMHEM: 	emaly tsirini netijesinde apraklardan ykan ses.
+#HEMRE: 	1.Gyz dogan, aal dogan 2.epeget uasy.
+#HEMZE: 	Elif harpyny hereketli ekilde azylyy: 	.
+#HENDESE: 	Matematika, geometria.
+#HENGM: 	Zaman, wagt, dwr.
+#HEP: 	Hemie, mydama.
+#HEPS: 	Hemmesi.
+#HERC: 	Bulayklyk, dr-bulayk.
+#HERHALDE: 	Her agdada, her halda.
+#HERHANG: 	Hasy-da bolsa.
+#HERF: 	Gadyr-gymmatsyz adam.
+#HERKL: 	Gerakl.
+#HEREY: 	Hemme zat.
+#HERZEKRANE: 	Bolar-bolgusyz, erliksiz grlemek.
+#HESAB: 	Hasap.
+#HEVA: 	Ha-hwes. Gnlere itern arzuwlar.
+#HEVA: 	Jogapkriliksiz. Nebsini ugrunda hereket edn.
+#HEVAM: 	Mr-mjekler.
+#HEVES: 	Hwes, gelip-geiji arzuwlar.
+#HEVESAT: 	Hwesler, ha-hwesler.
+#HEVHEVE: 	apraklary sesleri.
+#HEY'AT: 	Toparlar. Grnler. Ary-ary manylar.
+#HEYBET: 	Ululyk, beiklik, habatlylyk. Hormat bilen birlikde gorky dugusyny dredn hal.
+#HEYET: 	1.ekil, grn 2.ahsyetlerden dzlen topar.
+#HEZECAT: 	agyy sesi, agyy agyrdysy.
+#HEZELYAT: 	Bolar-bolgusyz grrler.
+#HEZEYAN: 	Biderek samyrdamak. Samsyklamak.
+#HCAB: 	1.Perde, rtln zat. 2.Utan, ekinmek.
+#HBREY: 	Hi bir zat.
+#HCRAN: 	Aralyk. Aralykdan drn gynan, gam ekmek.
+#HCRET: 	Bir erden baga ere gmek. Dine hyzmat etmek in z urdudan baga ere gp gitmek.
+#HCR: 	Hijrete degili.
+#HDAYET: 	Hak ol. Iman etmek.
+#HDDET: 	Gahar, gazap.
+#HDEMAT: 	Hyzmatlar.
+#HIFFET: 	eillik.
+#HIFZ: 	1.Goramak, gorap saklamak 2.at tutmak.
+#HKYAT: 	Hekaalar.
+#HKYE: 	Hekaa.
+#HKYET: 	Hekaa.
+#HKEM: 	Hikmetler, maksatlar, pedalar.
+#HKEMYAT: 	Hikmetler, hikmetli szler.
+#HKMET: 	Bir ii pedasy, netijesi, bir ii bir peda we bir maksada gr tertiplemek. Pedasyz, maksatsyz bir i etmezlik.
+#HLAF: 	Ters, gary. Gary ykmak.
+#HLAFET: 	1.Yslamy milletleri we dwletleri bilelikde dolandyry merkezleri. 2.Adamzady lemdki barlyklary z mtliklerine layk ulanyp bilmek ukyby.
+#HLL: 	Tze dogan a.
+#HL'AT: 	Bezelen lybas.
+#HLEBAZ: 	Hilegr, alany.
+#HLKAT: 	aradyly.
+#HLM: 	umak hsiet.
+#HMAYE: 	Goramak, hemaat etmek.
+#HMMET: 	Garat, garat etmek. ardam etmek.
+#HINZIR: 	Douz.
+#HIRIN: 	rn kejir. Ynjyk.
+#HRKAT: 	Gyzgynlyk, ylylyk. anmak.
+#HIRS: 	Agzlik, tamakinlik, harsylyk.
+#HIRSIZ: 	Ogry.
+#HIRSIZLIK: 	Ogrulyk.
+#HIRZ: 	Gorap saklamak.
+#HS: 	Dugy.
+#HSAB: 	Hasap.
+#HSAL: 	Hsietler, dugular, tebigatlar. Ahlak.
+#HISN: 	Gala. Goranmak we sygynmak in er.
+#HSS: 	Dugy.
+#HSSE: 	Pa.
+#HSSEDAR: 	Padar.
+#HISSET: 	Gysganlyk, husytlyk. Pes ahlak.
+#HSSETMEK: 	Dumak.
+#HSS: 	Dugy bilen baglanyykly.
+#HSSYAT: 	Dugular.
+#HTAB: 	Yzlenmek, geplemek.
+#HTABAT: 	zlenmeler, geplemeler.
+#HTAM: 	So, soy.
+#HIYANET: 	Biwepalyk, ikilik etmek. Szde durmazlyk.
+#HIYATAT: 	Tikinilik, tikinilik sungaty.
+#HIZAN: 	Hazyna.
+#HZB: 	1.Jemagat, topar 2.Kbir dogalary we aatlary toplap azylan kitab.
+#HIZIR: 	Hydyr.
+#HIZ: 	Tizlik. alt, basym.
+#HOCA: 	Ylym wredn adam. Molla.
+#HODBN: 	Die zi hakda olanan.
+#HODEND: 	Die zini gagy edn.
+#HODFRU: 	zni wdrmek, zni sdrmek islen.
+#HODGM: 	Die zni gagy edn adam.
+#HODPESEND: 	Die zni gowy grn, die zni sn.
+#HOKKA: 	Sya saklanan guty.
+#HORTLAK: 	aly ynanja gr gije direlip mazardan ykan li. Wampir.
+#HONUD: 	Hoal, razy, kli hoal bolan.
+#HUBAB: 	Dneler, tohumlar.
+#HUBB: 	Sgi.
+#HUBUBAT: 	Dneler, dneli smlikler.
+#HCCET: 	Delil, subut ediji delil.
+#HCEYRAT: 	jkler.
+#HCEYRE: 	jk.
+#HCRE: 	1.Kiijek otag 2.jk.
+#HUD: 	Ad kowmuny pygamberi.
+#HUDA: 	Rab. Halyk. Jenab-y Hak.
+#HUD'A: 	Hile, aldatmak, mekirlik.
+#HD: 	1.Hidaet, hak ol, dogrulyk 2.Allah (j.j.).
+#HDABN: 	Allahy (j.j.) tanaan, hakykaty gren we bilen.
+#HDHD: 	Bir guy ady.
+#HUDUD: 	Arakler, serhetler.
+#HUDS: 	okdan bar bolmak. Sora drn, sora ze ykan.
+#HUFFA: 	arganat, gijeki gu.
+#HKEMA: 	Filosoflar, akyldarlar.
+#HKM: 	Hkm, karar.
+#HUKUK: 	Haklar, kanunlar.
+#HKM: 	Hkm, karar, emir.
+#HKMFERMA: 	Hkm sren, hkm eden.
+#HKMRAN: 	Hkm eden.
+#HLGU: 	ingiz hany agtygy, Tuly hany ogly. Taryhda i kp gan dken zalym hkmdarlary biri.
+#HLSA: 	Bir zady, bir grri gysgaa mazmuny, gysgaa esasy.
+#HULF: 	Szde durmazlyk, szden dnmek.
+#HULK: 	Ahlak, hsiet. aradylydan bar bolan hsiet.
+#HULLE: 	Lybas, eik. Jennet lybasy.
+#HULL: 	Girmek, iine girmek, goulmak.
+#HULUS: 	Halyslyk, saplyk. rekden.
+#HLYA: 	Hyal.
+#HUMMALI: 	rn kp hereketli. Otly, gyzgyn.
+#HUMS: 	Bden biri.
+#HUMUZA: 	Turulyk, kislota.
+#HNER: 	Ussatlyk, baarjalyk.
+#HNERVER: 	Ussat, baarja.
+#HUNHAR: 	Gan dkji, zalym.
+#HR: 	Erkin, azat.
+#HURAFAT: 	aly dnjeler.
+#HURAFE: 	aly ynan we aly dnje.
+#HURDEBN: 	Mikroskop.
+#HUR: 	Jenneti gyzlary.
+#HRMET: 	Hormat.
+#HRRYET: 	Erkinlik, azatlyk.
+#HURUC: 	ykmak, dayna ykmak.
+#HURUF: 	Harplar.
+#HURUFAT: 	Harplar.
+#HURU: 	Jomak, gmmrdi, heejan.
+#HDAR: 	Akylly.
+#HSN: 	Gzellik, agylyk.
+#HSRAN: 	Zyan.
+#HSREV: 	Said Nursi hz-i bir talybyny ady.
+#HUU: 	Haa etmek we pespl bolmak.
+#HUSUF: 	Ay tutulmasy, perdelenmek.
+#HUSUL: 	Hasyl bolmak, ze ykmak, dremek.
+#HUSUMET: 	Dumanlyk. Terslemek.
+#HSN: 	bak (hsn).
+#HYAR: 	Hgr, dugur, akylly.
+#HUT: 	Balyk.
+#HUTBE: 	Allahy (j.j.) emirlerini we gadagan eden zatlaryny jemagata bean etmek we atlatmak.
+#HUTEBA: 	Hutba okaanlar. (bak HUTBE).
+#HUTUR: 	atlamak, adya dmeklik.
+#HUTUT: 	yzgylar, yzyklar. azgylar, ollar.
+#HVE: 	"Arapada ""ol"" manysyny bern at alymasy".
+#HUVEYNAT: 	rn kiijek jandarlar. Mikroplar.
+#HVYET: 	Bir zady asly, nmeden ybaratdygy. ekil.
+#HUY: 	Hsiet, ahlak.
+#HZN: 	Gynan, dert.
+#HUZ: 	Pespllik. Allahy (j.j.) azamatyna gary gorky we hormat dugusy.
+#HZN: 	Gynan, dert.
+#HUZUR: 	1.Hormat edilmesi gerek bolan kiini anynda bolmak 2.Ybadat etmekden drn rahatlyk.
+#HUZUZAT: 	Ynsany gwnne araan, ho grnn zatlar.
+#ADE: 	Yzyna bermek, gatarmak.
+#ANE: 	Kmek, ardam.
+#AE: 	Eklen, gzeran.
+#BAD: 	Gullar, bendeler.
+#BADAT: 	Ybadatlar.
+#BADULLAH: 	Allahy (j.j.) gullary.
+#BAHE: 	Halal kylmak, halal bolmak.
+#BARE: 	Tekst, azgy.
+#BDA: 	okdan aratmak,  aradylan zatlara mezemen ekilde Allahy (j.j.) aratmagy.
+#BHAM: 	Gizlin bolmak, gr bolmazlyk, belli bolmazlyk.
+#BKA: 	Bakyladyrmak, dowam etdirmek.
+#BLS: 	etan.
+#BN: 	Ogul, ogly.
+#BRAZ: 	Grkezmek, ze ykarmak.
+#BRE: 	Sagatlarda a-da kompaslarda sanlary grkezn inejik dil.
+#BRET: 	Ybrat. Bir hadysadan alnan ders.
+#BRK: 	Taka, kndk.
+#BTAL: 	Bozmak, yzyna gatarmak, gobolsun etmek.
+#BTDA: 	Balangy.
+#BTDA: 	Balangy.
+#BTL: 	Bela duar bolmak. Musybete dmek. Bir zada aa baglanmak.
+#CAB: 	Gerekli, gerek. Sebp bolmak.
+#CABET: 	Jogap bermek. Kabul etmek.
+#CAD: 	okdan bar etmek, aratmak.
+#'CAZ: 	Mugjyzaly sz. Allahdan (j.j.) baga hi kimi gjini etmen zady.
+#CAZ: 	Az sz bilen kp many alatmak.
+#CBAR: 	Jebir etmek. Mejbur etmek. Zorlamak.
+#ECEK: 	Iiln zatlar.
+#CL: 	Gle, sygyr.
+#CMA: 	Toplamak, jemlemek. Bir meselede alymlary ol bir pikirde bolmagy.
+#CMAL: 	Mazmun. Gysgaa alatmak. Gysgaa mazmun.
+#CMAL: 	Gysgaa, gysgaa mazmunly.
+#CRA: 	Bir ii retmek, erine etirmek.
+#CRAAT: 	Bir ii erine etirmek, bir ii retmek.
+#THAD: 	1.Aatlardan we hadyslardan hkm ykarmak 2.Zhmet ekmek, garat etmek.
+#TMA: 	Toplanmak, jemlenimek.
+#TMAAT: 	Toplanmaklar, jemlenmekler.
+#TMA: 	Jemgyete degili, sosial.
+#TMAYAT: 	Jemgyetilik ylymy, sosiologia.
+#TMAYYUN: 	Jemgyeti, sosiolog. Jemgyet aayny dolandyran adamlar.
+#TNAB: 	ekinmek, saklanmak, yzak durmak.
+#D: 	Baram.
+#DADYE: 	1.Taarlyk bilen baglanyykly 2.Osmanly zamanynda taarlyk derejesinde bilim bern mektep.
+#'DAM: 	ok etmek, ldrmek.
+#DAME: 	Dowam etdirmek.
+#DARE: 	Dolandyrmak.
+#DDA: 	e srln pikir, dnje.
+#DDHAR: 	ygnamak, toplamak.
+#DHAL: 	Iine almak, iine girizmek, salmak.
+#DLL: 	Hak oldan, dinden we imandan arylmak. Azdyrmak.
+#DRAK: 	Akyl etirmek, a etirmek, dnmek.
+#FA: 	erine etirmek. Beren szni a-da wezipesini erine etirmek.
+#FADE: 	Sz szlemek, dndrmek, alatmak.
+#FAZA: 	Bereketlendirmek, fez bermek, magnawy bolulyk.
+#FFET: 	Namys, pklik, gnlerden da durmak.
+#FHAM: 	Dndirmek, bildirmek, ynandyryp kabul ettirmek.
+#FLAS: 	Puly, maly gutarmak. Bergilerini berip bilmejek derej gelmek. Batmak.
+#FRAT: 	te gemek, hetden amak, aa gitmek.
+#FRT: 	Zyanly, erli we howply jyn.
+#FA: 	Pa etmek, gizlin zady hemme ki eitdirmek.
+#FSAD: 	Bozgunylyk etmek, azdyrmak. Pitne dretmek, buladyrmak.
+#FTHAR: 	wnmek.
+#FTKAR: 	z fakirligini (mtliklerini pjn edip bilmendigini) alap gr etmek. Pespllik.
+#FTRA: 	Birini stne gn klemek. Bignni gnkr etmek. Thmet atmak.
+#FTRAK: 	Arylmak.
+#FAL: 	Aldatmak.
+#NE: 	Ie.
+#HANET: 	Hyanat etmek, agylyga gary amanlyk etmek.
+#HATA: 	Gurap almak.
+#HBAR: 	Habar bermek.
+#HBARAT: 	ihbarlar (bak. ihbar).
+#HDA: 	Sowgat etmek, iman oluny grkezmek.
+#HFA: 	Gizlemek, ygnamak.
+#HKAK: 	Hak zady erine etirmek.
+#HLL: 	Zyan etmek. Agsatmak. Bozmak.
+#HMAL: 	Biparh bolmak, dykkatsyz bolmak. Balap talamak.
+#HRA: 	ykarmak. Dayna ykarmak. Daary urtlara nm ibermek.
+#HSAN: 	1.agylyk, gowulyk 2,Sahylyk etmek, jomartlyk etmek.
+#HSANAT: 	Ihsanlar ( bak. Ihsan).
+#HSAS: 	Dudurmak, dumak. Ayk atman gizlin alatmak.
+#HTAR: 	1.atlatmak 2.Kalba gelen manylar. Ylham.
+#HTFAL: 	Hormat we sylag etmek in kpliklein geiriln dabaraly re.
+#HTLAF: 	Dnimezlik. Biri-birine ters gelmek.
+#HTLAL: 	Gozgala, Dwlete gary aaga galmak.
+#HTLAT: 	Garylymak, goulymak. Garylyyp grmek.
+#HTMAL: 	htimallyk, mmkin bolmak.
+#HTMAM: 	Bir zat in  garat etmek, dykkat etmek. hmiet bermek.
+#HTRAK: 	anmak, tutamak, anyp kl bolmak.
+#HTRAM: 	Hormat etmek, sylag-hormatly bolmak.
+#HTRASAT: 	Gli islegler we arzuwlar.
+#HTSAS: 	1.Dumak, dugulanmak 2.Hnrmenlik, bir ylymda a-da bir sungatda has e gidip hnrmenlemek.
+#HTVA: 	Gurap almak, iine almak.
+#HTYAC: 	Mtlik.
+#HTYA: 	Mtlik.
+#HTYACAT: 	Mtlikler.
+#HTYAR: 	1.Ygtyar, erk, z islegie gr hereket etmek 2.Garry, auly.
+#HTYARLIK: 	Garrylyk.
+#HTYAT: 	tialyk, boljak zatlary olanyp ni almak.
+#HTZAZAT: 	1.Titremek 2.Holanmak.
+#HVAN: 	Doganlar, gardalar.
+#HYA: 	Direltmek, janlandyrmak.
+#HZAR: 	Taynlamak, hzir etmek.
+#HZARYE: 	Taynlamak, taarlamak.
+#KA': 	erine etirmek. ze ykarmak. Dretmek.
+#KA': 	erine etirmek. ze ykarmak. Dretmek.
+#KAB: 	Azap, eziet, jeza.
+#KAME: 	erine gomak, erledirmek.
+#KAMET: 	aamak in bir ere erlemek, oturmak.
+#KAZ: 	Dudurmak. Gapyllykdan oarmak.
+#KER: 	iki-ikiden.
+#KZ: 	Ekiz.
+#KMAL: 	Kemiliksiz agdaa getirmek. Tamamlamak.
+#KNA: 	Ynandyrmak, subut edip kabul etdirmek.
+#KRAH: 	Zorluk, halamazlyk, islemezlik.
+#KRAM: 	Hormat etmek. Birine agylyk, gowulyk etmek.
+#KSR: 	alt we rn tsirli derman.
+#KTDA: 	Umak, tabyn bolmak.
+#KTDAR: 	1.G, kuwwat 2.Dwleti dolandyrmak gjne ee bolan.
+#KTFA: 	eterlik. eterli grmek.
+#KTSAD: 	Tygytlylyk. Herbir zatda gereginden artykma a-da az sarp etmezlik.
+#KTZA: 	Gerek bolmak. Gerek.
+#L: 	(so, soy, enli, manysynda goulma).
+#L: 	Derman.
+#LAH: 	Allah (j.j.).
+#LAH: 	Ylahy. Allah (j.j.) tarapyndan.
+#'LAM: 	Bildirmek.
+#LN: 	Yglan.
+#LNAT: 	Yglan etmeler.
+#LNNAME: 	Yglannama.
+#'L: 	Begeltmek. any, hratyny artdyrmak.
+#LVE: 	Gomak, artdyrmak, gomaa.
+#LERDE: 	de, geljekde.
+#LERLETMEK: 	e gidirmek.
+#LHAD: 	Dinden ykmak, dinsizlik.
+#LHAK: 	Gomak, stne gomak, soundan gomak.
+#LHAM: 	Ylham.
+#LHAMAT: 	Ylhamlar.
+#LK: 	ilik.
+#LKA: 	Gomak, talamak. Ekmek.
+#LLET: 	1.Asyl sebp 2.Hassalyk, kesel.
+#LLYET: 	Asyl sebp bilen baglanyykly.
+#LLYYN: 	Jenneti i beik derejesi.
+#LMELYAKN: 	Ylym oly bilen anyk bilmek.
+#LMHAL: 	Hal ylmy manysynda her kese gerek bolan dini hkmleri bildirn kitap.
+#LTBAS: 	Bir-birine mezeleri tapawuduny bilmn buladyrmak.
+#LTCA: 	Sygynmak.
+#LTFAT: 	Gzel sz bilen gwnini tapmak. agylyk etmek.
+#LTHAK: 	Goulmak.
+#LTHAM: 	arany gowulayp apylmasy, bitimek.
+#LTZAM: 	1.Bir zady ze gerekli bilmek 2.Tarapdarlyk etmek, tarapdar bolmak.
+#LZAM: 	Sz we pikirde stn gelmek.
+#MA: 	Yarat etmek, gr bildirmezlik.
+#MATE: 	ldrmek. li hala getirmek.
+#MDAD: 	ardam, kmek, kmege etimek.
+#MDADAT: 	ardamlar, kmekler.
+#MHA: 	ok etmek, ykmak, bozmak.
+#MHAL: 	Soa gomak, gijikdirmek. Mhlet bermek.
+#MKN: 	Mmkin bolmak, bolup biler.
+#ML: 	Doldurmak. azgy azmak.
+#MTHAN: 	Synag, tejribe etmek.
+#MTNA: 	1.Mmkin bolmaan, bolup bilmejek. 2.Islemezlik, ekilmek.
+#MTSAL: 	Boun bolmak, erine etirmek.
+#MTYAZ: 	Tapawutlylyk. Bagalardan salanan.
+#MTZAC: 	Alymak, birlemek. Biri-birine gabat gelmek.
+#MZA: 	Gol ekmek, gol.
+#NABE: 	Gnleri terk edip hak ola gnkmek.
+#NAD: 	Kejirlik, zdienlilik.
+#N'AM: 	Nygmat bermek, gowulyk, agylyk etmek.
+#NAYAT: 	Inaetler (bak INAET).
+#NAYET: 	ardam etmek, kmek etmek.
+#NBSAT: 	Giemek, aramak. Kl aylmasy. Kalby giemesi.
+#NCL: 	Allah (j.j.) tarapyndan iberilen drt uly kitaby biri.
+#NCMAD: 	Domak. Gatamak.
+#NCRAR: 	Bir netij tarap gidip souna barmak.
+#NCZAB: 	ekijilik. Bir zady zne tarap ekmesi.
+#NCZABAT: 	njizablar (bak NCIZAB).
+#NDELHACE: 	Gerek bolan agdada.
+#NEK: 	Sygyr.
+#NFAL: 	Bir zady tsir etmesi bilen drn hal-hereket.
+#NFKK: 	erinden arylmak, erini terk etmek.
+#NFLK: 	arylmak, partlamak.
+#NFSAL: 	Arylmak.
+#NGLTERE: 	Anglia.
+#NHDAM: 	ykylmak, umrulmak.
+#NHLAL: 	Dagamak, pytramak.
+#NHSAF: 	A tutulmasy, perdelenmek.
+#NHSAR: 	1.Die bir erden dolandyrmak 2.Die bir adama degili edilmek.
+#N'DAM: 	ok bolmak, lme gitmek.
+#N'KAS: 	Serpikmek, yygy a-da sesi bir zada degip serpikmesi.
+#NKILAB: 	wrliik, aslyndan tgemek.
+#NKIRAZ: 	Snmek, gutarmak.
+#NKAF: 	1.Aylmak, ze ykmak 2,s, e gitmek.
+#NKISAM: 	Blnmek, kysymlara blnmek.
+#NKSAR: 	Dwlmek, gaharlanmak.
+#NKIYAD: 	Boun egmek, tabyn bolmak.
+#NN: 	Eseri sti bilen eseri eesini tanadan delil.
+#NS: 	Ynsan.
+#NA: 	Gurmak, elementleri toplap bir barlygy dretmek. Bina gurmak.
+#NAD: 	ygyr okamak, gogy okamak.
+#NS: 	Ynsan bilen baglanyykly.
+#NSBA: 	Boalmak, reklenmek.
+#NSCAM: 	Dz we tertipli, birsydyrgyn.
+#NKAK: 	Jarylmak, ik blnmek.
+#NRAH: 	regi giemesi. at bolmak.
+#NTAC: 	Netijelenmek, netije bermek.
+#NTAK: 	Gepletmek, grletmek.
+#NTBAH: 	Oanmak, g bolmak, dugur bolmak.
+#NTIFA: 	1.Pedalanmak 2.Snmek.
+#NTHAB: 	Salap-semek, salamak.
+#NTHA: 	Soy, i soy.
+#NTKAL: 	1.Bir meselni sti bilen baga bir zada a etirmek, dnmek 2.Bir erden baga bir ere grmek, ibermek.
+#NTKAM: 	Ar almak.
+#NTSAB: 	Bir ere a-da bir adama bagly bolmak.
+#NTAR: 	aramak.
+#NTZAM: 	Tertip, dzgn-nyzam.
+#NTZAMAT: 	Dzgn-nyzamlar, tertipler.
+#NTZAR: 	Garamak, umyt bilen garamak.
+#NZAL: 	Indirmek, inmek.
+#NZAR: 	Gorkuzmak.
+#NZBAT: 	Jemgyetde asuda we parahat aamaklyk in gerek zatlary erine etirmek.
+#NZVA: 	Kplik aayndan ekilip alyz aamak.
+#P: 	p.
+#RAD: 	1.Atmak, szlemek 2.Girdeji, gazan.
+#RADE: 	Islemek, islen zadyy erine etirip bilmek ukyby, erkin karar bermek.
+#RAE: 	Grkezmek.
+#RKA: 	Dkmek, aktyrmak.
+#RCA': 	wrmek, yza dndrmek.
+#RFAN: 	Din we iman esaslaryny ineliklerini bilmek.
+#RHASAT: 	Pygamberimizi (asm) pygamberlikden ki tsin hallary.
+#IRK: 	Millet, tire.
+#IRMAK: 	eme.
+#RAD: 	Dogry, hak oly grkezmek.
+#RSAL: 	Ibermek, ollamak.
+#RTBAT: 	Baglanyyk.
+#RTCA: 	Yza gatmak, ki aaya gadyp gelmek. Yslamyetden ki bozuk aaya gadyp gelmek.
+#RTDAD: 	Dinden ykmak.
+#RTFA: 	Beiklik. okaryk galmak.
+#RTKB: 	Bir ie balamak. Erbet i etmek.
+#RTSAM: 	Suratlanmak, surat we ekil berilmek.
+#IRZ: 	Ar-namys.
+#': 	assy namazyny wagty.
+#AA: 	Habar aratmak.
+#S'AF: 	Birini arzuwyny erine etirmek.
+#'AL: 	akmak, tutadyrmak.
+#SAL: 	Gowudyrmak.
+#'AR: 	azgy bilen habar bermek. Bildirmek.
+#ARAT: 	Yaratlar.
+#AR: 	Yarat bilen baglanyykly.
+#BA': 	Dourmak.
+#SBAT: 	Dogryny delil bilen subut etmek.
+#HAD: 	aat grkezmek, delil getirmek.
+#SM: 	At.
+#ISIRMAK: 	akmak, dilemek.
+#ISITMAK: 	ylatmak, gyzdyrmak.
+#KAL: 	Kynladyrmak, mkil etmek.
+#ISKAT: 	Hkmsiz gomak.
+#SKEMLE: 	Oturgy.
+#KENCE: 	Azap, ezet.
+#ISLAH: 	Dzeltmek.
+#MAM: 	Ysgatmak, alaja dudurmak.
+#SMET: 	Bignlik, gn ilemezlik.
+#SM: 	At.
+#SNAD: 	1.Bir szi, bir habary a-da bir zady birine baglamak, birine daandyrmak 2.Gnkrlemek, thmet atmak.
+#ISPARTA: 	Trkiede bir heri ady.
+#SPRTZMA: 	lleri ruhlary bilen habarlamaklygy mmkindigine ynanan dnje.
+#SRAF: 	srip. Bir zady erliksiz biderek ere sarp etmek.
+#SRAFAT: 	sripler. bak (israf).
+#SRAFL: 	Drt sany uly peridni biri bolup kyamat gnnde Surnaa flemek bilen wezipelendirilen.
+#RAKYYUN: 	Hakykatlary bilinmegi in kalpdan manylary dogmasyny esas kabul edn we kbir aly ynanlary bolan bir pelsepei we olary oly.
+#ISRAR: 	Bir meselede yzygiderli aakdiremek.
+#RET: 	Serholyk, erap imek.
+#STASYON: 	Stansia, demir ol stansiasy.
+#TE: 	Ynha.
+#STEMEK: 	Islemek.
+#STAB: 	z iine almak, guramak, gaplap almak.
+#TAL: 	Ot almak, tutamak.
+#STANE: 	Kmek islemek, ardam islemek.
+#STAZE: 	Allaha (j.j.) sygynmak.
+#STB'AD: 	Akyldan uzak grmek, htimal bermezlik.
+#STBDAD: 	Dwleti halky zorluk bilen dolandyrmasy. Die g bilen dolandyrmak.
+#STDAD: 	Ukyp, baarnyk.
+#STDADAT: 	Ukyplar, baarnyklar.
+#STDRAC: 	1.Dereje-dereje begelmegi islemek 2.Erbet nietli adamlary edn zatlaryny Allahy (j.j.) ugruna etmesi.
+#STF: 	Tertip bilen goulan.
+#STFA: 	Wezipeden arylmak.
+#STFADE: 	Pedalanmak.
+#STFAZA: 	Feizlenmek, magnawy bereketler, magnawy boluluklary gelmegi.
+#STFHAM: 	Sorag berip dnmek, dnmek in sorag bermek.
+#TGAL: 	Megul bolmak, ilemek.
+#STFAR: 	Allahdan (j.j.) bagylanmagyy dilemek. Toba etmek.
+#STNA: 	Allahdan (j.j.) bagasyndan maddy we magnawy peda islemezlik. Mtligii dumazlyk.
+#STRAB: 	Ge galmak, haran galmak.
+#STRAK: 	Ylahy ayklyga gark bolmak, zden gemek.
+#THA: 	Id.
+#STHALE: 	tgemek, tgp balamak, baga hala gemek.
+#THA: 	Id.
+#THAR: 	Mehur bolmak, Hemme ki tanalmak.
+#STHARE: 	Bir ii hayrlydygyny a-da dldigini bilmek nieti bilen d grmek in uka gitmek.
+#STHDAM: 	Hyzmat ettirmek, iletmek.
+#STHFAF: 	Kieltmek, peseltmek, kemsitmek.
+#STHKAK: 	Hak gazanmak, hak etmek.
+#STHKAR: 	Kemsitmek, pes grmek, kem grmek.
+#STHRAC: 	Kbir azgylardan we szlemlerden u we ine manylary ykarmak.
+#STHSAL: 	ndrmek, hasyl almak.
+#STHSAN: 	Halamak, gowy grmek.
+#STHZA: 	Biri bilen oun edip gmenmek.
+#STKAMET: 	Dinimizi emir edii aly dogry bolmak, dogry aamak.
+#STKBAL: 	1.Gelejek zaman 2.Gelen adamy gary almak.
+#STKLAL: 	Hi kime bagly bolmazlyk, erkin bolmak.
+#STKLALYET: 	Garasyzlyk, erkinlik.
+#STKRA: 	Giilein maglumat edinmek, ary-ary hadysalardan umumy hkm ykarmak.
+#STKRAR: 	Kararlamak, erlemek.
+#STLA: 	aramak, guramak. Basyp almak.
+#ISTILAH: 	Bir szi gnmel manysynda dlde baga manyda ulanmak. Termin.
+#STLZAM: 	Gerek bolmak, gerekli hasap etmek.
+#STMA': 	Dilemek, eitmek.
+#STMAL: 	Ulanmak, pedalanmak.
+#STMDAD: 	ardam islemek, kmek islemek.
+#STMRAR: 	Dowamlylyk, dowam etmek.
+#STNAD: 	Daanmak, bil baglamak.
+#STNAS: 	wrenimek, ysnymak.
+#STNBAT: 	Bir szden gizlin manyny ze ykarmak.
+#STNCA: 	Nejasatdan arassalanmak.
+#STNKF: 	Kabul etmezlik. ekinip goulmazlyk.
+#STNSAH: 	Sahypalary azyp kpeltmek.
+#STNTAK: 	Gepletmek, grletmek.
+#STRAHAT: 	Dyn almak.
+#TRAK: 	rik bolmak, riklik.
+#STRHAM: 	Merhemet islemek.
+#STHAD: 	aat grkezmek.
+#STSKAL: 	Erbet grp halamaanlygyy bildirmek.
+#STSNA: 	1.Bir kadany daynda galmak 2.Bagalardan ary tutmak, ayrmak.
+#STTAFKRANE: 	Mhir we merhemet islen aly.
+#TYAK: 	rn gli isleg. Birini gresi gelmegi.
+#ST'ZAM: 	Ulaltmak, begeltmek.
+#SVE: 	wesia.
+#SYAN: 	Gary ykmak, gozgala etmek, Dnklik etmek.
+#'TA: 	Bermek, bag etmek.
+#TAAT: 	Adylany erine etirmek, boun bolmak.
+#TAB: 	Kemek, gaharly zlenmek.
+#TFA: 	Sndrmek.
+#THAM: 	Gnkrlemek, thmet atmak.
+#TBAR: 	1.Hormatlamak, abra 2.Bir lege gr.
+#TBAR: 	Bar diip kabul edilen, barlygy baga bir zat bilen deedirilip bilinen.
+#TDAL: 	Aa te gitmezlik a-da aa yza galmazlyk. Orta halda bolmak.
+#TKAD: 	Ynan, ynanmak.
+#TMAD: 	Ynam bilen baglanmak. Bir zada rekden ynanyp bil baglamak.
+#TNA: 	rn dykkatly bolmak, nsli bolmak.
+#TRAF: 	alyyny ayp atmak. Gizlin zadyny ayk atmaklygy kabul etmek.
+#TRAZ: 	Bir dnjni kabul etmezlik.
+#TRAZAT: 	itirazlar (bak TIRAZ).
+#TZAL: 	Arylmak, oldan ykmak.
+#TKAN: 	rn mkm we alysyz asalmak.
+#ITLAK: 	1.ksiz gomak, belli bir hala getirmezlik. 2.Umumyladyrmak.
+#TMAM: 	Tamamlamak, gutarmak.
+#TMNAN: 	Ynanmak, doly kanagatlanmak, bhesiz kararlylyk.
+#TTBA: 	Tabyn bolmak.
+#TTFAK: 	Birlemek, agyz birikdirmek.
+#TTHAD: 	Birlemek, birlik.
+#TTHAM: 	Gnkrlemek, thmet bilen gnkrlemek.
+#TTHAZ: 	"Kabul etmek, hasap etmek, ""eledir"" diip bakmak, taslamak".
+#TTKAN: 	Mkmlik.
+#ITTILA: 	Bilmek, maglumat.
+#ITTIRAD: 	Dzgn-nyzamlylyk, sagat aly nyzamly hereket. Yzly-yzyna nobat bilen tertipli dzlmek.
+#TTSAL: 	Bitiiklik, biri-birine baglylyk.
+#Y: 	Gowy.
+#YLK: 	Gowulyk, agylyk.
+#ZABE: 	Eretmek.
+#Z'AC: 	Birahat etmek, rege dmek.
+#ZAF: 	Bir zada gr, bir zada deedirmek bilen bilmek.
+#ZAH: 	Dndiri.
+#ZAHAT: 	Dndiriler.
+#ZALE: 	Ayrmak.
+#ZAM: 	Beikler. Beik ahsyetler.
+#Z'AN: 	Dnje, a, akyl, zehin.
+#IZDIRAB: 	Agyry, ynjy.
+#IZDIRAR: 	resiz, alasyz bolmak.
+#IZDIRAR: 	Mejbury, resiz agdada.
+#ZDVAC: 	lenmek.
+#ZDYAD: 	Artmak, kpelmek.
+#ZHAR: 	gr etmek, grkezmek.
+#ZN: 	Rugsat.
+#ZMHLAL: 	Bozulmak, perian bolmak.
+#ZN: 	Rugsat.
+#ZZET: 	Gadyr-gymmat, g. Hormat. Abra, Beiklik.
+#KAB: 	Gap.
+#KABA: 	Gdek.
+#KABAHAT: 	Kemilik, aly i.
+#KABARCIK: 	Kprjk, kiijek tolkunjyk.
+#KABH: 	Erbet, geliksiz, ayp.
+#KABL: 	aly, mmkin, bolup biler.
+#KABLE: 	Kowum, tapa.
+#KABLYET: 	Ukyp, baarnyk.
+#KABR: 	Gabyr.
+#KABR: 	Gabyr.
+#KBUS: 	Gorkun d. Gara basmak.
+#KABZ: 	Almak, tutmak.
+#KABZETMEK: 	Tutmak, almak.
+#KA: 	Ne.
+#KADAR: 	1.enli 2.aly.
+#KADDESALLAH: 	Allah (j.j.) mukaddes we mbrek elesin.
+#KADER: 	Allahy (j.j.) ezelden her bir barlygy, her bir hadysany ylmynda bolmagy.
+#KADM: 	Gadymy, kne zaman.
+#KADIN: 	Zenan, aal.
+#KADR: 	Hemme zada gji etn Allah (j.j.).
+#KDR: 	Gudrat eesi, Hemme zada gji etn Allah (j.j.).
+#KADRNAS: 	Gadyr-gymmaty biln.
+#KADR: 	Gadyr-gymmat.
+#KAFA: 	Kelle.
+#KAFES: 	Kapasa.
+#KF: 	eterlik.
+#KAFLE: 	olagy ynsanlar, olagy topar.
+#KFR: 	Kapyr. Allahy (j.j.) kabul etmen, imansyz.
+#KIT: 	Kagyz.
+#KH: 	Kwagt.
+#KAHHAR: 	Gli jezalar beren Allah (j.j.).
+#KHN: 	Paly.
+#KAHR: 	1.eiji, stn bolan 2.Zor bilen mejbur eden.
+#KAHRAMAN: 	Gahryman.
+#KAHT: 	Gytylyk.
+#KAHVALTI: 	Ertirlik nahary.
+#KADE: 	Kada, ol-relge, prinsip.
+#KAL: 	Ynanan, kayl bolan.
+#KAM: 	Aakda duran, bar bolan.
+#KNAT: 	lem, ahli barlyklar.
+#KAL: 	Geplemek, sz.
+#KAL': 	Goparmak.
+#KAL'A: 	Gala.
+#KALABALIK: 	Adamlary melei, dykylyyk. Kplik.
+#KALK: 	rek gysgynlyk, kl darlygy.
+#KALBETMEK: 	Bir haldan baga bir hala wrmek, tgetmek.
+#KALBOLMA: 	tgemek, baga hala wrlmek.
+#KALEM: 	Galam.
+#KLEN: 	Geplp, gepleip.
+#KALIB: 	Galyp.
+#KL: 	Geplemek bilen, sz bilen.
+#KALKALE: 	Harpy titredip okamak.
+#KAMI: 	Gamy.
+#KAMER: 	A.
+#KAMET: 	1.Bo 2.Namazy parzyndan  adylan azan.
+#KAN: 	Gan.
+#KANAAT: 	Kanagat.
+#KANAT: 	Ganat.
+#KANDIRMAK: 	Aldatmak.
+#KAPALI: 	apyk.
+#KAPAMAK: 	apmak, ummak.
+#KAPI: 	Gapy.
+#KAR: 	Gar.
+#KR: 	Peda, girdeji.
+#KARABET: 	akynlyk.
+#KARA: 	1.Gara 2.Toprak, er zni toprakly blmi.
+#KARAKOL: 	Parahatylygy goramak bilen wezipeli adamlary jay. Polisia blmi.
+#KARANLIK: 	Garakylyk.
+#KARAVANA: 	Nahar gazany.
+#KARBON: 	Uglerod, kmr.
+#KARI: 	an-olda zenan, aal.
+#KAR': 	Okyjy.
+#KARB: 	akyn.
+#KARNE: 	Bilinmen bir zat hakynda bir yarat, alamat.
+#KARN: 	Dwr, asyr.
+#KARTAL: 	Brgt.
+#KARYE: 	Oba.
+#KASAD: 	wmek in azylan ygyrlar. Kasydalar.
+#KASAVET: 	Kalby gatylygy, gapyllyk.
+#KASD: 	Belli bir maksat we niet, kast.
+#KASD: 	Bilkastlayn.
+#KSELS: 	allaky.
+#KASEM: 	Kasam.
+#KASDE: 	ygyr, beik ahsyetleri wlip azylan ygyr.
+#KF: 	Tze ay eden.
+#KASIR: 	Kk.
+#KSIR: 	Gysga, egsik, kemter.
+#KASIRGA: 	rn gli emal.
+#KASYYE: 	Gatylyk.
+#KASR: 	1.Kk 2.Gysgalyk.
+#KASRETMEK: 	Gysgaltmak.
+#KAT': 	Kesmek, ayrmak.
+#KAT': 	Asla, hi wagt.
+#KATARAT: 	Suw damjalary.
+#KAT'ETMEK: 	Kesmek, gysgaltmak.
+#KATI: 	Gaty.
+#KAT': 	Anyk.
+#KATIA: 	Anyk, anyk bolan.
+#KTB: 	Ktip.
+#KTL: 	Adam ldren.
+#KATILIK: 	Gatylyk.
+#KAT'YYET: 	Anyklyk.
+#KATL: 	ldrmek.
+#KATLAM: 	Bir erde kp adamy ldrmek. Herkesi gylydan geirmek.
+#KATMER: 	Gat-gat, gatlak-gatlak bolmak.
+#KATRE: 	Damja.
+#KAVAD: 	Kadalar, kanunlar.
+#KAVAK: 	Derek agajy.
+#KAVANN: 	Kanunlar.
+#KAVANOZ: 	e guty, ana kolba.
+#KAVGA: 	Dawa-jenjel.
+#KAV: 	Gli, kuwwatly.
+#KAVL: 	Sz.
+#KAVM: 	Kowum.
+#KAVL: 	Sz.
+#KAVLEN: 	Sz bilen.
+#KAVM: 	bak (kavim).
+#KAVRAYI: 	Alamak, dnmek ukyby.
+#KAVS: 	a. a eklinde egrilik.
+#KAVVAD: 	Ar-namyssyz, bigarat.
+#KAYBETMEK: 	itirmek.
+#KAYD: 	azmak, bellemek.
+#KAYDETMEK: 	Bellige almak, hasaba almak, azmak.
+#KAYID: 	klendirmek.
+#KAYI: 	Gay, deriden kemer.
+#KAYNAK: 	Gzba, balangy.
+#KAYYUM: 	Badan, soundan, tzeden bolmak aly hallardan tmiz we ezelden ebede enli hemie bar bolan Allah (j.j.).
+#KAZA: 	1.Kaderde azylanlary ze ykmagy 2.Wagtynda okalmadyk namazy sora okalmagy.
+#KAZAN: 	Gazan.
+#KZB: 	alany.
+#KAZYE: 	Hkm. karar.
+#KAZURAT: 	Hapa galyndylar, hapa, kirli zatlar.
+#KEBAR: 	Uly gnler.
+#KEBR: 	Beik, uly.
+#KEDER: 	Gynan, gam-gussa.
+#KED: 	Piik.
+#KEFE: 	Terezini bir tarapy.
+#KEFERE: 	Kapyr.
+#KEFETEYN: 	Terezini iki tarapy.
+#KEFFARET: 	Gnni bagylanmasy in ediln ybadat a-da amal.
+#KEHANET: 	Palylyk, gaypdan habar bermek.
+#KEHKEAN: 	edigen.
+#KEHRBAR: 	eki aratynlygy bolan bir da.
+#KELM: 	Sz. Ylahy sypatlary biri. Hikmet we mantyk esaslary bilen Allahy (j.j.) barlygyny we birligini we Yslamyeti dogrudygyny we hakykatyny wredn ylym.
+#KELMULLAH: 	Allahy (j.j.) szi.
+#KELB: 	t, kpek.
+#KELMAT: 	Szler.
+#KELME: 	Sz.
+#KELMETULLAH: 	Allahy (j.j.) szi.
+#KELL: 	Asla bele dl.
+#KEMAL: 	Kemiliksiz, kmillik.
+#KEMALT: 	Kmillikler.
+#KEMERBESTE: 	Kemer baglap tayn bolup duran. Tayn bolup emire garayp duran.
+#KEMK: 	Sk.
+#KEMMEN: 	San bouna az a-da kp bolmak.
+#KEMMYET: 	Mukdar, san, az a-da kp bolmak.
+#KEND: 	zi.
+#KENZ: 	Hazyna.
+#KERAMET: 	Allahy (j.j.) weli gullaryna beren adatdan daary hal-agdalary.
+#KEREM: 	agylyk, kmek, gadyr-gymmat.
+#KERM: 	Jomart,rn kp agylyk edn, eli ayk.
+#KERRAT: 	Birne gezek.
+#KERRE: 	Gezek, bir gezek.
+#KESAFET: 	Goulyk, dykyzlyk, gatylyk, galylyk.
+#KESB: 	1.Gazan, ilemek 2.Islen zadyy erine etirmge alymak.
+#KEF: 	ze ykarmak, bilinmen zady tapmak. Magnawy hakykatlary tapmak.
+#KESF: 	Goy, rn dykyz we gaty.
+#KEF: 	bak (kef).
+#KESRE: 	Kp sanly, bol. Blek-blek.
+#KESKN: 	Kesgir.
+#KEMEKE: 	Garma-garyyk, goh-galmagal.
+#KESRET: 	Kplk.
+#KEAF: 	Tze aylar eden.
+#KEVN: 	1.aradylan barlyklar 2.aradylan lem.
+#KEVN: 	aradylan zatlar bilen baglanyykly.
+#KEVSER: 	Jennetde bir howuz a-da dera.
+#KEYF: 	Kep.
+#KEYFYAT: 	Aratynlyklar. Bir zady hil aratynlyklary.
+#KEYFYET: 	1.Bir zady esasy we asly 2.Hil tadan aratynlyk, okary hilli.
+#KEZA: 	onu aly-da.
+#KBR: 	Ululyk, ze stndir dp zden hoal bolmak.
+#KBRT: 	Otly p, kkrt.
+#KBRYA: 	Azamat, Allahy (j.j.) azamaty we gudratyny her taraplayn ululygy.
+#KFAYET: 	Geregi mukdarynda bolmak. eterlilik.
+#KIL: 	Gyl.
+#KILIF: 	Hasyda bolsa bir zady daky rtgsi (guty, ehol we .m.).
+#KILINC: 	Gyly.
+#KILIN: 	Gyly.
+#KLSE: 	Hristianlary ybadathanasy.
+#KLK: 	Galam.
+#KILLET: 	Azlyk.
+#KILMAK: 	Etmek, erine etirmek.
+#KMYA: 	Himia.
+#KMYAGER: 	Himik, himiay.
+#KN: 	ke-kine.
+#KNAYAT: 	Kinaeler (bak KNAYE).
+#KNAYE: 	Bir zady mezetme oly bilen dndirmek. gr we gnmel dl-de alawly adylan sz.
+#KIRAAT: 	Okamak.
+#KRAM: 	Jomartlar, kerimler.
+#KRAMEN-KTBN: 	Gnleri we sogaplary azan perideler.
+#KRA: 	Kire.
+#KIRBA: 	Gamy.
+#KIR: 	ala, shra.
+#KIRMAK: 	Dwmek.
+#KISA: 	Gysga.
+#KISAS: 	1.Rowaatlar, hekaalar 2.Jenaat edeni eden jenaaty bilen zni jezalandyrmak.
+#KIIR: 	Gabyk, bir zady da zi.
+#KISKANLIK: 	Gabanjalyk.
+#KILA: 	Harby birikme, harby blm.
+#KSRA: 	ki zamanlarda Erany hkmdarlaryna berilen lakam.
+#KISSA: 	Rowaat, hekaa.
+#KIT'A: 	1.Yklym. Materik. Blm, para 2.Uly bolmadyk esgerleri harby blmi.
+#KTABET: 	azmak, ktiplik.
+#KTABULLAH: 	Allahy (j.j.) kitaby. Kuran.
+#KITAL: 	Swede iki tarapy biri-birini ldrmesi.
+#KTLE: 	Topbak, mek.
+#KITR: 	Ern km.
+#KIYAFET: 	Bir zady daky grni. Egin-eik, lybas.
+#KIYAM: 	1.Aak stnde durmak 2.Gozgala in aaga galmak.
+#KIYAMET: 	Dnni harap bolup, ahyret dnsinde tzeden derilmesi.
+#KIYAS: 	Deedirmek, iki zady biri-biri bilen garyladyryp deedirmek.
+#KIYASAT: 	Kyaslar. Deedirmeler.
+#KIYMET: 	Gadyr-gymmat, bir zady gymmaty.
+#KIYYE: 	1282 gr agyrlyk.
+#KZB: 	alan. alan szlemek.
+#KIZMAK: 	Gaharlanmak.
+#KOCA: 	1.Garry, auly 2.Beik, uly 3.r.
+#KOF: 	i bo.
+#KOKLAMAK: 	Ysgamak.
+#KOKU: 	Ys.
+#KOLAY: 	Asat.
+#KOLAYLIK: 	Asatlyk.
+#KLE: 	Gul.
+#KOMTE: 	Komitet. Gizlin jemgyetler.
+#KONFERANS: 	Konferensia.
+#KONMAK: 	erlemek, gonmak, gomak.
+#KONUMAK: 	Geplemek.
+#KE: 	Bur.
+#KOMAK: 	Ylgamak.
+#KT: 	Erbet, aramaz.
+#KTLK: 	Erbetlik, aramazlyk.
+#KY: 	Oba.
+#KOZMORAFYA: 	Astranomia.
+#KUBBE: 	Gmmez.
+#KUBH: 	Gn. Erbet i.
+#KBRA: 	Beik, uly, rn beik.
+#KUBUR: 	Gabyrlar.
+#KCK: 	Kiijek.
+#KK: 	Kii.
+#KKLK: 	Kiilik.
+#KUDDS: 	Tmiz, arassa we tmizlikleri aradan manysynda Allahy (j.j.) ady.
+#KUDRET: 	G, kuwwat. Gudrat.
+#KUDS: 	Mukaddes, tmiz.
+#KUDSYET: 	Mukaddeslik. Tmizlik. Pklik.
+#KDURET: 	1.Goulyk. Bulanaklyk 2.Gagy-gam.
+#KFFAR: 	Kapyrlar. Yslamyeti inkr edenler.
+#KFR: 	Dini hakykatlaryny kabul etmezlik. Inkr etmek.
+#KFRAN: 	Imansyzlyk, krszlik.
+#KFR: 	bak (kfr).
+#KFV: 	De, meze, misli.
+#KLAH: 	Kellegap, taha, telpek.
+#KLE: 	Uly blek eklinde guulan metal.
+#KULE: 	Bana, di.
+#KLFET: 	Kynylyk, klpet.
+#KLL: 	Btn, hemme, kp. Bleklerden emele gelen bir bitewi.
+#KULLANMAK: 	Ulanmak.
+#KLL: 	Umumy, bleklerden emele gelen.
+#KLLYAT: 	1.Bir azyjyny btin eserleri. 2.Hemmesi, bary.
+#KLLYE: 	Umumylyk.
+#KLLYET: 	Umumylyk, gurap alyjylyk.
+#KULB: 	Kalplar, rekler.
+#KULBECK: 	Httjek, kiijek ja. Kiosk. Butka.
+#KUM: 	Gum.
+#KUMANDAN: 	Serkerde, Komandir.
+#KUMAR: 	Humar.
+#KUMA: 	Mata.
+#KMMELN: 	Kmiller.
+#KN: 	"""bol"" manysynda emir".
+#KNGN: 	Suw turbalary, suw kanallary.
+#KNH: 	Bir zady asly, zeni, dbi.
+#KNUZ: 	Hazynalar.
+#KURB: 	akynlyk.
+#KURBYET: 	akynlyk.
+#KRE: 	Togalak jisim.
+#KUREY: 	pygamberimizi (ASM) tapasy.
+#KREYVAT: 	kiijek togalak jisimler.
+#KRS: 	Ary aagynda bir asman gatlagy.
+#KURTARMAK: 	Halas etmek.
+#KURT: 	Guruk, gurt. Mjek.
+#KURTULMAK: 	Halas bolmak.
+#KURU: 	Gury.
+#KURULMU: 	Gurulan, dikilen.
+#KURN: 	Asyrlar. Dwrler.
+#KURU: 	Tee.
+#KAD: 	Amak, ay.
+#KSMEK: 	kelemek, gaty grmek.
+#KSUF: 	Gn tutulmasy.
+#KSUFAT: 	Gn tutulmalary, garalmalar.
+#KUSUR: 	Kemilik, nogsanlyk.
+#KUSURAT: 	Kemilikler, nogsanlyklar.
+#KUT: 	Imit, azyk.
+#KUTB: 	1.Dnni gnorta we demirgazyk ulary, poluslary 2.Uly wlia.
+#KTLE: 	Bleklerden dzlen topbak.
+#KUTR: 	Tweregi merkezinden geip de ik bln yzgy.
+#KTB: 	Kitaplar.
+#KUTUB: 	Uly wlia.
+#KTBHANE: 	Kitaphana.
+#KTK: 	Hasaba alynan esasy kitap.
+#KUVA: 	1.Gler, kuwwatlar 2. Dugular.
+#KUVVE: 	1.Kuwwat, g 2.Dugy. Ukyp.
+#KUYU: 	Guy.
+#KUYUD: 	kler, ertler.
+#LAKAL: 	I azy, hi bolmanda.
+#LAFZ: 	Sz.
+#LAFZAN: 	Szlemek bilen, szlp.
+#LAIM: 	eri aagyndan gen suw kanaly.
+#LHKA: 	Gomaa, gomaa azgy, hat.
+#LAHM: 	Et.
+#LAHUT: 	Ylahy lem bilen baglanyykly.
+#LK: 	Dini esaslaryny, kanunlaryny kabul etmn dolandyrylan dwlet sistemasy.
+#LAN: 	Lagnatlanan, azgarylan, kowulan.
+#LKAYD: 	Biparh, bir zada gary biparh bolmak.
+#LKN: 	Emma, ne.
+#LM: 	Kuran elipbiini igrimi altynjy harpy.
+#LMBA: 	Lampa, yra.
+#LMERU': 	Gadagan, erigata gabat gelmen.
+#LANET: 	Lagnat, igren.
+#LE: 	L.
+#LSYYEMA: 	Hususan, aratynam.
+#LATF: 	umak, nzik, irin.
+#LATFE: 	1.Magnawy dugy 2.Sz bilen oun edip degimek.
+#LYEMUT: 	lmen, dowamly bar bolan.
+#L-YETECEZZA: 	Blnmen, bleklere arylmaan.
+#L-YETENAH: 	Sosuz.
+#LYEZAL: 	ok bolmaan, arylmaan.
+#LAYHA: 	Taslama.
+#LZIM: 	Gerek.
+#LEBBEYK: 	Ba stne, emriize tabyn bolaryn.
+#LEHNDE: 	Onu pedasyna.
+#LEHVYAT: 	Gn bolan ounlar we gmenjeler.
+#LEKE: 	Tegmil.
+#LEM'A: 	alpyldy, Gn we yldyz aly alpyldamak.
+#LEMAAT: 	Lemalar, alpyldylar.
+#LEMHA: 	Gz ayp umasy salym. yldyrymy bir gezek akmasy.
+#LEMYEZEL: 	Arylmaz, baky, hemielik.
+#LETAFET: 	Holuk, gzellik, nziklik, irinlik.
+#LETAF: 	1.ne magnawy dugular 2.Gzellikler, gowulyklar.
+#LEVAZIM: 	Gerek zatlar.
+#LEVAZIMAT: 	Gerek zatlar.
+#LEVH: 	azgy, surat, diwara asylan azgy a-da surat.
+#LEVN: 	Rek.
+#LEYL: 	Gije.
+#LEYL: 	Gijeki.
+#LEZAZ: 	Lezzetler.
+#LEZZ: 	Lezzetli.
+#LBAS: 	Lybas, egin-eik.
+#LKA: 	Gowumak. Gabat gelip tapymak.
+#LLLAH: 	Allah (j.j.) in.
+#LSAN: 	Dil.
+#LSE: 	Lise.
+#LSTE: 	Sanaw azgysy (spisok). List.
+#LVECHLLAH: 	Die Allah (j.j.) in.
+#LYAKAT: 	Layk bolmak.
+#LZTH: 	zi, gnden-gn zi in.
+#LOCA: 	Kiijek otag, hjre.
+#LAB: 	Tklk. Simn agyzdan gelen imit.
+#LB: 	Bir zady ii. zeni.
+#LGAT: 	Sz, kelime. Szlk.
+#LMEY'A: 	Kiijek alpyldy, azajyk yyk.
+#LMME: 	Waswasa.
+#LTF: 	Gowulyk, agylyk.
+#LTFEN: 	Gowulyk bilen, agylyk bilen.
+#LTUF: 	Gowulyk, agylyk.
+#LZUM: 	Gerek.
+#M: 	Suw.
+#MAABD: 	Ybadat ediln erler.
+#MAADN: 	Magdanlar, metallar.
+#MAALGAYR: 	Bagasy bilen bilelikde.
+#MAL: 	Beik pikir, uur many.
+#MAALFTHAR: 	Busan bilen.
+#MALYAT: 	Beik pikirler, uur manylar.
+#MAALKFAYE: 	eterlik bolmak bilen bilelikde.
+#MAN: 	Manylar.
+#MAARF: 	1.grenmek bilen gazanylan ylym 2.Bilim ministirligi.
+#MAA: 	 haky, alyk.
+#MAATTEESSF: 	Gynansak-da.
+#MABED: 	Ybadat ediln er. Metjit.
+#MABEYN: 	Arasy, iki tarapy arasy.
+#MABUD: 	zne ybadat edilen Allah (j.j.).
+#MACERA: 	Waka, bolup geen waka.
+#MACUN: 	Hamyr goulygyndaky derman, maz. Birne maddany ogrulan ekili.
+#MADDEPEREST: 	Materialist.
+#MADDYAT: 	Maddy barlyklar.
+#MADDYE: 	Madda bolan.
+#MADDYYUN: 	Materialist.
+#MA'DELE: 	Adalat eri.
+#MADEM: 	ele bolsa, ele bolan bolsa.
+#MADEN: 	Magdan.
+#MADENYAT: 	Magdanlar, metallar.
+#MADER: 	Ene, eje.
+#MADRUB: 	1.Urulan 2.Goulan.
+#MADUM: 	ok bolan, ok.
+#MFHA: 	Iindkiler. Bir zady iindkiler.
+#MAARA: 	Gowak.
+#MADUB: 	Gazaba duar bolan.
+#MAFRET: 	Allahy (j.j.) bagylamasy.
+#MALUB: 	eilen.
+#MALUBYET: 	eilmek, eili.
+#MARB: 	1.Gnbatar 2.Agam namazyny wagty.
+#MARUR: 	Ulumsy, men-menlik edn.
+#MAZ: 	Mayz, i, beni.
+#MAHALL: 	er.
+#MAHALLE: 	herleri iindki aay erleri bir blegi, etrapa (kwartal).
+#MAHBUB: 	Slen.
+#MAHBUBAT: 	Slenler.
+#MAHBUBYET: 	Slmeklik.
+#MAHCUB: 	Utanan, utanja.
+#MAHDUD: 	kli, klendirilen.
+#MAHDUDYET: 	klilik.
+#MAHDUM: 	Ogul, zne hyzmat ediln.
+#MAHF: 	Gizlin.
+#MAHFUZ: 	1.Goralyp saklanan 2.at tutulan.
+#MAHR: 	Baarja, ii ussady.
+#MAHYET: 	Bir zady asly, esasy. Bir zady nmeden ybaratdygy, hakykaty.
+#MAHKEME: 	Kazyet.
+#MAHKM: 	Hkm edilen. Jezalandyrylan, Tussag.
+#MAHLUK: 	aradylan.
+#MAHLUKAT: 	aradylanlar.
+#MAHLUKIYET: 	aradylmaklyk.
+#MAHLUT: 	Buladyrylan, bulayk.
+#MAHMUD: 	wlen.
+#MAHPUS: 	Tussag edilen.
+#MAHRE: 	Ses we harplary agyzdan ykan eri. ykylan er.
+#MAHRUT: 	Konus eklinde.
+#MAHER: 	Kyamatda tzeden direldilip toplanyljak er.
+#MAHSUL: 	nm, hasyl.
+#MAHSULT: 	nmler, hasyl bolan zatlar.
+#MAHUF: 	Howply, gorkuly.
+#MAHV: 	Harap bolmak, ok bolmak, ykylmak.
+#MAHVYET: 	Pespllik.
+#MAHZ: 	Hut zi, sap.
+#MAHZEN: 	Hazyna aly zatlary saklanan er. Ammar.
+#MAHZUN: 	Gamly, gussaly.
+#M: 	Suwuk, suwuk maddalar.
+#MADE: 	Saak.
+#MAET: 	Eklen, gzeran.
+#MAKAM: 	Dereje, wezipe, maksat.
+#MAKAMAT: 	Makamlar (bak makam).
+#MAKARR: 	Kararly er. Merkez.
+#MAKASID: 	Maksatlar.
+#MAKBUL: 	Kabul edilen, halanan.
+#MAKBULYET: 	Kabul edilmeklik.
+#MAKDURAT: 	1.Takdyr edilenler, 2.G we kuwwat.
+#MA'KES: 	Serpikn er, ana.
+#MAKNE: 	Mehaniki desga.
+#MAKNST: 	Mainist.
+#MAKSUD: 	Islenn netije, maksat.
+#MAKTUL: 	ldrlen.
+#MAKS: 	Ters.
+#MALAYAN: 	Pedasyz, biderek. Biderek, erliksiz grr.
+#MLK: 	Ee.
+#MA'LULYET: 	Hassa bolmaklyk.
+#MA'LUL: 	Hassa, mayp.
+#MALM: 	Belli bolan, bilinn, mlim.
+#MALMAT: 	Maglumat.
+#MMELEK: 	Elidki bar maly.
+#MA'MUR: 	Abadanladyrylan, bejerilen.
+#MANA: 	Many.
+#MANCINIK: 	Kne zamanlarda agyr dalary atmak in ulanylan arag enjamy.
+#MANDAL: 	Saklamak wezipesini erine etiren.
+#MANEND: 	Meze, tay, aly.
+#MANEVRA: 	Manowr.
+#MAN': 	Psgelilik. Yza gataran, psgel bolan.
+#MANA: 	Psgel bolan zat.
+#MANTIK: 	Logika. Dogry pikirlenmek we dogry netije ykarmaklygy dzgnlerini wrenn ylym.
+#MANZARA: 	Bir zady daky grni.
+#MANZUM: 	Tertip-dgnli, legli ygyr.
+#MANZUME: 	1.Sistema 2.Tertipli, legli azgy, ygyr.
+#MARAZ: 	Kesel, hassalyk.
+#MARFET: 	1.Allahy (j.j.) bilmek we tanamak 2.Bilmek, bir zady uur bilmek we tanamak.
+#MARFETULLAH: 	Allahy (j.j.) atlary we sypatlary bilen tanamak.
+#MRIK: 	Dinsiz, hak dinden ykan.
+#MARUF: 	Bilinen, tanalan. Mehur.
+#MARUZ: 	Duar.
+#MARZ: 	Razy bolunan, halanan.
+#MARZYAT: 	Allahy (j.j.) razy bolan hal-hereketleri.
+#MALLAH: 	Allahy (j.j.) halan zady.
+#MSADAK: 	Bir sz a-da bir habary dogrudygyny tassyk edn aratynlyk.
+#MASARIF: 	ykdajylar. Sarp edilenler.
+#MASARIFAT: 	ykdajylar. Sarp edilenler.
+#MASDAR: 	1.Her bir zady sudur edn eri 2.Sz gelip ykan kki.
+#MASDUK: 	Tasdyk edilen, dogrudygy kabul edilen.
+#MASVA: 	Allahdan (j.j.) baga hli barlyklar.
+#MASYET: 	Gn, emre boun bolman ikilik etmek.
+#MASLAHAT: 	Peda, pedasy degmek.
+#MASNU: 	Sungatly aradylan zat, sungat eseri.
+#MASNUAT: 	Sungatly asalan eserler.
+#MASRAF: 	ykdajy. Sarp etmek.
+#MARIK: 	Gndogar.
+#MASS: 	Emmek.
+#MAUK: 	Maguk, ayk bolan.
+#MASUM: 	Bign, gnsiz.
+#MASUMYET: 	Gnsizlik, bignlik.
+#MATBA': 	aphana.
+#MATBAA: 	aphana.
+#MATBAH: 	Ahana.
+#MATBU: 	ap edilen eser.
+#MATBUAT: 	ap edilen neriat.
+#MATEM: 	Matam, as.
+#MATLAB: 	slenen, talap edilen.
+#MATLA': 	Gn a-da yldyzlary dogan eri.
+#MATLUB: 	Talap edilen, islenen zat.
+#MATLUBAT: 	Talap edilenler, islenenler.
+#MATMAH: 	Tama edilen zat, harsylyk bilen gz dikilen zat.
+#MATRUD: 	Kowulan.
+#MATUF: 	Degili. Gnkdirilen. kelen.
+#MAT'UMAT: 	Tagamlar. Iiln zatlar.
+#MATRD: 	Ygtykatda hak mezhep we ol mezhepden bolan.
+#MATV: 	Drlenen, saralan.
+#MYE: 	Maa, gnezlik.
+#MAY: 	Suwuk maddalar.
+#MAYA: 	Suwuk maddalar.
+#MAZARRAT: 	Zyanlar.
+#MAZHAR: 	1.Bir zady grnp ze ykan eri 2.Ee bolmak.
+#MAZ: 	Geen zaman, ten zaman.
+#MAZYAT: 	Geen zamanlar.
+#MAZLUM: 	zne zulum edilen.
+#MAZRUF: 	Saralyp saklanyp goulan.
+#MAZUR: 	z islegini we gjni daynda ze ykan, alylykda gnsiz bolan.
+#MEAD: 	Ahyret.
+#MEAL: 	Gygaa many, many.
+#MEAYB: 	Ayplar, kemilikler.
+#MEBAD: 	Balangylar.
+#MEBAHS: 	Mowzuklar, temalar.
+#MEBDE': 	Balangy.
+#MEBHAS: 	Blm. Bir mesel degili edilen grr.
+#MEB'US: 	1.li, pygamber 2.Deputat.
+#MEBZUL: 	Arzan, bol.
+#MEBZULYET: 	Arzanlyk, bolulyk.
+#MECAL: 	G-kuwwat.
+#MECAZ: 	Bir szi gnmel z manysynda dl-de ol sze meze baga manyda ulanmak.
+#MEHUL: 	Bilinmen. Belli bolmaan.
+#MECHURE: 	Demii saklap sesi ykmagy bilen okalan harplar.
+#MECLUB: 	Bir zada baglanan, ayk.
+#MECMA': 	Jemlenilmeli er.
+#MECMU: 	Jem edilen. Toplanan, hemmesi.
+#MECMUA: 	1.Birne temalary znde jemlen kitap 2.Birne zatlary jemlenmeginden drn netije.
+#MECNUN: 	Dli. Dldirn.
+#MECRA: 	Akym, suwu akan oly, gidi ugry.
+#MECUS: 	Otparaz.
+#MECZUB: 	1.Bagasyny tsiri bilen hereket halynda bolan 2.Allah (j.j.) sgsi bilen znden geen.
+#MEDAR: 	1.Sebp 2.Hereket ediln er, hereket ediln ugur.
+#MEDAYH: 	wgler.
+#MEDH: 	wgi, wmek.
+#MEDH: 	wgi, wmek.
+#MEDYUN: 	Bergili.
+#MEFAHR: 	Beik we magnawy gymmatlyklary in wnmge we busanmaga layk zatlar.
+#MEFHAR: 	wnmge, busanmaga sebp bolan zat.
+#MEFHUM: 	Many, dnlen many.
+#MEFKUD: 	Tapylmaan, iten.
+#MEFKRE: 	Dnje, ynan.
+#MEFTUN: 	Ayk, bir zada berk baglanan.
+#MEHAFETULLAH: 	Allahdan (j.j.) gorkmak.
+#MEHARET: 	Ussatlyk, baarjalyk.
+#MEHARC: 	Mahrajlar. Daaryk ykylan er.
+#MEHASN: 	Gzellikler, gzel ahlak.
+#ME'HAZ: 	Bir zady gzbay.
+#MEHMUSE: 	Okalanda demi akyyny saklaman okalan harplar.
+#MEKADR: 	Mukdarlar.
+#MEKK: 	Dokama desgasyny plerini dzn bir guraly.
+#MEKR: 	Duzak.
+#MEKREME: 	Hdr-kerem eri. Sahylyk. Jomartlyk.
+#MEKRUH: 	Dinde halanmaan amal.
+#MEKTUB: 	azgyly kagyz, hat.
+#MEKTUBAT: 	Hatlar, azgylar.
+#MEL'ABE: 	Nebsi biderek arzuwlary in gmenje eri.
+#MELAKE: 	Perideler.
+#MELAKETULLAH: 	Allahy (j.j.) perideleri.
+#MELCE: 	Sygynmak in er, goranmak in er.
+#MELEK: 	Peride.
+#MELEKE: 	1.Ukyp, baarjalyk 2.Bir zady kp gatalap wreniip endik halyna gelmesi.
+#MELEKT: 	1.Barlyklary Ylahy atlara degili i zi 2.Perideler lemi.
+#MELFUZ: 	Adyly, okaly.
+#MELK: 	Hkmdar, mlik.
+#ME'LUF: 	wreniilen.
+#MEL'UN: 	Melgun.
+#MEMAT: 	lm.
+#MEMDUH: 	wlen. Halanan.
+#MEMLEKET: 	urt, lke.
+#MEMLUK: 	Gul. Hyzmatkr.
+#MEMLUKYET: 	Gululyk. Gul eeilik.
+#MEMNU: 	Gadagan.
+#MEMNU': 	Gadagan.
+#MEMNUN: 	Hoal, at.
+#MEMNUNYET: 	Hoallyk, hoal bolmaklyk.
+#MEMSUH: 	Geliiksiz we betnyan ekile wrlen.
+#MEMUR: 	Bir i bilen wezipeli adam. Dwlet igri.
+#MEMURN: 	Memurlar (bak MEMUR).
+#MEMURYET: 	Memurlyk (bak MEMUR).
+#MEMZUC: 	Biri-birini iine giren, garylyan.
+#MEN: 	Psgelilik.
+#MEN': 	Psgelilik.
+#MENAB: 	Gzbalar, zatlary dren gzbalary.
+#MENAF': 	Pedalar.
+#MENAFZ: 	Howa ekmek in deikler. Dem almak in kiijek penjireler.
+#MENAHC: 	Ayk we gii ollar.
+#MENAM: 	Uky. D.
+#MENAZL: 	Menziller, duralgalar.
+#MENAZIR: 	Seir ediln gzel erler. Owadan grnler.
+#MENBA: 	Gzba, balangy.
+#MENBA': 	Gzba, balangy.
+#MENDL: 	Elaglyk.
+#MEN'ETMEK: 	Gadagan etmek, gatarmak, psgel bolmak.
+#MENFAAT: 	Peda, pedalar.
+#MENFAATPEREST: 	Pedake.
+#MENFEZ: 	Dem alar aly kiijek penjire. Howa girer aly deik.
+#MENF: 	1.Negatiw, bir zady erbet tarapy, ndogry tarapy 2.Srgn edilen.
+#MENFUR: 	igrenilen, halanmaan.
+#MENKUL: 	1.Agyzdan-agyza geip gelen, dilden-dile adylyp gelen 2.Bir erden baga bir ere grilen a-da grip bolan.
+#MENNAN: 	Gullaryna bol nygmatlar beren we agylyklar eden Allah (j.j.).
+#MENE: 	Gzba, balangy.
+#MENSUB: 	Baglanyykly. Bir zada a-da bir adama bagly.
+#MENSUC: 	Dokalan.
+#MENSUCAT: 	Dokalanlar.
+#MENSUH: 	Hkmi atyrylan.
+#MENUR: 	Neir edilen, aradylan.
+#MENZL: 	Dln er, duralga eri.
+#MERAK: 	1.Bilesigelijilik 2.Gagy.
+#MERAK-AVER: 	Gyzyklandyryjy.
+#MERAKB: 	Ulaglar, mnln ulaglar.
+#MERAM: 	Maksat. Myrat. Isleg-arzuw.
+#MERASM: 	Resmi reler, dabaralar.
+#MERATB: 	Mertebeler.
+#MERAYA: 	Analar.
+#MERBUT: 	Bagly, baglanan. Arabaglanyykly.
+#MERC: 	Buladyrmak, bozmak.
+#MERC: 	Bir islegi erine etirmek in z tutulan er. zne baglanylan.
+#MERCYET: 	z tutuljak makam eesi bolmaklyk.
+#MERCUH: 	stn tutulmaan, znden stni bar bolan.
+#MERDUD: 	Ret edilen. Kabul edilmedik. Kowulan.
+#MERGUB: 	Kplik tarapyndan islenilen, halanan.
+#MERHABA: 	"hogeldiiz a-da ""ertiriiz hayrly"" aly salamlamak szi".
+#MERHEM: 	Melhem.
+#MERHUM: 	len. zne rahmet edilen.
+#MERKEB: 	Ulag. Eek.
+#MERV: 	Rowaat edilen.
+#MERZUKIYET: 	Ryzyklanmak.
+#MESABE: 	Dereje, makam. erinde.
+#MESAFE: 	Aralyk, uzaklyk.
+#MEAGL: 	Iler. Megulietler.
+#MEAHR: 	Mehurlar.
+#MESA: 	Ilemek.
+#MESAB: 	Musybatlar, belalar, kynylyklar.
+#MESAL: 	Meseleler.
+#MESK: 	Gnkdirilen er, maksat.
+#MEAKKAT: 	Muakkat, kynylyk.
+#MESALH: 	Pedalar, pedaly netijeler.
+#MESALK: 	ollar, relgeler.
+#MEARB: 	Dnjeler, relgeler. Merepler.
+#MEAYH: 	ehlar. Pirler.
+#MESCD: 	Mesjit.
+#MEEGH: 	Gyrymsy agaly tokalyk.
+#MESEL: 	Nakyl, kiijek hekaa.
+#MESEL: 	Mysal in.
+#MEELK: 	Gyrymsy agaly tokalyk.
+#MEGALE: 	Megul bolmak, ilemek, bo durmazlyk.
+#MEHER: 	Sergi.
+#MEHERGH: 	Sergi eri.
+#MEHUD: 	Grlen, aatlyk edilen.
+#MEHUDAT: 	Grlenler. wlyleri magnawy lemlerde hakykatlary grmeleri.
+#MEHUDYET: 	Grnmeklik.
+#MEET: 	Isleg, erk. Islen zadyy edip bilmek.
+#MEHAT: 	Dini iler merkezi.
+#MESL: 	Mezei, misli.
+#MESREGH: 	Geziln er.
+#MESRE: 	Geziln er.
+#MESKEN: 	, aalan er.
+#MEKUK: 	bheli.
+#MEKR: 	kre layk bolan.
+#MESLEK: 	1.ol, relge, usul 2.Sungat, kr.
+#MESMUAT: 	Eidilenler.
+#MESNED: 	Daanar aly erler. Daan.
+#MESNEV: 	ygyry bir grni.
+#MEREB: 	Magnawy dnje we hal-hereket relgesi.
+#MERU: 	Dine layk, erigata layk.
+#MERU': 	Dine layk, erigata layk.
+#MESRUR: 	at, adyan.
+#MESRURYET: 	atlyk, adyanlyk.
+#MERUTYET: 	Dwlet olbaylygy bilen halkdan dredilen mejlis bilen bilelikdki dwlet dolandyrylyy.
+#MESS: 	Degmek, apymak.
+#MEST: 	Joup zden gemek, mes bolmak.
+#MESTRE: 	rtlen, apylan.
+#MESTURYET: 	rtlmeklik, gizlinlik.
+#MES'UD: 	Bagtyar, bagtly.
+#MES'UDYET: 	Bagtyarlyk.
+#MES'UL: 	Jogapkr.
+#MES'ULYET: 	Jogapkrilik.
+#ME'UM: 	aramaz. Betbagt.
+#ME'UR: 	A etirilen, duulan, bilinen.
+#META': 	Gymmatly mal, swda harydy.
+#METAL': 	Gn we ay dogan erleri we wagtlary.
+#METALB: 	slegler, arzuwlar, talap ediln zatlar.
+#METANET: 	Sarsylmazlyk, berklik, gorkup-ekinmezlik.
+#METN: 	1.Berk, kuwwatly, sarsylmaz 2.Tekst.
+#METN: 	1.Berk, kuwwatly, sarsylmaz 2.Tekst.
+#ME'VA: 	er, mekan.
+#MEVADD: 	Maddalar.
+#MEVAKIF: 	Durulmaly erler, durulan er.
+#MEVALD: 	1.Doglan erler, doglan wagtlar 2.Barlyklar, drnler, doglanlar.
+#MEVAN': 	Psgelilikler.
+#MEVAT: 	Jansyz zatlar, ller.
+#MEVAZN: 	Tereziler, legler.
+#MEVCE: 	Tolkun.
+#MEVCUD: 	Bar bolan, barlyk.
+#MEVCUDAT: 	Barlyklar.
+#MEVCUDYET: 	Barlyk.
+#MEVHUM: 	Hakykat dl-de hayalda taslanan, hyaly. Wehim.
+#MEVK: 	er, makam, mertebe, dereje.
+#MEVKIF: 	Durulan er, duralga. Blm.
+#MEVL: 	Allah (j.j.), Rab. Gorajy.
+#MEVSM: 	Mwsm, pasyl.
+#MEVSUF: 	Aratyn bir waspy, bir sypaty bolan. Bir aratynlygy bolan.
+#MEVT: 	lm.
+#MEVT-LD: 	li aly.
+#MEVZU: 	1.Mowzuk, tema 2.Hakykaty bolmaan, dzme.
+#MEVZUN: 	legli, deagramly, tertipli.
+#MEVZUNYET: 	leglilik, deagramlylyk.
+#MEYELAN: 	Bir zada meil etmek, islemek. Meil.
+#MEYL: 	sleg, meil.
+#ME'YUS: 	Umytsyz.
+#ME'YUSYET: 	Umytsyzlyk.
+#MEYVE: 	Miwe.
+#MEYYAL: 	rn islegli, rn meilli.
+#MEYYT: 	Met, li.
+#MEZAHB: 	Mezhepler.
+#MEZAHM: 	Kynylyklar, zhmetler.
+#MEZAHR: 	1.Zatlary grnn erleri 2.Glli bakjalyk.
+#MEZK: 	1.Datmak, tagam 2.Magnawy lezzet.
+#MEZALM: 	Zulumlar, haksyzlyklar, ezetler.
+#MEZAR: 	Mazar, gabyr.
+#MEZAYA: 	agylyklar, gowulyklar.
+#MEZBUH: 	Damagy alynan, soulan.
+#MEZC: 	Biri-birine garydyrmak.
+#MEZHEB: 	Gidiln ol, relge. Dini esaslarynda bir bolmak bilen birlikde ikinji derejeli meselelerde kbir tapawutlyklary bolan mjtehidleri ollary.
+#MEZHER: 	Gllik.
+#MEZYET: 	Gowulykda, agylykda tapawutlylyk aratynlygy.
+#MEZKR: 	Adylyp geilen, okarda adylyp geilen. Zikr edilen.
+#MEZMUM: 	azgarylan, ayplanan. Erbet.
+#MEZRAA: 	Ekin eri.
+#ME'ZUN: 	Rugsatly.
+#MDE: 	Garyn, agazan.
+#MFTAH: 	Aar.
+#MHENK: 	leg day, leg guraly.
+#MIH: 	.
+#MHMANDAR: 	Myhman kabul edn.
+#MHRAB: 	Metjitde ymamy namaz okaan eri.
+#MHRAK: 	1.Hereket merkezi 2.akyjy.
+#MHVER: 	er aryny oky.
+#MKL: 	Drt sany uly peridni biri.
+#MKDAR: 	Mukdar.
+#MKYAS: 	leg guraly, leg.
+#MLEL: 	Milletler.
+#MM: 	Arap elipbiini bir harpy.
+#MMAR: 	Arhitektor.
+#MNARAT: 	Minaralar.
+#MNBER: 	Metjitde hutba okalan er.
+#MNHAC: 	ol, relge , usul.
+#M'RAC: 	Adatdan daary bir agdada Allah (j.j.) hz. pygamberi (ASM) btin asmanlary gezdirip, grkezip, z huzuruna alyp geplemesi.
+#MR'AT: 	Ana.
+#MR: 	Dwlete degili, dwleti maly.
+#MSAFR: 	Myhman.
+#MSAFRHANE: 	Myhmanhana.
+#MSAK: 	ertnama. Sz bermek. Kasam etmek.
+#M'AR: 	Ondan biri.
+#MSBAH: 	Lampa, yra.
+#MSL: 	Misli, mezei.
+#MSLL: 	aly, onu aly.
+#MISIR: 	1.Msr 2.Mekgejwen.
+#MSKAL: 	4,5 gr legdki agyrlyk.
+#MKT: 	Gl yra, iine lampa goulan er.
+#MSKN: 	Misgin, rn garyp, alta.
+#MSMAR: 	, gazyk.
+#MSTAR: 	Lineka.
+#MZAC: 	Hsiet, aradylydan bar bolan aratynlyk.
+#MZAN: 	Terezi.
+#MUACCEL: 	Nagt, derrew berilen a-da derrew erine etirilen.
+#MUACCZ: 	Birahat ediji.
+#MUAHEDE: 	ertnama.
+#MUAHHAR: 	Soa goulan.
+#MUALECE: 	1.Derman ulanmak 2.Bir ie girimek.
+#MUALL: 	Beik, uly, belent.
+#MUALLAK: 	Bolukda duran, asylan.
+#MUALLEM: 	Tlim alan, tlimli.
+#MUALLM: 	Mugallym.
+#MUAMELT: 	Resmi iler, hereketler.
+#MUAMELE: 	Amal etmek, hal-hereket.
+#MUAMMA: 	Dnilmesi we zlmesi kyn bolan.
+#MUANND: 	Kejir.
+#MUARAZA: 	Gary ykmak, ekelemek.
+#MUARIZ: 	Gary ykan.
+#MUARR: 	Pk, tmiz.
+#MUARRF: 	Taryp ediji, ol grkeziji. Dndiriji.
+#MUAERET: 	Bilelikde, agzybir, bagtly aadan baglanyyklar, gatnayklar.
+#MUATTAL: 	Terk edilen, ulanylmajak hala gelen.
+#MUATTIL: 	siz eden, ie aramajak hala getiren.
+#MUAVENET: 	ardam, kmek.
+#MUAYYEN: 	Belli, belli bolan.
+#MUAZZAM: 	Beik.
+#MUAZZEZ: 	rn hormatly, abraly, slen.
+#MBADELE: 	Bir zady baga bir zat bilen alymak.
+#MUBAH: 	Gn a-da sogap bolmaan amal.
+#MBAHASE: 	Geplemek, grr etmek.
+#MBAHAT: 	Mbahlar (bak MBAH).
+#MBALAA: 	Bir zady z bolundan artykma a-da kem grkezmek. Hetden amak.
+#MBAREK: 	Bereketli, hayrly.
+#MBAREZE: 	ekeleik, dawa-jenjel, urumak.
+#MBAERET: 	Girimek, balamak.
+#MBAYAA: 	Satyn almak, swdalamak.
+#MBELL: 	Bildiriji, eitdiriji.
+#MBERHEN: 	Delilli, subut edilen.
+#MBERRA: 	Tmiz, arassa.
+#MBHEM: 	Belli dl, gizlin.
+#MBN: 	gr, aan, ayk. Hak bilen batyly arasyny aan.
+#MBREM: 	Hkman, erine etirilmesi hkmany bolan.
+#MUBSIRAT: 	Grnnler, grnn lem.
+#MBTEDA: 	Balangy.
+#MBTED: 	Balayjy, tze balan.
+#MBTELA: 	Hassa, rahatsyz, belaly. Endik eden.
+#MBTIL: 	Bozan, padasyz hala getiren. Haky batyl grn.
+#MCADELE: 	Jedellemek, dawalamak, swemek.
+#MCAHEDE: 	Din in garat etmek a-da swemek.
+#MCAHD: 	Din in zhmet ekn, din in swen.
+#MCAVERET: 	akynlyk, goulyk.
+#MCAZAT: 	Jeza bermek, garylygyny bermek.
+#MCAZEFE: 	Sz bilen garysyndakyny hakyny rtmek, aldatmak.
+#MCEDDED: 	Tze.
+#MCEHHEZ: 	Gerekli araglar bilen araglanan.
+#MCELL: 	alpyldawuk.
+#MCELLED: 	Jiltlenen, jiltli kitap.
+#MCEMML: 	Gzel aradan, gzellediren Allah (j.j.).
+#MCERRED: 	1.Goundysyz, sap, garydyrylmadyk 2.alyz, lenmedik, mjerret.
+#MCESSEM: 	Jisimleen.
+#MCEVHERAT: 	Gymmat dalar.
+#MCB: 	Dogalara jogap beren Allah (j.j.).
+#MCBE: 	Gerek bolan, gerekli eden, hkmany eden.
+#MCD: 	aradan, okdan bar eden.
+#MU'CZ: 	Ynsany ejiz goan zat.
+#MU'CZAT: 	Mugjyzalar ( bak mucize).
+#MU'CZE: 	Allahy (j.j.) gydratyndan baga hi kimi gjini etmejek zady.
+#MCMEL: 	Gysgaa, szi az manysy kp, gysgaa mazmun.
+#MTEHD: 	Kurandan we Hadisden dini hkmlerini ykaran beik alym.
+#MCTEM': 	Jem edilen. Toplanan.
+#MDAFAA: 	1.Zyanly herekete gary goranmak, yzyna gatarmak 2.Kazyetde: zi goramak in azylan azgy.
+#MDAHALE: 	e goulmak, bir zada girip goulmak.
+#MDAKKK: 	Dykkat bilen r inelen.
+#MDAKKKN: 	Dykkat bilen r inelen alymlar.
+#MDAVELE: 	1.Pikir alymak, grlemek 2.Aly-beri etmek.
+#MDDEA: 	Dawa ediln zat, dawa.
+#MDDEHARAT: 	ygnalanlar, toplananlar.
+#MDDE: 	Bir zady hakdygyny a-da haksyzdygyny dawa edn.
+#MDDEUMUM: 	Prokuror.
+#MDEBBR: 	dengrjilikli hereket edn, ileri nden gurnaan.
+#MUDGA: 	Bir blek et.
+#MUDHKE: 	Glkn zat, komedia.
+#MDH: 	Elhen, gorkun.
+#MEBBED: 	Ebedi, sosuz.
+#MECCEL: 	Soa golan, belli bir wagta enli gijikdirilen.
+#MEKKEL: 	Wekil edilen kii.
+#MELLF: 	azyjy, kitaby azan.
+#MESSES: 	Esaslandyrylan, dbi tutulan, bina edilen.
+#MESSR: 	Tsir ediji.
+#MESSS: 	Esaslandyryjy, dbni tutujy, gurujy.
+#MEYYED: 	Glendirilen, berkidilen. ardam edilen.
+#MEZZN: 	Metjitlerde azan adan azany.
+#MFADALE: 	Biri-birinden artykma bolmak bsleigi. Artykmalygy deedirmek.
+#MUFADDIL: 	Artykmalyk beren, begelden. Gowulyk we nygmat beren.
+#MFARAKAT: 	Arylmak, aralyk.
+#MUFASSAL: 	Blmlere ayryp dndrilen, giilein dndirili.
+#MFEKKRE: 	Pikirlenmek ukyby.
+#MFERRAH: 	Rahatlan, kynylyklardan halas bolan.
+#MFESSR: 	Dndiriji. Kurany manylaryny dndirn din alymy.
+#MFETT: 	Barlagy, kontrolor.
+#MFLS: 	Zyana galan, bankrota den.
+#MFSD: 	Bozujy, bozgak.
+#MFTEHR: 	wnn.
+#MFTEREYAT: 	Birini stne klenen gnler, thmetler.
+#MFTER: 	Thmet atyjy, baga birini sebpsiz gnkrlen.
+#MFTERS: 	yrtyjy, paralayjy.
+#MUGADD: 	Imitli, okumly, douryjy.
+#MUGALATA: 	alydyryjy ekilde grlemek, alydyrmak maksady bilen sz szlemek.
+#MUGAYR: 	Ters, gabat gelmen.
+#MUGAYYEBAT: 	Gaypdaky zatlar, bilinmen zatlar.
+#MUGS: 	ardam eden, kmege etien. Medet beren.
+#MULAK: 	Dnilmesi rn kyn. apyk, gulply.
+#MUHABBET: 	Sgi.
+#MUHABERE: 	Habarlamak.
+#MUHADDSN: 	Hadys alymlary.
+#MUHAFAZA: 	Goramak, gorap saklamak.
+#MUHAKEMAT: 	Olanmalar, inelp pikirlenmeler. ykarylan hkmler.
+#MUHAKEME: 	1.Olanmak 2.Soraga ekmek.
+#MUHAKKAK: 	Anyk, dogry, bhesiz.
+#MUHAKKK: 	Hakykatlary inelp wrenmge alyan adam. Hakykat alymy.
+#MUHAKKKN: 	Hakykaty inelp, takyklap grenn alymlar.
+#MUHAL: 	Bolup bilmejek zat, mmkin dl.
+#MUHALT: 	Muhallar (bak MUHAL).
+#MUHALEFET: 	Gary ykmak, ylalamazlyk.
+#MUHALF: 	Gary ykan, ters.
+#MUHAREBE: 	Swe.
+#MUHARREM: 	1.Dinde haram edilen zat 2.Araby alary birinjisi.
+#MUHARRB: 	Harap ediji, ykyjy, bozujy.
+#MUHARRK: 	Hereketlendirn, hereket etdiriji.
+#MUHASEBE: 	1.Hasaba ekmek, hasap soramak 2.Bugalteria.
+#MUHASSALA: 	Hasyl bolan netije.
+#MUHASSIS: 	Hususyladyryjy, taynlayjy, ayryjy.
+#MUHAT: 	Tweregi gurap alan zat.
+#MUHATAB: 	zi bilen gepleiln. Dilen, dileji.
+#MUHAVERAT: 	Geplemekler, geplemeler.
+#MUHAVERE: 	Garylykly grip geplemek.
+#MUHAVVF: 	Gorkuzyjy.
+#MUHAYYER: 	Erkin, islen zadyny salap semekde erkin bolan.
+#MUHAYYR: 	Haran galdyryjy.
+#MUHBR: 	Habar beriji.
+#MUHDS: 	Hadysany aradan, tzeden dreden, tzeden aradan.
+#MHENDS: 	nener, geometria ylmyny biln.
+#MHEYYA: 	Taar edilen, tertiplp tayn edilen.
+#MHEYYC: 	Heejana getiriji. Jogunlyk beriji.
+#MHEZZEB: 	Dzeldilen, arassalanan.
+#MUHB: 	Muhabbet eden, sen. Hayrly zatlary islen.
+#MUHT: 	Tweregi gurap alan. Etrap, twerek.
+#MUHKEM: 	Mkm.
+#MHLET: 	Mhlet.
+#MUHLS: 	Yhlasly, ynlaka rek bilen bagly.
+#MHMEL: 	hmiet berilmedik, stnde durulmadyk.
+#MHR: 	Mhr.
+#MUHRK: 	akyjy.
+#MUHSN: 	1.agylyk edn, keremli, jomart 2.Allahy (j.j.) grp duran aly ybadat edn.
+#MUHTAC: 	Mt.
+#MUHTAR: 	zygtyarly, islen zadyny etmek a-da etmezlikde erkin bolan.
+#MUHTASAR: 	Gysga, gysgaldylan.
+#MUHTELF: 	Drli-drli, biri-birinden tapawutly.
+#MUHTEMEL: 	htimallygy bolan, mmkin.
+#MUHTEREM: 	Hormatlanan adam.
+#MUHTEEM: 	Beik, gzii gamadyryjy, haran galdyryjy.
+#MUHTEV: 	Iine alan, gurap alan.
+#MHR: 	Mhr.
+#MUHY: 	Dirilik beren, direldiji, lileri direleden.
+#MUN: 	ardamy, kmeki.
+#MJDE: 	Buluk.
+#MUKABELE: 	Garylydyrmak, garylykly edilen i.
+#MKBERE: 	zi beik hasap etmek.
+#MUKABL: 	Garylyklayn, edilen ii garylygy.
+#MUKADDEM: 	Mundan ki, mundan owwalky.
+#MUKADDEMAT: 	kler, owwalkylar, balangylar.
+#MUKADDEME: 	Balangy, giri.
+#MUKADDER: 	Allah (j,j,) tarapyndan hkm berilen. Kysmat. azgyt.
+#MUKADDERAT: 	Takdir edilenler. azgytlar.
+#MUKADDME: 	Balangy, herbir zady bay.
+#MUKADDR: 	Herbir zady lp-bien, takdyr eden manysynda Allahy (j.j.) ady.
+#MKFAT: 	Bir hyzmata a-da edilen agylyga gary berilen garylyk.
+#MKLEME: 	Garylykly geplemek.
+#MUKALLD: 	Birine mezejek bolmak. Mezemek islen.
+#MUKARN: 	akyn, bitiik.
+#MUKARREBN: 	akyn bolanlar.
+#MUKARRER: 	Kararlaan.
+#MUKAVEMET: 	ydamlylyk, gary durmaklyk.
+#MUKAVEMETSZ: 	ydamlylyk gjini itiren, ydamsyz.
+#MUKAVVES: 	a ekilli, egreldilen.
+#MUKAYESE: 	Deedirmek.
+#MUKAYYED: 	klendirilen, kli.
+#MKELLEF: 	1.Bir ii erine etirmge borly 2.Kp zhmet ekip taarlanan.
+#MKELLEFN: 	Borlular.
+#MKEMMEL: 	Kemiliksiz, kmil.
+#MKEMMELYET: 	Kmillik.
+#MKERREM: 	aradylyyndan aratynlyklara ee edilen. Hormatly, abraly.
+#MKERRER: 	Gatalanan.
+#MUKM: 	erleip oturan, aajy.
+#MUKN': 	Ynandyryjy.
+#MKRM: 	Gowulyk ediji, ikram ediji. Sowgat beren.
+#MUKTEDR: 	Gli, gji eten.
+#MUKTEZA: 	Gerek, gerekli eden, geregi.
+#MUKTEZ: 	Gerekli eden, iktiza eden (bak KTIZA).
+#MLAHAZA: 	Olanmak, pikirlenmek. Takyklamak.
+#MLKAT: 	1.Gowumak, tapymak 2.zbe-z grmek.
+#MLAZIM: 	1.Gerekli, hkmany 2.Letenant 3.Medrese okuwyny tamamlan.
+#MLEVVEN: 	Rekli.
+#MLEVVES: 	Hapa, pis.
+#MLHEM: 	Allah (j.j.) tarapyndan kalba gelen many.
+#MLHD: 	Dinsiz.
+#MLKYE: 	urdy dolandyryjylary ilen binasy.
+#MLTEBS: 	Buladyran, alydyran.
+#MLTEC: 	Sygynan.
+#MLTEZ: 	Lezzetlendiren.
+#MLZEM: 	Dymmaga mejbur bolan.
+#MLZM: 	1.Dymdyran 2.Gerekli.
+#MUM: 	em.
+#MMANAAT: 	Psgel bolmak.
+#MMASELET: 	Mezemek, misli bolmak.
+#MUMDAR: 	em tutan, adyladan.
+#MMESSL: 	Bir guramany a-da bir jemagaty wekili.
+#M'MN: 	Imanly.
+#MMT: 	ldren (Allahy (j.j.) bir sypaty).
+#MMKNAT: 	Mmkin bolan zatlar, Bolup biljek zatlar.
+#MMTAZ: 	Salanan, aratyn tapawutly.
+#MMTEN: 	Mmkin dl, bolup bilmejek zat.
+#MMTEZC: 	1.Birleen, bitien 2.Biri-biri bilen gowy gatnaan.
+#MNACAT: 	Doga, Allaha (j.j.) albarmak.
+#MN'ADM: 	ok bolan.
+#MNAFAT: 	Biri-birine ters bolmak, biri-birinden ary.
+#MNAF: 	Gabat gelmen, ters.
+#MNAFIK: 	Iki zli, adamlary aldatmak in dinsizligini gizlp pitne ykaran.
+#MNAKAA: 	ekelemek, dawalamak.
+#MNASEBAT: 	Arabaglanyyklar.
+#MNASEBET: 	Arabaglanyyk, baglanyyk.
+#MNAVEBE: 	Nobatlamak.
+#MNAZARA: 	ekeleik, her kim z pikirini bean etmesi.
+#MUNAZZIM: 	Dzgn-nyzam bilen tertipleji.
+#MNBAST: 	aran, gin, aylan.
+#MNCELB: 	ekilen, bir zada tarap ekilen.
+#MNCEMD: 	Do, doan.
+#MNCER: 	Srelen, iterilen. Netijelenen.
+#MNCEZB: 	ekilen, bir zada tarap ekilen.
+#MNDEM: 	Iine salynan.
+#MNDERC: 	erledirilen, iine erledirilen.
+#MNECCM: 	yldyzynas, paly.
+#MNEKKD: 	Tankyd ediji.
+#MNEVVER: 	Nurlanan. Iman we Yslam bilen nurlanan.
+#MNEVVM: 	Ukladyjy, ukladan derman.
+#MNEVVR: 	Nurlandyryjy.
+#MNEZZEH: 	Tmiz, kemiliklerden uzak.
+#MNFAL: 	Tsir bilen herekete geen, tsirlenen.
+#MNFASIL: 	Arylan.
+#MNFERD: 	eke zi, eke, alyz, zbayna.
+#MNHASF: 	Snen, alpyldysyny itirip snp balan.
+#MNHASIR: 	Die birine a-da die bir zada mahsus bolan.
+#MNB: 	Dnden z wrp Allaha (j.j.) tarap wrlen, gnleri terk edip Haka dnen.
+#MN'M: 	Nygmat beren, agylyklar eden Allah (j.j.).
+#MNR: 	Nurlandyran, yyk beren.
+#MUNS: 	Dost, rekde, wrenilen.
+#MNKAD: 	Boun bolan, Tagat eden.
+#MNKASIM: 	Blnen, blmlere arylan.
+#MNKER: 	Gabyrdaky sorag peridesini biri.
+#MNKERAT: 	Haramlar, gnler.
+#MNKEF: 	Aylan, tze tapylan. ze ykarylan.
+#MNKR: 	Inkr eden, imansyz.
+#MNTAKM: 	Ar alan, gnkri jezasyny ekdiren.
+#MUNTAZAM: 	Nyzamly, tertipli, legli.
+#MUNTAZIR: 	Garaan, birini gelmegine garaan.
+#MNTEBH: 	Hgr, g bolan.
+#MNTEHA: 	So,  soky dereje, i soky er, soy.
+#MNTEHAB: 	Salanan, salama.
+#MNTER: 	aran, da-twerege aran.
+#MNZEV: 	z bayna eke aaan. alyzlykda ybadat eden.
+#MRAAT: 	aly bolmazlygy in gerekli tertibi erine etirmek, gzegilik etmek.
+#MURABBA: 	Drtbur.
+#MRACAAT: 	z tutmak,  bir i in degili adamlar bilen grmek.
+#MURASSA': 	Bezelen.
+#MURASSAAT: 	Bezegler, gymmat bahaly dalar.
+#MURDAR: 	Pis, kirli, hapa. Yslamyeti kadalary erine etirilmn soulan hawan.
+#MREBB: 	Terbieleiji.
+#MRECCAH: 	stn tutulan, salanan.
+#MRECCH: 	Salayjy, bir zady beleki zatdan stn tutujy.
+#MREFREF: 	rn inelik bilen nzik asalan.
+#MREKKEB: 	1.Birne maddadan dzlen zat 2.Hat azmak in ulanylan sya.
+#MREKKEBAT: 	Mrekkebler (bak MREKKEB).
+#MRETTEB: 	Tertiplenen, yzly-yzyna dzlen.
+#MRETTB: 	Tertipleiji.
+#MRD: 	1.Irada eden, islen Allah (j.j.) 2.Bir pire gol beren, sopy.
+#MRSELN: 	Pygamberler.
+#MRD: 	Hak oly grkeziji. Tarikat piri.
+#MURTABIT: 	Baglanyykly, bagly.
+#MRTED: 	Yslam dininden ykan, dinsiz.
+#MRTEZK: 	Ryzyklanan.
+#MRUR: 	Zamany gemegi, geip giden.
+#MSAADE: 	Rugsat. ardam.
+#MSABAKA: 	arymak, bsleik.
+#MSABAKAT: 	arylar, bsleikler.
+#MABEHET: 	Mezemek, mezelik.
+#MABH: 	Meze.
+#MUSADDAK: 	Dogrudygy tassyk edilen, tassyklanan.
+#MUSADDIK: 	Tassyk eden, tassyklajy.
+#MSADEME: 	aknymak.
+#MUSAFFA: 	Saplaan, arassalanan, tmizlenen.
+#MUSAGGAR: 	Kieldilen, kii.
+#MAHEDAT: 	Gz bilen grlen zatlar.
+#MAHEDE: 	Gz bilen grmek, aatlyk etmek.
+#MSAHHAR: 	Isleniln zady erine etirmge tayn bolan.
+#MAHHAS: 	ahsyeti belli bolan, ahsyet halynda bolan, zbayna bir ahsyet.
+#MUSAHHH: 	alylary dzeldiji.
+#MAHD: 	Gren, aatlyk eden.
+#MSAD: 	Islenn zady erine etirip biljek, oaly.
+#MAKELET: 	ekilde mezelik. Bir jynslylyk.
+#MUSALAHA: 	Ylalayk, egliik. Garylykly ylalayk.
+#MSALEMET: 	Ylalyp aramak.
+#MUSALLAT: 	Birahat eden, sataan.
+#MSAMAHA: 	Ho grmeklik, kemiliklere gz ummaklyk.
+#MUSANNA': 	Ussatlyk bilen sungatly asalan, bezelen.
+#MUSANNF: 	Toplap tertiplen.
+#MSAVAT: 	Delik.
+#MSAV: 	De.
+#MUSAVVR: 	Surat we ekil beren Allah (j.j.).
+#MSBET: 	1.Pozitiw, dogrulyk, drslk 2.Deliller bilen subut edilen.
+#MSBT: 	Subut ediji.
+#MSEBBEB: 	Sebp bilen drn. Netije.
+#MSEBBEBAT: 	Sebp bilen drn netijeler.
+#MSEBBB: 	Sebp, sebp bolan.
+#MSEBBH: 	Tesbih eden, Allahy (j.j.) atlaan.
+#MSEKKN: 	atydyryjy, kediriji.
+#MSELLEM: 	Dogrulygy bhesiz bolup hli kii tarapyndan kabul edilen.
+#MSELSEL: 	Zynjyrlama, yzly-yzyna gelen.
+#MSEMMA: 	Atlandyrylan, at berilen.
+#MERREF: 	Hormatlanan, sylagly, abraly.
+#MERR': 	erigaty gurujysy.
+#MEVVE: 	Dr-bulayk, garym-gatym.
+#MEVVK: 	Hweslendiriji. Hyjuwyy we garatyy artdyryjy.
+#MFK: 	Mhirli, merhemetli.
+#MUSBAT: 	Belalar, kynylyklar.
+#MUSBET: 	Dert, bela, kynylyk.
+#MUSBETZEDE: 	Bela-betere duar galan.
+#MUSKA: 	Saz.
+#MR: 	1.Yarat eden, bildiriji 2.Maral, gounda i okary derejeli adam.
+#MUSIRRANE: 	Nygtap durmak.
+#MKLT: 	Kynylyklar.
+#MKL: 	Kynylyk, mgil.
+#MSKR: 	Serho ediji iki.
+#MSKT: 	Dymdyran, sesini kesdiren.
+#MSLM: 	Allaha (j.j.) boun bolan, Yslamda bolan.
+#MSLMN: 	Musulmanlar.
+#MUSLUK: 	Kyrant, turba agzyna goulan kyrant.
+#MSMR: 	Miwe bern, pedaly netije bern.
+#MSRF: 	Isrip edn, zadyny erliksiz biderek ere sarp edn.
+#MRK: 	Allahdan (j.j.) baga ylahy kabul eden.
+#MSTACEL: 	Howlukma edilmeli zat, derrew erine etirilmeli i.
+#MSTAN: 	Mtligini dumaan, hi bir zada mt bolmaan.
+#MSTARAK: 	Gark bolan, men, batan.
+#MSTAHSEN: 	Halanan, gowy grlen.
+#MSTAD: 	Ukyply, baarja.
+#MTAK: 	Mutak.
+#MSTAKBEL: 	Geljek zaman.
+#MSTAKL: 	Garasyz, z-zni dolandyran. Baga birine bagly dl.
+#MSTAKM: 	Dogry olda bolan, hak olda bolan.
+#MSTEBD: 	z emrini aagyndakylara erkinlik bermen, diktator.
+#MSTEFD: 	Pedalanan, peda grn.
+#MSTEHAK: 	Hak gazanan, layk bolan.
+#MTEHYANE: 	Idli bir ekilde.
+#MTEHYAT: 	Nebsi houna gidn zatlar.
+#MSTEHZYANE: 	stnden glnn aly, kemsidn aly.
+#MSTEKAR: 	Karar tapan, bir ere erleen. Kararly.
+#MTEK: 	ikaaty.
+#MSTEKREH: 	Halanmaan, igrenji.
+#MSTEM': 	Dileiji.
+#MSTEMD: 	Medet islen, kmek islen.
+#MTEML: 	Gurap alan, iine alan.
+#MTEMLT: 	Gurap alynan zatlar, iine degili zatlar.
+#MSTEMR: 	Dowamly, hemie, znksiz.
+#MSTEMLEKE: 	Baga bir urdu gol astynda bolan dwlet. Kolonia.
+#MSTEND: 	Bir zada daanan.
+#MTEREK: 	rik.
+#MSTESNA: 	Aratyn tapawutly we tgeik bolan. Kadadan daary.
+#MSTETR: 	rtlen, gizlin.
+#MSTEVL: 	aran, tweregi gurap alan.
+#MSVEDDE: 	Garalama. Dzedi girizilmn garalama halynda azylan.
+#MUTAASSIB: 	Bir meselede z dienini has te derejede tutan.
+#MUTABAKAT: 	Layklyk we gabat gelmeklik.
+#MUTABIK: 	Layk, gabat geln, mynasyp.
+#MTALAA: 	Olanmak, okamak, bir zady stnde olanmak.
+#MUTANTAN: 	Gmmrdili. zne ekiji, ge galdyryjy.
+#MTAREKE: 	Swei saklap ylalamak, aramak.
+#MUTASARRIF: 	Ileri alyp baryjy, dolandyryjy, sarp ediji.
+#MUTASAVVER: 	Taslanan, planlanan.
+#MUTASAVVIF: 	Sopy, tarykatda bolan.
+#MUTASAVVR: 	Aklynda suratlandyran.
+#MUTAVASSIT: 	1.Ortaa, aralyk 2.Aray.
+#MUTAVATTNN: 	Watan tutanlar, bir ere erleenler.
+#MUTAZAMMIN: 	z iine degili eden.
+#MUTAZARRIR: 	Zyana duar bolan, zyanda galan.
+#MTEADDD: 	Birne.
+#MTEAFFN: 	rk, porsy.
+#MTEALLK: 	Degili, bagly, baglnyykly.
+#MTEARF: 	hli kiini biln zady.
+#MTEAVN: 	ardamlaan, kmeklen.
+#MTEBAHHR: 	uur ylym eesi. Dana alym.
+#MTEBAD: 	Yzaklaan, biri-birinden dalaan.
+#MTEBK: 	Yzda galany, artan, artykmajy.
+#MTEBAYN: 	Tapawutly, biri-birine mezemen.
+#MTEBEDDL: 	tgp duran, kararsyz.
+#MUTEBER: 	Ygtybarly, ynamly.
+#MTEBESSM: 	Gler zli.
+#MTECAVZ: 	Hjm eden, hetdini aan.
+#MTECEBBR: 	Jebir edn, zorluk ulanan.
+#MTECEDDD: 	Tzelenen, tzeden ze ykan.
+#MTECELL: 	Grnen, belli bolan, alpyldawuk.
+#MTECESSD: 	Jesetlenen.
+#MTECESSM: 	Jisimleen.
+#MTECESSS: 	Gizlin agtaryjy.
+#MTECEZZ: 	Blnen, paralanan.
+#MTEDHL: 	Biri-birini iine giren, i-ie.
+#MTEDERRC: 	Dereje-dereje e giden.
+#MTEDEYYN: 	Dindar.
+#MUTEDL: 	Orta hally, ne kp ne az bolan. Mylaym, umak.
+#MTEELLM: 	Dertli, gamly, agyry ekn.
+#MTEESSF: 	Gamly, gynanly.
+#MTEESSR: 	Tsirlenen, gynanan.
+#MTEEZZ: 	Azap eken, ynjynan.
+#MTEFARIK: 	Ary-ary, bir-birinden ary.
+#MTEFAVT: 	Biri-birinden tapawutly.
+#MTEFEKKR: 	Dana adam. Hakykaty tapmak in olanan, pikir edn.
+#MTEFENNN: 	Bilimli. Dnewi ylymlary biln.
+#MTEFERRK: 	Ary-ary, baga-baga, tapawutly.
+#MTEGAYR: 	Biri-birine ters.
+#MTEHACCR: 	Gatap da halyna gelen, dalaan.
+#MTEHALF: 	Bir-birine gary, gabat gelmen.
+#MTEHARRK: 	Hereket eden, hereket etdiren.
+#MTEHASSIS: 	Hnrmen, uur we gii maglumatly bolan.
+#MTEHAVVL: 	tgen, tgn.
+#MTEHAYYR: 	1.Haran galan, ge galan 2.Nme etjegini bilmen, kararsyz.
+#MTEKABL: 	Garylykly.
+#MTEKATI': 	Bir-birini kesen, kesien.
+#MTEKELLM: 	Grlen, geplen.
+#MTEKELLMN: 	Iman ylmyny alymlary.
+#MTEKERRR: 	Tekrarlanan, gatalanan.
+#MU'TEKD: 	Dindar, ynanly.
+#MTELEMM': 	alpyldaan.
+#MTELEZZZ: 	Lezzet alan.
+#MTEMADYEN: 	znksiz, hemie.
+#MTEMEDDN: 	Medenileen, herleen.
+#MTEMERRD: 	Kejir, zdienli.
+#MTEMESSL: 	Mezen, bir zady suratyna giren.
+#MU'TEMD: 	Ynanan, bil baglaan.
+#MTENAH: 	Soly, kli.
+#MTENAKIZ: 	Bir-birine ters.
+#MTENASB: 	Biri-birine layk we biri-biri bilen baglanyykly bolan.
+#MTENEVV: 	grn-grn, drli-drli.
+#MTERAKM: 	Toplanan, ygnalan, en.
+#MTERAKK: 	sen, e giden, begelen.
+#MTEREDDD: 	Kararsyz, nme etjegini bilmen.
+#MUTERZ: 	Gary ykan, kabul etmen.
+#MTEABH: 	Bir-birine mezen. Manysy gr bolman mysal we mezetme oly bilen adylan sz.
+#MTEABHAT: 	rn eperilik bilen bean edilenligi sebpli manysy gizlin galan szler, kbir aatlar we hadyslar aly.
+#MTESALLB: 	Gatylaan.
+#MTESAND: 	Bir-birine daanan, bir-birine ardam eden, kmekleen.
+#MTESAVY: 	De, bir-birine de.
+#MTEEKKL: 	ze ykan, drn, ekillenen.
+#MTEEKKR: 	kr eden, agylyga gary z hoallygyny bildiren.
+#MTEEKKR: 	kr eden.
+#MTESELSL: 	Zynjyry halkalary aly bir-birine bagly, zynjyrlama, znksiz.
+#MTEVAKKIF: 	Bagly, bir zady ze ykmasy in gerek bolan sebplere bagly bolmaklyk.
+#MTEVATR: 	Kp adamlardan habar berilen anyk habar.
+#MTEVAZ: 	Pespl, ulumsy dl.
+#MTEVECCH: 	nelen, gngen. Belli bir tarapa ola ykan. Biri hakynda agy pikiri bolan.
+#MTEYAKKIZ: 	Har, dugur, oa, gzi ayk.
+#MTEZELLL: 	Peselen, abrayny dren.
+#MU'TEZLE: 	Ygtykatda batyl bir mezhep.
+#MUT': 	Boun bolan, tabyrygy erine etirn.
+#MUTLAK: 	Anyk. ksiz, ertsiz. Erkin, aran.
+#MUTLAKA: 	Hkman.
+#MUTMAN: 	Kli rahatlan, bhesi galmadyk, ynanan.
+#MTTAK: 	Gnlerden gaan, rn dindar adam.
+#MUTTAL: 	Meselni biln, habarly.
+#MUTTARD: 	Nyzam bilen dowam eden, tertipli.
+#MUTTASIF: 	Aratyn bir waspa ee bolan.
+#MUTTASIL: 	Arakesmesiz, znksiz.
+#MTTEFEKUN: 	stnde birleilen mesele.
+#MTTEFK: 	Bilelikde, birlikde.
+#MTTEHD: 	Birleen, bileleen.
+#MUVAFAKAT: 	Gabat gelmek, garylykly dnmek.
+#MUVAFFAK: 	Maksadyna etien, baaran, baarmak.
+#MUVAFFAKIYET: 	Baarmaklyk, ii ugruna bolmak.
+#MUVAFIK: 	Layk, erinde, mynasyp.
+#MUVAHHD: 	1.Allahy (j.j.) birligine ynanan 2.Birlediriji bolan.
+#MUVAHH: 	Gorkuzan, gorkun. Gorkuzyp rkzen.
+#MUVAKKAT: 	Wagtlayn.
+#MVAZENE: 	Deedirmek, garylydyrmak. Delik.
+#MVAZ: 	De agyrlykda, de.
+#MUVAZZAF: 	Wezipeli.
+#MVELLD: 	Doguran, ze ykaran.
+#MVELLD-L-HUMUZA: 	Kislorod.
+#MVELLD-L-M: 	Wodorod.
+#MVESVS: 	Waswasa beren.
+#MYULT: 	Meiller, arzuwlar.
+#MUZAAF: 	Gat-gat, iki esse.
+#MUZAFFER: 	eiji, stn ykan.
+#MZAHAME: 	Dyknyykdan drn kynylyk, dyknyyk.
+#MZAHREF: 	Zyylan hapa, kl, zyyndy.
+#MZAHREFAT: 	Zyylan hapalar, zyyndylar.
+#MZAKERE: 	Garylyklayn gepleip pikir alymak.
+#MU'ZAM: 	I uly blek, ulaldylan.
+#MUZDARB: 	Agyry eken, agyryly. Hassa.
+#MZEHHEB: 	alpylladylan.
+#MZEHHER: 	Glli.
+#MZEKK: 	Arassalanan, tmizlenen,. Zekady berilen.
+#MZEKK: 	Tmizleji, dzeldiji.
+#MZEYYEN: 	Bezelen, zynatlandyrylan.
+#MZEYYENAT: 	Bezelenler, zynatlandyrylanlar.
+#MZEYYN: 	Bezeji.
+#MZ'C: 	Birahat ediji, kynylyk beriji.
+#MUZIR: 	Zyanly, zyan bern.
+#MUZLM: 	Garaky, zulmatly, gorkun.
+#MUZMER: 	Gizlin, rtlen.
+#MZMN: 	Knelen, stden zaman geip erleen.
+#MUZTAR: 	Mejbur galan, kynylykda galan, zne jebir edilen.
+#NAARAT: 	Gygyrmak, goh-galmagallar.
+#NDAN: 	Sowatsyz, jahyl.
+#NDM: 	Puman bolan.
+#NDR: 	Serek, az gabat geln.
+#NAFAKA: 	Gzeran, eklen in gerek zat.
+#NF': 	Pedaly.
+#NAFZ: 	1.Szi tsir edn, zne boun bolunan 2.Iine geen, iine giren.
+#NAAMAT: 	Sesler, owazlar, nagmalar.
+#NAME: 	Nagma, owadan ses.
+#NAHF: 	rn gowak, gsiz.
+#NAHV: 	Arap grammatikasyny sintaktika blmi.
+#NAHYE: 	Oba, etrapdaky obalar.
+#NAHL: 	Bal arysy.
+#NAHN: 	Biz.
+#NAL: 	Gowuan, etien.
+#NAM: 	Ukyda atan.
+#NAKL: 	1.Gemide bolanlary bildirmek. 2.Kuran we Hadysdan alyp bildirmek 3.Daamak.
+#NKLE: 	Bir erden baga bir ere gren.
+#NAKZEYN: 	ki sany bir-birine ters bolan zat.
+#NAKKA: 	Zergr, nagyy.
+#NAKL: 	1.Gemide bolanlary bildirmek. 2.Kuran we Hadisten alyp bildirmek 3.Daamak.
+#NAKS: 	Kemilik, nogsanlyk, egsilmeklik.
+#NAK: 	Nagy, bezeg.
+#NAKBEND: 	Bir tarykady ady we ony gurujysyny ady.
+#NAK: 	Nakybendi tarykadyny sopysy.
+#NAKZ: 	Bozmak. Bir ylalayga biparh garamak. zmek.
+#NAM: 	At, unwan, lakam, bir zady ady.
+#NMERU: 	Gn, dine ters bolan zat.
+#NAMUS: 	1.Ar-namys 2.Kanun 3.Peride.
+#NMTENAH: 	Sosuz, ksiz.
+#NMUVAFIK: 	Layk bolmaan, gabat gelmen.
+#NAMZED: 	Dalagr, bir wezipe bilen wezipelendirilmesi isleniln adam.
+#NANKR: 	Edilen agylygy bilmen, nkr.
+#NR: 	Ot, ata. jhennem.
+#NS: 	Ynsanlar.
+#NASARA: 	Hristianlar.
+#NASAYH: 	wt-nesihatlar.
+#NASIL: 	Nhili.
+#NAR: 	Neir ediji.
+#NASYE: 	z, mala.
+#NAZE: 	Adamsyny dilemen we nde hkimlik etjek bolan aal.
+#NASRAN: 	Hristian.
+#NASRANYET: 	Hristianlyk.
+#NASS: 	Anyk, hi bhesiz. Aat we hadys.
+#NATAKTE: 	Atdy, didi.
+#NTIK: 	Geplen.
+#NA'Y: 	lm habary.
+#NAZAR: 	Mezeler.
+#NAZARYAT: 	Subut edilmedik dnjeler, dnjeler.
+#NAZDAR: 	Nzli.
+#NAZF: 	Tmiz, pk, arassa.
+#NZL: 	okardan aak inen.
+#NAZIM: 	Nyzamlajy, tertipleji.
+#NAZIM: 	Nyzamly sz, ygyr.
+#NZIR: 	Nazar eden, bakan. Gzegi.
+#NAZRE: 	Meze, mezei, tay.
+#NAZM: 	Nyzamly sz, ygyr.
+#NAZZAM: 	Nyzamlayjy, nyzam beren.
+#NEBAT: 	smlik.
+#NEBATAT: 	smlikler.
+#NEBEAN: 	Ganap erden ykmak, joup ykmak.
+#NEBEV: 	Pygamber bilen baglanyykly.
+#NEB: 	Pygamber.
+#NEBZE: 	Az, azajyk.
+#NECASET: 	Hapa, erigatda hapa hasaplanan zat (peew, tezek we .m.).
+#NECAT: 	Halas bolmak, gutulmak.
+#NECM: 	yldyz.
+#NECS: 	Hapa, hapa zatlar.
+#NECM: 	yldyz.
+#NEDAMET: 	Puman bolmak, knmek.
+#NEDEN: 	Nme in.
+#NEDR: 	Nmedir.
+#NEF': 	Peda, pedalylyk.
+#NEFER: 	Esger.
+#NEFERAT: 	Esgerler.
+#NEFES: 	Dem.
+#NEFS: 	1.Nebis 2.Bir adamy zi, z aratynlygy.
+#NEFSPEREST: 	Nebisparaz, nebsine gulluk edn.
+#NEFRET: 	igren, halamazlyk, Gorkup gamak.
+#NEFRN: 	Lagnat, bet doga.
+#NEFSAN: 	Nebsie araan, nebse ho akan.
+#NEFY: 	1.Bir zady okdugyny dawa etmek. 2.Srgn etmek.
+#NEHAR: 	Gndiz. agtylyk.
+#NEHAR: 	Gndizi, gndizki.
+#NEHR: 	Dera.
+#NEHR: 	Dera.
+#NEHY: 	Gadagan, erigatda gadagan bolan zat.
+#NEKAS: 	Kemilikler.
+#NEKAL: 	Elhen azap.
+#NEKR: 	Gabyrdaky sorag peridesini biri.
+#NEMA: 	Kpelmek. Ulalmak, smek.
+#NEM: 	yglylyk, yg.
+#NEMRUD: 	Taryhda aap geen azgyn we din dumany bolan patya.
+#NESC: 	Dokamak.
+#NE'E: 	adyan, gwni ho. Tzeden dremek, direlmek.
+#NE'ET: 	ze ykmak, dremek, direlmek.
+#NESH: 	Ayrmak, tgetmek. Hkmini atyrmak.
+#NEDE: 	ygyr, gogy.
+#NESM: 	umak we salkyn emal.
+#NESR: 	Nyzamly bolmaan azgy.
+#NESSAC: 	Dokayjy.
+#NEV: 	Janly zatlary ulalmasy, etimesi. Tzeden direlmek.
+#NEVNEMA: 	Ulalyp, sp zgermek.
+#NETAC: 	Netijeler.
+#NEV': 	Grn, ol bir topardan.
+#NEVAH: 	Gadagan edilen zatlar.
+#NEVAMS: 	Kanunlar, namyslar.
+#NEVAZ: 	akymly, ho.
+#NEVM: 	Uky.
+#NEVM-LD: 	arym uky, ukydaky aly hal.
+#NEVMYE: 	Uky bilen baglanyykly.
+#NEVVAR: 	Nurly, agty.
+#NEY: 	Gamydan asalan tdk.
+#NEYYRAT: 	Nurlylar, nur saanlar.
+#NEYYR: 	Nurly, yykly, alpyldawuk.
+#NEYYRE: 	Nurly, yykly, alpyldawuk.
+#NEZAFET: 	Tmizlik, pklik, pkizelik.
+#NEZAHET: 	Tmiz ahlaklylyk, erbet hsietlerden arassa bolmak.
+#NEZAR: 	Mezeler.
+#NEZAKET: 	Nziklik, mylaymlyk. Edep-terbie.
+#NEZARET: 	Gzegilik.
+#NEZH: 	Tmiz, pk, ho, gzel.
+#NAM: 	Nygmatlar.
+#NDA: 	agyrmak, gygyrmak, seslenmek.
+#NDD: 	Tay, mezei, misli, edil zi.
+#NFAK: 	Ikizlilik, bozgunylyk.
+#NGAH: 	Bakmak, baky.
+#NHAN: 	Gizlin, bukulan, tapylmaan. Syr.
+#NHAYET: 	So, i so.
+#NKAB: 	Perde.
+#NKH: 	Nika.
+#NIKMET: 	Elhen jeza.
+#NM: 	arym.
+#NMET: 	Nygmat.
+#NSA: 	Zenanlar, zenan.
+#NSBET: 	1.Baglanyyk, arabaglanyyk 2.Iki zady arasyndaky deedirme, proporsia.
+#NSBET: 	1.Baglanyyk 2.Iki zady arasyndaky deedirme.
+#NSB: 	Bir zat bilen deedirip oa gr barlygy bolan. Gr.
+#NSEB: 	Baglanyyklar, proporsialar, legler.
+#NISF: 	arym, arysy.
+#NSVAN: 	Gyzlar, zenanlar.
+#NSYAN: 	Unutmak.
+#NTEKM: 	Netijede.
+#NYAZ: 	Doga, albarmak.
+#NZA: 	ekelemek, dawalamak.
+#NZAMAT: 	Nyzamlar.
+#NOKSAN: 	Kem.
+#NOKSANYET: 	Kemilik, nogsanlyk.
+#NOKTA: 	Nokat. Tema.
+#NORVE: 	Norwegia.
+#NOT: 	Bellik.
+#NBVVET: 	Pygamberlik.
+#NCUM: 	yldyzlar.
+#NCUMPEREST: 	yldyzlara okunan, yldyzparaz.
+#NFUS: 	1.ahyslar, janlar 2.Nebisler, erbetlige iteriji dugular.
+#NFUZ: 	1.Szi geen, szi dilenn 2.Bir zady iine girip bilmek, tsir edip bilmek.
+#NUH: 	Pygamberi ady.
+#NHAS: 	Brn metaly.
+#NHUSET: 	Bereketsizlik, nesibesizlik, edeni tersine bolmak.
+#NKTE: 	Ine we uur many. Ine manyly szi oun edip adymak.
+#NUKU: 	Nagylar, suratlar.
+#NMUNE: 	Nusga.
+#NMUV: 	Ulalyp zgermek.
+#N: 	Lezzet.
+#NSHA: 	Nusga.
+#NSUC: 	Dokamalar.
+#NUSUS: 	Kesgitli we anyk delil, aat we hadyslar.
+#NUTFE: 	1.Dury we arassa suw 2.Dl. Ene atgysynda iki ary jkleri birlemesi.
+#NUTK: 	Geplemek, zlenmek.
+#NUTUK: 	Geplemek, zlenmek.
+#NVAT: 	igitler, gzbalar, asyllar.
+#NVE: 	igit, gzba, asly.
+#NZHETGH: 	Gezelen we dyn aly eri.
+#NZUL: 	1.Inmek, okardan aak inmek. Allah (j.j.) tarapyndan iberilmek 2.Ysmaz hassalygy.
+#BR: 	Beleki, ayrky, indiki.
+#ODA: 	Otag.
+#FKE: 	Gahar-gazap.
+#OKKA: 	1200 gr agyrlyk.
+#OKAMAK: 	Sypalamak, mhir bilen hre-ke etmek.
+#KSZ: 	etim, hossarsyz.
+#OLAN: 	Bolan.
+#OLMAK: 	Bolmak.
+#OLMAMAK: 	Bolmazlyk.
+#OMUZ: 	Egin.
+#NCE: 	Ilki.
+#ONLAR: 	Olar.
+#ORADA: 	ol erde.
+#ORAYI: 	ol eri.
+#ORDU: 	Goun.
+#ORDUGH: 	Gouny erlen eri.
+#RF: 	Adat, dp.
+#RNEK: 	Mysal, nusga.
+#ORU: 	Oraza tutmak, agyz beklemek.
+#RMCEK: 	M, d-d.
+#R: 	Ondan biri.
+#TEK: 	Baga, beleki.
+#YLE: 	ele.
+#ZR: 	Uzur, nsazlyk, kemilik, erlikli bahana.
+#PAHALI: 	Gymmat.
+#PALASKA: 	Esgeri kemeri.
+#PANZEHR: 	Zhere gary derman.
+#PAPAAN: 	Totygu.
+#PAPAZ: 	Hristianlary din adamy.
+#PARA: 	Pul.
+#PARANTEZ: 	Skobka. ajagaz.
+#PARAVANA: 	Perde.
+#PARLAK: 	alpyldawuk.
+#PARLAMAK: 	alpyldamak.
+#PAA: 	General.
+#PATSKA: 	Pagtadan dokalan mata.
+#PAYDOS: 	Arakesme, ii wagtlayn saklamak.
+#PAYE: 	Dereje, mertebe.
+#PAYTAHT: 	Patagt.
+#PEE: 	Zenanlary zlerini rtmesi in ulanylan aglygy.
+#PEDER: 	Kaka, ata.
+#PEK: 	rn.
+#PEKOK: 	rn kp.
+#PEKMEZ: 	Toap.
+#PENAH: 	Pena, sygynmak, sygynar aly er.
+#PEREST: 	Has beter smek. Bendelik etmek. Ybadat etmek.
+#PERGEL: 	Twerek a-da tegelek yzmak in ulanylan gural. Syrkul.
+#PERANYET: 	Perianlyk.
+#PERVANE: 	Gije yrany dayndan alanan kebelek.
+#PERVA: 	Gorky.
+#PERVAZ: 	Bir zady twerek-dayndan uup alanmak.
+#PERVERDE: 	sdrip etidirilen, goranan, eklenen, terbielenen.
+#PE: 	Arka tarap. Arka, yz.
+#PEN: 	Nagt, ilki bilen, yz any.
+#PEST: 	Pes.
+#PL: 	Jje.
+#PRE: 	Bre.
+#PIRLANTA: 	Ilenen almaz. Brilliant.
+#PDAR: 	de baryjy.
+#PE: 	Endik eden, hsiete geen.
+#PYANGO: 	Lotorea.
+#POSTA: 	Pota.
+#POST: 	li deri, possun.
+#PR: 	Kp, doly, artykma, gata-gata aly manylary berip sz nden geln goulma.
+#PURUTLUK: 	Hristianlykda bir mezhep, protestantlyk.
+#PUSULA: 	1.Kompas 2.Gysgajyk hat.
+#RAAD: 	Gk gmmrdisi.
+#RAB: 	1.Terbieleji 2.Allahy (j.j.) bir sypaty.
+#RABB: 	1.Terbieleji 2.Allahy (j.j.) bir sypaty.
+#RABBAN: 	Allaha (j.j.) degili, Allahdan (j.j.).
+#RABBENA: 	E bizi Rabbimiz.
+#RBAN: 	Drdnji.
+#RABITA: 	Baglanyyk.
+#RABT: 	Baglamak, baglanyyk, bir zada baglamak.
+#RAC': 	1.Yzyna gadan, yzyna wrlen 2.baglanyykly, degili 3.Birine yarat edn zamir.
+#RACH: 	Salanan, stn.
+#RA'D: 	Gk gmmrdisi.
+#RADIYALLAH: 	Allah (j.j.) ondan razy bolsun.
+#RADYUM: 	agtylyk saan himiki element.
+#RFIZ: 	Hak mezhepden arylan adam.
+#RABET: 	Isleg, islemek.
+#RAM: 	Tersi, bir ii birine zor bilen ettirmek.
+#RAMINA: 	Tersine.
+#RAHM: 	rn merhemetli manysynda Allahy (j.j.) bir sypaty.
+#RAHMAN: 	Her bir zady ryzkyny beren, merhemet eesi manysynda Allahy (j.j.) bir sypaty.
+#RAHMET: 	Merhemet, mhir, nebisagyry, gowulyk etmek.
+#RAHMETEN-LL-LEMN: 	lemler in rahmet bolan Pygamberimiz (asm).
+#RAHNE: 	ara.
+#RAHVE: 	Skin bilen okalan harpy akmasy.
+#RAK: 	Halys, sada, arassa.
+#RAYET: 	Raat.
+#RAYET-PERVER: 	Raatlaryny sn, oat dolandyran.
+#RAKB: 	1.Gzegilik edn, hemie grp kontrol edn Allahy (j.j.) bir ady 2.Bsde, basda.
+#RAKK: 	uka rekli, mhirli, merhemetli.
+#RAKRAKA: 	Suwu akmasy.
+#RAKS: 	Tans.
+#RM: 	Tagat eden, emrine boun bolan.
+#RN: 	Gzel, ho, nzik, gowy.
+#RASAD: 	Gzegilik etmek, yzarlamak.
+#RASANET: 	Berklik, ydamlylyk.
+#RASAS: 	Gurun.
+#RA'ET: 	Titremek. Gorkmak.
+#RSH: 	1.Dbi berk we kuwwatly, mazaly oturan, gowy erleen 2.rn gii bilimli.
+#RASTGELMEK: 	Gabat gelmek.
+#RV: 	Rowaat eden, habar beren. Hadysy ynsanlara etiren.
+#RAVZA: 	Bakja, bag-bossanlyk.
+#RAYB: 	bhe, gman.
+#RAYHA: 	akymly ys.
+#RZ: 	Gizlin syr.
+#RECA: 	Umyt, arzuw, dileg, alwarmak.
+#RECM: 	Dalamak, da zymak.
+#RECL: 	1.Erkek adam 2.Bir ii ussady.
+#REF: 	okaryk galdyrmak, gtermek.
+#REFAH: 	Bolulyk, rahatlyk. Arkayn aay.
+#REFAHET: 	Bolulyk, rahatlyk. Arkayn aay.
+#REFAKAT: 	Arkadalyk, dostluk, oldalyk.
+#RE'FET: 	Merhemet, mhirlilik.
+#REFKA: 	an-olda, arkada.
+#REHBER: 	ol grkeziji.
+#RES: 	olbay, balyk, serdar.
+#REKABET: 	Bsdelik, biri-birinden stn boljak bolmak, basdalyk.
+#REMZ: 	1.Yarat, yarat bilen dndirmek 2.Ine many.
+#REMZ: 	bak (remiz).
+#RENCDE: 	Ynjytmak, dwmek.
+#RENGRENK: 	Drli-drli rekler bilen bezelen.
+#RENGN: 	Bezelen, owadan.
+#RE'S: 	Ba, kelle. Depe, u, balangy.
+#RESANET: 	Berklik, ydamlylyk. Mkmlik.
+#REAAT: 	Syzyp ykan suwlar.
+#REEHAT: 	Damjalar, syzyp ykan suwlar.
+#REHA: 	Damja, der, yglylyk. Syzyp ykan damja.
+#RESM: 	Surat.
+#RESM: 	Surat.
+#RESMEN: 	Resmi agdada.
+#RESSAM: 	Suratke.
+#RESUL: 	pygamber, ili.
+#RESULULLAH: 	Allahy (j.j.) ilisi.
+#REVABIT: 	Baglanyyklar, arabaglanyyklar.
+#REVA: 	Rowa.
+#REVAYH: 	Yslar, akymly yslar.
+#REVH: 	regi gii bolmagy. Rahatlyk.
+#REVNAK: 	Owadanlyk, gzellik. Tze.
+#REZAL: 	Masgaraylyklar, utan zatlar.
+#REZL: 	Masgara, ahlaksyz, haasyz.
+#REZZAK: 	hli zady ryzkyny beren Allah (j.j.).
+#REZZAKIYET: 	Allahy (j.j.) ryzyk bermekligi.
+#RAYET: 	Ba egmek, adylany dilemek.
+#RBA: 	Sthorluk, erigaty rugsat bermen eklinde haram gazan.
+#RIBH: 	Gazan, girdeji.
+#RCA: 	Umyt, albarmak, hay.
+#RCAL: 	1.Erkek adamlar 2.Makam eesi bolan dwlet adamlary.
+#RIHLET: 	olagylyk. Gmek.
+#RKKAT: 	ukareklilik, nebsiagyryjylyk.
+#RSALE: 	Kiijek kitap, hat.
+#RSALET: 	pygamberlik.
+#RVAYAT: 	Rowaatlar.
+#RVAYET: 	Rowaat.
+#RYA: 	asama hereket, gz in ediln hereket.
+#RYASET: 	Batutanlyk, olbaylyk.
+#RYAZET: 	Nebsi terbielemek in az imit bilen aamak.
+#RIZA: 	Razy bolmak, hoal bolmak.
+#RIZIK: 	Ryzyk, rysgal. Allahy (j.j.) beren nygmatlary.
+#RIZK: 	(bak RIZIK).
+#ROMA: 	Rim.
+#RUB: 	Drtden biri.
+#RUBUBYET: 	Allahy (j.j.) dolandyryjylygy.
+#RCHAN: 	stn bolmak, beik bolmak. Baga birinden bir artykmalyk sebpli stn bolmak.
+#RCU: 	1.Yza gatmak, dnmek 2.Gobolsun etmek, szden dnmek.
+#RESA: 	Batutanlar, olbaylar.
+#RUHSAT: 	Rugsat.
+#RKN: 	Stn, direg, esas.
+#RK: 	Namazda egilip durmak.
+#RKN: 	bak (rkn).
+#RUMUZ: 	Gizlin manylar, yaratlar.
+#RUMUZAT: 	Gizlin manylar, yaratlar.
+#RD: 	Hak oly tapyp berk durmak.
+#RUSL: 	Pygamberler, resullar.
+#RVET: 	Para.
+#RTBE: 	Dwlet wezipelerini derejesi. Dereje.
+#RUTUBET: 	yglylyk.
+#RY: 	z, tarap.
+#R'YA: 	D.
+#R'YET: 	Grmek.
+#R'YETULLAH: 	Allahy (j.j.) grmek.
+#RZGR: 	emal.
+#RUZNAME: 	Kalendar. Gnlk gazet we gnlk hadysalar in azylan kagyz.
+#SAADT: 	Bagtyarlyklar.
+#SAADET: 	Bagtyarlyk.
+#SAAT: 	Sagat.
+#SABAH: 	Sher, da, irden.
+#SABAVET: 	agalyk.
+#SBAN: 	edinjilik, edinji.
+#SABYYUN: 	yldyzlara okunan, yldyzlara tapan.
+#SBIK: 	Geen, gemi.
+#SBIKAN: 	Mundan ki, geen.
+#SABT: 	1.erinde durup gozganmaan 2.Dogrulygy subut edilen.
+#SABR: 	rn kp sabyr eden.
+#SAD: 	Ses, seda.
+#SADAKAT: 	Dini emirlerine wepalylyk, rekden we hereketler bilen baglylyk. Wepalylyk.
+#SADECE: 	Die, alyz.
+#SADED: 	Tema, mowzuk.
+#SADEF: 	Gap, gabyk, guty.
+#SAFAHAT: 	Dwrler, mwsmler.
+#SAF: 	Tmiz, sap, arassa, sada.
+#SAF: 	Tmiz, sap, arassa, sada.
+#SF: 	Hassalyklara ypa beren Allah (j.j.).
+#AF: 	Drt sany hak mezhebi birini gurujysyny ady we ol mezhepde bolan.
+#SAFLE: 	Pesler, pes mertebedkiler.
+#SAFYANE: 	Sada halda, sap.
+#SAFF: 	Setir.
+#SAFSATA: 	alan, asylsyz, bolar-bolgusyz, aly dnje.
+#SAFVET: 	Saplyk, arassalyk, durulyk.
+#SAGR: 	Kii, kiijek.
+#SAIR: 	Ker.
+#SAGRE: 	Kii, kiijek.
+#SALAM: 	Berk.
+#SAHA: 	Medan, medana.
+#SAHABE: 	Hz. pygamberi (ASM) grp we Oa iman edip Yslamyete hyzmat eden musulman.
+#AHAB: 	Asmandaky yykly jisim. Meteorid.
+#SAHAF: 	Sahypalar.
+#AHANE: 	alara gelin ekilde, gadyr-gymmatly.
+#SAHB: 	Ee.
+#AHD: 	aat.
+#SAHFE: 	Sahypa.
+#SAHH: 	Dogry. Kemiliksiz, bhesiz.
+#HK: 	Beik, belent. Depe. Dagy depesini i beik eri.
+#SAHL: 	Kenar, aka, gyra.
+#AHIN: 	I agy, etleri arasyndaky aglar.
+#SAHRET: 	Kudusde Beti Mukaddesde rn kne we taryhy bir gaa.
+#SAHTEKR: 	asama hereket edn, aldawy.
+#SAHTEKRLIK: 	Aldawylyk, alanylyk.
+#ABE: 	Tegmil, kir. Kemilik, nogsanlyk.
+#SAK: 	Gnkdiriji, iteriji. Sebp.
+#AKA: 	Hweslendiriji, hyjuw beriji.
+#SIKA: 	Iterip gnkdren bir dugy.
+#SL: 	1.Sorag soraan 2.Dilegi.
+#SAR: 	Beleki.
+#R: 	ahyr.
+#SAKAR: 	Dowzahy bir ady.
+#SAKF: 	ek, jay sti.
+#AK: 	Galtaman, ol kesiji.
+#SKIB: 	alpyldawuk, parlak.
+#SAKL: 	Agyr.
+#SAKM: 	Hassa, mayp, kemilikli.
+#SAKIN: 	Dur! Dykkat et! Hzir bol! aly manylary berr.
+#SKN: 	1.uwa, sessiz, rahat. Hereketsiz erinde duran 2.aayjy.
+#SAKINMAK: 	Saklanmak, gaa durmak, goranmak.
+#KR: 	Allaha (j.j.) kr eden.
+#AKRD: 	girt.
+#SKIT: 	Den, inen. li bolup den aga.
+#SKT: 	Ses ykarmaan, sessiz.
+#AKK: 	Jarylmak, arylmak. arylyp ik blnmek.
+#SAKLAMAK: 	Gizlemek.
+#SAKSI: 	Gl ekmek in ulanylan gap.
+#SALABET: 	Gatylyk, berklik.
+#SALAH: 	Halas bolmak, gutulmak, dzelmek.
+#SALAHAT: 	Gnsizlik, tmizlik, dindarlyk.
+#SALT: 	Namaz, doga.
+#SALAVAT: 	Dogalar.
+#SALDIRMAK: 	Topulmak, hjm etmek.
+#SALF: 	Geen, gemi.
+#SLH: 	Dindar, hayrly i edn.
+#SLHA: 	Dindar aal.
+#SLHAT: 	agylyklar, dine layk amallar.
+#SLK: 	Giden, ren.
+#SLSEN: 	njisi.
+#SALTANAT: 	1.Kuwwat 2.Beik hkmdarlyk, soltanlyk.
+#SAMANYOLU: 	edigen.
+#AMAR: 	arpyk.
+#SAMED: 	Her bir zat Oa mt, Ol hi bir zada mt bolmaan Allah (j.j.).
+#SAMEDAN: 	Samed bolan Allah (j.j.) bilen baglanyykly. Ylahy.
+#AML: 	Gii, gurap iine alan.
+#SAMM: 	rekden, iden, sadalyk.
+#SAMMYET: 	rekdenlik, sadalyk.
+#SAMTE: 	Sessiz, sesi ykmaan.
+#SMYE: 	Beik, belent, stn.
+#MME: 	Ys almak dugusy.
+#SAN'AT: 	Sungat, ussatlyk, hnr.
+#SANAY: 	Sungatlar.
+#SANEM: 	Kapyrlary ybadat edn hekeli, but.
+#SANEMPEREST: 	Butparaz, hekellere tapan.
+#SN': 	Sungatly aradan Allah (j.j.).
+#SNYE: 	Sekunt.
+#SNYEN: 	Ikinjiden.
+#SANK: 	G.
+#SANTRAL: 	Telefonlary baglanan merkezi.
+#SAPKINLIK: 	Dogry oldan ykmak, hak oldan azamak.
+#SAPMAK: 	1.oluy tgetmek, oluy alymak 2.Dogry oldan ykmak.
+#ARAB: 	erap.
+#SARAHAT: 	Manyny gr, ayk bolmasy.
+#SARAY: 	Kk.
+#A'RE: 	Sa, gyl.
+#SARF: 	1.Arapada grammatikany bir ady 2.Ulanmak, sarp etmek.
+#SARFETMEK: 	Sarp etmek, ulanmak.
+#SARFYAT: 	Sarp edilenler, ulanylanlar, ykdajylar.
+#SARHOLUK: 	Serholuk.
+#SARH: 	Ap-ayk, gr.
+#RH: 	Dndiriji.
+#R: 	erigaty eesi, erigaty iberen Allah (j.j.).
+#SRIK: 	Ogry.
+#RIK: 	Dogup ykan, dogan, alpyldaan.
+#SRYE: 	arayjy, aramaga ukyply.
+#ARK: 	Gndogar.
+#ARLATAN: 	alany, aldawy, haasyz.
+#ART: 	ert.
+#AAA: 	Parlamak, gz gamadyrmak, dabaraly grnmek.
+#AIRMAK: 	Aljyramak, bulamak, ge galmak.
+#ATAHAT: 	Magnawy serholuk haly we bu halda adylan legsiz szler.
+#SATH: 	Bir zady zi, z tarapy.
+#SATH: 	zle.
+#SATIA: 	Begelip ze ykan, nur saan, parlaan.
+#SATVET: 	Elhen kuwwat.
+#SAVCI: 	Prokuror.
+#SAVCILIK: 	Prokurotura.
+#AVK: 	Yyk, alpyldy.
+#SAVT: 	Ses.
+#SA'Y: 	Ilemek, garat etmek.
+#YAN: 	Mynasyp, layk.
+#SAYE: 	Klege.
+#AYESTE: 	Mynasyp, layk, gelin.
+#AYET: 	Eger, belki.
+#SAYFYE: 	Tomusluk.
+#SAYHA: 	Belent ses.
+#SAYMAK: 	Sanamak, hasaplamak.
+#EAR: 	Musulmanlary dini dugularyny kuwwatlandyryp glendirn gzel adatlar.
+#EAMET: 	Betbagtlyk, erbetlik.
+#SEB'A: 	edi.
+#EBABET: 	alyk.
+#SEBAT: 	Tutanerlilik, kararlylyk, sarsmazlyk.
+#EBH: 	Meze, mezei.
+#EBNEM: 	yg, gijni ygy.
+#SEBR: 	Mantykda (logikada) subut etmekligi bir usuly.
+#ECAAT: 	Batyrlyk, gahrymanlyk, batyrgalyk.
+#SEC'A: 	Gulary jgrdisi, ritmli sesler.
+#SECCADE: 	Namazlyk.
+#SECET: 	Gulary jgrdileri.
+#ECERE: 	1.Aga 2.Bir tapany a-da tirni aslyny grkezn tablisa.
+#SECYE: 	Hsiet, ahlak gzelligi.
+#SEDD: 	Psgelilik, bwet, bwet bolmak, perde.
+#EDDE: 	Bir harpy iki gezek okadan yarat.
+#EDD: 	Gli, kuwwatly, gaty.
+#EFAAT: 	Birini bagylanmasy in araylyk etmek.
+#SEFAHET: 	Azgynylyk, haram kepi-sapa.
+#SEFALET: 	Garyplyk, garyplykdan drn kynylyk, perianlyk.
+#SEFER: 	olagylyk, sapar.
+#SEFERBERLK: 	Swee taarlyk grmek, harby mobilizasia.
+#EFFAF: 	Iinden agtylyk geip biln jisim.
+#SEFH: 	Haram lezzetlere we gmenjelere baglanan.
+#EFK: 	Merhemetli, mhirli.
+#SEFL: 	Garyp, tapar-tapmaz, hor aaan.
+#SEFNE: 	Gmi.
+#EFKAT: 	Mhir. Merhemet. Nebsi agyrmak.
+#SEHA: 	Sahylyk, jomartlyk.
+#SEHAB: 	Bulut.
+#EHADET: 	1.aatlyk 2.ehitlik.
+#EHAMET: 	Akyl we iti zehinlilik bilen birlikde batyr bolmak, gahrymanlyk.
+#SEHAVET: 	Sahylyk, jomartlyk.
+#EHBAZ: 	1.Baarja, garatly 2.Ak brgt.
+#EHD: 	Bal.
+#SEHER: 	Sher.
+#EHEVYE: 	Nebisdki dugulary lezzetlerine we hwete degili.
+#SEHHAR: 	Jadyg.
+#SEHL: 	Asat.
+#SEHV: 	aly, hata.
+#SEHL: 	Asat.
+#EHR: 	A. her.
+#EHRAYN: 	Baramylyk dabarasy.
+#EHVAN: 	Nebisi islegleri bilen baglanyykly.
+#EHVET: 	hwet.
+#EK: 	bhe.
+#SEKAM: 	Hassalyk, kesel, nsazlyk.
+#EKAVET: 	Dert, jeza, azab.
+#SEKENE: 	aajylar, bir ere erleenler.
+#SEKERAT: 	lm wagty.
+#SEKR: 	Serholuk, zi itirmek, zden gitmek.
+#EKVA: 	ikaat.
+#SEL: 	Sil.
+#SELMET: 	Salamat, asudalyk, parahatylyk, sagdynlyk.
+#SELSE: 	.
+#SELASET: 	Dndirilide asatlyk we rahatlyk, akyjylyk.
+#SELB: 	Ayrmak, arylmak.
+#SELEF: 	1.den bri bar bolan, ki 2.kini erine geen.
+#SELM: 	Sagdyn, dzg, hi kime zyansyz we bil baglap boljak.
+#SELM: 	aramak, ylalamak, boun bolmak.
+#SELSEBL: 	Jennetde bir eme.
+#SEM': 	Eitmek.
+#SEMA: 	Asman.
+#SEMANYE: 	Sekiz.
+#EMATET: 	1.Biderek, bo goh-galmagal etmek 2.Birini bayna gelen bela-betere begenmek.
+#SEMAVAT: 	Asmanlar.
+#SEMAV: 	1.Asman bilen baglanyykly 2.Allah (j.j.) tarapyndan indirilen.
+#SEMEK: 	Balyk.
+#SEMERAT: 	Miweler, netijeler.
+#SEMERE: 	Miwe, netije.
+#SEM': 	Eidiji.
+#SEMM: 	Zher.
+#EMM: 	Ysgamak.
+#EMS: 	Gn, Gne.
+#SEMUD: 	Salyh (AS) pygamberi kowmy.
+#E'N: 	I, hal, hadysa, waka.
+#SENA: 	wmek.
+#ENAAT: 	Erbetlik, aramazlyk.
+#SENE: 	yl.
+#SENED: 	Ynamly sz a-da azgy, subutnama.
+#EN': 	rn erbet, aramaz, gn i.
+#ENLENDRMEK: 	owhunlandyrmak, adyanlandyrmak.
+#ENLK: 	owhunlyk, adyanlyk, dabara.
+#SER: 	Ba, kelle.
+#ER': 	Dini kanunlar, erigat.
+#SERA: 	er, toprak, zemin.
+#SERAB: 	lde gyzgynlyk we hlni tsiri bilen uzakda suw bar aly bolup grnmesi. Salgym.
+#SERAR: 	Syrlar, gizlin zatlar.
+#ERAT: 	ertler.
+#ER'AN: 	erigata gr.
+#ERARAT: 	erlilik, erbetlik, aramazlyk.
+#SERSER: 	Bodan-baa, badan-baa.
+#SERASKER: 	Serkerde.
+#ERY': 	erigatlar, Allahdan (j.j.) gelen emirler.
+#ERAYN: 	Arterial gan damary.
+#SERBEST: 	Erkin.
+#SERBESTYET: 	Erkinlik, azatlyk.
+#SERD: 	Oat, gwneja edip sz szlemek.
+#EREF: 	Sylag-hormatly bolan.
+#SERFRAZ: 	zne mezelerden salanan, stn bolan.
+#SERFRU: 	Ba egmek, boun bolmak.
+#SERGERDAN: 	Bay alanan, haran galan.
+#SERGZET: 	Badan geirilen hadysalar.
+#ERH: 	Giilein dndiri.
+#SER: 	Basym, alt, tiz.
+#ER': 	erigata degili, dini.
+#ERD: 	ogyn p, zynjyr.
+#ERF: 	Sylag-hormatly.
+#ERK: 	rik.
+#ERR: 	erli, aramaz.
+#ERT: 	ogyn p, zynjyr.
+#SERKTB: 	Ba ktip.
+#SERKE: 	Dikddi, sz dilemen.
+#SERMAYE: 	Esasy maa, balangy maa goumy.
+#SERMED: 	Dowamlylyk, sosuzlyk.
+#SERMED: 	Dowamlylyk, sosuzlyk.
+#SERMEST: 	Bay alanan, zni itiren.
+#SERRTE: 	Delil, seride, wesile.
+#SERSEM: 	Shne.
+#SERSEMLK: 	Shnelik.
+#SERSER: 	Isiz bo entp ren, sergezdan, tertipsiz.
+#SERT: 	Gaty, dykyz.
+#ERR: 	rn erli, rn erbet, rn aramaz.
+#SERVER: 	Ba, olbay, debaryjy.
+#SERVET: 	Balyk, mal-mlk.
+#SERZKR: 	Ba zikiri, zikir ednleri bay.
+#E: 	Alty.
+#ETM: 	Sgmek, erbet sz atmak.
+#SETRETMEK: 	rtmek.
+#SEVAB: 	Sogap.
+#SEVABT: 	Gozganman duranlar. yldyzlar.
+#EVAHD: 	aatlar.
+#SEVG: 	Sgi.
+#SEVN: 	Begenmek, atlanmak, hoal bolmak.
+#SEVYE: 	Dereje, mertebe.
+#SEVK: 	Gnkdirmek, ibermek, itermek.
+#EVK: 	Hwes, hyjuw.
+#EVKET: 	Ululyk, habatlylyk.
+#SEVKETMEK: 	bak (sevk).
+#SEVMEK: 	Smek.
+#SEVR: 	kz, kz bury.
+#EY: 	Zat, nrse.
+#EYATN: 	etanlar.
+#SEYERAN: 	Gezmek, seran etmek.
+#EYH: 	1.Tarykatda sopylary piri 2.auly adam.
+#EYHLSLM: 	Osmanly dwletini din ileri bouna i uly wezipeli adamy.
+#SEYL: 	Akym, sil.
+#SEYRAN: 	Gezmek, seran etmek.
+#SEYYAH: 	Syahaty, olagy.
+#SEYYAL: 	1.Akyjy zat, suw aly akan zatlar 2.erini tgedip duran herbir zat.
+#SEYYALE: 	1.Akyjy zat, suw aly akan zatlar 2.erini tgedip duran herbir zat.
+#SEYYAR: 	Ser eden, gezen.
+#SEYYARAT: 	Planetalar.
+#SEYYARE: 	1.Alanyp gezn, erini tgedn, hemie hereket edn 2.Planeta.
+#SEYYAT: 	Gnler, erbetlikler.
+#SEYYD: 	1.Pygamberi (ASM) neslinden bolan kii 2.Hormatlanan adam.
+#SEYYE: 	Gnler, erbetlikler, aramazlyk.
+#SEZ: 	Layk, mynasyp.
+#SEZ: 	Duu, alay.
+#AR: 	ygar, simwol, alamat, tapawutlandyryjy gowy adat.
+#SBAK: 	Geen, ki.
+#SIBGA: 	1.Boag, rek 2.Belli bir ahlak bilen ahlaklanmak.
+#SICAK: 	Gyzgyn, yly.
+#SCN: 	Tussaghana, zyndan.
+#DDET: 	Gatylyk, zorluk, g.
+#SIDDIK: 	rn dogruyl we wepaly, sadyk adam.
+#SIDDIKN: 	rn sadyk adamlar.
+#SIDDIKIYET: 	bak (SIDDIK).
+#SIDK: 	Dogrulyk.
+#SDRE': 	Bir aga, asmanda magnawy bir er.
+#SDRET-L MNTEHA: 	aradylan zatlary gutaran eri.
+#FA: 	ypa.
+#SIFAT: 	Sypat, aratynlyk, bir zady ee bolan aratynlyklaryny aladan sz.
+#SIFT: 	Sypatlar (bak sfat).
+#FRE: 	Gizlin yarat bilen azylan azgy (ifr, kod).
+#SIGAR: 	Kiilik, hmietsizlik.
+#SGARA: 	ilim.
+#SIHHAT: 	Saglyk, abatlyk, dogrulyk.
+#SHR: 	Jadyglk.
+#SHRBAZ: 	Jadyg.
+#R: 	ygyr, gogy.
+#KAK: 	k blnmek.
+#KEM: 	Garyn.
+#KEMPERVER: 	Die garnyny, nahary aladasyny edn.
+#SIKI: 	Gysylan, berk, ygy.
+#SIKINTI: 	Dargynlyk, rekgysgynlyk, azap.
+#SIKIMAK: 	Gysylmak, daralmak. Sygymak, erlemek.
+#IKK: 	Blm, kysym, iki htimallygy her biri.
+#SKKE: 	Kimi eseri we iidigini grkezn alamat, yarat. Mhr.
+#SIKLET: 	Agyrlyk.
+#SIKMAK: 	Gysmak.
+#SILA: 	Gowumak. Doglan eri, akyn garyndalary bilen grmek.
+#SLH: 	arag.
+#SLMEK: 	Bozmak, sprmek.
+#SLSLE: 	Zynjyr. Zynjyr aly bir-birine baglanyp drn tertip.
+#SMA: 	z, bir zady zi.
+#SIMAH: 	Gulak.
+#MAL: 	Demirgazyk.
+#MD: 	Indi, u wagt.
+#MDLK: 	u wagtlyka.
+#MENDFER: 	Otly (poezd).
+#MEK: 	yldyrym.
+#SMURGA: 	Sumrug guy.
+#SNEMA: 	Kinofilm.
+#SNE: 	Kalb, gws.
+#SINIF: 	Blm, kysym, dereje, synp.
+#SNRLENMEK: 	Gaharlanmak.
+#SNN: 	a, aalan zaman.
+#SNS: 	Gizlin, zni gizlen.
+#SPER: 	Goranmak in gizlener aly er.
+#SIRA: 	Setir, nobat.
+#SRAC: 	yra, lampa.
+#SRACNNUR: 	Risale-i nurdan bir eseri ady.
+#SIRAT: 	ol.
+#SRAYET: 	aramak, okumak. Baga birine tsir etmek.
+#SRET: 	Bir adamy iki dnsi, hal-hereketi, ahlagy.
+#SIRF: 	Die, alyz.
+#RK: 	Allaha (j.j.) rik gomak.
+#SRKAT: 	Ogrulyk.
+#RKET: 	riklik, rikleip dredilen i edarasy.
+#SS: 	mr.
+#E: 	e, gyylak.
+#STAY: 	wgi-sena, wmek.
+#SITMA: 	Bir hassalyk.
+#STTE: 	Alty.
+#VE: 	Grleni hei.
+#SVL: 	Esger a-da harby gulluky bolmaan raatlar.
+#SVR: 	U, uly.
+#SVRSNEK: 	ybyn.
+#SYAH: 	Gara.
+#SYAK: 	Sz gelii, bir sz edil nden adylan szler.
+#SYASYUN: 	Syasaty.
+#SYER: 	1.ollar, akymlar 2.Pygamberimiz hakynda azylan kitap.
+#SOBA: 	Pe.
+#SOFESTA: 	Dogry a-da ndogry hibir netije ykarmaan filosofia.
+#SOFRA: 	Saak.
+#SORGU: 	Soraga ekmek.
+#SYLEMEK: 	Atmak, szlemek.
+#S': 	aramazlyk, erbetlik.
+#UA: 	Yyk hlesi.
+#UAAT: 	Yyklar, nurlar.
+#SUAL: 	Sowal, sorag.
+#BEHAT: 	bheler.
+#UBELER: 	Blm, pudak, gol.
+#SUBH: 	Dadan, da wagty.
+#SBHAN: 	Hi bir kemiligi we nogsanlygy bolmaan Allahy (j.j.) bir sypaty.
+#SBHANALLAH: 	Allah (j.j.) kemiliklerden uzakdyr manysynda bir sz.
+#SBUT: 	Kararly we durnukly bolan, anyk bolmak.
+#SU: 	Jenaat. Gn.
+#SCUD: 	Sejde etmek.
+#SEDA: 	Bagtyarlar.
+#SFL: 	Pes derejeli, gadyr- gymmatsyz, neke.
+#SUFF: 	Setirler, saplar, nobatlar.
+#SUHRE: 	Bir ii islemn, mejbury garylyksyz edn adam.
+#UHUD: 	Gz bilen grmek.
+#SUHUF: 	Sahypalar, sahypalar halynda Allahy (j.j.) indiren kii kitaplary.
+#SHULET: 	Asatlyk.
+#SKNA: 	aalan er, mesken.
+#KRAN: 	Minnetdarlyk, kr etmeklik.
+#SKNET: 	Rahatlyk, hereketsizlik, sessizlik.
+#SUKUT: 	Pese dmek, ahlak tadan peselmek.
+#SKT: 	Pese dmek, ahlak tadan peselmek.
+#U'LE: 	ugla.
+#SULEHA: 	Salyhlar, agyzadalar.
+#SULH: 	Ylalamak, aramak. Parahatlyk.
+#SLK: 	Bir ola girip remek, magnawy olda s bilen e gitmek.
+#SLS: 	den biri.
+#SMME: 	Sora.
+#MUL: 	Gurap alyjy, gii.
+#MUS: 	Gneler, Gnler.
+#SUN': 	Dretmek. Eser, edilen i.
+#SNBL: 	Smml, hoa.
+#SNDS: 	Bezelen, pek mata.
+#SNGER: 	Maalka, gubka.
+#SNG: 	Drtmek in uly gural.
+#SUN': 	Hakyky dl, asama, galp.
+#SNNET: 	Hz. pygamberi (ASM) musulmanlara nusga bolan szleri we hereketleri.
+#SNUHAT: 	Kalba gelen manylar.
+#SUR: 	Galany diwary.
+#SR'AT: 	Tizlik, altlyk.
+#RB: 	Imek.
+#SURE: 	Kurany z ondrt blmini her biri.
+#REKA: 	rikler.
+#SREYYA: 	lker yldyzy.
+#SUR: 	Grmge, zle, hakyky we ynlaka dl.
+#URUB: 	erbet, sirop.
+#SRUR: 	atlanmak, adyanlyk.
+#SUSMAK: 	Dymmak, geplemezlik, sesii ykarmazlyk.
+#SS: 	Bezeg.
+#SSLENMEK: 	Bezenmek.
+#SSL: 	Bezelen.
+#SUSTURMAK: 	Dymdyrmak, agzyny umdurmak.
+#SUTUR: 	Setirler.
+#SUUBET: 	Kynylyk.
+#SUUD: 	Begelmek, okary ykmak.
+#UUNAT: 	Iler, hallar, agdalar.
+#UUR: 	Alamak dugusy, a, dugulary bilen dumak.
+#ZUZ: 	Adatdan daary.
+#ZUZAT: 	Adatdan daary bolanlar.
+#TAABBD: 	Ybadat etmek, gulluk etmek.
+#TAACCB: 	Haran galmak, ge galmak.
+#TAADDD: 	Kpelmek, birden artyk bolmak.
+#TAAFFN: 	remek.
+#TAAHHD: 	Bir zady sz berip erine etirmek, hd etmek.
+#TAAKKUL: 	Akyl etirmek, a etirmek.
+#TAALLUK: 	Baglanyyk, degili bolmak.
+#TAALLM: 	Ylym wrenmek.
+#TAAM: 	Nahar, imit, tagam.
+#TAAMML: 	Amal etmek, ilemek.
+#TAAMMM: 	Umumylamak, umumy bolmak.
+#TAARRF: 	Bir-birii tanamak.
+#TAARRUZ: 	Hjm, hjm etmek.
+#TAASSUB: 	Has beter baglanmak, bir dnj delilsiz baglanyp ondan bagasyny kabul etmezlik.
+#TAAT: 	Emirlere boun bolmak. Allahy (j.j.) emirlerini erine etirmek.
+#TAAYYN: 	Belli bolmak, gr bolmak.
+#TAAYY: 	Eklenmek, aamak.
+#TAB': 	1.ap etmek 2.Hsiet.
+#TABAKA: 	1.Gat, gatlak. Dereje 2.Synp, topar.
+#TABAN: 	Bir zady dbi, aagy (pol).
+#TABAY: 	Tebigatlar, hsietler, aradylylar.
+#TB: 	Tabyn bolmak, boun bolmak.
+#TAB: 	Tebigy.
+#TBN: 	Sahabalardan ders alan musulmanlar.
+#TABYUN: 	Tebigatylar.
+#TABR: 	Alatmak, bir zady yarat edn manysyny dndirmek.
+#TABLA: 	Gap, imit hdr ediln gap.
+#TABUR: 	Blmlerden dredilen harby birikme.
+#TABUT: 	Tabyt.
+#TA'CL: 	Tizledirmek, howlukdyrmak.
+#TACZ: 	Rahatsyz etmek, kynylyk dredip azar bermek.
+#TA'DAD: 	Sanamak.
+#TA'DL: 	Bir zady kemiliklerini dzeldip gowy agdaa getirmek. Dzeltmek.
+#TAFDL: 	Bir zady bilekiden has stn etmek.
+#TAFSL: 	Dndirmek, giilein dndirmek.
+#TAFSLT: 	Giilein dndiri.
+#TG: 	Azgyn.
+#TAGUT: 	Azgyn adam. Yslam jemgyetini bozup Allaha (j.j.) gary giden lider.
+#TAYR: 	tgetmek, bozmak.
+#TAHABBB: 	Muhabbet etmek, sgi, mhir grkezmek.
+#TAHACCR: 	Daa wrlmek, gatap domak.
+#TAHAKKUK: 	Hakykatdygy, dogrydygy ze ykmak.
+#TAHAKKM: 	Zor bilen hkm etmek.
+#TAHALLUK: 	Ahlaklanmak.
+#TAHALLL: 	Ara girmek, baga bir zady ara girip buladyrmagy.
+#TAHAMML: 	ydamlylyk. Bir ii z ste almak.
+#TAHANNN: 	Mhir, merhemet etmek, has beter gynanmak.
+#TAHARET: 	Tret, tmizlik.
+#TAHARR: 	Gzleg geirmek, agtarmak.
+#TAHARRK: 	Hereketlenmek, hereket etmek.
+#TAHASSUN: 	Sygynmak.
+#TAHASSNGH: 	Sygynar aly er, goranmak in er.
+#TAHASSR: 	Hasrat ekmek, has beter gresi gelmek.
+#TAHASSS: 	Ho habardan hoallyk dumak, dumak.
+#TAHATTUR: 	atlamak.
+#TAHAVVL: 	tgemek. Bir haldan baga hala wrlmek.
+#TAHAVVLAT: 	tgemeklikler, bir haldan baga bir hala wrlmeler.
+#TAHAYYL: 	Hyalya getirmek, gz ne getirmek.
+#TAHAYYZ: 	er tutmak, er eelemek.
+#TAHDD: 	klendirmek.
+#TAHFF: 	1.eilledirmek, asatladyrmak 2.Gerekli hormaty gomazlyk.
+#TAHYYAT: 	Salamlar. Dogalar. Magnawy sowgatlar.
+#TAHKK: 	Takyklamak. Inelp hakykaty gzlemek.
+#TAHKKAT: 	Takyklamak. Inelp hakykaty gzlemek.
+#TAHKR: 	Kemsitmek, peseltmek.
+#TAHLL: 	Barlag geirmek, analiz etmek.
+#TAHLYE: 	Boatmak. Erkin gobermek.
+#TAHMD: 	wmek, kr etmek, hamd etmek.
+#TAHML: 	klemek, birini stne bir ii klemek.
+#TAHMN: 	aklamak, ak etmek.
+#TAHRB: 	ykmak, harap etmek. umurmak.
+#TAHRBAT: 	ykgynylyk. Tahripler ( bak tahrib).
+#TAHRF: 	tgedip bozmak, aslyndan tgetmek.
+#TAHRK: 	Hereketlendirmek, kgrmek.
+#TAHRR: 	azmak, azylmak, hasaba almak.
+#TAHD: 	1.Toplamak, bir ere rmek 2.Bir temany stnde kp durmak.
+#TAHDAT: 	1.Toplamak, bir ere rmek 2.Bir temany stnde kp durmak.
+#TAHSL: 	Hasyl etmek. Ylym wrenmek. Salgyt almak, algyy almak.
+#TAHSN: 	Halamak, gowy grmek. Gzelledirmek.
+#TAHSS: 	Die belli bir zat in ulanmak. Bir zat in ayrmak, bellemek.
+#TAHT: 	1.Bir zady aagy, aaky tarap 2.Tagt, hkmdarlary oturan eri, makamy.
+#TAHTEL'ARZ: 	eri aagy.
+#TAHTYET: 	Aaklyk, astynda bolmak.
+#TAHVL: 	tgetmek, wrmek.
+#TAFE: 	Tapa.
+#TAKADDS: 	Mbrek etmek, mukaddes etmek.
+#TAKARRB: 	akynlamak, akyn gelmek.
+#TAKARRUR: 	Kararlamak.
+#TKAT: 	G, kuwwat.
+#TAKATTUR: 	Damja-damja akmak.
+#TAKAYYD: 	Baglanmak, bagly bolmak. kli bolmak.
+#TAKBH: 	Erbetlemek, garalamak. Halamazlyk.
+#TAKDM: 	1.Hdrlemek 2.rtilemek, bir zady baga bir zatdan e geirmek.
+#TAKDR: 	1.Bir zady gadyr gymmatyny bilmek 2.Kader, azgyt.
+#TAKDRKRANE: 	Gadyr-gymmatyny bilip.
+#TAKDS: 	Her hili kemiliklerden uzakdygyny bilmek, bildirmek.
+#TAKB: 	Yzyndan yzarlamak, yzyna dmek. Yzarlamak.
+#TAKIM: 	Topar. Otrad. Komplekt.
+#TAKLD: 	1.Mezetmek, mezemek. Mezejek bolmak 2.Bir dnjni delilsiz kabul etmek.
+#TAKLD: 	Mezemek in delilsiz, islegsiz kabul edilen.
+#TAKLL: 	Azaltmak.
+#TAKRB: 	akynlamak. ak etmek, bir zady ak bilen atmak.
+#TAKRR: 	Oat edip dndirmek, bildirmek. Kararladyrmak, erledirmek.
+#TAKSM: 	Blmek, blmlere ayrmak, palamak.
+#TAKSMAT: 	Blmek, blmlere ayrmak, palamak.
+#TAKVA: 	Gnlerden ekilmek, berk dindarlyk.
+#TAKVM: 	1.Dzeltmek, kada getirmek, dogrulamak 2.Kalendar, senenama.
+#TAKVYE: 	Glendirmek, kuwwatlandyrmak.
+#TALAN: 	Talamak, tala.
+#TALEBE: 	Talyp, girt.
+#TA'LK: 	Asmak. Gijikdirmek. Baglamak.
+#TA'LKAT: 	Bir eseri dndirmek maksady bilen azylan bellikler.
+#TALM: 	Tlim.
+#TALMAT: 	Tlimler.
+#TAL': 	Kysmat, azgyt.
+#TALTF: 	Bir agylyk edip gwninden turmak. umatmak.
+#TAM: 	Doly, hemmesi.
+#TAMAM: 	1.Kemiliksiz doly, erinde 2.Layk, mynasyp 3.Gutarmak.
+#TAMM: 	Umumyladyrmak, kplige aratmak.
+#TAMR: 	Bejermek, oarmak.
+#TMME: 	Kemiliksiz, doly, btn.
+#TANE: 	Sany, dne.
+#TANSF: 	Ary-ary blmek.
+#TANZM: 	Tertiplemek, tertip bilen dzmek.
+#TANZMAT: 	Tertiplemek, tertip bilen dzmek.
+#TANZR: 	Mezetmek, mezeini asamak.
+#TARAFEYN: 	Iki tarap.
+#TARASSUD: 	Gzegilik, dykkat bilen gzegilik etmek.
+#TARASSUDAT: 	Gzegilik, dykkat bilen gzegilik etmek.
+#TARAVET: 	Ter, tze.
+#TARD: 	Kowmak.
+#TARF: 	Taryp etmek, tanatmak.
+#TARK: 	ol.
+#TRIK: 	Terk eden.
+#TARKAT: 	ol.
+#TARLA: 	Ekin medany.
+#TARRAKA: 	Gmmrdi.
+#TARTMAK: 	lemek, ekmek.
+#TRUMR: 	Dw-dagynyk.
+#TARZ: 	ekil, usul, ol.
+#TASAFF: 	Tmizlenmek, arassalanmak.
+#TASALLUB: 	Gatylamak, berklemek.
+#TASALLUT: 	Musallat bolmak. Rahatsyz etmek.
+#TASANNU: 	asama hereket.
+#TASARRUF: 	1.Sarp etmek, ulanmak 2.Ileri erine etirmek, ileri retmek 3.Gerek dl ere ulanmazlyk.
+#TASARRUFAT: 	1.Sarp etmek, ulanmak 2.Ileri erine etirmek, ileri retmek 3.Gerek dl ere ulanmazlyk.
+#TASAVVUF: 	Erbet ahlaklardan arassalanyp gzel ahlak we dini dugulary sdrmek oly.
+#TASAVVUR: 	Suratlandyrmak, gz ne getirip hyalda ekil bermek.
+#TASAVVURAT: 	Suratlandyrmak, gz ne getirip hyalda ekil bermek.
+#TASDK: 	Tassyk etmek.
+#TASFYE: 	Garylyan maddalary biri-birinden aryp sada ekile getirmek. Arassalamak.
+#TASHH: 	alylary dzeltmek.
+#TAIMAK: 	Gtermek, daamak.
+#TAKINLIK: 	ogup dklmek. Jogunlyk.
+#TASLT: 	Musallat etmek, hjm etmek.
+#TASNAT: 	Hakyky bolmaan asama hereketler.
+#TASRF: 	Islei aly dolandyrmak, bir zady tgedip her drli ekillere wrmek.
+#TASRH: 	Ayk dndirmek. gr we aan etmek.
+#TASRHAT: 	Ayk dndirmek. gr we aan etmek.
+#TASVR: 	Bir zady ekillendirmek a-da suratlandyrmak.
+#TAT: 	Tagam.
+#TATBK: 	erine etirmek. Garyladyrmak, deedirmek.
+#TATHR: 	Tmizlemek.
+#TA'TL: 	1.Ii saklap arakesme bermek 2.Inkr etmek, imansyzlyk.
+#TATLI: 	Sji, tagamly.
+#TATLK: 	Arylymak, Aalyny terk edip nikasyny bozmak.
+#TATMAK: 	Datmak.
+#TATMN: 	1.Doly kanagat etmek 2.Dourmak, mtlikleri doly garylamak.
+#TAUN: 	okan kesel.
+#TAVAF: 	Togap. Twerege alanmak. Zyarat.
+#TAVAF: 	Tapalar, toparlar.
+#TAVAN: 	Jay sti (potolok).
+#TAVASSUT: 	Bir zady arasyna girmek. Araylyk etmek.
+#TAVATTUN: 	Watan edinmek, bir ere erlemek.
+#TAVAZZUH: 	Adylanmak, gr bolmak, ze ykmak.
+#TAVLA: 	Mal daylan er.
+#TAVR: 	Hal-hereket.
+#TAVSF: 	Aratynlyklary wasp etmek, wasplandyrmak.
+#TAVSFAT: 	Aratynlyklary wasp etmek, wasplandyrmak.
+#TAVZF: 	Ayk we gr edip dndirmek.
+#TAVZF: 	Wezipelendirmek.
+#TAVZFAT: 	Tawzifler ( bak tavzif).
+#TAYERAN: 	Umak.
+#TAYN: 	1.Wezip bellemek, ibermek 2.Esgeri bir gnlk imit normasy.
+#TAYNAT: 	1.Wezip bellemek, ibermek 2.Esgeri bir gnlk imit normasy.
+#TAYY: 	tlp gemek. Ayrmak.
+#TAYYARE: 	Uar (samalot).
+#TAYYBE: 	Oat, ho. Tmiz.
+#TAZAMMUN: 	z iine gurap almak, iine almak.
+#TAZARRU': 	Doga etmek, albarmak, nyaz etmek.
+#TAZB: 	Azap bermek, ezet bermek.
+#TAZ'F: 	Iki esse artdyrmak, kpeltmek.
+#TA'ZM: 	Tagzym etmek, sylag-hormat. Begeltmek, ulaltmak.
+#TZYANE: 	1.Sebp 2.Gamy.
+#TAZYK: 	Jebir etmek, zorlamak, azap bermek, stem etmek.
+#TAZYKAT: 	Jebir etmek, zorlamak, azap bermek, stem etmek.
+#TEL: 	Begelmek.
+#TEANUK: 	Biri-birie saralmak, gujaklamak.
+#TEARF: 	Tanymak, dostluk bilen tanymak.
+#TEAVN: 	ardamlamak, bir-birie kmek etmek.
+#TEBADL: 	erii alymak, bir-birini erine gemek.
+#TEBAHHUR: 	1.Bugarmak, buga wrlmek 2.Bir zady iine girmek we uur dbne barmak. Bir ylymda uur ineliklere ee bolmak.
+#TEBA: 	Asyl maksat dl-de ikinji derejede bolan. zbadak dl-de birine tabyn bolan.
+#TEBAYET: 	Tabynlyk.
+#TEBAD: 	Uzaklamak.
+#TEBCL: 	Hezzet-hormat etmek, tagzym etmek.
+#TEBDL: 	tgetmek.
+#TEBEDDL: 	tgemek.
+#TEBEDDLAT: 	tgemeler.
+#TEBERR: 	1.Uzak durmak, z wrmek 2.Arassa bolmak.
+#TEBERRK: 	Bereketlenmek umydy bilen bir zady bermek a-da almak.
+#TEBESSM: 	ylgyrmak.
+#TEBEYYN: 	Belli bolmak. ze ykmak.
+#TEB'D: 	Uzakladyrmak.
+#TEB'Z: 	Blmek, blmlere blmek.
+#TEBL: 	Bildirmek. Dini aradyp bildirmek.
+#TEBRE: 	Gnsizdigini ze ykarmak, aklamak.
+#TEBRK: 	Gutlamak.
+#TEBYN: 	Belli etmek, ayk dndirmek.
+#TEBZR: 	Isrip etmek, zaaylyk etmek.
+#TECAHL: 	Biln halynda bilmen aly hereket etmek, bilmedik bolmak.
+#TECAVB: 	Biri-birini mtliklerine garylykly jogap bermek.
+#TECAVZ: 	Hetden amak. te gemek.
+#TECAZB: 	Bir-birie gary akynlyk dumak.
+#TECDD: 	Tzelemek.
+#TECEDDD: 	Tzelenmek.
+#TECELL: 	Grnmek, eserler bilen z sypatlaryny grkezmek. Ylahy gudraty grnmegi, ze ykmagy.
+#TECELLYAT: 	Tejelliler (bak tecelli).
+#TECEMMD: 	Domak, gatamak.
+#TECERRD: 	1.Her drli ertlerden syrylyp arylmak 2.alnyz bolmak 3.lenmezlik.
+#TECESSD: 	Jesedlenmek, jesed peda etmek.
+#TECESSM: 	Jisimlemek, jisim halynda grnmek.
+#TECESSS: 	Ialylyk. Gizlin zatlary gzlemek, agtarmak.
+#TECEZZ: 	Blnmek we paralara arylmak.
+#TECHZ: 	Gerek zatlar bilen pjn etmek.
+#TECHZAT: 	Tejhizler (bak techiz).
+#TECRD: 	eke zni gomak. eke zni tussag etmek.
+#TECZYE: 	Jezalandyrmak.
+#TEDAF': 	Goranmak. Hjmlere gary goranmak, hjmleri yzyna gatarmak.
+#TEDAHL: 	Biri-birini iine girmek.
+#TEDA: 	Bir zady baga bir zady atlatmasy, adya drmesi.
+#TEDARK: 	Edinmek, ele geirmek, pjn etmek.
+#TEDAV: 	Derman bermek. Bejergi.
+#TEDBR: 	Gelip biljek zyanlary ni almak in ediln hereket, tialy bolmak.
+#TEDEHH: 	Gorkmak.
+#TEDELL: 	1.Pespl bolmak 2.Egilmek, inmek.
+#TEDENN: 	Pese dmek, maddy we magnawy peselmek, bozulmak.
+#TE'DB: 	Edeplendirmek, terbie bermek, hetdini bildirmek.
+#TEDKK: 	Hakykaty bilmek in inelp gzleg geirmek, inelemek.
+#TEDKKAT: 	Hakykaty bilmek in inelp gzleg geirmek, inelemek.
+#TEDRC: 	Dereje-dereje, uwa-uwadan drn.
+#TEDRS: 	Ders bermek, wretmek.
+#TEDVN: 	Bir ere toplap tertiplemek.
+#TEDVR: 	Dolandyrmak, alamak.
+#TEELLM: 	Agyry dumak.
+#TEELLMAT: 	Agyrylar, ynjylar, gynanlar.
+#TEEMMEL: 	Olan! Dykkat et!.
+#TEEMML: 	uur olanmak, dykkat bilen nazara almak.
+#TEESSF: 	Gynanjyy bildirmek.
+#TEESSR: 	Tsirlenmek, gynanmak.
+#TEFAVT: 	Tapawut.
+#TEFEHHM: 	Dnmek, alamak.
+#TEFEKKR: 	Olanmak, pikirlenmek.
+#TEFENNN: 	Takyk ylymlary wrenmek (dnewi ylymlary wrenmek).
+#TEFERRUAT: 	Bir zady hemme inelikleri, aratynlyklary.
+#TEFER'UN: 	Faraonlamak.
+#TEFESSH: 	remek, zaalanmak.
+#TEFEVVUK: 	stn gelmek.
+#TEFEYYZ: 	1.Ruhy, magnawy imitlenmek 2.Bereketlenmek.
+#TEFHM: 	Alatmak, dndirmek.
+#TEFRGAT: 	Blek-blek boadyp er amak.
+#TEFRH: 	Rahatlandyrmak, adyan etmek.
+#TEFRK: 	Bir-birinden ayrmak.
+#TEFR: 	1.aradyp ere azmak 2. golaryny tertiplemek.
+#TEFRT: 	Ortaadan aakda bolmak, aa pese gatmak.
+#TEFSR: 	Dndirmek. Kurany aatlaryny dndirn kitap.
+#TEFT: 	Barlag etmek.
+#TEFVZ: 	Iii Allaha (j.j.) tabyrmak.
+#TEGADD: 	Imitlenmek.
+#TEGAFL: 	Bilkastlayn zi gapyl grkezmek, bilmedik bolmak.
+#TEGANN: 	Adym atmak, bir beti hee goup atmak.
+#TEGAYYR: 	tgemek, baga zada wrlmek.
+#TEHACM: 	Hjm etmek.
+#TEHALF: 	Bir-birine ters bolmak.
+#TEHASUM: 	Dumanlyk etmek.
+#TEHAVN: 	hmiet bermezlik, mhm dl aly hereket etmek.
+#TEHDD: 	Gorkuzmak.
+#TEHDDAT: 	Gorkuzmalar.
+#TEHECCD: 	Gijeki namaz.
+#TE'HR: 	Gijikdirmek. Soa gomak.
+#TEHLKE: 	Helkilige sebp boljak zat. Helkilik.
+#TEHYC: 	Hejanlandyrmak, jodurmak.
+#TEK: 	eke.
+#TEKABL: 	1.Garylyk, bir zady garylygy 2.Terslik, bir zady tersi.
+#TEKLF: 	1.Teklipler, berilen wezipeler 2.Kynylyklar.
+#TEKML: 	Kmillemek.
+#TEKARB: 	akynlamak.
+#TEKATU': 	Kesimek.
+#TEKAVVS: 	Egrelmek, bklmek. a eklinde bklmek.
+#TEKBR: 	"""Allahu Ekber"" diip Allahy (j.j.) sosuz beikligini szlemek".
+#TEKEBBR: 	Tekepbirlik, ulumsylyk.
+#TEKEDDR: 	1.Bulanaklyk 2.Gagy-gamly bolmak.
+#TEKELLF: 	1.asama hereket 2.z islegi bilen kynylyga girmek.
+#TEKELLM: 	Geplemek.
+#TEKEMML: 	Kmillemek, kmillik.
+#TEKERRR: 	Gatalanmak.
+#TEKESSR: 	Kpelmek.
+#TEKFR: 	"""kapyr"" we ""imansyz"" diip gnkrlemek".
+#TE'KD: 	Kuwwatlandyrmak, berkitmek.
+#TEKML: 	Kemilikleri dzeldip tamamlamak, kmilledirmek.
+#TEKRAR: 	Gatalamak.
+#TEKRARAT: 	Tekrarlar (bak tekrar).
+#TEKRM: 	Hdr-kerem etmek, sylag-hormat etmek.
+#TEKSF: 	ygyladyrmak, gouladyrmak.
+#TEKSR: 	Kpeltmek.
+#TEKVN: 	aradyla degili.
+#TEKVR: 	Alap saramak. Toplamak.
+#TEKZB: 	Bir zada ynanman alan dimek. alanlamak.
+#TEL: 	Sim, tar, sapak, sm, gyl.
+#TELAFFUZ: 	Adyly, szleni. Agyzdan ykan sz.
+#TELAF: 	Zyan eten zady dzeltmek.
+#TELFF: 	ygyrt-ygyrt bolmak. Biri-birine saralyp i-iine girmek.
+#TELAHUK: 	Goulmak, birlemek.
+#TELAKK: 	1.ahsy dnje 2.Kabul etmek.
+#TELAKK: 	Dnje, kabul etmek.
+#TELAKKUH: 	zni gwreli edip grkezmek, gwreli bolmak.
+#TELA: 	Aljyramak, alasamak, baaga bolmak.
+#TELATUM: 	Kakymak, ssmek, urumak.
+#TELEBBS: 	Gemek, geinmek.
+#TELEF: 	Zaalanmak, lmek.
+#TELEVVS: 	Kirlenmek, hapalanmak.
+#TELEZZZ: 	Lezzet almak, hoal bolmak.
+#TE'LF: 	1.Eser azmak 2.aradyrmak.
+#TEL'N: 	Lagnatlamak, igren bildirmek.
+#TELKH: 	Saplamak, atydyrmak.
+#TELKN: 	Bir pikiri a-da dnjni ada erledirmge alymak.
+#TELVH: 	Dndirmek, yarat bilen atmak.
+#TELVS: 	Kirletmek, hapalamak.
+#TELYN: 	umatmak.
+#TELZZ: 	Lezzetlendirmek.
+#TEMAS: 	Degmek.
+#TEMAA: 	Tomaa.
+#TEMASL: 	Bir-birine mezemek.
+#TEMAYL: 	Bir tarapa meil etmek, egilmek, nelmek.
+#TEMEDDH: 	wnmek.
+#TEMEKKN: 	erlemek, mekan tutmak.
+#TEMEL: 	Dp-tekar (fundament).
+#TEMELLK: 	Haksyz bolup zne mlk edinmek, ee ykmak.
+#TEMENN: 	Isleg. Bir zady bolmagyny islemek.
+#TEMERKZ: 	Merkezlemek. Bir erde toplanmak.
+#TEMERRD: 	zdienlilik etmek, aak diremek.
+#TEMESSK: 	Berk apymak, doly baglanmak.
+#TEMESSL: 	Bir zada doly mezemek, bir zady ekilini serpikmek bilen grnmegi.
+#TEMESSLT: 	Bir zada doly mezemek, bir zady ekilini serpikmek bilen grnmegi.
+#TEMEVVC: 	Tolkunlanmak, tolkun-tolkun bolmak.
+#TEMEYYU: 	Suwuk hala gelmek, suwlanmak.
+#TEMHR: 	Mhrlemek.
+#TEMN: 	1.Gorkyny we bhni ayrmak, arkayn etmek 2.Edinmek.
+#TEMKN: 	lp hereket etmek. Agraslyk.
+#TEMLK: 	Mlk eesi etmek, mlk edip bermek.
+#TEMSL: 	Mysal bermek. Mezetmek. Nusga grkezmek.
+#TEMSLT: 	Mysallar, nusgalar.
+#TEMYZ: 	Bir zady belekiden salap ayrmak, arasyny amak.
+#TEMZC: 	Gomak, bir-birine gomak.
+#TENAKUS: 	Azalmak, egsilmek.
+#TENAS: 	Unutmak.
+#TENASB: 	Bir-birine layklyk.
+#TENASH: 	aly bir ynanja gr ruhu bedenden ykyp baga bedene girmegi.
+#TENASL: 	Nesil ndrmek, bir-birinden dogulyp kpelmek.
+#TENASLT: 	Nesil ndrmek, bir-birinden dogulyp kpelmek.
+#TENA'UM: 	Nygmatlanmak, bol nygmat iinde aamak.
+#TENAZ': 	Dawa etmek, ekelemek.
+#TENBEL: 	alta.
+#TENBELLK: 	altalyk.
+#TENBH: 	Dudury, atlatmak, wt-nesihat bermek.
+#TENCERE: 	Piti, gapma, kastrul.
+#TENEBBH: 	Oanmak, ze gelmek.
+#TENEFFS: 	Arakesme, dyn almak.
+#TENEVV: 	Drli grnlilik, grn-grn bolmak.
+#TENEVVAT: 	Drli grnlilik, grn-grn bolmak.
+#TENEVVR: 	Nurlanmak.
+#TENEZZH: 	Bag-bakjalyga gezmge ykmak.
+#TENEZZL: 	Aak inmek, dmek. Gwn pesligi.
+#TENEZZLT: 	Tenezzller (bak tenezzl).
+#TENFR: 	Gorkuzmak, igrendirmek.
+#TE'NS: 	wrenidirmek, sypalamak.
+#TENKD: 	Tankyt.
+#TENKR: 	Tanalmajak agdaa getirmek.
+#TENKS: 	Kemeltmek, azaltmak.
+#TENSB: 	Layk grmek, mynasyp grmek.
+#TENTENE: 	Perde, deik-deik edip rlen mata.
+#TENVM: 	Uklatmak.
+#TENVN: 	"Sz sounda geln ""nun"" yaraty".
+#TENVR: 	Adylatmak, nurlandyrmak.
+#TENZH: 	Allahy (j.j.) hemme kemiliklerden dadygyny adyp zikr etmek.
+#TENZL: 	Indirmek.
+#TERAHHUM: 	Merhemet etmek.
+#TERAHHUMAT: 	Merhemet etmek.
+#TERAKK: 	zgermek, s.
+#TERAKKYAT: 	zgeriler, sler.
+#TERAVH: 	Tarawa namazy.
+#TERAZ: 	Terezi.
+#TERCH: 	Birini belekiden stn tutmak. Bir zady salamak.
+#TERCMAN: 	Terjimei.
+#TERDAD: 	Gatalamak, tekrar etmek.
+#TERECCUH: 	stn bolan. Bir tarapa meil etmek.
+#TEREDDD: 	Kararsyzlyk.
+#TEREFFH: 	Bolulyk we rahatlyk iinde aamak.
+#TEREKKB: 	Birlemek, goulmak.
+#TERENNM: 	Saramak, owadan ses bilen adym atmak.
+#TERENNMAT: 	Saramak, owadan ses bilen adym atmak.
+#TEREUH: 	Syzmak, syzyp dayna ykmak.
+#TEREUHAT: 	Tereuhlar (bak tereuh).
+#TERETTB: 	Tertiplenmek, tertip bilen netijni ze ykmasy.
+#TERGB: 	Hweslendirmek, isleg-arzuw dretmek.
+#TERHB: 	Gorkuzmak.
+#TERHS: 	Rugsat bermek. Wezipesini erine etireni erkin gobermek.
+#TERHSAT: 	Terhisler (bak terhis).
+#TERKB: 	Birne zady birleip goulymasy. Biri-birine garydyrylyp birledirilen maddalar.
+#TERSB: 	Szmek, dbne kertmek.
+#TERSM: 	Suratlandyrmak, surat ekmek.
+#TERSMAT: 	Suratlandyrmalar.
+#TERVC: 	Rowalandyrmak. Gymmatyny artdyrmak.
+#TERZ: 	Tikini.
+#TEABH: 	Biri-birine mezemek.
+#TESADF: 	Ttnlik.
+#TESADM: 	aknymak, kakymak.
+#TEAHHUS: 	ahyslanmak, belli bolmak, taryp edip boljak hala gelmek.
+#TEAHHUSAT: 	ahyslanmak, belli bolmak, taryp edip boljak hala gelmek.
+#TESAND: 	Biri-birie ardam etmek, biri-birie daanmak.
+#TEA'UB: 	Blm-blm bolmak, pudak-pudak bolmak. Blmlere blnmek.
+#TESAV: 	Iki zady bir-birine de bolmasy.
+#TESBH: 	Subhanallah szi. Allahy (j.j.) hemme kemiliklerden uzakdygyny yglan etmek.
+#TEBH: 	Mezetmek. Bir zady mezetmek usuly bilen dndirmek.
+#TESBHAT: 	Tesbihler (bak tesbih). Namazdan sora okalan dogalar.
+#TESBT: 	1.tgemejek ekilde erledirmek 2.Anyklamak.
+#TEC': 	Batyrladyrmak, batyrlyk bermek.
+#TEEBBH: 	Mezetmek, zor bilen mezejek bolmak.
+#TEEBBS: 	Bir ie balamak, bir zady erine etirmek in herekete balamak.
+#TEEDDD: 	Glenmek, gatamak.
+#TEEHHD: 	"Namazda ""Ettehiatu""ny okamak in oturmak".
+#TEEKK: 	Arz-ikaat etmek.
+#TEEKKL: 	ekillenmek, dremek.
+#TEEKKLAT: 	ekillenmeler, dremeler.
+#TEEKKR: 	kr etmek.
+#TESELL: 	Dert we gynanjy gidirmek, kedirmek.
+#TESELSL: 	Zynjyr eklinde bir-birine baglanmak.
+#TESETTR: 	rtnmek. Yslamyetde grkezilii aly rtnmek.
+#TEETTT: 	Dagamak, pytramak.
+#TESHL: 	Asatladyrmak.
+#TESHR: 	Tabyn etmek, boun boldurmak.
+#TEHR: 	Sergi edip grkezmek, mehur etmek.
+#TEHRGH: 	Sergi eri.
+#TEHS: 	ahyslandyrmak, salap seip nmedigini anyklamak, anyklamak.
+#TES'D: 	Gutlamak.
+#TESR: 	Tsir.
+#TESRAT: 	Tsirler.
+#TESS: 	Esaslandyrmak. Gurmak. Dbini tutmak.
+#TEKKAT: 	bheler.
+#TEKK: 	bhelendirmek.
+#TEKL: 	ekil bermek. asamak. Dretmek.
+#TEKLT: 	Tekiller (bak tekil). Gurama.
+#TESKN: 	Rahatlatmak, kedirmek, dyn aldyrmak.
+#TESLH: 	araglandyrmak.
+#TESLM: 	1.rekden baglanmak 2.Dogrydygyny we hakdygyny kabul etmek, gary ykmazlyk.
+#TESLS: 	Hristianlarda  hudalylyk ynanjy.
+#TESMYE: 	Atlandyrmak.
+#TER': 	1.Kanun dretmek 2.Dini kanunlary erledirip erine etirmek.
+#TERF: 	Sylag-hormat etmek. Gadyr-gymmatyny artdyrmak.
+#TERK: 	rik etmek.
+#TEVK: 	Hweslendirmek, hyjuwlandyrmak, itermek.
+#TEY': 	Ugratmak, olagy etmek.
+#TETABUK: 	Bir-birine layk gelmek, bir-birine gabat gelmek.
+#TETEBBU': 	Gzleg geirip anyklamak, uur inelp wrenmek.
+#TETMME: 	1.Tamamlama 2.Tamamlajy blek.
+#TEVAB: 	Tabynlar, tabyn bolanlar.
+#TEVAFUK: 	Gabat gelmek.
+#TEVAGGUL: 	Bir zat bilen kp megul bolmak.
+#TEVAHHU: 	Gorkmak, gamak.
+#TEVAKKUF: 	Durmak. Saklanmak. Eglenmek.
+#TEVATR: 	Anyk habar. Birne erden gelen anyk habar.
+#TEVAZU: 	Pespllik.
+#TEVBH: 	Kemek, jezany atladyp gorkuzmak.
+#TEVCH: 	Bir tarapa wrmek, gnkdirmek.
+#TEVD: 	Amanat bermek, tabyrmak.
+#TEVECCH: 	Bir zada tarap gnkmek. Baglanyyk dumak.
+#TEVEDDD: 	zi sdrmek.
+#TEVEHHM: 	ok zady bardyr dp gman etmek.
+#TEVEKKL: 	Sebpleri erine etireniden sora netijni Allaha (j.j.) tabyrmak. Twekkellik.
+#TEVELLD: 	Dogmak, dremek.
+#TEVESS: 	Giemek, aramak.
+#TEVFK: 	1.Allahy (j.j.) ardamy 2.Layk hala getirmek.
+#TEVHD: 	Birlemek, birlemek. Bir Allahdan (j.j.) baga ylah okdygyna ynanmak.
+#TEVL: 	Bir jmlni gnmel manysyndan baga bolup biljek ine manysyny grkezmek.
+#TEVKF: 	Duruzmak, tutmak. Tussag etmek.
+#TEVKL: 	Birini z erie wekil etmek.
+#TEVLD: 	Dogurmak, dretmek.
+#TEVRAT: 	Allah (j.j..) tarapyndan hz Musa (as)a iberilen kitap.
+#TEVS': 	Gieltmek.
+#TEVZ: 	Palamak.
+#TEVZN: 	lemek, legli agdaa getirmek.
+#TEYAKKUZ: 	Hgr bolmak, oa bolmak.
+#TEYD: 	Glendirmek. Dogrulamak.
+#TEZAD: 	Bir-birine ters bolmak.
+#TEZAHM: 	Bir-birine kynylyk dretmek.
+#TEZAHR: 	ze ykmak, grnn hala gelmek.
+#TEZAUF: 	Gat-gat bolmak, iki esse bolmak, artmak.
+#TEZAYD: 	Artmak, kpelmek.
+#TEZEKK: 	Ruhy, magnawy tadan arassalanmak.
+#TEZELLL: 	Peselmek, birinden ekinip peselip ba egmek.
+#TEZEVVC: 	lenmek.
+#TEZGH: 	1.Dokaan enjam 2.I eri.
+#TEZKERE: 	1.Kompas 2.Hasy hem bolsa bir i in rugsat berlendigi hakynda resmi dokument.
+#TEZKR: 	atlatmak. Allahy (j.j.) emirlerini atlatmak.
+#TEZKYE: 	1.Tmizlemek 2.Gowydygyna aatlyk etmek.
+#TEZYD: 	Kpelmek, artmak.
+#TEZYF: 	Kemsitmek, derejesini peseltmek.
+#TEZYN: 	Bezemek.
+#TEZYNAT: 	Bezegler.
+#TIB: 	Lukmanylyk, medisina.
+#TBYAN: 	Bean etmek.
+#TCARET: 	Swda, aluw-satuw.
+#TLAVET: 	Okamak.
+#TLMZ: 	girt, okuwy.
+#TILSIM: 	Tilsim. Gizlin syr. Dnilmesi kyn bolan many.
+#TMSAL: 	Surat, nusga. Bir zady baga bir zada mezetmek.
+#TNNN: 	Uly ylan.
+#TNNNEYN: 	Iki uly ylan.
+#TIP: 	Lukmanylyk, medisina.
+#TRYAK: 	Derman. Zhere gary derman.
+#TOKAT: 	arpyk.
+#TVBE: 	Toba.
+#TB: 	1.ran gowy, rn ho 2.Jennetde mbrek bir aga.
+#TCCAR: 	Swdagr.
+#TUFAN: 	agmyr we sil helkiligi. Gli twele.
+#TUFEYL: 	Baga birine k bolan.
+#TUFULYET: 	agalyk.
+#TUYAN: 	Azgynlyk, aa zulum etmek.
+#TL: 	1.Uzynlyk, bo 2.mr we durmu.
+#TUL': 	Dogmak.
+#TULUMBA: 	Suwy basy bilen itn gural.
+#TR: 	Dag.
+#TRAB: 	Toprak.
+#TURRA: 	Mhr, tagma.
+#TURUK: 	ollar, relgeler, usullar.
+#TUYUR: 	Gular, uan jandarlar.
+#UBUDYET: 	Ybadat. Allaha (j.j.) gulluk etmek.
+#UCB: 	Ulumsylyk, zi kemiliksiz hasaplap zden hoal bolmak.
+#CRA: 	Uzak er, dada, kenarda.
+#CRET: 	Edilen ii garylygy.
+#UURUM: 	Kert gaa.
+#UCUZ: 	Arzan.
+#DEBA: 	Edebiatylar, ahyrlar.
+#UFAK: 	kiijek, ownuk, uak.
+#UFK: 	Asman bilen eri birlean aly bolup grnn nokady, gorizont.
+#UFL: 	Batmak, gzden itmek.
+#UFUNET: 	Howasyzlykdan a-da rk zatlardan drn porsy ys.
+#URAMAK: 	Megul bolmak.
+#UHDE: 	Jogapkrilik, bir ii z bonua almak. Sz bermek.
+#UHRA: 	Baga, beleki. Sora.
+#UHREV: 	Ahyrete degili.
+#UHUD: 	1.Medinede bir dagy ady 2.htler, kasamlar, ertnamalar.
+#UHUVVET: 	Doganlyk.
+#UKBA: 	Ahyret, o dn.
+#UKDE: 	Dgn.
+#UKUK: 	Ene-ata ikilik etmek.
+#UKL: 	Akyllar.
+#L: 	Birinji, ilkinji.
+#LEMA: 	Din alymlary.
+#LFET: 	wrenimeklik, endik.
+#ULUHYET: 	Allahy (j.j.) zne mahsus bolan Allahlyk sypaty.
+#ULM: 	Ylymlar.
+#ULVV: 	Beiklik, belentlik.
+#ULV: 	Gymmaty beik. Beik. Magnawy, belent.
+#ULVYET: 	Beiklik. Magnawy tadan beiklik.
+#ULYA: 	rn belent.
+#UMDE: 	Prinsip, esas, dnje.
+#MEM: 	Ymmatlar, milletler.
+#UMMADII: 	Umyt etmen.
+#UMMAN: 	Okean.
+#MMET: 	Pygamberlere ynanyp olary olunda gidenler.
+#MM: 	Okap-azyp bilmen, sowatsyz.
+#MMYET: 	Sowatsyzlyk.
+#UMR: 	Iler. Emirler.
+#NSYET: 	1.wrenimeklik 2.Dostluk.
+#UNSUR: 	Element, esas, kk.
+#UNSURYET: 	Millietilik.
+#NSET: 	Urkaylyk.
+#NVAN: 	Lakam. At. Sypat.
+#URC: 	okaryk ykmak, begelmek.
+#URVE: 	Tutar aly er. Tutawa.
+#USAN: 	Irmek, bizar bolmak.
+#USANMAK: 	Irmek, bizar bolmak.
+#SLB: 	Usul. ol. ekil. Grlemegi usuly.
+#USL: 	Asyllar, kkler.
+#UYMAK: 	Uklamak.
+#UYUTTURMAK: 	Uklatdyrmak.
+#ZERE: 	stne, in, enli, zre.
+#UZLET: 	alyzlyk. Ynsanlardan dalayp bir gyra ekilmek.
+#UZMA: 	Beik.
+#ZLMEK: 	Gynanmak.
+#ZNT: 	Gynan.
+#UZUV: 	Organ, agza.
+#VA'D: 	Wada, sz bermek.
+#V-ESEF: 	Wah-e! (gynanjy aladan sz).
+#VF: 	eterlik.
+#VAHDAN: 	Birlik. Allahy (j.j.) birligi.
+#VAHDANYET: 	Birlik. Allahy (j.j.) birligi.
+#VAHDET: 	Birlik. Allahy (j.j.) birligi.
+#VH: 	Manysyz, bolar-bolgusyz.
+#VHB: 	Bagylayjy, Yhsan ediji, agylyklar ediji.
+#VHD: 	eke-tk, mezei we tay ok ( Allahy (j.j.) ady).
+#VHDYET: 	Birlik, Allahy (j.j.) birligi.
+#VAHET: 	Gorky, gorkun, wagylyk. alyzlyk.
+#VAHETGH: 	Gorkun er.
+#VAH: 	1.abany we yrtyjy 2.Merhemetsiz 3.Medenilemedik, ynsanlardan ary galan, rkek, gorkak.
+#VAHY: 	Allah (j.j.) tarapyndan pygamberlere berilen emirler we bildirilen zatlar.
+#VAD: 	Gelejekde jezalandyryljakdygyny habar berip gorkuzmak.
+#VAK'A: 	Hadysa, bolup geen zat.
+#VAKAR: 	Agraslyk.
+#VAKF: 	1.Bir adamy a-da bir zady saklamak, duruzmak 2.Bir adam zni a-da malyny Allah (j.j.) olunda bag etmesi.
+#VAK': 	Bolup geen.
+#VAKIA: 	Waka. Hadysa. Bolup geen zat.
+#VAKT: 	Wagt.
+#VAKUR: 	Agras adam.
+#VLDE: 	Eje, ene.
+#VLDEYN: 	Eje we kaka.
+#VLD: 	Kaka.
+#VRD: 	Gowuan, etien, gelen.
+#VRDAT: 	Gazan, peda. Girdeji.
+#VRS: 	Mirasy eesi.
+#VARTA: 	1.Kert gaa 2.Howp-hatar, halas bolmaklygy kyn eri.
+#VASAT: 	Ortaa.
+#VASF: 	Wasp, bir zady aratynlygy.
+#VS: 	Gi, gii.
+#VASIF: 	Wasp, bir zady aratynlygy.
+#VSIL: 	Gowuan, etien, erien.
+#VASITA: 	Iki zady bir-birine etirji. Aray.
+#VASSAF: 	Wasplandyryjy, wasp ediji.
+#VAVEYL: 	Dady-perad. Goh-galmagal bilen perad etmek.
+#VAZ': 	Gomak, erledirmek. Taslamak.
+#VAZGEMEK: 	Gobolsun etmek, balan zadydan dnmek.
+#VAZFE: 	Wezipe.
+#VAZIH: 	Aan, gr. Ap-ayk.
+#VAZYET: 	agda. Hal-agda.
+#VEBA: 	okan kesel.
+#VECD: 	zi itirjek derejede Allah (j.j.) sgsi. rn jogunlyk haly.
+#VECH: 	1.z,  tarap 2.Sebp. Tarap.
+#VECH: 	1.z,  tarap 2.Sebp. Tarap.
+#VECZ: 	Az sz bilen kp manyly geplemek, gysgaa we manyly bean etmek.
+#VEDA: 	Aralyk. Holamak.
+#VEDUD: 	rn kp slen Allah (j.j.).
+#VEFADAR: 	Wepaly.
+#VEFAT: 	lm, wepat.
+#VEFYAT: 	lmler.
+#VEHB: 	Allah (j.j.) tarapyndan berilen.
+#VEHHAM: 	rn kp bhelenn, asylsyz we esassyz gagylanan.
+#VEHM: 	1.Manysyz we esassyz gorky 2.aly pikir we dnje.
+#VEHM: 	1.Manysyz we esassyz gorky 2.aly pikir we dnje.
+#VEKALET: 	Wekillik. Birini adyndan wekil bolmak.
+#VELADET: 	Dogulup dn gelmek. Dogurmak.
+#VEL-BHE: 	bhesiz.
+#VELAYET: 	1.Welilik. Weli bolan adamy haly 2.Dostluk.
+#VELED: 	Erkek aga.
+#VELEV: 	Herne, bolsa-da.
+#VEL: 	1.Ee. Dolandyryjy. Gorajy 2.Weli adam.
+#VELNMET: 	Nygmat beren.
+#VELVELE: 	Gmmrdi, goh-galmagal.
+#VERASET: 	Miraslyk, mirasder.
+#VESAL: 	Sebpler, araylar, wesileler.
+#VESAT: 	Araylar, gowudyryjylar.
+#VESA: 	Gii, giilik.
+#VESKA: 	Dokument, resmi kagyz.
+#VESLE: 	Sebp. Bir zada gowumaga sebp bolan zat. Aray.
+#VESVESE: 	Waswasa, bhe.
+#VEZAF: 	Wezipeler.
+#VEZN: 	leg.
+#VLAYET: 	Welaat.
+#VRANE: 	Haraba, ykan-umran bolan er.
+#VRD: 	Hemie okalan doga.
+#VSAL: 	Gowumak.
+#VOLKAN: 	Wulkan.
+#VCUB: 	1.Bar bolmagy hkman bolan, bolmazlygy mmkin bolmaan barlyk ( Allahy (j.j.) bir sypaty) 2.Wajyp bolan dini wezipe.
+#VCUD: 	1.Barlyk 2.Gwre, jeset.
+#VCUH: 	Jhtler, taraplar, zler.
+#VUKU: 	Bolmak. Dremek. ze ykmak.
+#VUKUAT: 	Bolup gen hadysalar.
+#VS'AT: 	Giilik.
+#VSKA: 	Berk.
+#VUSLAT: 	Gowumak.
+#VSUK: 	Berk ynam. Mkmlik, berklik.
+#VUSUL: 	Gowumak.
+#VUZUH: 	gr bolmak, ady we ayk bolmak.
+#YABANCI: 	Daary urtly.
+#YD: 	atlamak.
+#YAHUD: 	ewre.
+#YAKALANMAK: 	Tutulmak.
+#YAKAZA: 	Oa bolmak, oanyklyk.
+#YAKN: 	bhesiz we anyk bilmek. rn kmil derejedki iman.
+#YAKIMAK: 	Gelimek.
+#YAKZAN: 	Oa.
+#YALDIZ: 	alpyldawuk sary boag bilen boalan bezeg.
+#YAN: 	agny.
+#YAPMAK: 	Etmek. erine etirmek.
+#YARDIM: 	ardam, kmek.
+#YASAK: 	Gadagan.
+#YALIK: 	yglylyk, l, llenmek.
+#YAVER: 	Kmeki. Uly wezipeli adamy i akyn kmekisi.
+#YAVRU: 	aga, hawan agasy.
+#YAYAN: 	Pyada.
+#YAYGARA: 	Goh-galmagal.
+#YAYILMAK: 	aramak.
+#YED: 	1.El 2.G-kuwwat.
+#YEGNE: 	ekeje, eke-tk.
+#YES: 	Umytsyzlyk, lapykelik.
+#YEKNESAK: 	ol bir agday gatalanmagy.
+#YEKPARE: 	Blnmen, bir bitewi.
+#YEKN: 	Hemmesi, jemi.
+#YELPEZ: 	elpeniln abzal.
+#YELTENMEK: 	Bir zady etjek bolup niet etmek, ie balamak.
+#YEM: 	Im.
+#YEMEK: 	1.Nahar 2.Imek.
+#YEMN: 	Kasam, ant imek, ht etmek.
+#YEN: 	Tze.
+#YENLEN: 	Iiln.
+#YE'S: 	Umytsyzlyk.
+#YEVM: 	Gn, 24 sagatlyk zaman.
+#YEVMYE: 	Gnlk.
+#YILMAMAK: 	rmezlik, adamazlyk.
+#YNE: 	ene.
+#YYECEK: 	Imit nmleri.
+#YOLCU: 	olagy.
+#YONTMAK: 	onmak, kesmek.
+#YORGUN: 	adaw.
+#YORULMA: 	adamak.
+#YKSEK: 	Beik. stn. Uly.
+#YMN: 	Kuwwatly, bereket.
+#YUNAN: 	Grek.
+#YUA: 	Ysraylogullaryndan bir pygamberi ady.
+#YSR: 	Asatlyk.
+#YUSUF: 	usup (AS) pygamber.
+#YTM: 	etimlik.
+#YUVA: 	1.Magala bolup aalan  2.Guketek.
+#YUVARLAK: 	Togalak.
+#YUVARLANMAK: 	Togalanmak.
+#YZER: 	zlere.
+#ZABT: 	Ofiser. Serkerde.
+#ZABT: 	1.Golastyna almak 2.Berk tutmak 3.azyp bellp almak.
+#ZD: 	Azyk, iip-iiln zatlar.
+#ZA'F: 	Gsizlik, gowaklyk.
+#ZAFER: 	ei.
+#ZAHR: 	1.gr. Ayk, belli. 2.Daky grn. Da zi 3.Bir jmlni ayk manysy.
+#ZAHRE: 	Ammarda saklanan azyk, imit.
+#ZAD: 	Artykma.
+#ZAF: 	Gsiz, gowak, hor.
+#ZAKA: 	Tagam bilmek dugusy.
+#ZL: 	Geiji, wagtlayn.
+#ZKR: 	Allahy (j.j.) atlap zikir edn.
+#ZAKKUM: 	Dowzahy agajy.
+#ZALM: 	Garakylyk, zulmat.
+#ZAMR: 	At alymalar ( men, sen, biz, ol).
+#ZANN: 	Gman. aklamak. Dogrudygy anyk bolman, dogry bolmak htimallygy gli bolan mesele a-da pikir.
+#ZARAR: 	Zyan.
+#ZARF: 	Gap. Bir zada gediriln daky gap.
+#ZARF: 	Ine, nzik, nzenin.
+#ZARURAT: 	Zerur zatlar.
+#ZARURET: 	Zerur, hkman gerekli zatlar.
+#ZARUR: 	Zerur, zerury.
+#ZARURYAT: 	Hkmany gerekli zatlar, zerury zatlar.
+#ZT: 	1.Sylaglanan, hormatlanan kii 2.Bir zady zi, asly.
+#ZTEN: 	1.Aslynda, esasynda 2.Bary-bir.
+#ZAY': 	iten. Zyan. Elinden gidiren.
+#ZAYIF: 	Gsiz, gowak, ejiz.
+#ZEBAN: 	Jhennemde wezipeli peride.
+#ZEBER: 	st.
+#ZEBH: 	Damak almak, somak.
+#ZEBUN: 	Ejiz, gowak, gsiz.
+#ZEBUR: 	Dawud (as)a Allah (j.j.) tarapyndan indirilen kitap.
+#ZECR: 	1.Psgel bolmak, gadagan etmek, bwet bolmak 2.Kowmak, eziet etmek.
+#ZECR: 	1.Psgel bolmak, gadagan etmek, bwet bolmak 2.Kowmak, eziet etmek.
+#ZEHR: 	Zher.
+#ZEK: 	Alamak we dnmek ukyby.
+#ZEKVET: 	Zehinlilik.
+#ZEK: 	Zehinli.
+#ZELL: 	Pes derej den, biabra.
+#ZELZELE: 	er titremesi.
+#ZEMHERR: 	Gyy gli sowuk dwri.
+#ZEMM: 	Birini ayplaryny atmak, ayplamak.
+#ZEMZEM: 	Kbedki mukaddes suw.
+#ZENBEREK: 	Sagady arhlaryny herekede getirn abzaly. Herekede baladyjy abzal.
+#ZENBL: 	Uly sebet.
+#ZENEB: 	Guruk.
+#ZENGN: 	Ba.
+#ZENGNLK: 	Balyk.
+#ZER': 	Ekmek.
+#ZERDAL: 	Erigi bir grni.
+#ZERRAT: 	Zerreler.
+#ZEVAD: 	Artykmalyklar.
+#ZEVAL: 	ok bolmak, arylyp gitmek. lm.
+#ZEVC: 	Erkek an-olda, r.
+#ZEVCE: 	Zenan an-olda, aal.
+#ZEVK: 	1.Lezzet almak. Tagam almak dugusy 2.Magnawy hakykatlardan duulan hoallyk, lezzet.
+#ZEVZEK: 	Biderek we kp geplen.
+#ZEYL: 	Bir zady dowamy, gomaa.
+#ZEYL: 	Bir zady dowamy, gomaa.
+#ZID: 	Ters, gary.
+#ZIDDEYN: 	Iki sany bir-birine ters zat.
+#ZIDDYET: 	Terslik, garylyk.
+#ZHAYAT: 	Janly, dirilik eesi.
+#ZHN: 	Alamaklyk ukyby, beni.
+#ZHNYET: 	Dnje.
+#ZKR: 	1.Allahy (j.j.) atlaryny adyp Allahy (j.j.) atlamak 2.atlamak.
+#Z: 	"""Ee"" manysynda sz nden geln goulma".
+#ZKUDRET: 	Gudrat eesi.
+#ZL: 	Ja.
+#ZILAL: 	Klegeler.
+#ZILL: 	Klege.
+#ZLLET: 	Biabralyk, pes derej dmek.
+#ZILLYET: 	Klegelik, klege bolmaklyk.
+#ZMMET: 	Bir zady gorap saklamaga borly bolmak. Jogapkrilik.
+#ZIMN: 	Gizlenen, rtlen.
+#ZIMN: 	Bir zady i zi. Gnmel dl-de alawly adylan.
+#ZNAZAR: 	Nazar eesi.
+#ZINDIK: 	Dinsiz. Kapyr.
+#ZNET: 	Zynat, bezeg. Gzellik.
+#ZR: 	Aaky, ast.
+#ZRA: 	nki.
+#ZRAAT: 	Ekeranylyk.
+#ZIRH: 	Swe eigi.
+#ZRUH: 	Ruh eesi, ruhly.
+#ZRVE: 	Bir zady i okary nokady, depesi.
+#ZAN: 	anly.
+#ZUUR: 	A eesi, aly.
+#ZYA: 	Yyk, agtylyk.
+#ZYADE: 	Artykma, bol.
+#ZYAFET: 	Zyapat. Bol idirip iirmek.
+#ZYAFETGH: 	Zyapat eri (bak ziyafet).
+#ZYA-ZULMET: 	agtylyk-garakylyk.
+#ZOR: 	Kyn, kynylyk.
+#ZORBA: 	Ejize ganym.
+#ZBDE: 	Netije, gysgajyk mazmun.
+#ZCACE: 	e, ana.
+#ZHAL: 	Saturn planetasy.
+#ZHD: 	Din in dnni terk etmek.
+#ZUHR: 	le wagty.
+#ZHRE: 	Da yldyzy, gl.
+#ZUHUR: 	ze ykmak, birden ze ykmak.
+#ZUHURAT: 	Birden ze ykanlar.
+#ZL: 	Dury, sji, sowuk suw.
+#ZLCELAL: 	Jelal eesi (bak Jelal).
+#ZLCENAHEYN: 	Iki ganat eesi.
+#ZULMET: 	Garakylyk, tmlk. Zulmat.
+#ZULMAT: 	Zulmatlar (bak zlmet).
+#ZNUB: 	Gnler.
