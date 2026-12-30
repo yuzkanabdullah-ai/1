@@ -1,0 +1,18 @@
+TABİAT RİSALESİ
+	Mukaddime
+	BİRİNCİ YOL
+		Birincisi
+		2.Muhal
+		3.Muhal
+	İKİNCİ MES'ELE
+		Birincisi
+		2.Muhal
+		3.Muhal
+	ÜÇÜNCÜ KELİME
+		Birincisi
+		2.Muhal
+		3.Muhal
+	Hâtime
+		1.Sual
+		2.Sual
+		3.Sual

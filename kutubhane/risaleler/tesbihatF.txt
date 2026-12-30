@@ -1,0 +1,31 @@
+TESBİHAT
+	Sabah Namazı
+		Farzdan sonra
+		Duadan sonra
+		Ecirnalar
+		Ecirna duası
+		Lâ yestevi
+	Öğle Namazı
+		Duadan sonra
+		Esma duası
+		Esma duasının duası
+		Lekad sadakallah
+	İkindi Namazı
+		Duadan sonra
+		Ecirnalar
+		Ecirna duası
+		Amme
+	Akşam Namazı
+		Farzdan sonra
+		Duadan sonra
+		Esma duası
+		Esma duasının duası
+		Lâ yestevi
+	Yatsı Namazı
+		Duadan sonra
+		Esma duası
+		Esma duasının duası
+		Amenerresulü
+	Sabah namazının sünneti ile farzı arasında okunacak dua
+	Namazın son teşehhüdünde selamdan evvel bu dua okunur
+	Akşam ve Yatsı arasında okunacak dualar

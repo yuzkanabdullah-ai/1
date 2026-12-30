@@ -1,0 +1,46 @@
+MUHÂKEMAT
+	Mukaddeme
+	Birinci Makale
+		Birinci Mukaddeme
+		İkinci Mukaddeme
+		Üçüncü Mukaddeme
+		Dördüncü Mukaddeme
+		Beşinci Mukaddeme
+		Altıncı Mukaddeme
+		Yedinci Mukaddeme
+		Sekizinci Mukaddeme
+		Dokuzuncu Mukaddeme
+		Onuncu Mukaddeme
+		Onbirinci Mukaddeme
+		Onikinci Mukaddeme
+		Birinci Mes'ele
+		İkinci Mes'ele
+		Üçüncü Mes'ele
+		Dördüncü Mes'ele
+		Beşinci Mes'ele
+		Altıncı Mes'ele
+		Yedinci Mes'ele
+		Sekizinci Mes'ele
+	İkinci Makale
+		Birinci Mes'ele
+		İkinci Mes'ele
+		Üçüncü Mes'ele
+		Dördüncü Mes'ele
+		Beşinci Mes'ele
+		Altıncı Mes'ele
+		Yedinci Mes'ele
+		Sekizinci Mes'ele
+		Dokuzuncu Mes'ele
+		Onuncu Mes'ele
+		Onbirinci Mes'ele
+		Onikinci Mes'ele
+	Üçüncü Makale
+		Mukaddeme
+		Birinci Maksad
+		İkinci Maksad
+			1.Meslek
+			2.Meslek
+			3.Meslek
+			4.Meslek
+			5.Meslek
+		Üçüncü Maksad
