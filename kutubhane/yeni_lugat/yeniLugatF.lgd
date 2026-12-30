@@ -1,0 +1,523 @@
+#FA: ف	Arabca Alfabenin 23 üncü harfi (olup Ebced değeri seksen'dir.)
+#FA'AL: فعال	(Mübalâğalı ismi-i fâil) Çok işleyen ve çalışan. Durmayıp daim işleyen. Çalışkan. Dâim iş yapan.
+#FA'ALÂNE: فعالانه	f. Hiç durmazcasına çalışarak. Daim çalışır sûrette.
+#FA'ALET: فعلة	(Fâil. c) İş yapanlar. Fâiller.
+#FA'ALİYET: فعاليت	İş görmek, çalışmak. Boş durmayış.
+#FA'ÂLÜN-Lİ-MÂ-YÜRÎD: فعال لما يريد	Kayyumiyet sırrıyla ve faaliyet-i daimesiyle her an istediğini istediği gibi yapar, meâlinde bir âyettir.
+#FÂCİA: فاجعه	(Fâci') Büyük belâ. Acıklı. Elem verici hâdise. Musibet. (Dram)
+#FÂCİA-ENGİZ: فاجعهأنگيز	Fâcialı. Çok acıklı.
+#FÂCİR: فاجر	Hakdan sapan. Haram ve günaha dalmış kötü insan. Günah işleyen. (Bak: Fecir)
+#FÂCİRE: فاجره	Kötü hayata alışmış, ahlâksız kadın. Günahkâr.
+#FÂDIL: فاضل	(Bak: Fâzıl)
+#FAĞFÛR: فغفور	Yarı şeffaf Çin porseleni. Çok kıymetli porselenden yapılan yemek kabı. Çin yapısı * Eskiden Çin İmparatorluğuna verilen isim.
+#FAHÂMET: فخامه	(Fehâmet) Büyüklük. Kadr ü şânı yüksek. (Eskiden büyük zatlara veya Sadr-ı A'zamlara karşı kullanılan hitab şekli idi. Fehâmetli Sultânım.. gibi)
+#FAHHÂR: فخار	Çok öğünen. Çok iftihar eden. Fahûr * Çanak, çömlek. Toprak testi.
+#FAHÎM: فخيم	(Fahm dan) İtibar ve nüfuz sâhibi olan, büyük zât.
+#FÂHİM: فاهم	Akıllı. Anlayışlı.
+#FÂHİR: فاخر	(Fâhire): İftihar eden. Kendi amelini ve kendini beğenen. Övünen * Şa'şaalı. Ağır. Parlak. Şanlı.
+#FÂHİŞ: فاحش	Ahlâka uymaz ve terbiyesiz olan. Haddi tecavüz eden * Çok bahîl. Nekir ve yaramaz şey.
+#FÂHİŞE: فاحشه	Ahlâksız ve hayâsız kadın. Namusunu korumayan kadın. Allahın menettiği şey * Zâniye. Kahbe.
+#FAHL: فحل	İleri gelen. Üstün. Hatırı sayılır adam * Erkek. Aygır * Beyitler, hadîs-i şerifler, rivâyetler anlatan kimse.
+#FAHM: فحم	Kömür. Karbon * Susmuş. Nefesi kesilmiş.
+#FAHM: فخم	Büyük. Ulu. Kebîr.
+#FAHM-I HAYVÂNÎ: فحمىِ حيوانى	Hayvan kemikleri yakılarak elde edilen, hayvan kömürü.
+#FAHMİYYET: فحمية	Karbonat. Kömürleşmiş olan şey.
+#FAHR: فخر	Öğünme. Yaptığını sayarak öğünme. Övülmeye sebeb olacak kimse. Fazîlet. Büyüklük. Şeref.
+#FAHREDDİN-İ RÂZÎ: فخر الدينِ رازى	(Milâdi: 1149-1209) Büyük bir Müfessir-i Kur'ân'dır. Fizik, matematik ve tıb hakkında eserleri de vardır.
+#FAHRÎ: فخرى	Karşılıksız olarak. Parasız olarak. İftiharla. Öğünerek.
+#FAHR-İ KÂİNAT: فخرِ كائنات	(Fahr-i Âlem) Peygamberimiz Hz. Muhammed Aleyhisselâm'ın nâmı. Bütün âlemin kendisi ile şeref bulduğu iftihar ettiği Hz. Muhammed (A.S.M.) (Bak: Mefhar.)
+#FAHRÎYE: فخريه	Bir kimsenin kendini medih için söylediği söz veya şiir. Fahre mensup ve müteallik olan.
+#FAHRİYYEN: فخريًا	Gönülden isteyerek. Karşılıksız olarak.
+#FAHŞÂ: فحشاء	Büyük günahlar.
+#FAHÛR: فخور	Çok öğünen, çok iftihar eden. Mütekebbir. Tekebbür ve taazzum edici.
+#FAHÛRÂNE: فخورانه	f. Kendini beğenerek. Kendini medhederek. Çok öğünerek.
+#FAHZ: فخذ	Uyluk. Kalça. Bacağın kalçadan dize kadar olan kısmı * Bir kimsenin en yakın aşîretinden olan cemaat.
+#FÂİDE: فائده	(C: Fevaid) Kazanç, kâr, nef', menfaat. İstifadeye sebeb. Yararlılık, işe yarama.
+#FÂİDE-MEND: فائدهمند	f. Kârlı, faydalanan, menfaat elde eden.
+#FÂİK: فائق	Üstün, üstünde. Diğerinden daha değerli ve üstün. Her şeyin güzîde ve a'lâsı. Âlî * Başın boyun ile bitiştiği yer.
+#FÂİKİYYET: فائقية	Üstünlük. Kıymetlilik.
+#FAİL: فاعل	İşi yapan. Fiili işleyen. Gr: Masdarın mânasını meydana getiren şahsa denir.
+#FÂİL-İ HAKÎKÎ: فاعلِ حقيقى	Bir işte hakîkî te'sir sahibi onu hakkı ile yapan (Allah C.C).
+#FÂİL-İ MUHTAR: فاعلِ مختار	Re'yinde müstakil olan. İstediğini yapmakta serbest olan Cenâb-ı Hak.
+#FAİLLİYYET: فاعلية	İşleyicilik. Müessir olmak. Fâile mensup ve müteallik oluş.
+#FÂİTE: فائته	Geçen. Fevt olan. Vaktinde kılınmamış olan namaz.
+#FÂİZ: فائض	(Feyz. den) Ödünç verilen para için alınan ve şer'an haram olan kâr. Nemâ. Güzeşte. Dolan. Taşan. Ribâ. (Ribâya bakınız.)
+#FÂÎZ: فائز	(Fevz. den) Dilediğine eren. Başaran. Korktuğundan kurtulan. Üstün gelen. Necat bulan.
+#FÂKA(T): فاقه	Zarûret, fakr, ihtiyaç.
+#FAKAHAT: فقاحة	El ayası.
+#FAKAHET: فقاهة	Şeri'at bilgisinde âlimlik. Fıkıh bilgisinde mütehassıslık. Anlayışlı olmak. (Bak: Fıkıh)
+#FAKAT: فقط	("Fa" ile, "kat"dan müteşekkil) Hemen, yalnız, ancak, yeter, bes, gerçi, her ne kadar. Lâkin, âmmâ (ve istisnâ ifadesi için.)
+#FAKD: فقد	Bulunmamak, bir şeyi kaybetmek. Belirsiz olmak * Taleb etmek.
+#FAKD-ÜL-AHBAB: فقد الاحباب	Ahbabsızlık, dostsuzluk. Ahbabın bulunmayışı.
+#FAKHA: فقحه	Her nebatın yeni açmış çiçeği.
+#FAKIRA: فاقره	Büyük musîbet, zahmet, meşakkat. Dâhiye. Belleri kırıp parçalayan şiddet.
+#FAKİH: فقيه	(Bak: Fıkıh.)
+#FAKÎH: فاكهه	(Fâkihe) Yaş meyve, yemiş, yaş hurma ağacı * Şenlendiren, sevindiren.
+#FÂKİH: فاقه	Fıkıh ilmini bilen.
+#FÂKİHET-ÜL-CENNET: فاكهة الجنة	Cennet meyvesi.
+#FAKÎR: فقير	Bîçâre, muhtaç yoksul (İnsanlardan istiğnâ ederek kendini ibâdet ve taata, Kur'ân ve imân ve İslâmiyyet hizmetine vakfeden zâtlara mânen zengin mânasında fakir denildiği de görülmüştür). Mütevazi' mânasına da gelir. Fık: Nisab mikdarından fazla mala sahib olmayan kimse, velev ki aslî ihtiyacından olmak üzere evi, ev eşyası ve borcuna muâdil malı veya parası bulunsun.
+#FAKR: فقر	İhtiyaç, yoksulluk * Azlık, muhtaçlık * Cenâb-ı Hakka karşı fakrını, ihtiyacını hissetmek. Tas: Kendisindeki bütün her şeyin Allaha âit olduğunu bilmek.
+#FAKR-I HÂL: فقرِ حال	Fakirlik hâli.
+#FAKR-I MUTLAK: فقرِ مطلق	Mutlak fakirlik. Mü'min bir kulun Cenab-ı Hakka karşı mutlak muhtaç halde olduğunu bilişi. Nihayetsiz muhtaç olduğu Allaha (C.C.) ve emirlerine tam teslimiyyetle sığınması hâleti.
+#FAKR-PÎŞE: فقربيشه	f. Fakirliğe alışmış, fakirlik içinde, muhtaçlık, içinde.
+#FAKTÖR: فاكتور	Fr. Bir neticeyi meydana getiren unsurlardan her birisi. Âmil.
+#FAKÜLTE: فاكولته	(Fr. Faculty) Hassa, meleke, iktidar. Kâbiliyet, kuvvet * Üniversitelerin, ihtisas mevzuu bakımında ayrılmış kollarından her biri.
+#FÂL: فال	Tali'ni anlamak için garip tesadüflere mâna vermek. Uğur, baht, Tali'.
+#FÂLIK: فالق	Çatlatan. Açan. Büyümesi için tohumu açan, yaratan Allah (C.C.)
+#FÂLIK-UL HABBİ VENNEVÂ: فالق الحب والنوى	Tohum ve çekirdekleri açarak büyüten (Allah C.C.).
+#FÂL-İ HAYR: فالِ خير	İyi alâmet ve işâret. Uğur.
+#FÂLİC: فالج	Felce uğramış. Vücudun bir kısmı veya her tarafını tutmaz hale koyan hastalık * İsâbeti çok olan ok.
+#FÂLİH: فالح	İsteğine kavuşan. Kurtulan. Felâh bulan * Toprak süren. Çiftçi.
+#FAMİLYA: فامليه	(Fr): Âile. Soy. Zevce. Kadın. Eş * Aynı cinsten olan nebat grubu. Aynı soydan veya cinsten olan. Aralarında benzerlik bulunan grup.
+#FANATİK: فاناتيك	Fr: Bir dînin veya mezhebin çok aşırı taraftarı olan.
+#FÂNÎ: فانى	Muvakkat, kaybolan, gelip geçici, devamlı olmayan, misâfir. Pîr-i fâni: Pek yaşlı olan, ihtiyar. (İnsan hangi bir şeye teveccüh ederse, onunla bağlanır ve onda fâni olur. İ.İ). "Ey İnsanlar! Fâni, kısa fâidesiz ömrünüzü; bâkî, fâideli meyvedâr yapmak ister misiniz? Madem istemek insaniyetin iktizasıdır, Bâkî-i Hakikînin yoluna sarfediniz.. Çünkü: Bâkiye müteveccih olan şey, bekanın cilvesine mazhar olur. Madem, her insan gayet şiddetli bir sûrette uzun bir ömür ister, bekaya âşıktır ve mâdem bu fâni ömrü bâki bir ömre tebdil eden bir çâre var; ve ma'nen çok uzun bir ömür hükmüne geçirmek mümkündür. Elbette insaniyeti sukut etmemiş bir insan o çâreyi arayacak ve o imkânı bilfiile çevirmeğe çalışacak ve tevfik-i hareket edecek. İşte o çâre budur: "Allah için işleyiniz, Allah için görüşünüz, Allah için çalışınız. Lillâh, Livechillâh, lieclillâh rızâsı dâiresinde hareket ediniz. O vakit sizin ömrünüzün dakikaları seneler hükmüne geçer". (Lem).
+#FANTÂZİYE: فانطازيه	Yun. Yalandan gösteriş, boş debdebe. Zâhiri süs ve zînet. Lüzumlu ihtiyaçtan olmayan ve zevk için kullanılan pahalı eşyâ.
+#FANTEZİ: فانتهزى	Yun. Değişik çeşitli ve süslü. Müsrifâne süs isteğinden doğan hayâl hareketi ile yapılmış süslü eşyâ veya süslenmek. Ağırbaşlı olmayan.
+#FÂNUS: فانوس	Yun. Fener. Sâbit ve süslü fener. Kim: Bazı şeylerin üstüne kapatmak için camdan yapılmış kapak.
+#FARÂBÎ: فارابى	(Mi: 870-950) Aristo Felsefesinin İslâm âleminde yayılmasına yol açmış bir filozofdur. Aristodan sonra gelen mânasına kendisine Muallim-i Sânî'i nâmı verilmiştir. Eserlerinin İbn-i Sînâ üzerinde büyük tesiri vardır. "Kanun" denilen bir çalgı âletinin mûcîdidir. Asıl adı Ebû Nâsır Muhammeddir.
+#FARAKLÎT: فارقليط	İncilde mezkûr olan Hz. Muhammed (A.S.M.)'in ismidir. El-Faraklit, "El-Baraklit" de Ahmed, hamdeden, hak ile bâtılı birbirinden ayıran, fâruk, hakperest, mânalarına gelir.
+#FÂRÂN: فاران	İncilde Mekke dağlarına verilen isim. Hz. Peygamber (A.S.M.)'in Fârân dağlarında zuhûr edeceği İncilde haber verilmiştir.
+#FARAŞ: فراش	(Ferâşe. den galat) Süprüntüleri toplamaya âit kulplu kutu, kürekcik. Süpürge. (Bak: Ferraş)
+#FARAZÂ: فرضا	(Esası: Farzâ) Meselâ, öyle sayalım ki, farzedelim ki, ola ki, tutalım ki.
+#FARAZÎ: فرضى	(Farzî şeklinde okunuşu doğrudur) Farzedilene, tahmin olunana dâir. Takdir ve tahmin usûlüne dayanan ve ona müteallik.
+#FARAZİYE: فرضيه	(C: Faraziyyât) (Aslı: Farziyye) Bazılarına göre kabul edilir sayılan. Mevhum ve îtibârî olan. Aslı isbat edilmemiş hüküm.
+#FARFARA: فرفره	Hafif meşreblik. Gürültülü. Gürültüye boğmak. * Akılsızlık.
+#FÂRIK: فارق	(Fârıka) Tefrik eden. Farkeden. Ayıran, ayrılmasına, fark olunmasına sebeb olan. Alâmet.
+#FÂRİC: فارج	(Ferec. den) Keder ve tasadan kurtaran.
+#FÂRİĞ: فارغ	İşini bitirmiş, boş kalmış, alâkasını kesmiş, rahat, vaz geçmiş, çekilmiş. Fık: Tasarrufu altında olan mülkün kullanma ve tasarruf hakkını başkasına devreden.
+#FÂRİKAT: فارقات	Farkedenler, ayıranlar, farkediciler.
+#FÂRİS: فارس	İran. İranlı * Binici, süvâri * Ferâsetli, anlayışlı * İrandaki Şiraz vilâyeti.
+#FÂRİSÎ: فارسى	Acemce, Farsça, İranla alâkalı ve ona müteallik. İran dili veya halkı ile alâkalı olan.
+#FÂRİSİYYÂT: فارسيات	Fars edebiyatı, İranlıların edebiyatı.
+#FARÎZA: فريضه	Borç, vazîfe. Allah'ın açık emri olup, yapılması şart olan vazîfe. Fık: Ölen bir kimsenin mîrasından mirasçılara düşen hisse, pay.
+#FARÎZA-İ ZİMMET: فريضهِٔ ذمت	Yapılması mutlaka boynumuza borç olan vazîfe.
+#FARK: فرق	Ayrılık, başkalık. Ayırma, ayrılma, seçilme * Başın tepesi. Baştaki saçın ikiye ayrıldığı yer.
+#FARKADÂN: فرقدان	(Bak: Ferkadan)
+#FARK-I FÂHİŞ: فرقِ فاحش	Çok fazla, haddini çok aşan fark.
+#FARMASON: فارماسيون	Fr. Mason. Dinsiz, îmânsız. (Bak: Mason)
+#FARS: فرس	(Fers) İranlı * Şark kavimleri.
+#FART: فرط	İfrat, çok aşırı olmak. Aşırılık * Acele etmek ve ansızın gelmek * Yollara alâmet olarak konulan işâret.
+#FART-I ZEKÂ: فرطِ ذكا	Âdetin üstünde, çok ileri zekî olmak. Emsâli bulunmayan zekâvette oluş.
+#FÂRÛK: فاروك	Hak ile bâtılı birbirinden ayıran. Haklıyı haksızı ayırmakta çok mâhir olan. (Hak ile bâtılı biribirinden tam ayırarak İslâmiyeti kabul ettiği ve İslâm nûrunu izhar ettiği ve îmân ve küfrün arasını fark ve faslettiği için Hz. Peygamber (A.S.M.) tarafından Hz. Ömere (R.A.) bu isim verildi.)
+#FÂRÛKÎ: فاروقى	Hz. Ömer (R.A.) soyuna veya adâletine mensub olan, Hz. Ömere mensub ve müteallik.
+#FARZ: فرض	Bir kimseyi bir vazifeye tâyin etmek veya maaş bağlamak. Bir kimsenin kendi nefsine aid iken başkasına hîbe ettiği muayyen bir şey. (Bunun zıddı "karz"dır). Takdîr veya beyân eylemek * Bir şeyi delmek, gedik açmak * Bir dâvaya mevzû veya rükün vâsıl kılmak, veyahut mevzû ve rükün kılınan husûs * Addetmek, saymak, tutmak. Fık: Din husûsundan icrâsı vâcib, terki mâsiyet olan Hükm-ü İlâhî. Kur'ân-ı Kerîm veya Hadîs-i Şerîfle sâbit olan Cenâb-ı Hakkın kat'i emri: Şirk koşmamak, îmân etmek, namaz kılmak, yalan söylememek gibi.
+#FARZAN: فرضاً	farz olarak, Farziyyeti kabul edilerek.
+#FARZ-I AYN: فرضِ عين	Herkesin îfasına mecbur olduğu farz. Namaz kılmak, yalan söylememek, imân etmek, oruç tutmak gibi.
+#FARZ-I KİFÂYE: فرضِ كفايه	Bir kısım müslümanların yapması ile diğerlerinin günahtan kurtuldukları farz. Cenâze namazı kılmak gibi.
+#FARZ-I MUHÂL: فرضِ محال	Olması imkânsız olup, var gibi kabul edilen. Olmayacak bir şeyi, olmuş gibi, düşünmek.
+#FARZ-I NEBEVÎ: فرضِ نبوى	(Bak: Sünnet.)
+#FARZ-I ZANNİ: فرضِ ظنى	Müctehidlerce kat'i bir delile yakın derecede kuvvetli görülen zannî bir delil ile sâbit olan, vazîfedir ki, amel hususunda Farz-ı kat'i kuvvetinde bulunur. Buna Farz-ı Amelî de denir. Meselâ: Abdestte mutlaka başı meshetmek bir Farz-ı Kat'îdir. Başın dörtte birini meshetmek bir Farz-ı amelîdir.
+#FASÂHAT: فصاحة	Doğru ve düzgün söyleyiş. Açık ve güzel ifadeli konuşmak. Kelimenin aslı: "Südün köpüğü gidip hâlis kalması" mânasına idi. Sonra bir şeyin safî ve şâibelerden, şüphelerden hâlis olmasında kullanılmıştır. Bir şeyin belli ve âşikâr olması. (L.R).
+   Fasâhat: Sözün; lâfız, mâna ve âhenk itibariyle kusursuz olmasıdır. Diğer tâbirle: Lâfızların söylenişinin tatlı, mânasının da söylenirken hemen zihne girmesidir. Bu keyfiyetlerin birincisi, kelime ve cümle âhengi ile, ikincisi de kullanan kimsenin kelime hazînesi ve seçme kudreti ile alâkalıdır. Fasâhatın daha yüksek derecesine belâgat denir ki; fasih bir sözün, yerine ve adamına göre söylenmesidir. Her beliğ söz, yerine göre denmemişse, beliğ olamaz. (Edb. S.)
+#FASÂL: فصال	Ek. Bilek.
+#FASDA': فاصدع	Fe' tâkip edâtından sonra صدع fiilinin emr-i hâzırı.
+#FÂSIK: فاسق	(Fısk. dan) Günahkâr. Hak yolundan hâriç olan. Allah'ın emirlerini yapmamaya, yasak olanları yapmaya alışmış olan. Büyük günahı işleyen veya küçük günahta ısrar eden kimse.
+#FÂSIK-I MAHRUM: فاسقِ محروم	Günah işlemeye hazır olduğu halde fırsat bulamayan.
+#FÂSIK-I MÜTECÂHİR: فاسقِ متجاهر	Açıktan açığa, kimseden sıkılmadan günah işleyen. İşlediği günah ile sevinen, günahkâr kimse. (Böylelerin aleyhinde konuşmak gıybet sayılmaz).
+#FÂSIL: فاصل	Fasıllara ayıran, kısım, kısım eden.
+#FÂSILA: فاصله	Bend. Kısım. Bölük. Durak * Mevsim * Mebhas.
+#FÂSİD(E): فاسد	Bozuk. Bozguncu. * Doğru olmayan. Müfsid * Yanlış olan. Fık: Aslen sahîh olup, vasfen sahih olmayan. Yani, kendi nefsine meşru' iken gayr-i meşru' bir şeye yakınlığı sebebiyle meşru'iyyetten çıkan şeydir. İbâdet hususunda fâsit ile bâtıl aynı şeydir. Meçhul bir şeyi satmak gibi. (Bak: Bâtıl)
+#FASÎH: فصيح	Fasâhat sâhibi. Hatasız olarak söyleyen. Açık ve güzel konuşan.
+#FÂSİH: فاسخ	(Fesh. den) Vazgeçen. Dağıtıcı. Bozucu. Fesheden * Çürüten.
+#FASÎHÂNE: فصيحانه	F. Fasahatli, fasîh olana yakışır tarzda. Açıklıkla.
+#FASL: فصل	(Fasıl) İki şey arasındaki ek yeri. Mafsal * Hak söz. Hak ile bâtılın arasını fark ve temyiz ile olan hüküm ve kazâ. (Buna "Faysal" da denir.) Halletmek. Ayrılma. Çözme. Bölüm. Mevsim. * Aynı makamda çalınan şarkı * Çocuğu memeden kesmek * Birini zemmetmek. Gıybet.
+#FASL-I BAHAR: فصلِ بهار	İlkbahar.
+#FASL-I HİTÂB: فصلِ خطاب	İki söz arasını ayıran kelime veya isimlerden biri. (Bak: Emma).
+#FASL-ÜL-HİTAB: فصل الخطاب	Önsözden sonra asıl maksada giriş. Fık: Şahitlerin gösterdiği delil veya yeminlerinden sonra hâkimin hükmetmesi.
+#FASS: فص	Yüzük kaşı * Kemiğin oynak yeri * Meyve içi. Lüb * Kitabın bend ve mebhası * Mektup ve emsâlinin mühürünü açmak.
+#FASSÂL: فصال	Dedi-koducu. Herkesin kusurunu sayıp döken * İnsanları medh ü sena eden kimse.
+#FASSAS: فصاص	Yüzük taşı yapan.
+#FÂŞ: فاش	Meydana çıkmış. Yayılmış * Anlaşılmış olan.
+#FAŞİST: فاشيست	Fr. Irkçı ve milliyetçi diktatörlük rejimi taraftarı.
+#FATÂNET: فطانة	(Fetânet) Zihin açıklığı. Çabuk kavrayış ve anlayış. Sağlam anlayış. Fıtnetlik * Müteyakkız oluş * Peygamberlerin sıfatlarından biridir.
+#FÂTIMA BİNT-İ RESÛL-İ EKREM (A.S.M.): فاطمه بِنتِ رسولِ أكرم	Resûl-i Ekremin (A.S.M.) kızı Fâtıma (R.A.)
+#FATIMAT-ÜZ-ZEHRA: فاطمة الزهراء	Hz. Resûl-i Ekremin (A.S.M.) Hz. Hatice'den doğma kızı. Hicretten 18 yıl önce doğmuş. Hz. Ali ile evlenmiş ve Hz.Hasan ve Hüseyin'in vâlideleri olmuştur. Peygamberimiz (A.S.M.)'den 6 ay sonra dâr-ı Bakâ'ya göçmüştür. (Radıyallahü anhüm)
+#FÂTIMİ: فاطمى	(Fâtmiyye) Hz. Fatıma Sülâlesinden olmak iddiasında bulunan, önce kuzey Afrika, sonra Mısırda hükümet süren sülâleye mensub meliklerin takındıkları isimdir. (Mi. 910-1171) İsmâiliye nâmında bâtıl fırkadandırlar. Salâhaddin-i Eyyûbi ordusu ile Fâtımilerin hâkimiyetine son verdi.
+#FÂTIN: فاطن	(Fıtnat. dan) Fıtnat sahibi, zihni açık, uyanık. İleri derecede akıllılık.
+#FÂTIN-ÜL ASIR: فاطن العصر	Asrın en ileri akıllısı, mürşidi.
+#FÂTIR: فاطر	Benzeri bulunmayan şeyi yaratan. Harika üstün san'atiyle yaratan. Halkedici Allah (C.C.)
+#FÂTIR SÛRESİ: فاطر سورهسى	Kur'An-ı Kerimin 35. suresi. Melâike Sûresi de denir. Mekkîdir.
+#FÂTİH: فاتح	Açan, fetheden. Teshir eden, zapteden * Kapıları selâmet üzere açan, Cenab-ı Hak.
+#FÂTİH SULTAN MEHMED HAN: فاتح سلطان محمد خان	En meşhur Osmanlı Padişahlarındandır. II. Murat Hanın oğlu ve II. Beyazıd Hanın babası ve 7. nci pâdişahtır. (Mi: 1432-1481) Edirnede doğmuş ve Gebze de vefat etmiştir. Resûl-i Ekrem (A.S.M.)'in medhine mazhar olmuştur. Peygamberimiz "İstanbul mutlak feth olunacaktır" müjdesini vermişti ve onu feth eden kumandan ve askerlerini medh ü senâ etmişti. Dört-beş dil bilen Sultan Fâtih saltanatı boyunca büyüklü küçüklü onyedi devleti aldığı gibi 1453 Mayıs'ının 29. Salı günü İstanbulu Bizanslılardan alarak islâma kazandırdı ve orta çağa son verdi. En eski ve büyük Bizans Kilisesi olan Ayasofya'yı putlardan temizledi ve orasını sâdece Cenab-ı Hak'ka ibâdet edilen camiye çevirdi ve kıyâmete kadar câmi' kalmasını yazılı vâsiyet ile vakfeyledi, Müslüman Türk milletini bıraktı. (R.Aleyh)
+#FÂTİHA: فاتحه	Bir şeyin başlangıcı, ibtidası * Mübaşeret. Başlamak * Karar vermek * Kur'ân-ı Kerim'in birinci Sûresi. Bir duanın sonunda veya duâya başlarken "fâtiha sûresini" okumağı hatırlatan ifade. (Bak: Seb'ul mesânî)
+#FÂTİN: فاتن	(Fitne. den) Fitne çıkaran. Dinden çıkarıp azdıran, iğfâl eden.
+#FATÎR: فطير	Tâze şey * Mayalanmış hamur.
+#FATR: فطر	Bir şeye başlamak * İcâbeylemek * Yarık, çatlak * Yarmak * Yaratmak * Oruç tutanın orucunu açması.
+#FA'-ÜL-FİİL: فآء الفعل	Gr: Bir fiilin aslî harflerinden birinci harfi.
+#FAYSAL: فيصل	(Bak: Fasıl) Karar, hüküm. Fasıl. Hall.
+#FAZÂİL: فضائل	Fazîletler.
+#FAZÂİL-İ ASLİYE: فضائلِ أصليه	(Bak: Fazl ile fazîlet)
+#FAZÂYİH: فضايح	(Fazîh. c) Ayıplar, rezâletler. Sır kabilinden olan kötü hasletlerin açılıp fâş edilmesi.
+#FÂZIL: فاضل	(Fadıl) Fazilet sahibi, üstünlük.
+#FAZÎLET: فضيلة	Değer, meziyet, iyilik, ilim ve îmân, irfan itibârı ile olan yüksek derece. Dini ve ahlâkî vazîfelere riâyet derecesi. Fazl ve hüner cihetiyle olan yüksek derece. Bir şeyin başka şeylerden cemâl ve kemal ve fayda cihetiyle üstünlüğü, müreccah olmasına sebeb olan keyfiyet. (Zâta mahsus hasletin cem'i "fazâil"dir. Şecâat, in'âm ve ihsan gibi, müteaddid meziyete dâir fazîletlerin cem'i "fevâzıl"dır).
+#FAZÎLETFURUŞ: فضيلةفروش	f. Kendini faziletli göstermeğe çalışan. Fazîlet satan.
+#FAZİLET-FÜRÛŞ: فضيلتفروش	Faziletli olduğunu söyleyen. Fazilet satan.
+#FAZÎLET-MEÂB: فضيلةِ مئاب	f. Faziletin sığınağı olan kimse, yâni çok faziletli.
+#FAZL: فضل	Âlimlere yakışır olgunluk. Îmân, cömertlik, ihsan, kerem, ilim, ma'rifet, üstünlük, hüner, tefâvüt, inâyet * Artmak, ziyâde artmak. Artık (bunun zıddı nakstır.) Bir şeyden bakiye o ve iffet sıfatlarına "fezâil-i asliye" ta'bir edilmiştir. Çünkü bu sıfatlar ile birçok faziletler doğar. Onun için bunlara, temel ve esas olan faziletler denilmiştir.)
+#FAZZ: فظ	Huysuz, kaba sözlü, kötü sözlü.
+#FE (FÂ): ف	(Buna ta'kîb edâtı denir). "Sonra, hemen" mânalarını ifâde için fiillerin başına getirilen edât harfi. (Bak: Harf-i atıf) Bazan mecaz olarak vav yerine de kullanılır.
+#FE-BİHÂ: فبها	Daha iyi, bu halde, pek a'lâ, ne a'lâ.
+#FECÂAT: فجاعة	(Fecâet) Merak edilecek hal, kederlenecek kötü durum. Acılılık. Felâket.
+#FECC: فج	Fücac (C: Ficâc) Açık yer. İki dağ arasındaki geniş yol. Tarik-i vâsi'.
+#FECERE: فجره	(Fâcir. c) Günah işleyenler, günahkârlar, zinâkârlar, fâcirler.
+#FEC'ET: فجاة	Birdenbire.
+#FECÎ: فجيع	Çok acı veren, acıklı.
+#FECİR: فجر	Tan yerinin ağarması, şafak, sabah vakti, güneş doğmadan evvel şarkta hâsıl olan kızıllık * Bir şeyi genişçe ikiye ayırmak * Günah işlemek. Fücûr ve fısk işlemek. Yalan söylemek * Tekzib eylemek * İsyan ve muhalefet eylemek * Hastanın iyileşmesi * Zayıf olmak * Hakdan sapmak. Meyletmek * Söğmek * Bühtan eylemek * Su akıp gitmek * Karışmak (L.R).
+#FECR-İ SÂDIK: فجرِ صادق	Sabaha karşı Şark ufkunda yayılmaya başlayan beyaz bir aydınlık. Bunun mukabili birinci fecirdir ki, bir aydınlıktan sonra tekrar aydınlık gider. Bu birinci aydınlığa fecr-i kâzib denir. Sabah namazının vakti fecr-i sâdıkta başlar.
+#FEDÂÎYÂN: فدائيان	f. (Fedâl. c) Fedâiler. Dâvası ve gayesi için her şeyini fedâ edebilenler.
+#FEDÂKÂR: فداكار	f. Her türlü zahmetlere göğüs gererek dâvası uğruna sebat eden.
+#FE-EMMÂ: فأما	Buna gelince, kaldı ki, Âmmâ.. (mânasına asıl söze başlama edâtıdır).
+#FEHÂVÂ: فحاوى	(Fehvâ. c) Fehvâlar.
+#FEHEM: فهم	(Fehim, Fehm) Anlayış. Zihnen kavrayış.
+#FE-İLLÂ: فالا	Eğer olmazsa. Olmadığı takdirde (gibi mânalara gelir.)
+#FEKAHET: فقاهة	(Bak: Fakahat ve Fakih)
+#FEKK: فك	Açmak. Ayırmak * Kırmak * Kaldırmak * Kesmek * El ve bilek yerinden burkulup çıkmak * Rehin verilen şeyi kurtarıp çıkarmak * Köle azadetmek * Pir-i fâni olmak.
+#FEKK-İ İZÂFET: فكِ اضافت	(Bak: İzâfet-i maktu).
+#FELÂ: فلا	Öyleyse. O zaman. O halde... (gibi manalara gelir).
+#FELÂH: فلاح	Selâmet. Saadet. Kurtuluş. Hayır ve ni'metlerde refah, rahatta dâim olmak. Fevz ve zafer. Necât ve beka * Sahur yemeği * Şakketmek.
+   (Âyet, neye felâh bulacaklarını tâyin etmiyor. Güya o sükütla der: Ey müslümanlar! Müjde size. Ey müttaki! Sen Cehennemden felâh bulursun. Ey Ârif! Sen Rızâ-yı İlâhiye nâil olursun. Ey âşık! Sen rü'yete mazhar olursun... Ve hâkezâ.. İşte Kur'ân, câmiiyyet-i lâfziyye cihetiyle kelâmdan, kelimeden hurûfdan ve sükûttan her birisinin binler misâllerinden yalnız numûne olarak birer misâl getirdik. Âyeti ve kıssâtı bunlara kıyâs edersin. S.)
+#FELÂHAT: فلاحة	(Bak: Filâhet) Çiftçilik, ekincilik, zirâat, harâset.
+#FELAK: فلق	Tan zamanı; subh, fecir * İki tepe arasındaki düzlük * Bütün mahlûkat * Suçlunun ayağına vurulan tomruk, falaka * Cehennem.
+#FELÂKET: فلاكت	Belâ, musibet, âfet, dâhiye. Bedbahtlık.
+#FELÂKETDİDE: فلاكتديده	Felâkete düşmüş. felâket görmüş olan.
+#FELÂKETZEDE: فلاكتزده	f. Belâya uğramış, bir musibete düşmüş, acınacak hale gelmiş olan.
+#FELÂSİFE: فلاسفه	Felsefeciler. Filozoflar, felsefe ile uğraşanlar * Düşüncesiz kaygısız rahat yaşayanlar * Dinsizler.
+#FELÂT: فلاة	Sahra, çöl, şenliksiz yer. Beyâbân.
+#FELC: فلج	Nüzûl, inme. Vücudda bir kısım veya çok kısımların hareket etmekten âciz kalışı * İki kısma şakkolmak * Küçük nehir * Fevz, zafer.
+#FELEK: فلك	Gök, gök katı, devir * Tâli', baht * Büyük ve dâirevi olan şey * Her gök seyyâresinin gezdiği âlem * Dünyâ, âlem * Bir zilli âlet * Yuvarlak kütük, kızak.
+   (Felek her türlü cefasını toplasın gelsin
+   Dönersem kahbeyim millet yolunda bir azimetten.
+   N. Kemâl)
+#FELEK-İ EFLÂK: فلكِ افلاك	(Felek-ül a'zam): (Bak: Arş) Göğün en son katı.
+#FELEKİYYÂT: فلكيات	Göklerin ilmi. (Kozmoğrafya, Astronomi.)
+#FELEKİYYÛN: فلكيون	Gök ilmi ile uğraşanlar. (Astronomlar, Kozmoğrafyacılar).
+#FELEKZEDE: فلكزده	f. Feleğin kahrına uğramış, talihsiz.
+#FELETÂT: فلتات	Lisanın döküntüleri, irâdesiz ağızdan çıkan söz veya kelime * Ansızlık * Her ayın son geceleri.
+#FELİHÂZÂ: فلهذا، فلذالك	(Fe-li-zâlik) Bunun için, şunun için, imdi. (manasında.)
+#FELL: فل	(Fülül, eflâl) Gedik, rahne. Yaralamak * Cenkte askeri bozmak. Harbdeki askerin bozulması * Kılınç yüzündeki açılan gedik * Susuz kır yer * Güruh, cemaat. * Muvakkat delilik.
+#FELLÂH: فلاح	Ekinci, çiftçi, ziraatle uğraşan arab. Zenci, siyah arab
+#FELS: فلس	(Füls) (C: Fülüs): Pul. Bakır para. Balık pulu.
+#FELSEFE: فلسفه	Feylesofların mesleği * İlm-i hikmet * Maddeyi ve hayatı ve bunların çeşitli tezâhürlerini ve sebeblerini, ilk unsurları ve gâye cihetinden inceleyen fikri çalışma ve bu çalışmaların neticelerini toplayan ilim * Herkesin hususi fikri. Mantık * Bir ilmin prensipleri. Meşhur bir feylesofa göre olan hususi prensipler, nazariyeler * Tabiat, huy ve mizaç sâkinliği; rahatlık.
+   (Dinsiz felsefe hakikatsız bir safsatadır ve kâinata bir tahkirdir. S).
+#FEM: فم	Ağız. Dihen. (Kelimenin aslı: "Feveh" veya "Fâh" idi.
+#FEMİ: فمى	Ağızla alâkalı. Ağıza ait.
+#FENÂ: فناء	Yokluk. Yok olma * Geçici dünyâ * Geçip gitme. Tas: Kendi varlığından geçmek * Beka'nın zıddı * Kötü * Devamlı olmayan * Çok kocamış olmak.
+#FENÂFİLİHVÂN: فنا فى الاخوان	(Fenâ-fi-lihvân) Tefâni. Yani; kardeşlerin birbirlerinden fâni olması; kendi hissiyât-ı nefsâniyesini unutup, kardeşlerinin meziyyât ve hissiyâtı ile fikren yaşaması. Samimi ihlâs üzerine müesses en yakın dostluk, en fedâkar ve en civanmert kardeşlik.
+#FENÂFİRRESÛL: فنا فى الرسول	(Fenâ-fi-r-resûl) Tâs: Bütün varlığını Hazreti Peygamber (A.S.M.)'in manevi şahsiyetinde yok etmek, manasına gelir. Hassaten, sünni olan tarikat mensûbuna göre Hz. Peygamber (A.S.M.)'in rivâyet yolu ile nakledilen hadisleri ile beraber hareketlerini benimsemek ve O'na en küçük meselede aykırı harekette bulunmamak asıldır.
+#FENÂFİŞŞEYH: فنا فى الشيخ	(Fenâ-fi-şşeyh) Tas: Bütün maneviyatın şeyhin manevi şahsiyetinden, feyzinden almak manasına gelen bir tâbirdir.
+#FENÂPEZİR: فناپزير	f. Fenâ bulan, yok olan. Fenâyâb da aynı manada kullanılır.
+#FEND: فند	f. Mekir, hile, desise, yalan dolan * Arabçada: Büyük dağ.
+#FENN: فن	Hüner, Mârifet * San'at * Tecrübe * İlim * Nevi. Sınıf. Çeşit. Tabaka * Türlü * Fizik, kimya, biyoloji, matematik ilimlerinin umûmi adı. * Tatbikat ve isbat ile meydana gelen ilim * Birisini muâmelede aldatmak * Fend * Borçlunun ödeme zamanını uzatma.
+#FENNEN: فنًا	Fence, fenne uygun olarak, fen vâsıtası ile.
+#FENN-İ MÜNÂZARA: فنِ مناظره	İleri sürülen delilleri ve fikirleri tetkik ederek fikirlerin münasebet ve adem-i münâsebetini göstererek cevap vermek san'atı.
+#FENNİ-İ BEDİ': فنِ بديع	(Bak: İlm-i bedi'.)
+#FENNİ-İ BEYÂN: فنِ بيان	(Bak: İlm-i Beyân.)
+#FENNİ-İ HİKMET: فنِ حكمة	Felsefe bilgisi. (Bak: Hikmet.)
+#FENNİ-İ HİKMET-ÜL-EŞYÂ: فنِ حكمة الأشياء	Tabiat Bilgisi. Eşyadaki intizam, mükemmellik ve insanlara olan faydaları ve faydalanmak hakkında bilgi veren ilim kolu.
+#FENNİ-İ İÂŞE: فنِ اعاشه	insanlar ve hayvanların besleniş ve yaşayışları hakkında bilgi veren ilim dalı.
+#FENNİ-İ İNŞÂ: فنِ انشاء	Yazı yazma san'atı. (Bak: İnşâ)
+#FENNİ-İ KIRAAT: فنِ قرائهٔ	Okuma bilgisi. Okumanın çeşitli usullerini öğreten ilim dalı. (Bak: Kıraat.)
+#FENNİ-İ KİTÂBET: فنِ كتابة	Çeşitli yazı usul ve şekillerini öğreten ilim.
+#FENNİ-İ MAÂNİ: فنِ معانى	Güzel söz ve güzel yazmayı öğreten edebiyatın bir şûbesi.
+#FENNİ-İ MAKİNA: فنِ ماكنه	Çeşitli makineler ve onların kısımlarının işleyişleri hakkında bilgi veren ilimler. Mihanikiyet.
+#FENNİ-İ MENÂFİ-ÜL ÂZÂ: فنِ منافع الاعضا	Bedendeki âzâların, uzuvların faydalarını anlatan ilim. (Bak: Anatomi.)
+#FENNİ-İ SARF: فنِ صرف	Gramer. Sarf bilgisi. (Bak: Sarf)
+#FENNİ-İ TEŞRİH: فنِ تشريح	Tıb: Bir cesedin, canlı vücudunun iç yapısını öğrenme bilgisi. (Anatomi.)
+#FENNİ-İ TIB: فنِ طب	Tabiblik, doktorluk, maddi hastalıklara ilâç ve şifa bulmağa çalışan ilim.
+#FENNİ-İ ZİRÂAT: فنِ زراعت	Ekin ekme ve biçme hususunda olan bilgi ve tecrübeye dayanan bu husustaki ilim kolu.
+#FENNİYÂT: فنيات	Teknik bilgiler. (Teknoloji.)
+#FER: فر	f. Işık, parlaklık, zinet, süs * Fazl ve vakar * İktidar, şevket, kuvvet.
+#FER': فرع	Şu'be, kol. İkinci derecede olan. Dal budak * Bir aslın neticesi * Bir cemâatın şerefli ve daha meşhuru * Kazancı olan mukayyed mal. Hazır ve muhâfaza altında olan * Yükseğe çıkmak ve iki niza'lı olanın arasına girip ıslâh etmek * Asıl meseleden kollara ayrılmış olan mesele. (L.R).
+#FERÂ: فراء	Yaban eşeği.
+#FERÂCE: فراجه	Örtünecek gibi olan ve giyilen bol elbise, cübbe. Kadınların üzerlerini örttükleri örtü. Bütün vücudu kaplayan geniş örtü. (Bak: Cilbâb.)
+#FERÂG: فراغ	Vaz geçmek. Hiçbir şeyle meşgul olmayıp dinlenmek. Boşaltma.
+#FERÂGAT: فراغة	Tok gözlülük. Hakkından vaz geçmek, bir şey istememek. Şahsi dâvasından vaz geçmek.
+#FERAH: فرح	Bol, geniş, vâsi', şen, sıkıntıda olmayan. İç açıcı. Şenlendiren. * Çok fazla, ziyade, bol. İnşirah. Sevinç.
+#FERAHNÂK: فرحنك	f. Neş'eli, sevinçli, gönül hoşluğu.
+#FERÂİN: فراعنه	(Firâvn. c) Fir'avunlar. Mütekebbirler. İmânsızlar.
+#FERÂİZ: فرائض	(Farize. c) Allah'ın farz kıldığı ibâdetler, yapılması mecburi olan din emirleri * Şeriatın hükümleriyle mirasçılar arasında mal taksimi bilgisi. İslâmın miras hukûku.
+#FERÂMÜŞ: فراموش	f. Unutma, hatırdan çıkarma.
+#FERÂSET: فراست	(Bak: Firâset) Anlayışlılık. Çabuk seziş. (Aslı firâsettir.)
+#FERÂSET: فراست	Binicilik, süvârilik, yiğitlik.
+#FERÂŞET: فراشت	Süpürücülük ve döşeyicilik. Kâbe-i Şerifeyi süpürenin hizmeti.
+#FERC: فرج	Yarık, çatlak. Korkulacak yer. * Ud yeri. Dişi tenasül âleti * f: Kadir, kıymet mertebe'.
+#FERCÂM: فرجام	f. Son, uç.
+#FERCE: فرجه	Şiddeten ve başkasından kurtulmak, kurtuluş.
+#FERD: فرد	Tek, bir, yektâ. Eşi, benzeri olmayan. Bihemtâ olan.
+#FERDÂ: فردا	f. Yarın. Bugünden sonraki gün. Arabçada: Bir olarak. Tek olarak.
+#FERDÂNİYET: فردانيت	Yalnızlık. Teklik. Ferdlik. Yektâlık.
+#FERD-İ FERİD: فردفريد	Benzeri daha hiç gelmemiş * Hz. Muhammed (A.S.M.) * Asrın en yüksek ve en değerli zâtı. Asırda bir gelen büyük veli.
+#FERDİYET: فرديت	Cenab-ı Hakkın birliği. Vahdetle bütün kâinata birden tasarruf eden Allahın (C.C.) sıfatı. (Bak: Tevhid.)
+   Ferdiyet manası insanlara isnad edilirse: Sadece bir olup, benzeri dünyada bulunmayan kimsenin sıfatı olur. Sadece Kur'andan ders alarak irşadda bulunabilen büyük velilik. Hiçbir şahsı merci yapmadan doğrudan doğruya Kur'andan ders alan ve ders veren büyük zâtın makamıdır.
+#FEREC: فرج	(Fürce. c) Sıkıntıdan kurtulmak, zafer, inşirah, kederden kurtulmak,. Genişlik, ferahlık, fütuhat * Girecek yerler.
+#FERES: فرس	At, kısrak.
+#FERH: فرخ	Civciv, tavuk veya kuş yavrusu * Nebatların diplerinde çıkan filiz.
+#FERHAN: فرخان	(C: Ferâhi) Ferahlı. Sevinçli. Şâdan. Mesrur.
+#FERHAT: فرحة	Rahatlık. Sevinç. Meserret. Sürûr.
+#FERHENK: فرهنك	f. Edeb. İyi terbiye. Hüner. Hikmet. Azamet. Mârifet. Bilgi. Lûgat kitabı.
+#FER'İ: فرعى	(Fer'iyye) Esâsa ait olmayan. Kollara ve şu'belere ait ve müteallik.
+#FERİD (E): فريد	Benzeri pek nâdir bulunan. Benzeri bulunmayan, yektâ. Doğrudan doğruya Kur'ândan ders alıp ders veren ve kuvve-i kudsiye sahibi olan Evliyâullah. Yalnız ve münferid * Zamânında eşine rastlanmayan. Akrân ve emsâli yok * Dizilmiş inci * Bir tâne, nefis ve müntehab kıymetli cevher * Kendi reyi ile hareket eden mağrur kimse.
+#FERİD-İ TE'LİF: فريدِ تأليف	Edb: Bir cümledeki tertibin mâna çıkmayacak derecede karışık oluşu.
+#FERİH: فرح	Ferah. Sevinçli. Fahur. Ferhan.
+#FERİK: فريق	Tümen (Fırka) kumandanı. (Korgeneral) * İnsan kalabalığı. Büyük insan bölüğü.
+#FERİŞTE: فرشته	(Ferişteh) f. Melek. Günahsız. Masum. Yumuşak huylu.
+#FERKADAN: فرقدان	Şimâl kutbuna yakın parlak ve küçük ayı kümesine tâbi ve gece istikâmet bulmağa yarayan, sık sık karşı karşıya gelen iki yıldız (İkizler mânasına.)
+#FERMÂ: فرما	f. Buyurucu. Emredici. Âmir.
+#FERMAN: فرمان	f. Emir. Tebliğ.
+#FERMÂNBER: فرمانبر	İtaatli ve mûti olan. Hakkında emir çıkarılan. Fermanlı.
+#FERMAN-FERMÂ: فرمان فرما	Hüküm süren, emir veren, emir buyuran, hüküm fermâ:
+#FERMÂYİŞ: فرمايش	f. Emretmek. Buyurmak.
+#FERMÛDE: فرموده	F. Buyruk. Emir. Kumanda.
+#FERR: فر	Firar etmek. Kaçmak.
+#FERRÂŞ: فراش	(Ferş. den) Döşeyen, yayan, ferşeden. Süpüren * Kâbe hizmetçisi.
+#FERS: فرث	Dağıtmak. Saçmak. * Ciğeri parçalamak * Hurma çekirdeğinin kabuğunu soymak * Atın pisliği. Fışkı.
+#FERSAH: فرسخ	Bir kavle göre denizde üç mil uzaklık. Beş kilometrelik mesafe * İki şey arasındaki açıklık * Sükün ve hareket arasındaki vakit * Zaman. Saat * Dâimi ve çok olup aslâ kesilmeyen şey.
+#FERSAH FERSAH: فرسخ فرسخ	(Uzaklık için) Çok çok. Çok fazlaca uzak.
+#FERŞ: فرش	Yer. Yeryüzü * Döşeme Döşeyiş. Yaymak. Yayılmak. Döşenmiş şey * Küçük develer.
+#FERYÂD: فرياد	f. Bağırıp çağırma. Yüksek sesle medet istemek. Figan.
+#FERZÂN: فرزان	İlim ve hikmet.
+#FERZÂNE: فرزانه	f. Bilgili kimse. Hakim, feylesof. Tas: Nefsanî alâkalardan sıyrılmış kimse.
+#FERZEND: فرزند	f. (C: Ferzendân) Yavru. Çocuk. Veled.
+#FERZENDÂNE: فرزندانه	Evlâd gibi. Evlâda yakışır surette..
+#FE'S: فأس	İki yüzlü balta * Balta ile vurmak.
+#FESÂD: فساد	Bozuk ve fenâlık. Karışıklık. Haddi tecâvüz edip zulmetmek. (Zıddı: Salâh'dır.)
+#FESÂDÂT: سادات	(Fesad. c) Bozukluklar. Kötülükler. Karışıklıklar.
+#FESAD-ENGİZ: فسادانگيز	Fesad koparan. Fesat çıkaran.
+#FESÂHAT: فساحة	(Bak: Fasâhat)
+#FESÂNE: فسانه	f. Akılsız hikâye. Masal. (Bak: Efsâne)
+#FESDA': فاصدع	(Bak: Sad') ( صدع fiilinin emr-i hâzırı).
+#FESEKÂ: فسقه	(Fâsık. c) Fâsıklar. (Bak: Fâsık)
+#FESH: فسخ	Bozmak. Hükümsüz bırakmak. Kaldırmak. * Zayıf olmak * Bilmemek. Cehil * Re'y ve tedbiri ifsâd eylemek * Zayıf-ül akıl. Zayıf-ül beden * Tembellik yüzünden gayesine erişemiyen * Unutmak * Tıb: Beden âzalarının mafsallarını yerinden çıkarıp ayırmak.
+#FESTAT: فسطاط	(Bak: Fustât)
+#FESTEMİ': فاستمع	(Fe-istemi') dinle, işit (mealinde âyetten bir kelimedir). (Fe) ile (istemi') emr-i hazırından ibarettir.
+#FE-SÜBHÂN-ALLAH: فسبحان اللّه	Allah (C.C.) ne güzel yaratmış; Allah Sübhândır, bütün noksanlıklardan münezzehtir; herşey kendine tesbih eder ve kendini gösterir olan Allah (C.C.) (mealinde olup hayret ve taâccübü ifade için söylenir, bir âyettir). (Bak: Sübhân.)
+#FEŞAN: فشان	f. Saçma. Neşretme. Yayıcı. Serpici olan.
+#FEŞÂR: فشار	f. Sıkıcı. Sıkan. Sıkıp suyunu çıkaran.
+#FETÂ: فتى	Genç. Delikanlı * Cömert. (Cemi': Fitye, Fityan veya feteyân)
+#FETÂNET: فطانه	(Bak: Fatânet)
+#FETEVÂ: فتوا	(Fetva. c) Fetvalar. Ehliyet sahibi bir din âlimin bir mes'ele hakkında, müsbet veya menfi haber ve malûmatları. (Bak: Fetvâ)
+#FETHA: فتحه	(—) Gr. Arabçada harfleri. (E, A) diye okutan işaret.
+#FETHİ: فتحى	Fetih ile alâkalı. Fethe ait *. Ferahlık verici.
+#FETH-İ SÛVER: فتحِ صُوَرْ	Sûretlerin meydana çıkışı, her mahlûkun Allahın izni üzere en münâsib şekilde açılışı.
+#FETİH: فتح	(Feth). Açmak. Başlama * Zabtetmek. Ele geçirmek. Zafer. Nusret. * Faydalı şeyleri elde etmek için yolları açmak. Muğlak şeyleri açmak. (Bu iki sûretle olur. Biri, basâr ile idrâk olunur. Gam ve kederi gidermek gibi. İkincisi de: İki nev'i olup, birincisi; dünya işlerinde olur. Sürûr vermekle gamı izâle etmek, bir değerli şey vermekle fakirliği kaldırmak gibi. İkincisi; kapalı, muğlak bilgilerin keşif ve izharında kullanılır. Bu da iki türlüdür: Birisi; zâhiri ve müsbet ilimleri çoğaltmak ve mânalarını tahkik etmekle olur. Diğeri; ilm-i ledün âlemine dalmakla olur). (L.R). Kur'ân-ı Kerimin 48. sûresine Sûre-i fetih dendiği gibi, Mekke-i Mükerreme'nin fethine de "Yevm-ül fetih" denmektedir.
+#FETİŞİM: فتيشزم	Fr. Küçük putlara ve heykellere tapma âdeti. Putçuluk. Kadın resimlerine veya heykellere fazlaca sevgi beslemek hastalığı.
+#FETİYL: فتيل	Yanmış fitil ucu * Bükülmüş ince sicim * İki parmak arasındaki kir.
+#FETK: فتق	Şak etme. Ayırma. Yarma. Yarılmak. Tıb: Dikilmiş bir şeyi söküp ayırmak * Kasık yarığı, kasık zarının yarılması ile barsakların torba içine dolmasından ibâret sakatlık. Fıtık hastalığı * Şafak sökmesi. Fecir ağarması * Parçalanıp birbirine düşmüş cemaat.
+#FETK: فتك	Zamanını gözeterek açıktan adam öldürmek * Yaralamak * İnad etmek.
+#FETRET: فترة	Uyuşukluk, zayıflık * Vahi ve semâvi hükümlerin sükün zamanı olduğu için, iki peygamber-i zişân devirleri arasındaki zaman * Vuku'u âdet halinde olan şeyin kesilme zamanı veya kesilmesi. İki vakıa arasındaki geçen zaman. Terakki ve teâli devirleri arasındaki hareketsiz, sükûnetli geçen devir * Tıb: İki ateşli hastalık arasındaki geçen zaman
+#FETTÂH: فتاح	(Fetih. ten) En iyi, en çok fetheden. Darlıktan kurtaran. Her şeyi en iyi cihetten açan. Her şeyi açan, zabteden Allah (C.C.)
+#FETTÂHİYYET: فتاحية	Fethedicilik. Her şeye lâyık bir şekil açmak ve suret vermek sıfatı. (Yâni, Fettâh isminin tecellisi ile basit bir maddeden ayrı ayrı, çeşit çeşit hadsiz muntazam sûretlerin beraber her tarafta bir ânda bir fiil ile açılması Fettahiyyet hakikatını gösteriyor). (S).
+#FETTÂN: فتان	Fitneci. Kurnaz. Fitne çıkaran. Karıştıran. * Hırsız * Şeytan * Altın eriten kuyumcu.
+#FETVÂ: فتوى	Bir hâdise, bir muâmele hakkındaki hükm-ü şer'iyi ehli olanın haber vermesi ve o hükme dâir verilen malûmat, bilgi.
+#FEVÂHİŞ: فواحش	(Fâhiş. c) Fâhiş işler. Bozuk işler. Kötü ve haram olan işler, ameller.
+#FEVÂİD: فوائد	(Fayda. c) Faydalar. Faydalı şeyler.
+#FEVÂİT: فوائت	(Fevt. c) Fevt olmuş şeyler * Vaktinde kılınmamış namazlar.
+#FEVÂTİH: فواتح	(Fâtiha. c) Fâtihalar. Başlangıçlar. Son vermeler * Bir kitabın mukaddemeleri.
+#FEVÂZIL: فواضل	(Bak: Fazilet)
+#FEVC: فوج	Dalga. Bölük. İnsan kalabalığı. Cemaat. Takım * Koşmak. Sür'at etmek * İyi kokunun dağılıp yayılması.
+#FEVC FEVC: فوج فوج	Dalga dalga, kısım kısım, akın akın, cemaat cemaat.
+#FEVD: فوض	Bir işi veya emri başkasına teslim etmek.
+#FEVERÂN: فوران	Maddi ve manevi, kaynayıp fışkırmak * Köpürmek. Coşmak. * Kokunun etrafa yayılması * Depreşmek * Şiddet.
+#FEVH: فوح	Yaradan kan fışkırması * Bolluk. Genişlik * Güzel kokunun yayılması.
+#FEVK: فوق	Üst. Üst taraf. Yüksek derece. Yukarı.
+#FEVKALÂDE: فوق العاده	Âdetin fevkinde. Ayrıca, hususi surette. Bilinenlerin üstünde. Müstesna ve yüksek bir surette.
+#FEVKALBEŞER: فوق البشر	(Fevk-al-beşer) İnsan gücünün üstünde, insanüstü.
+#FEVKALHAD: فوق الحد	(Fevk-al-had) Huduttan ilerde. Sınırsız. Hudutsuz.
+#FEVKALKANUN: فوق القانون	Kanun üstü. Kanunun kabul etmediği. Kanunun karışmadığı.
+#FEVKALKÜL: فوق الكل	Hepsinin fevkinde. Bütününün üstünde.
+#FEVKALME'MÛL: فوق المأمول	(Fevk-al-me'mûl) Ümidin fevkinde. Umulandan ziyade.
+#FEVKALMUTÂD: فوق المعتاد	(Fevk-al-mu'tâd) Her zamankinden üstün. Âdetin fevkinde.
+#FEVKANİ: فوقانى	Üstte, üst tarafta, üstteki.
+#FEVK-AT-TAHAMMÜL: فوق التحمل	Tahammülün üstünde, tahammül edilemez, dayanılmaz, dayanılması imkânsız.
+#FEVK-EL ME'MÛL: فوق المأمول	Ümid olunanın fevkinde. Umulduğundan daha ziyade. Ümid edilmedik şekilde. Beklenmedik bir anda.
+#FEVR: فور	Hemen. Birden bire. Acele. Sür'at. * Bir adamın geldiği semt ve cihet * Suyun kaynayıp fışkırması.
+#FEVT: فوت	Ölüm * Kaybetme. Elden çıkarma. Kaçırma. Bir şeyin bir daha ele geçmiyecek şekilde elden çıkması.
+#FEVVÂRE: فواره	Fıskiye, su fışkırtan şey.
+#FEVZ: فوز	Kurtuluş, Zafer. Necat. Muvaffakiyet. Selâmet.
+#FEVZÂ: فوضى	Kargaşalık. Anarşi.
+#FEVZÂ-İ ÂRÂ: فوضاىِ آرآ	Fikirlerin karmakarışık olması. Fikre ait anarşi. Fikri anarşi.
+#FEVZÂİYE: فوضائيه	Fls. Anarşik, kanun ve nizam tanımayan hal ve hareket.
+#FEVZİ: فوزي	Kurtuluşa, fevze ait ve müteallik.
+#FEY': فيئ	Ganimet, harbde elde edilen mal.
+#FEYÂ: فيا	Yahû.. gibi mânaya gelir, hayret ifade eder.
+#FEYÂLİLACEB: فياللعجب	(Fe-yâ-lil-aceb) Hayret ve taaccüb ifadesi için söylenir.
+#FEYEZÂN: فيضان	f. Suyun çok olup taşması, coşması. Bolluk. Fazlalık, feyiz.
+#FEYH: فيح	Sıcağın şiddetlenmesi. * Kokmak, kaynamak.
+#FEYHEC: فيهج	Hamr, içki, bâde ölçülen bardak. Şarab.
+#FEY'İ ZEVAL: فىءزوال	Güneşin garba doğru dönmesinin başlaması. Güneş tam ortada gibiyken yerde dikili olan şeylerin gölgeleri garbtan şarka dönüp kısalmakta nihayet bulduğu zamandır. Bundan sonra öğle namazı vakti başlar.
+#FEYLAK: فيلق	Büyük adam * Çok asker.
+#FEYLESOF: فيلسوف	Felsefe ile uğraşan, felsefeci (İlm-i hikmeti meşguliyet yapan, mütefennin, dince münasebeti olmayan gayr-ı müslim) (L.R).
+#FEYLÜLE: فيلوله	İkindiden akşama kadar olan ve mekruh addedilen uyku.
+#FEYNE: فينه	Zaman. Saat.
+#FEYYÂZ: فياض	(Bak: Feyz) Çok feyz veren. Çok bereket ve bolluk veren.
+   (.... Kader herşeye bir miktar ve o miktara göre bir kalıb vermiştir. Feyyaz-ı Mutlaktan aldığı feyze olan kabiliyeti o kalıba göredir. (M.N).
+#FEYYÂZ-I MÜTEÂL: فياضِ متعال	Çok feyz ve bereket veren, Müteâl olan Allah (C.C.)
+#FEYZ: فيض	(C: Füyüz) Bolluk. Bereket * İlim * İrfan. Mübâreklik * Şân, şöhret * İhsan, fazıl, kerem. Yüksek rütbe almak * Suyun çoğalıp çay gibi taşması. Çok akar su * Bir haberi fâş etmek * İçindeki düşüncesini izhar etmek.
+#FEYZ: فيظ	Ölmek.
+#FEYZ-ÂVER: فيضآور	f. Feyz getiren. Feyiz veren * Bolluk veren.
+#FEYZİ: فيضى	Bolluk ve berekete ait ve müteallik, Feyze mensub.
+#FEYZ-YÂB: فيضياب	f. Bollaşan, feyiz bulan. Feyze nâil olan.
+#FEZA: فزا	f. (Efzâ) Artıran ziyadeleştiren, çoğaltan. (Kelime sonlarına getirilerek birleşik kelime yapılır). Meselâ: Hayret-fezâ, Hayret-efzâ Çok hayret verici. Can-fezâ, Ruh-fezâ.
+#FEZÂ: فضاء	Yıldızlar arasındaki geniş boşluk. Gökyüzü * Yer geniş olmak * Açık sahrâ * Saha * Yerde akan su.
+#FEZA': فزع	Korku. Havf * Sığınma, Dehâlet. * Uykuda şiddetli korku ile uyanmak.
+#FEZÂİ: فضائ	Gökle alâkalı. Göğe ait. Geniş sahaya ait. Fezaya ait ve müteallik.
+#FEZÂİL: فضائل	(Bak: Fazâil)
+#FEZÂ-YI FEYZ: فضاىِ فيض	Feyiz sahası, feyzin fezâsı.
+#FEZÂ-YI ITLÂK: فضاىِ اطلاق	Hudutsuz gökyüzü. Nihayetsiz fezâ.
+#FEZLEKE: فذلكه	Hülâsa. Netice. Öz. İcmâl. Hesap listesinde netice.
+#FEZZ: فز	Yalnız şey. Bir kimsenin yalnız kendi başına olması * Udûl * Geri dönmek * Buzağı * Hafif.
+#FIDDA: فضه	Gümüş.
+#FIH: فيه	(Fi-h) Onda, onun hakkında.
+#FIKDAN: فقدان	Yokluk * Bir şeyin yokluğu. Ahbabsızlık.
+#FIKH-I EKBER: فقهِ اكبر	En yüksek fıkıh. Dini bilgilerin en mühim olanı. İmâna dâir ilim * İmam-ı Âzam hazretlerinin meşhur eserinin ismi.
+#FIKIH: فقه	Derin ve ince anlayış. Bir şeyi, hakkı ile künhü ile bilmek * Bilmek, anlamak * Bir şeyi iz'ân ile ve fetânetle şuurlu bir halde idrak etmek * Kapalı bir şeyin hakikatına nazarı infaz edebilmek * Kendisine hüküm taallûk eden hafi bir mânaya muttali' olmak * Ist: İslâm Hukuk * İnsanın amel ciheti ile meleke halinde bilmesi. Diğer bir ta'rif ile: Ameliyatta; Yâni, ibâdet, ukubat ve muâmelâta ait şer'î hükümleri mufassal delilleri ile bilmek. Bu ahkâmı bilmeğe fakahet ve bu ahkâmı böylece bilen zâta da "Fakih" denir. Cemi'i "fukuhâ'dır. Fıkıh ilmini tahsil etmeğe de "tefekkuh" denir... (Ist. Fık. Cilt I, Sah. 20).
+#FIKRA: فقره	Yazıda bir bahis * Parağraf * Kanun maddelerinden her bir kısım * Kısa haber * Küçük hikâye * Omurga kemiklerinin her biri * Bend * Kıssa * Gazetelerde gündelik hâdiselerin kısaca yazılmış şekli.
+#FIRAK: فرق	(Fırka. c) Fırkalar * Partiler * Alaylar, bölükler * Cennetler * Ehl-i Sünnet cemaatından ayrılan mezhebler.
+#FIRAK-I DÂLLE: فرقِ ضاله	Dalâlete gitmiş fırkalar. Dalâlette kalmış gruplar.
+#FIRKA: فرقه	Parti. İnsan gurubu. Kısım olmak ve ayrılmak. Bölük * Tümen.
+#FIRKA-İ NÂCİYE: فرقهِٔ ناجيه	Kur'ân-ı Kerime ve Sünnet-i Seniyyeye sıkı sıkıya bağlı olup Ehl-i Sünnet ve Cemaat yolundan ayrılmayan müslümanlar. Bunlar kıyâmete kadar lûtf-u İlâhi ile devam eder.
+#FISÂL: فصال	(Bak: Fisâl)
+#FISK: فسق	Haddini tecavüz. Günah. Haktan ayrılmak. Fık: Allahın emirlerini terk ve O'na isyan etmek ve doğru yoldan sapıp çıkmak. Böyle olanlara şeriat dilinde fâsık" denir.
+#FISK U FÜCÛR: فسق و فجور	Allaha isyan içinde olmak, günah işlemek.
+#FIŞKI: فشقى	Pislik. Çör çöp. Fazladan olan. Hayvan gübresi.
+#FITIK: فتيق	(Bak: Fetk.)
+#FITNAT: فطنة	Cibilli ve fıtri ve âni anlamak ve idrak etmek * Hikmet * Zekâvet, basiret. Tedbir.. (Zıddı: Gabâvet.) Fatânet. Zeyreklik. Fıtnet diye de okunur.
+#FITR: فطر	Oruç açmak, iftar etmek.
+#FITRA: فطره	(Fitre) Fıtrat sadakası, yaradılış atiyyesi.
+#FITRAT: فطرة	Yaradılış, tıynet, hilkat. (Bak: Evâmir-i tekviniye.)
+#FITRAT-I İLÂHİYE: فطرةِ الهيه	San'at-ı Rabbâniye ve Kudret-i İlâhiyenin dâima değişen bir defteri olan ve yanlış olarak "Tabiat" ismi verilen Cenab-ı Hakkın fıtrat kanunları ve mahlûkatın yaradılışı..
+#FITRAT-I SELİME: فطرتِ سليمه	Selime fıtrat. Kusursuz sağlam huy * Ahlâk, din. Haram ve çirkin işlerden uzak ahlâk * Noksansız yaradılış.
+#FITRİ: فطرى	Doğuştan, yaradılıştan, fıtrata âit ve müteallik. Hayat kanunlarına uygun.
+   "Evet, Hz. Muhammed (A.S.M.)'in getirdiği şeriatın hakaiki, fıtratın kanunlarındaki muvâzeneyi muhafaza etmiştir. İçtimaiyatın râbıtalarına lâzım gelen münasebetleri ihlâl etmemiştir. Zaman uzadıkça aralarında ittisal peyda olmuştur. Bundan anlaşılır ki; İslâmiyet nev'i beşer için fıtri bir dindir. Ve içtimaiyatı tezelzülden vikaye eden yegane bir âmildir". (S).
+#Fİ: فى	Arabçada harf-i cerr'dir. Mekâna ve zamana âidiyyeti bildirir. Ta'lil için, isti'lâ için ve yine harf-i cerr olan "bâ, ilâ, min, maa" harflerinin yerine kullanılır. Geçen mef'ul ile gelecek fasıl arasında geçer. Te'kid mânası da vardır. (L.R). Başka bir ifade ile ve kısaca (fi): فى "İçinde, içine, hakkında, hususunda, üzere, dâir, mütedair, beherine ve her birine" mânalarına gelir. Kelimenin başına yazılır ve o kelimeyi "i" diye okuttuğu için ona harf-i cerr denir. Farsçada "Der," "Fi" yerinde kullanılır.
+#FİÂL: فعال	(Fiil. c) Fiiller, yapılan şeyler.
+#FİCÂC: فجاج	İki dağ arasında geniş yol. (Bak: Fecc.)
+#FİCÂCEN SÜBÜLÂ: فجابا سبلاً	Turuk-u vâsia, geniş yollar.
+#FİDYE: فديه	Herhangi bir farzından birini yerine getirmeye gücü olmayan bir kimsenin, Cenâb-ı Hak'tan özür dilemek kasdı ile, verdiği para veya sadaka yahut esir veya kölelikten kurtulmak için verilen para. Fık: Fakirin sabahlı akşamlı bir günlük yiyeceği.
+#FİE: فئه	Kalabalık, topluluk, cemâat.
+#FİGÂN: فغان	f. Ağlayıp sızlama, bağırıp çağırma.
+#FİGÜR: فيگر	Fr. Oyuncunun hareketi * Resim, şekil, canlı resim * Mecaz.
+#FİHİ: فيه	Onda. İçinde.
+#FİHİ NAZAR(UN): فيه نظر	Şüphe edilen bir mesele hakkında söylenir. "Ona bir bakmak, tetkik etmek lâzımdır" demektir.
+#FİHRİST: فهرست	(Fihris) Bir dükkânda veya bir kitabın içerisinde ne bulunduğunu sıra ile gösteren liste. (Kataloğ.)
+#FİİL: فعل	Müessirin tesiri. Amel, iş. Gr: Hâdiseye veya zamana delâlet eden kelime. (Sarf bilgisinde geniş izahı vardır). Türkçede; gelme, gitme, yazma, okuma, gezme gibi kelimelere de fiil denir. (Fi'l diye de yazılır).
+#FİİL-İ MUTÂVAAT: فعلِ مطاوعة	Mâlum sigasında olduğu halde müteaddi bir fiilin mechûlü gibi mânası olan fiil'dir. (Sevinmek, dövünmek gibi.)
+#FİKR: فكر	(Fikir) Akıl * Re'y. İstek. Düşünce.
+#FİKRET: فكرت	Düşünme, tefekkür teemmül, fikir, düşünülen şey.
+#FİKRET-İ BEYZÂ: فكرتِ بيضاء	Münevver fikir. Parlak fikir.
+#FİKRİ: فكرى	(Fikriyye) Fikir cinsinden, fikirle alâkalı, fikre âit ve müteâllik.
+#FİKR-İ İNFİRÂDİ: فكرِ انفرادى	Tek başına olmak fikri, istişâresiz iş yapmak. Bir şeyi sâde kendine mal etmek fikri, hodgâmlık. (Bak: Himmet.)
+#FİL: فيل	(C: Efyal, füyûl) Daha ziyade Hindistan ve Asya gibi yerlerde bulunan iri vücudlu, hortum lu bir hayvan.
+#FİL SÛRESİ: فيل سورهسى	Kur'ân-ı Kerim'de 105. sûre olup Mekke-i Mükerreme'de nâzil olmuştur.
+#FİLÂHET: فلاحة	Çiftçilik, tarla işleri, rençberlik, çift sürmek.
+#FİLASL: فى الاصل	Aslında olduğu gibi.
+#FİLCÜMLE: فى الجمله	Hâsıl-ı kelâm. Hulâsa. Hepsi de.
+#FİLHAKİKA: فى الحقيقه	(Fi-l-hakika) (Fi harf-i cerri ile hakikat kelimesi) Hakikatte, esâsında, hakikaten, doğrusu.
+#Fİ-L-HÂL: فى الحال	Şimdi, hemen * Bu halde * Hadd-i zâtında.
+#Fİ'L-İ ŞART: فعلِ شرط	Şart fiili. (Bak: Şart.)
+#Fİ'LİYÂT: فعليات	İş olarak yapılan şeyler, işler, fiiller.
+#Fİ-L-MEDİNE(Tİ): فى المدينة	Medine şehrinde.
+#FİLOZOF: فيلازوف	(Bak: Feylesof)
+#FİLÜS: فلوس	(Bak: Fülûs.)
+#FİLVÂKİ': فى الواقع	Vâki hâle göre. Vakide olduğu gibi.
+#FİNÂ: فناء	Evin önü. Civar.
+#FİNÂ-İ BELDE: فناءِ بلده	Beldenin civarı.
+#FİRÂK: فراق	Ayrılık. Ayrılmak. Hicran. Alâm-ı firak: Ayrılık elemleri.
+#FİRÂR: فرار	Kaçmak. Kaçış.
+#FİRÂSET: فراست	Zihin uyanıklığı. Bir şey'i çabukça anlayış kabiliyyeti. Bir kimsenin ahlâk ve istidadını yüzünden anlamak. Firâsetin bir nev'i, sebebini anlamadan ve ilhâm eseri olarak vücuda gelen seziştir. Diğer nev'i ise; kesbi'dir. Muhtelif huy ve tabiatları bilmek neticesinde hâsıl olur. (L.R). (Aslı: Ferâsettir) (Bak: Ferâset.) Binicilik. At yetiştirme bilgisi. Süvârilik * Yiğitlik.
+#FİRÂŞ: فراش	Döşek. Yatak. Yere serilen şey. Minder. Şilte.
+#FİRÂŞİYET: فراشيت	Karılık. Fık: Birisinin karısı oluş. Zevciyet.
+#FİR'AVN: فرعون	Mısır'da hususan peygamber Hazret-i Musa (A.S.) zamanında Allah'a isyan edip ilâhlık dâvasında bulunan, Musa Peygambere inanmayan hükümdar * İlâhlık iddia eden dinsiz, azgın ve şaşkın insan.
+#FİR'AVUNİYYET: فرعونية	Fir'avun gibi oluş, isyankârlık ile Allah'ı tanımayış. İnat ile Allah'a isyan edip halkı sapık yollarak, dalâlete ve dinsizliğe sevke çalışmak.
+#FİRDEVS: فردوس	Cennet. Cennette altıncı kat. * Bostan.
+#FİRKAT: فرقة	(Fürkat) İftirak. Dostlarından ve sair sevdiği şeylerden ayrılış. Firak. Müfarakat.
+#FİRÛZ ÂBÂDİ: فيروز آبادى	(Mecdüddin Muhammed) (Hi: 729-817) İran, Şiraz eyâletinde Firûzâbâd isimli beldenin Kâzrun kasabasında doğmuştur. Büyük âlimlerdendir. Yedi yaşında Kur'anı hıfzetmişdi. Çok seyahat etmiştir. Bursa'ya geldiğinde Yıldırım Bayezid Han tarafından kendisine fevkâlâde ikrâm olundu. En meşhur eseri olan altmış ciltten müteşekkil El-lâmî lûgat kitabında hülâsa ettiği KAMUS'tur. Yemen'de kadı iken vefât etmiştir. (R. Aleyh)
+#FİRÛZMENDİ: فيروزمندى	f. Galebe, zafer.
+#FİRÜZ: فيروز	Said, hurrem, saadetli, uğurlu, muzaffer, mansur.
+#FİSAL: فصال	(Fasıl. c) Ayrılmış olanlar.. Yavrunun sütten kesilmesi * Kısa duvar * İnsanların lehinde veya aleyhinde söz söyliyerek para toplayan.. (Füslan, fislan şeklinde de olur.) Ana sütünden kesilmiş hayvan yavrusu.
+#FÎSEBÎLİLLAH: فى سبيل اللّه	Allah (C.C.) rızası yolunda.
+#FİSEBİLLAH: فى سبيل اللّه	Allah yolunda. Allah için.
+#FİSK: فسق	(Bak: Fısk.)
+#FİTEN: فتن	(Fitne. c) Fitneler.
+#FİTNE: فتنه	İnsanın akıl ve kalbini doğrudan doğruya, hak ve hakikatten saptıracak şey * Muhârebe * Azdırma * Karışıklık. Ara bozma. Dedikodu * Küfür. Fikir ihtilâfı * Şikak. Kavga * Delilik * Mihnet ve beliyye * Mal ve evlâd * Potada altın ve gümüşü eritmek.
+#FİTNE-ENGİZ: فتنهانگيز	f. Fitne çıkaran.
+#FİTNEKÂR: فتنهكار	f. Ortalığı bozmağa çalışan. Fitneci. Fesâd verici. Fitne çıkarmak isteyen.
+#FİTNET-ÜD DEHMÂ: فتنه الدهما	Küfürde olmak, kara fitne. Rezil olmak.
+#FİTRET: فترة	(Bak: Fetret.)
+#FİTYE: فتيه	(Fetâ. c) Gençler. Genç yiğitler.
+#Fİ-ZAMÂNİNÂ: فى زماننا	Devrimizde. Zamanımızda.
+#FİZÂR: فيزار	f. Ağlayıp inlemek. Sesli ağlamak.
+#FİZİK: فزيك	(Yun). Cisimlerin özeliklerini ve bu cisimlerin yapılarında bir değişiklik yapmadan durum ve hareketlerini değiştiren kanunları inceleyen ilim dalı.
+#FOBİ: فوبى	(Fobya) Fr. Bâzı hal veya şeylere karşı duyulan hastalık halindeki korku.
+#FONOĞRAF: فونوغراف	Fr. Gramofonun ilk şekli. Ses cihâzı. Sesi alıp tekrar veren alet.
+#FORMA: فورمه	Fr. Cüz. Kısım. Parça * Şekil. Biçim. Askeri nişan. Rütbe işaret * Bükülünce 8, 16, 32 sayfa olan kitap dizgisi.
+#FOYA: فويا	İtl. Gizli oyun, hile. Göz boyacılığı, sahtekârlık * Elmasların yuvalarında yatağına konulan ince madeni yaprak.
+#FRENGİSTAN: فرنكستان	f. Avrupa, garb âlemi, batı memleketleri...
+#FRENK: فرنك	Avrupalı. Fransız.
+#FUÂD: فؤاد	Kalb. Gönül. Yürek.
+#FUDALÂ: فضلاء	(Fazıl. c) Faziletliler. Fâzıllar.
+#FUHŞ: فحش	Edeb ve terbiyeye uymayan hareket * Haddini aşmak. Çirkin, kötü. İş ve sözde taşkınlık. Haram * Çok günah ve çok fena bir fiil olan zina.
+#FUHŞİYYAT: فحشيات	(Fuhş. c) Çok çirkin işler, günahlar.
+#FUHÛL: فحول	(Fahl. c) (Bak: Fahl) Büyük âlimlerin ileri gelenleri. Emsâlinden üstün olanlar.
+#FUHÛL-Ü ÜLEMÂ: فحولِ علماء	ilim ve faziletçe emsâllerinden üstün olan âlimler.
+#FUKAHÂ: فقهاء	(Fakıh. c) Fakihler. Fıkıh âlimleri. (Bak: Fıkıh).
+#FUKARÂ: فقراء	Fakire bakan..
+#FUKARÂPERVER: فقراپرور	Fakire bakan..
+#FUKM: فقم	(Fukum) Çene.
+#FÛL: فول	Bakla. Fasulye.
+#FÛM: فوم	Buğday.
+#FURKÂN: فرقان	Hak ile bâtılı birbirinden ayıran. İyi ile kötüyü, doğru ile yanlışı farkedip ayıran * Kur'ân-ı Ker'îm * Kur'ân-ı Kerîm'in 25 inci sûresinin ismi.
+#FUSAHÂ: فصحاء	(Fâsîh. c) Fâsih kimseler. Güzel ve usûle uygun konuşabilenler. Güzel söz söyleme kabiliyetinde olanlar.
+#FUSSİLET: فصلت	(Fasıl. dan) Ayırd edilmiş, izâh ve tafsil edilmiş.
+#FUSSİLET SÛRESİ: فصلت سورهسى	Kur'ân-ı Kerîmin 41. Sûresidir. Mekkîdir. Secde, Hâmim, Sûre-i Akvat ve Mesabih Sûresi de denir.
+#FUSTAT: فسطاط	(Fistat): Göçebelerin kıldan yapılan çadırı. Büyük çadır * Kapıya asılan perde * Cemâat.
+#FUSÛL: فصول	(Fasıl. c) Fasıllar. Mevsimler. Bölükler. Kısımlar.
+#FUSÛS: فصوص	(Fass. c) Yüzük taşları. (Bak: Fass)
+#FUSUS-ÜL HİKEM: فصوص الحكم	Muhyiddin Arabînin bir eserinin ismi.
+#FUTÛR: فطور	(Fatr.c) Yarıklar. Çatlaklar. (Bak: Fütûn)
+#FUZALÂ: فضلاء	(Bak: Fudala)
+#FUZLÂ: فضلى	Daha, en faziletli. Çok faziletli. (Müe).
+#FUZÛLÂT: فضولات	Ziyâde olup işe yaramayan şeyler. Fazlalıklar.
+#FUZÛLÎ: فضولى	Fazladan olup boşu boşuna söylenen söz. İşe yaramayan. Boşu boşuna. Boşboğaz. Ahmak. Vazifesinden hariç lüzumsuz şeye teşebbüs eden. Haksız olarak fiile çıkarılan iş * Fık: Şer'i izin olmadığı halde diğer bir kimsenin hakkında tasarruf eden kimse.
+#FUZÛLÎ: فضولى	Büyük bir şâir ismidir. Türk Divan Edebiyatının birçok sahalarında kuvvetli te'sir ve nüfuz sâhibi olan bu büyük şâir Azeri-Osmanlı Edebiyatı kurucularındandır. Türkçe, Arabça, Farsça manzum ve mensur birçok eserler yazmıştır. Leylâ ile Mecnun mesnevisi meşhurdur. Milâdi on altıncı asırda yaşamış ve tâundan 1555 de vefat etmiştir. Asıl adı Mehmeddir.
+#FÜCCAR: فجار	(Fâcir. c) Günahkârlar. Açıktan günah işleyenler.
+#FÜC'E: فجأه	Ansızın. Birdenbire.
+#FÜC'ETEN: فجأةً	Apansızın. Birdenbire. Ansızın. Hiç beklenmedik anda.
+#FÜCÛR: فجور	Günah. Zinâ. Namusları pây-i mâl etmek gibi şeytâni iştiha. Dinsiz ve ahlâksızların durumu.
+#FÜLK: فلك	Gemi, sandal, kayık.
+#FÜLS: فلس	(Fels) Mangır, akça, pul.
+#FÜLÛS: فلوس	(Fels. c) Bakır paralar. Balık pulu.
+#FÜNÛN: فنون	(Fen. c) Fenler, ilimler.
+#FÜNÛN-U EKVÂN: فنونِ اكوان	Ekvana dair fenler. Âlemlere, vücudlara, keyfiyyetlere dâir olan fenler.
+#FÜNÛN-U KEVNİYE: فنونِ كونيه	Kevne, (kâinattaki fizikî, kimyevî ve hayatî hâdiselere) oluşa dâir fenler.
+#FÜRCE: فرجه	Medhal, girecek yer, boşluk, açıklık, çatlaklık.
+#FÜRKAN: فرقان	(Bak: Furkân)
+#FÜRS: فرس	Şark kavimleri. (Bak: Fars)
+#FÜRÛ: فرو	f. Aşağıda. Âciz. Beceriksiz, Geride kalmış... mânasını ifade eder, kelimenin önüne veya sonuna ek olarak kullanılır:
+#FÜRÛ': فروع	(Feri'. c) Bir kökten ayrılmış kısımlar. Dallar. Budaklar. Bir sülâleden gelmiş torunlar. Çocuklar. Fık: Cüz'i hüküm ve kaideler. Ahkâm-ı Cüz'iyye.
+#FÜRÛÂT: فروعات	Kökten ayrılan kısımlar. Füru'lar. Esastan olmayıp geniş bilgide ortaya çıkan mes'eleler.
+#FÜRÛĞ: فروغ	Işık. Ziya. Aydınlık. Nur.
+#FÜRÛK: فروق	(Fark. c) Farklar. Ayırma vasıfları. Alâmetler.
+#FÜRÛ-MÂNDE: فرومانده	Aşağıda, geride kalmış, âciz.. gibi.
+#FÜRÛ-MÂYE: فرومايه	Soyu alçak.. Kötü soylu. Sütü bozuk.
+#FÜRÛŞ: فروش	f. Satan. Satıcı.
+#FÜRÛŞ: فرش	(Firaş. c) Döşemeler. Yerlere serilen örtüler * Yataklar.
+#FÜRÛZ: فروز	f. Parlatan. Nurlandıran.
+#FÜRÜC: فروج	Çatlaklık, yarık * Geçit, kapı * Boşluk * Ayıp, kusur.
+#FÜRÜHT: فروخت	f. Satım. Satış.
+#FÜSEHÂ: فصحاء	(Bak: Fusahâ.)
+#FÜSÛK: فسوق	(Fısk. dan) Yalancılık. Doğruluk ve itaatten ayrılmak. Sıdk u taatten hurûc.
+#FÜSÛL-Ü ERBÂA: فصولِ أربعه	Dört fasıl olan, ilkbahar, yaz, sonbahar, kış mevsimleri.
+#FÜSÛN: فسون	f. Şaşırtıcı, hayret verici ve kendine cezbedici birr güzellik * Büyü.
+#FÜSÛNKÂR: فسونكار	f. Büyüleyici. Cezb ve celbedici. Hayranlık verici.
+#FÜSUS: فسوس	f. Yazık, Eyvah.
+#FÜSÜRDE: فسرده	f. Donmuş sertleşmiş. Müncemid.
+#FÜSÜRDE DİL: فسردهدل	Kalbi donmuş. Hissiz. Kalbi katılaşmış.
+#FÜTÛH: فتوح	(Feth. c) Fetihler. * Lûtf-u İlâhiye ulaşmak * Zafer. Galibiyet. * Açıklık. Gönül ferahlıkları.
+#FÜTÛR: فتور	Yeis. Ümidsizlik. Usanç * Zaaf * Keder * Gevşeklik.
+#FÜTÛVVET: فتوة	Dostlara afv ve safh ile muâmele. * Yiğitlik. Cömertlik. Lûtuf ve ihsankârlık. * Kerem ve sehâ * Soy temizliği.
+#FÜYÛZ: فيوض	(Feyz. c) Feyizler. İnâyetler. Keremler. * Suyun çoğalıp taşması * İnsanın içindeki gizli şeyleri saklayamayıp izhar etmesi * Bir haberin fâş ve şayi' olması.
+#FÜYÜZÂN: فيوظًا	(Feyzan, Feyzüzeten, Feyezânen.) Ölmek. Vefat etmek.
+#FÜZÛLÂT: فضولات	(Bak: Fuzulât)
+#FÜZÛN: فزون	f. (Efzun. dan.) Çok Fazla.
+#FÜZÛYAT: فيوضات	Feyizler. İnâyetler. Füyûzlar. Mânevi tecelliler.

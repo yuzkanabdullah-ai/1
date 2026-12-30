@@ -1,0 +1,918 @@
+#KA': قاع	(c: Akva') Düz yer.
+#KAB: قاب	(A, uzun okunur) Çok eski devir silâhlarından "yay"ın kabzası, (tutacak yeri) ile köşesi arasındaki mesafe, her "yay"da "iki kab" olan miktar.
+#KÂ'B: كعب	Topuk kemiği, ayak bileği, aşık kemiği. Mc: Şan, şeref, mecd, büyüklük. Geo: Sekiz yüzlü, sekiz köşeli (mükâb) cisim.
+#KABAHAT: قباحة	Kusur, çirkin iş, tekdir edilmeğe müstehak iş.
+#KABAİH: قبائح	(Kabayih) (Kabahat. c) Kabahatlar Çirkin işler, kabih haller.
+#KABAİL: قبائل	(Kabile. c) Kabileler. Bir soydan türemiş cemaatler, silsileler.
+#KÂ'BE: كعبه	(Kâbe) Dünyanın en büyük ma'bedi. Beyt-ullah, Beyt'ül Ma'mur, Beyt-ül Atik., Bütün mü'minlerin ibâdet esnasında yöneldikleri merkez. Dört köşe olduğu için kâ'be denir. Bu mukaddes makamın etrafına Mescid-ül Haram ismi verilir. İçinde bir kısım olarak Makam-ı İbrahimi mevcuddur. Burası İbrâhim aleyhisselâmın Kâbeyi bina ederken, yahut insanları hâcca davet ederken, üzerine çıktığı taşın bulunduğu yerdir. Tavaf namazı burada kılınır. Kâbe'nin ilk inşası Hz. Âdem (A.S.) tarafından olduğuna dâir rivâyetler vardır. Bedâhetle malûm olan ise; Sahih-i Buhâri Tercümesine ve çok kıymetli delillere binâen İbrâhim ve İsmâil Aleyhisselâmlar inşâ etmişlerdir. Bu husus Âyet-i Kerime ile de sâbittir. (Beyt-ül Muazzamın Âmir-i inşası; Allah-ü Zü-l-Celil, Mübelliği ve Mühendisi Cibril, İlk Banisi; İbrâhim Halil, Muâvini de İsmâil olduğu en sahih rivâyet olarak kabul edilmek icâbeder.. diye Sahih-i Buhâri Tercümesinde Hâfız İbn-ü Kesirden nakledilmiştir). kâ'be Kıblegâhtır. Üzerine farz olan müslümanların hacc zamanında gidip ziyaret etmeleri icâbeden en mühim ve en büyük mâbedimiz.
+#KÂBET-ÜL-ÜLYÂ: كعبة العلياء	Şerefi ve kudsiyyeti pek yüksek Kâbe.
+#KAB-I KAVSEYN: قابِ قوسَيْن	İmkân ve vücûb ortasında bir makam.. (S). İki yay uzaklığı mesafesi
+   (... İşte mevcûdatın en eşrefi olan zihayat içinde en eşref olan hakiki insan ve hakiki insan içinde geçmiş vezâifi en âzami bir derecede en ekmel bir sûrette ifâ eden zât elbette o mi'rac-ı âzam ile kab-ı Kavseyne çıkacak, Saâdet-i Ebediye kapısını çalacak, hazine-i Rahmetini açacak, imânın hakaik-i gaybiyesini görecek yine o olacaktır.. S.)
+#KABIZ: قابض	(A, uzun okunur.) Kabzeden, tutan.
+#KABİH: قبيح	(Kabiha) Çirkin, fenâ, kötü, yakışıksız, ayıp ve çirkin.
+#KABİL: قابل	(A, uzun okunur) Kabul eden. Olabilir, istidatlı, mümkün olan, önde ve ileride olan.
+#KABÎL: قبيل	Gibi, türlü, biraz evvel, az önce. Âşikâr. İleri gelen. Kabul eden. Kabile, soy.
+#KABİLE: قابله	(A, uzun okunur) Kabul edici, ses alıcı.
+#KABÎLE: قبيله	Birlikte yaşayan, konup göçen, bir sülâleden türemiş insanlar. Bir reisin idaresi altında bulunan ve ekserisi aynı soydan gelen insanlar.
+#KABİL-İ KIYAS: قابلِ قياس	Düşünülebilen, ölçülebilen, kabul edilebilir olan.
+#KABİL-İ NESH: قابلِ نسخ	Kaldırılması, iptâl edilmesi mümkün olan.
+#KABİLÎYET: قابليت	(A, uzun okunur.) Dıştan gelen tesirleri alabilme gücü * İsti'dat, anlayış, kabul edebilirlilik. Kabul edici yüksek bir kuvvete mâlik olmak, olabilirlilik.
+#KABİNE: قابينه	Fr. Vekiller Hey'eti. * Küçük oda * doktorun muâyene yeri.
+#KABL: قبل	Önce. Evvel. İleride. Evvelki.
+#KABL-EL VUKU': قبل الوقوع	Vuku'dan evvel. Olmadan evvel.
+#KABL-EL-BÜLÜĞ: قبل البلوغ	Bülûğdan evvel.
+#KABL-EZ-ZEVÂL: قبل ال	Zevâlden evvel.
+#KABL-EZ-ZUHR: قبل الظهر	Öğleden evvel.
+#KABL-EZ-ZUHÛR: قبل الظهور	Zuhûrundan ve meydana çıkmadan evvel.
+#KABLİ: قبلى	İlke ve önceliğe ait. Hiçbir tecrübeye dayanmadan. Yalnız akıl ile.
+#KABR: قبر	(Kabir) Mezar. Merkad. Ölünün toprağa gömüldüğü yer.
+#KABUL: قبول	Ist: Bir malı satın almak için kabul ettiğini bildiren sözdür. (Bak: İcab)
+#KABUL-Ü ADEM: قبولِ عدم	Kalben ademi kabul edmektir. Hakkı inkâr etmek, hatalı bir hüküm ve itikattır. Hak mesleği kabul etmeyip indî ve şahsî görüşünü ileri sürerek başka bir yolda gitmektir, bir iltizamdır. İmânın zıddına şahsî görüşüne tâbi olmak, bâtılı kabul etmektir.
+#KÂBUS: كابوس	Uykuda ağırlık basması. Korkulu ve insanda hareket bırakmayan rüya. Karabasan.
+#KABZ: قبض	Tutma. Ele almak. Kavramak. Almak * Tahsil etmek. Teslim almak * Amelde zorluk çekmek.. (Zıddı: Yayıp açmak, kalbi ferahlık ve genişlik) * Kuşun süratle uçması * Mülk.
+#KABZ U BAST: قبض و بسط	Ruhen sıkıntı. Daralma ve genişleme. Sıkıntı ve ferahlık * Birini diğeri üzerine tercih etme * Münkabız bir adama ferahlık ve sürurluk vermek, sevindirmek * Beyan ve ifâde etmek * Uzun uzun ve etrafı ile anlatmak.
+#KABZ U BAST: قبضِ بسط	Daralıp genişlemek. Kapanıp açılmak. Sıkıntı ve ferahlık.
+#KABZA: قبضه	Kılınç gibi şeylerin tutacak yeri. Sap * El, pençe + Bir tutam, bir avuç şey.
+#KABZ-I RUH: قبضِ روح	Ruhun alınması. Ölmek.
+#KAD: قد	Gr: İsmiyye veya harfiyye olan bir kelimedir. İsmiyye olduğunda iki vecihle kullanılır; يكفى yerine muzâri' olur. Yetişir, kifâyet eder mânasınadır. Yahut حسب kelimesine mürâdif isim olur. Harfiyye olduğunda dahil olduğu fiil, tahkik, ümid, ricâ, intizar, yakınlık, azlık veya çokluk ifâde edebilir.
+#KADD: قد	Boy, pos.
+#KADDESE: قدسه	Takdis etti, takdis eder, takdis etsin. Mutlu olsun. (gibi manada en mübârek bir şeyin kudsiliğini, kusur ve noksanlıktan uzaklığını müberra olduğunu bildirir fiil).
+#KADD-İ BÂLÂ: قدبالا	f. Yüksek, uzun boy.
+#KADD-İ BÜLEND: قدِ بلند	f. Uzun, yüksek boy.
+#KA'DE: قعده	Bir defa oturuş. Oturma. Ist: Namazdaki bir defa oturuş. Teşehhüd için, Ettahiyyâtü duâsını okumak maksadı ile olan oturuş. Birinci oturuşa ka'de-i ûlâ; ikinciye de ka'de-i âhire denir.
+#KÂDE: كاده	Gr. Yardımcı fiilerdendir. (Kâde-Yekâdu) Cümlede ifâde edilen hükmün yaklaştığını bildirmek için söylenir. Müptedâ ile haberin başına gelerek, birincisini isim adı ile merfu' kılar, haberini de mansûb eder. Bu gibi fiilerin haberi muzâri' olur. "Nerde ise yapmayacaklardı" cümlesinde olduğu gibi.
+#KADEM: قدم	Ayak. Adım. Metrenin üçte biri kadar olan uzunluk. Oniki parmak uzunluğu, yarım arşın.
+#KADEME: قدمه	Derece. Sıra. Merdiven basamağı.
+#KADEM-İ NİHÂDE: قدمِ نهاده	f. Ayak basma, ayağını koyma, gelme.
+#KADER: قدر	Cenâb-ı Hakkın Kâinatta olmuş ve olacak her şeyin evsâfını ve havassını ve sâir geleceğini ve geçmişini ezelden bilip, Levh-i Mahfuzunda takdiri ve yazması. Takdir-i İlâhi * Ezeli kısmet * Tali'. Baht.
+   (Kader ve cüz-i ihtiyâri, İslâmiyetin ve imânın nihâyet hudûdunu gösteren, hâli ve vicdâni bir imânın cüz'lerindendir. Yoksa; ilmî ve nazarî değillerdir. Yâni; mü'min her şeyi, hattâ fiilini, nefsini Cenab-ı Hakka vere vere, tâ nihayette teklif ve mes'uliyetten kurtulmamak için cüz'i ihtiyâri önüne çıkıyor, ona "Mes'ul ve mükellefsin" der. Sonra ondan sudur eden iyilikler ve kemâlât ile mağrur olmamak için "kader" karşısına, geliyor. Der: "Haddini bil, yapan, sen değilsin.. S).
+   (.. Eğer cüz-i ihtiyariden, bahseden adam, ehl-i huzur ve kemâl-i imân sahibi ise; kâinatı ve nefsini Cenab-ı Hakka verir, Onun tasarrufunda bilir. O vakit hakkı var, kaderden ve cüz-i ihtiyariden bahs etsin. Çünkü, madem nefsini ve her şeyi Cenab-ı Haktan bilir, o vakit cüz-i ihtiyariyeye istinad ederek mes'uliyeti deruhte eder, seyyiâta merciiyyeti kabul edip, Rabbini takdis eder.. Dâire-i Ubudiyette kalıp teklif-i İlahiyyeyi zimmetine alır... S.)
+#KADERİ: قدرى	Kader ile alâkalı. Kader, tali' nev'inden olan.
+#KADERİYE: قدريه	"kul kendi yaptıklarının hâlıkıdır" deyip ifrat ederek Hak mezhebinden ayrılan. (Bak: Mûtezile.) Bir dalâlet fırkası.
+#KADIRÎ: قادرى	(A, uzun okunur) Abdulkadir-i Geylâni Hazretlerinin yolunda olan, onun tarikatına mensub olan (Bak: Geylâni)
+#KADÎ: قاضى	(A, uzun okunur.) Hâkim. Peygamber (A.S.M.) nâmına suçluyu ve suçsuzu ayırıp Şeriatla hükmeden sarıklı - hâkim.
+#KADÎ İYAZ: قاضى عياض	İkinci hicret asrının başlarında ömer İbn-i Abdülaziz devri kadılarından olup İslâm hukukunun dahilerinden allâme bir zâttır. Şifâ-i Şerif adındaki eseri meşhurdur.
+#KADÎB: قضيب	(C: Kıdbân): İnce, düz fidan, dal, çubuk. Erkeklik âleti.
+#KADÎM: قادم	(A, uzun okunur) Ayak basan. Ulaşan. Varan * Âzanın mukaddemesi olan insanın başı.
+#KADÎM: قديم	Eski. Eski zaman. Başlangıcı olmayan. Uzun zamandan beri var olan. Evveli bilinmeyen hal ve keyfiyyet. Tarih-i kadim: Eski zaman tarihi.
+#KADİMEN: قديمًا	Eskidenberi. Kadim olarak.
+#KADİMİ: قديمى	Eskidenberi var olan. Eski. Kadime mensub ve müteallik.
+#KÂDİR: قادر	(A, uzun okunur). Kudret sahibi ve her şeye kudreti yeten (Allah C.C).
+#KADÎR: قدير	Kadir. Mukaddir. Muktedir. Kudreti mutlak ola ve her hususa muktedir olan. Nihayetsiz kudret sahibi. (Allah C.C).
+   (İnsan kâinatın ekser envâına muhtaç ve alâkadardır. İhtiyâcâtı âlemin her tarafına dağılmış; arzuları ebede kadar uzanmış. Bir çiçeği istediği gibi, koca bir baharı da ister. Bir bahçeyi arzu ettiği gibi, ebedi cenneti de arzu eder. Bir dostunu görmeğe müştak olduğu gibi, Cemil-i Zülcelâli de görmeğe müştaktır. Başka bir menzilden duran bir sevdiğini ziyâret etmek için o menzilin kapısını açmağa muhtaç olduğu gibi, berzaha göçmüş yüzde doksan dokuz ahbabını ziyâret etmek ve firak-ı ebediden kurtulmak için koca Dünyanın kapısını kapayacak ve bir mahşer-i acâib olan Âhiret kapısını açacak Dünyayı kaldırıp Âhireti yerine kuracak ve koyacak bir Kadir-i Mutlakın Dergâhına ilticaya muhtaçtır. İşte şu vaziyette bir insana Hakiki Ma'bud olacak; yalnız her şeyin dizgini elinde, her şeyin hazinesi yanında, her şeyin yanında nâzır, her mekânda hâzır, mekândan münezzeh, acizden müberra, kusurdan mukaddes, nakıstan muallâ bir Kadir-i Zülcelâl, bir Rahim-i Zülcemâl, bir Hakim-i Zülkemâl olabilir. S.)
+#KADİRDANLIK: قدردانلق	t. Kadir bilirlik. Herkesin mertebesini bilip ona göre muamele yapan, kadir ve kıymet bilen.
+#KADÎ-ÜL HÂCÂT: قاضى الحاجات	(A, uzun okunur) Bütün ihtiyaçları yerine getiren Hakim. (Allah. C.C).
+#KADİ-ÜL-HÂCÂT: قاضى الحاجات	Bütün ihtiyaçları yerine getiren Allah (C.C.)
+#KADR: قدر	İtibar. Değer. Kıymet. Haysiyet. Derece miktarı. Miktar. Meblâğ. Takat. Takdir, rızkı taksim eylemek. Gınâ.
+#KAF: قاف	Ufuk * ق harfinin ismi * Bir dağ adı.
+#KÂFFE: كافه	Hep. Bütün. Cümle.
+#KÂFFETEN: كافةً	Bütünü. Hepsi birden.
+#KÂFİ: كافى	Kifâyet eden. Vâfi, başka şeye ihtiyac bırakmayan. Yeten, yetişen, elveren.
+#KÂFİL: كافل	Birinin yerine ödemeyi kabul eden. Kefil olan.
+#KAFİLE: قافله	(A, uzun okunur.) Birlikte sefere çıkanların cemaatı. Kervan.
+#KÂFİR: كافر	Hakkı görmiyen ve örten. İyilik bilmiyen. Allahı inkâr eden. Dinsiz. İmânın esaslarına veya bunlardan birine inanmayan. Mülhid.
+   (Arkadaş! İmân, bütün eşya arasında hakiki bir uhuvveti, irtibatı, ittisâli ve ittihâd rabıtalarını te'sis eder. Küfür ise, bürûdet gibi bütün eşyayı birbirinden ayrı gösterir ve birbirine ecnebi nazariyle baktırır. Bunun içindir ki, mü'minin ruhunda adâvet, kin, vahşet yoktur. En büyük bir düşmanıyla bir nevi kardeşliği vardır. Kâfirin ruhunda hırs, adâvet olduğu gibi nefsini iltizam ve nefsine itimadı vardır. Bu sırra binâendir ki, dünya hayatında galebe kâfirlerde olur. Ve keza kâfir, dünyada hasenatının mükâfatını (filcümle) görür. Mü'min ise, seyyiâtının cezasını görür. Bunun için dünya kâfire Cennet -yani âhirete nisbeten- mü'mine cehennem- Saadet-i Ebediyesine nisbeten- dir. Yoksa dünyada dahi mü'min yüz derece ziyade mes'uttur, denilmiştir. Ve kezâ imân, insanı edebiyyete, Cennete lâyık bir cevhere kalbeder. Küfür ise ruhu, kalbi söndürür. Zulmetler içinde bırakır. Çünkü, imân kabuğunun içerisindeki "lüb" ü gösterir. Küfür ise, lüb ile kabuğu tefrik etmez. Kabuğu aynen "lüb" bilir ve insanı cevherlik derecesinden kömür derecesine indirir). (M.N).
+#KÂFİRÂNE: كافرانه	f. Kafire yakışır şekilde. Kâfir gibi.
+#KÂFİRÛN: كافرون	Kâfirler.
+#KÂFİRÛN SÛRESİ: كافرون سورهسى	Kur'an-ı Kerim'de 109. sûre olup El-kâfirûn da denilir.
+#KAFİYE: قافيه	(A, uzun okunur) Tâbi olan şey. Herşeyin son tarafı. Edb: Manzum yazılan satırların ses bakımından sonlarının aynı olması. (Yaman, Duman. Saman... gibi.)
+#KÂF-NÛN TEZGÂHI: كاف نون تزگاهى	(R.N. da geçen bir tâ'birdir). Allah'ın Kün emriyle her işin olması. Kün كن (Ol) emri olan bu kelime "kâf" ve "Nun" harfleri ile yazıldığından böyle denilmiştir.
+#KAFR: قفر	Arz. Çöl. Beyâban.
+#KÂFÛR: كافور	Beyaz ve yarı şeffaf, kolaylıkla parçalanan bir madde. Sert ve güzel kokulu ve katı yağlı bir madde. * Cennette bir kaynak ismi.
+#KAĞNI: كاگنى	(Kağlı) İki tekerleri dingille sâbit öküz arabası.
+#KAHHÂR: قهار	Galib-i Mutlak ve her ân kahretmeğe muktedir. Hz. Hak Celle ve A'lânın esmâ ve sıfatındandır.
+#KÂHİL: كاهل	Saçına ak düşmüş adam. Yaşlı, ihtiyar. Tenbel.
+#KÂHİN: كاهن	Karışık ve tahmini sözlerle gaibden haber verdiği söylenen kimse. Haberci. Falcı * Âlim.
+#KÂHİNÂNE: كاهنانه	f. Kâhin gibi ve ona benzer şekilde haberler veren. Bir nevi zan ile gaibden haber verir gibi.
+#KAHİR: قاهر	(A, uzun okunur). Üstün gelen. Yenen. Galip gelen. Zorlayan. Mecbur eden.
+#KAHKARİYE: قهقريه	Geri dönme. Rücû'.
+#KÂHL: كهل	Göze sürme çekmek.
+#KAHR: قهر	Zorlama. Cebir. Ezme. Mahvetme * Fazlaca üzüntü. Keder içine işleme * Cenab-ı Hakkın şiddetli ve azab verici vasıflarının tecellisi. (Kahr, lûtfun zıddıdır. Bak: Celâl.)
+#KAHT: قحط	Kıtlık. Kuraklık. Kuraklıktan dolayı mahsûlün yetişmemesi.
+#KAHT U GALÂ: قحطِ وغلا	Yokluk. Kıtlık. Fakirlik. Pahalılık.
+#KAHT-İ RECÛL: قحطِ رجل	(Kaht-ı Rical) Adam kıtlığı. Değerli devlet ve siyaset adamlarının yokluğu.
+#KAİD: قائد	(A, uzun okunur) Süren, Sevkeden. Koyunların önünde giden "Küsem" dedikleri koyun. Yedeğine alıp çeken. Çavuş. Serasker, kumandan * Sıradağ * Geniş ark.
+#KAİDE: قاعده	Esas. Temel. Düstûr. Nizam. Yol. Ayaklık. Dip taraf. Bir şeyin meydana gelmesine şart ve düstur olan husus. Bir ilim ve fennin düstûrlarından her biri. Fık: Hayızdan ve çocuktan kesilmiş kadın.
+#KAİDE-İ KÜLLİYE: قاعدهِٔ كليه	Her şey hakkında tatbik edilebilen, umûmî kaide.
+#KAİL: قائل	(A, uzun okunur) Söyleyen. Anlatan. Nakleden. Söz sahibi. İnanmış.
+#KAİM: قائم	Ayakta duran. Mevcut. Baki. Vaktini ibâdetle geçiren.
+#KAİME: قائمه	(A, uzun okunur) Uzun bir kâğıda yazılan ferman. Kitap yaprağı. Kâğıt para (Kaim, kelimesinin müennesi).
+#KAİMEN: قائمًا	(A, uzun okunur) Ayakta durarak. Yıkılmamış * Canlı olarak.
+#KAİM-MAKAM: قائمقام	Birinin yerine geçen. Kaymakam. Bir kazayı (İlçe) idâre eden memur * Osmanlılarda, binbaşı ile miralay arasındaki askeri rütbe. (Yarbay.)
+#KÂİN: كائن	Olan. Var olan. Bulunan. Mevcut.
+#KÂİNAT: كائنات	Var edilen şeylerin hepsi. Yaratılanlar. Mevcûdât. Âlemler. Fahr-i Kâinat: Seyyid-i Kâinat; Zübde-i Kâinat: Hazreti Muhammed (A.S.M.)'in lâkablarındandır.
+#KAL: قال	(A, uzun okunur) Söz.
+#KAL': قلع	Bir şeyi kökünden çekip koparmak * Kendisinden iyi kalay çıkan maden * Azletmek. Bir tarafa ayırmak.
+   (.. İşte bak: Şu cezire-i vâsi'ada, vahşi ve âdetlerine mutaassıb ve inadcı muhtelif akvamı ne çabuk âdât ve ahlâk-ı seyyie-yi vahşiyanalerini def'aten kal' ve ref' ederek bütün ahlâk-ı hasene ile teçhiz edip bütün âleme muallim ve medeni ümme Üstad eyledi.. M.N).
+#KAL'A: قلعه	Kale. Eskiden yapılan büyük merkezlerin ve şehirlerin bulunduğu etrafı duvarlarla çevrili ve düşmanın hücumundan muhafaza edilen yüksek yerlerde inşa edilmiş yapı * Çobanın çantası * Hurma ağacının dibinden kesilen taze fidan.
+#KALAK: قلق	Can sıkıntısı. Kararsızlık. Gönül darlığı * Zahmet. Meşakkat.
+#KALB: قلب	Vücûdun kan dolaşımı merkezi. Gönül * Herşeyin ortası * Yürek * Bir halden diğer bir hale çevirmek. Değiştirme * İmânın mahalli. Fuâd, sıkt-ül ilim, tâbût-ül ilim. Beyt-ül Hikmet, via-i ilim de denilir. (Dâimâ değiştiği ve hareket halinde olduğu için kalb ismi verilmiştir). Bir şeyi geri döndürmek ve çevirmek. Yüreğe vurmak veya dokunmak. Gönüle dokunmak. Bir şeyin içini dışına ve dışını içine çevirmek * Aks ve tahvil. (Ehl-i tahkik indinde; çam kozalağı şeklindeki cismâni et parçasına taallûk eden letâif-i Rabbâniyedir. Bütün kuvvetin mebdedir. * Dimağa ise; bütün hislerin mebdeidir).
+   (Kalb, imânın mahalli olduğu gibi, en evvel Sâni'i arayan ve isteyen ve Sâni'in vücûdunu delâili ile ilân eden, kalb ve vicdandır. Zirâ kalb hayat malzemesini düşünürken, en büyük bir acze mâruz kaldığını hisseder etmez, derhal bir nokta-i istinadı; kezâlik, emellerin tenmiyesi -nemâlandırmak- için bir çâre ararken, derhal bir nokta-i istinadı aramağa başlar. Bu noktalar ise, imân ile elde edilebilir. Demek, kalbin sem' ve basara hakk-ı tekaddümü vardır.)
+   (Kalbden maksad; sanevberi -çam kozalağı- gibi bir et parçası değildir. Ancak, bir lâtife-i Rabbâniyyedir ki, mazhar-ı hissiyâtı, vicdân; ma'kes-i efkârı dimağdır. Binâenaleyh, o lâtife-i Rabbaniyyeyi tazammun eden o et parçasının kalb tâbirinden öyle bir letâfet çıkıyor ki; o lâtife-i Rabbâniyenin insanın mâneviyatına yaptığı hizmet, cism-i sanevberinin cesede yaptığı hizmet gibidir. Nasıl ki, bütün aktâr-ı bedene mâ-ül hayatı neşreden o cism-i sanevberi bir makine-i hayattır; ve maddi hayat onun işlemesi ile kaimdir: Sekteye uğradığı zaman cesed de sukuta uğrar. Kezalik o lâtife-i Rabbâniye â'mâl ve ahvâl ve mâneviyatın hey'et-i mecmuâsını hakiki bir nur-u hayat ile canlandırır, ışıklandır: Nûr-u imânın sönmesi ile mâhiyeti, meyyit-i gayr-i müteharrik gibi bir heykelden ibâret kalır. İ.İ). (Bak: Hiss-i Sâdis)
+#KALBİ: قلبى	İçten. Yürekten. Kalbe ait ve müteallik. Samimiyetle. Riyâsızca.
+#KALBOLMA: قلب اولمه	t. Başka hale gelme. Değişme.
+#KALE: قال	(A, uzun okunur) Dedi. O söyledi.
+#KALE-KİYLE: قال قيله	Dedi, denildi şeklindeki nakiller.
+#KALEM: قلم	(C: Aklâm) Kamış. Yazı için ucu inceltilen bir nevi ince eve sert kamış * Yazı yazmak için kullanılan her türlü âlet * İfâde. Üslûp * Maden, taş ve tahta üzerinde oymak için ucu sivri çelik âlet * İnce boya, boya fırçası * Yazı enva'ı * Resim. Nakış * Resmi dâirelerde kâtiplerin çalıştıkları oda * ağacı aşılamak için kullanılan ucu kalem gibi yontulmuş ince çöp * Çiçek illetine ve sâir hastalıklara karşı istimâl olunan aşıyı hâvi ufak şişe. Ok.
+#KALEM-DÂN: قلمدان	Kalemlik.
+#KALEN: قالاً	(A, uzun okunur) Söylemek suretiyle. Söyliyerek.
+#KALENSÜVE: قلنسوه	Üzerine sarık sarılarak başa giyilen külâh * Mantarın başlığı, tablası.
+#KALÎ: قالى	(A, uzun okunur.) Söylemekle. Söylenmiş. Söz olarak. Söze dair ve müteaallik.
+#KALİ': قالع	(A, uzun okunur) (Kal'. dan) Kökten söküp atan. Kökünden çıkaran.
+#KALÎB: قليب	Kuyu, çok eski zamandan kalmış kuyu.
+#KALÎL: قليل	Az * Bodur kimse.
+#KALÎL-ÜL-BİDÂA: قليل البضاعة	Sermâyesi az.
+#KALKALE: قلقله	Bir şeyi titretmek * Tecvidde: Okurken harflerin üzerinde birden durarak harfi, mahrecinden çıkar çıkmaz kesmek suretiyle bu harfleri tekrar okumak. Kalkale ile okunan harfler şunlardır: Kaf, tı, ba, cim, dal. (Hakk.. da okunduğu gibi.)
+#KALLÎ: قالى	sözlü. Dil ile.
+#KALLİDNÂ: قلدنا	Tak, boynumuza geçir (mânasında.)
+#KALORİ: قالورى	(Lat). Bir kilo suyu bir derece ısıtmak için lâzım olan sıcaklık * Gıdâların vücûda yarayışlı olması ve hararet vermesi bakımından değeri.
+#KALP: قلب	t. Hileli. Sahte. Taklit. Yalandan cesâret satan korkak adam. Yalancı. Kendisine güvenilmez olan.
+#KALÛ: قالوا	(A, uzun okunur) Dediler. Onlar söylediler (meâlinde fiil.)
+#KALÛ-BELÂ: قالوابلا	(A, uzun okunur) Ruhların yaratıldığında, Cenâb-ı Hakkın; Rabbiniz değil miyim, meâlinde: "Elestü Bi-Rabbiküm" buyurduğunda, ruhlar: "Evet Rabbimizsin" meâlindeki; Kalü (dediler) Belâ (evet, Rabbimizsin) diye cevap vermelerini hatırlatmak için, o âna dâir bu tâbir kullanılmaktadır. (Bak: Bezm-i elest.)
+#KÂM: كام	f. İstek. Arzu. Maksad. Murâd. Dilek * Lezzet. * Ağzın üstü. Damak * Koyun, sığır ağılı. * Ağaç kilit.
+#KAM': قمع	Kahretmek. Zelil etmek. Zabtetmek. Ezmek. Kırmak. Hasta etmek. Başına vurmak. * Bir sese kulak tutup dinlemek * Ağzı dar bir şeyin içine huni ile akıcı maddeyi koymak * Huni.
+#KAMER: قمر	Gökteyi ay. Hilâl * Ay ışığında uyumayıp uyanık durmak.
+#KAMERÎ: قمرى	Ay ile alâkalı, aya mensub ve müteallik, aya dâir, aya âit. Hurûf-u Kameriye: (Bak: Hurûf.)
+#KAMERÎ SENE: قمرى سنه	Arabi aylara göre olan yıl, hicri senesi 360 gün olan yıl. (Bak: Hicret)
+#KAMERVÂRİ: قمروارى	f. Ay gibi, aya benzercesine.
+#KAMET: قامت	(A, uzun okunur) Namaza başlama işâreti, namaz kılmak için okunan ezan * Boy. Boy-pos. Endam.
+#KAMET ALMAK: قامت آلمق	Namaza başlamak için, hususen farz namazından önce ezan okumak.
+#KAMET-İ BÂLÂ: قامتِ بالا	Uzun boy.
+#KAMET-İ KIYMET: قامتِ قيمت	Kıymet ve değerinin mertebesi. Endam ve uzunluğunun değeri, cüssesinin kıymeti.
+#KÂMİL: كامل	(Kemâl. den) Bütün, tam, olgun, eksiksiz, kemâlde olan, kusursuz. Kemâl ve fazilet sâhibi * Resûl-i Ekrem (A.S.M.)'ın da bir vasfıdır * Bir aruz kalıbı ismi (Büyük görünme küçülürsün; kâmillerde büyüklük mikyasıdır, küçüklük. Nâkıslarda küçüklük mizânıdır, büyüklük). (S.)
+#KÂMİLEN: كاملاً	Noksansız, eksiksiz olarak. Tam olarak. Kâmil olarak. Bütünü ile. Tamamen.
+#KÂMİL-İ UKALÂ: كاملِ عقلا	Kemâlde olan mükemmel akıl sahibleri. Akıllıların kâmili.
+#KÂMİN(E): كامنه	Saklı. Gizli. Belirsiz. Pusuda duran.
+#KÂMİNÛN: كامنون	(Kâmin. c) Saklı ve gizli olanlar.
+#KAMİS: قميص	Gömlek. Döl yatağını kaplayan ince deri. Bâzı nebatlardaki ince zar.
+#KAMME: قمه	Süpürmek.
+#KÂMRÂN: كامران	f. Arzusuna nâil olan, bahtiyar, mes'ud.
+#KAMTARİR: قمطرير	Çatık suratlı, sıkıntı ve çalım bildiren. Abûs-ül vecih.
+#KAMU: قامو	f. (Kamuğ) Hep, bütün, tamamen.
+#KAMÛS: قاموس	(A, uzun okunur) Deniz. Derya * Denizin ortası, derin yeri * Büyük Lûgat Kitabı.
+#KÂM-YÂB: كامياب	İsteğine kavuşmuş. Murâdına ermiş olan.
+#KÂN: كان	f. Bir şeyin menbaı. Kuyu. Kaynak.
+#KANÂAT: قناعت	Aç gözlü olmayıp hırs göstermemek. Kısmetinden fazlasına göz dikmemek. Helâl ile yetinip haramı istememek. Az şeyi de olsa kısmetine razı olmak. (Semere-i sa'yine ve kısmetine rızâ kanaattir, meyl-i sa'yi kuvvetlendirir. Mevcûda iktifa dûn-u himmetliktir.) (Mek). (Bak: Himmet.)
+#KANÂDİL: قناديل	(Kandil. c) Kandiller.
+#KANÂTÎR: قناطير	(Kantara. c) Taştan yapılmış kemerli büyük köprüler. Kantaralar.
+#KAND: قند	Şeker, şeker kamışının donmuş suyu.
+#KANDİ: قندى	Şekerimsi, şekerle alâkalı, şekerden.
+#KÂNE: كان	(Kevn. den) İdi, oldu.. manasında fiilin geçmiş zamanı.
+#KANGREN: قانغران	Yun. Canlı vücudun muayyen bir kısmında hücrelerin ölmesiyle meydana gelen bir hastalık.
+#KÂN-I KEREM: كانِ كرم	Kerem, lütuf, ihsan menbaı.
+#KANİ': قانع	(A, uzun okunur) Kanâat eden. Kendinde olan helâla razı olup, başkasının hiçbir şeyine göz dikmeyen. Kanmış. İnanmış. Tatmin olmuş.
+#KANİT: قانت	(A, uzun okunur) (Kunût. dan) Kunût ve duâ eden, itâatlı. Sükût eden.
+#KÂNİTİN: قانتين	Kunût ve duâ edenler. Allaha itaat ve ibâdet edenler.
+#KANTAR: قنطر	Ağırlık ölçüsü âleti. (Eskiden bin ikiyüz dinar, onikibin ukiye, yüz ukiye gibi hudutsuz bir vezindir). 40 okka.
+#KANTARA: قنطره	Taştan yapılan, kemerli büyük köprü.
+#KANÛN: قانون	(A, uzun okunur) Herkesin uyması için devletin teşri' kuvveti tarafından konulan her türlü meşrû' nizam, kaide, emir ve nehiy, yasaklar.
+#KÂNUN: كانون	Ocak. Ateş yanan yer, zaman * Kış mevsimi * Sakil, ağır adam * Kış mevsiminin ilk iki ayı. (Kânun-u Evvel, Kanun-u Sâni: Aralık, Ocak)
+#KANÛNEN: قانونًا	Kanuna göre, Kanunca. Kanuna uyarak. Kanun yolu ile..
+#KANÛNİ: قانونى	Kanunâ dair. Kanuna âit ve müteallik. * Avrupavâri kanuna vesile olan Osmanlı Padişahı Sultan Süleymanın bir nâmı. (Bak: Sultan Süleyman.)
+#KÂNUN-U DEHA: كانونِ دها	Dehâ kaynağı. Dehâ ocağı, akıl, zekâ kaynağı.
+#KA'R: قعر	Derinlik. Dip. Her şeyin dibi. Nihâyet. * Yemeği dipten yemek. Çalmak, koparmak.
+#KÂR: كار	f. İş. Güç. * Kazanç * Amel. Fiil. Temettü'.
+#KÂR: كار	f. (Kelimeye bir ek olup, isimleri sıfat yapar) Eden, edici, yapan ve lı, li, cı, ci gibi eklerin de karşılığıdır. İtaat-kâr, hile-kâr, isyan-kâr, hamur-kâr, kanaat-kâr gibi..
+#KAR': قرع	Vurmak. Çalmak. Kapı çalmak * Savt. Avâz. Ses * kabak * Gül suyu kabı * Eti soyulmuş kemik.
+#KARÂBET: قرابة	Soyca yakınlık. Hısımlık.
+#KARÂİN: قرائن	(Karine. c) Karineler, ip uçları.
+#KARAKTER: قراكتر	Yun. Huy. Mizaç. Seciye. Bir şeyi benzerlerinden ayırdetmeğe yarayan temel husûsiyet.
+#KARAR: قرار	Değişmez hâle gelmek * Sabit ve sakin olmak. Ne az ne çok olan tam ölçü. Ölçülülük. * Gitmeyip kalmak * Oturaklı yer. Sâkin olacak yer * Anlaşılan ve sabit hale gelen son karar sözü * Mahkemece verilen son söz ve neticeye bağlama.
+#KARARDÂDE: قرارداده	f. Durgun hale gelmiş. İstikrar bulmuş. Kararlaşmış.
+#KARARGÂH: قراركاه	f. Karar verilen yer. Karar yeri * Askeri birlikte kurmay heyetinin toplandığı yr. Merkez.
+#KÂR-ÂŞİNA: كارآشنا	İş bilir. İşten anlar.
+#KARBON: قاربون	Lât. Basit olup kömürleşmiş halde bulunan bir temel unsur. Kömür. Billûrlaşmış halde kömürleşmiş cisim.
+#KARBONİK: قاربونيك	Fr. Bir karbonla, iki oksijenin birleşmesi ile meydana gelen gaz.
+#KÂRGÎR: كاركير	f. Taş veya harçla yapılmış olan * İş tutan, iş yapan.
+#KARH: قرح	Yaralama * Hasta olmak * Bedende çıkan yara * Su olmayan yerde kuyu kazmak * Yanlış ve yalanla hakkı değiştirmek ve battal etmek.
+#KÂR-I AKIL: كارِ عقل	Aklın kabul edemeceği iş. Akıllıca iş.
+#KARÎ: قارى	(A, uzun okunur) Köyde sakin olan, köylü.
+#KARİ': قارئ	(Kari'e) (A, uzun okunur) Okuyucu. Okuyan. Âbid ve zâhid olan. Kur'anı tecvide göre okuyan.
+#KARİA: قارعه	(A, uzun okunur) Ansızın gelen belâ. Kıyâmet * Belâ ve musibetten hıfz-ı ilâhiye dâir okunan dua ve âyetler. Peygamberimiz (A.S.M.)'in düşman üzerine saldığı asker gurubu.
+#KARİA SÛRESİ: قارعه سورهسى	Kur'an-ı Kerimin 101. Sûresidir ve Mekkîdir.
+#KARÎB: قريب	Çok yakın. Yerce ve mekânca uzak olmayan. Yakın hısım. Ankarib: Yakında. Yakından. Yakın vakitte.
+#KÂRİBÂN: كاربان	f. Kervan.
+#KARÎHA: قريحه	Fikir kabiliyeti. Zihin kudreti. Düşünme istidadı * İnsanca kendiliğinden meydana gelen buluş, fikir hareketi. Akıldan hâsıl olan fikirler. Her şeyin evvel *. Kuyudan çıkarılan ilk su.
+#KARÎN: قرين	Yakın. Hısım. Akrabâ. Arkadaş. Yaşı aynı olan arkadaş Refik, komşu.
+#KARİNE: قرينه	Bilinmeyen bir şeyin anlaşılmasına yarayan ip ucu. Anlaşılması zor olan husûsun hak ve hakikatına dâir cüz'î delil olan şey. İşaret.
+#KARİNE-İ MÂNİA: قرينهِٔ مانعه	(Bak: Mecaz)
+#KARİNE-İ MECÂZ: قرينهِٔ مجاز	Mecaza ait işaret. (Bak: Mecaz).
+#KARİNE-İ TAAYYÜN: قرينهِٔ تعيّن	Belli edici ve tâyine yardım eden iz, işâret, delil.
+#KARİR: قرير	Mesrur, sevinmiş, memnun. Beşâret ve müjde sebebi ile parlayan göz.
+#KARİR-ÜL-AYN: قرير العين	Memnun, mesrûr, gözü aydın.
+#KARLAYL: قارلايل	(Thomas Carlyle): (Hi. 1210-1298) İskoçya'da doğmuş, Londra'da ölmüştür. İskoç tarihçisidir ve filozofdur. Babası dindar bir duvarcı ustası idi. Oğlunu papaz yapmak istiyordu. O'nun dinî şüpheleri papaz olmasına mâni oldu. Yedi sene mânevî mücahededen sonra imânî meselelerde istikrar elde edebilmiştir.
+   Muhtelif konferanslarından birisinde Peygamber olarak Hazreti Muhammed Aleyhissalatü Vesselâmı mevzu' ederek, "Kahraman Muhammed" ismi ile ondan senâ ile bahsetmiştir. Hürmetle Peygamberimizi ele alarak, samimî bir peygamber olduğunu, Allah'ın büyüklüğünü ilân ettiğini ve selâmeti Allah'a sığınmakta gördüğünü söylemiştir. Bu feylesofa göre, Müslümanlık, bir nevi Hristiyanlıktır.
+   İngiliz dünya görüşüne bir nevi' ahlâk reâlizmini getirmiş ve bu memleketin kültür hayatı üzerine derin bir tesir bırakmıştır.
+   Servetini fakir talabelere yardım için vasiyet etmiş ve kitaplarını da Amerika'daki Harvard Üniversitesi'ne vermiştir. (Türk Ansiklopedisi Shf. 402 Maarif Matbaası, 1958)
+#KARN: قرن	Asır. Zaman, devre. Bir insanı ortalama ömrü olan altmış sene. Yüz yıllık zaman * Boynuz. Hayvanda başın boynuz yerleri, boynuz yerinden sarkan saç.
+#KARRE: قره	Soğukluk, soğuk.
+#KAR'UL ASÂ: قرع العصى	Doktorun hastanın bedenine vurup muâyene etmesi.
+#KARÛN: قارون	(A, uzun okunur) Peygamber Mûsâ (A.S.M.) devrinde yaşamış ve malı ile mağrur olarak haddini aşmış ve Cenab-ı Hakkın zekât emrini dinlemediğinden Mûsâ (A.S.)'nın duâsından sonra malı ile birlikte yere batmış olan dünya zengini. Cenab-ı Hakkın lûtuf ve ihsanını kendine mâlederek nankörlük ve enaniyetinden dolayı bu fena sıfatı ile meşhur olmuştur.
+#KÂRVÂN: كاروان	f. (Bak: Kervân)
+#KARYE: قريه	Köy. Nahiyeden küçük, kasabadan daha az ev topluluğu olan insanlarla meskûn yer.
+#KARZ: قرض	Borç, ödünç.
+#KARZEN: قرضًا	Borç, ödünç olarak.
+#KARZ-I HASEN: قرضِ حسن	Sadece Allah rızâsı için verilen ödünç. Faizsiz verilen borç.
+#KAS': قصع	Bir şeye el ayası ile vurmak * Gidermek * Tahkir etmek, küçümsemek.
+#KASÂME: قسامه	(Kasem. den) Katili bilinmeyen kimsenin bulunduğu, şüphelendiği mıntıka halkından elli kişiye yemin ettirme.
+#KASAS: قَصَصْ	(Kıssa. c) Maceralar, kıssalar, hikâyeler. Hikâye etmek, anlatmak. Tâkibetmek. Tıb: Göğüs kemiği. Göğüs ortası.
+#KASÂVET: قساوة	Kalb katılığı, gaflet. Kaygı, tasa, üzüntü. Keder. (bak: Kasvet.)
+#KASD: قصد	Bir işi bile bile yapmak. İsteyerek. Niyet ederek. Niyet. Tasavvur. İstikamet. Yolu doğru olmak.
+#KÂSE: كاسه	f. Tas veya çanak. Kâse gibi olan çukurluk. * Başı kaplayan ve başın üstündeki kemik.
+#KÂSE-İ FAĞFÛR: كاسهِٔ فغفور	f. Çin porseleni. Çin porseleninden yapılan kâse.
+#KÂSE-LİS: كاسهليس	f. (Kâselis) Çanak yalayıcı. Çok yiyici, obur. Hırslı. Dalkavuk. Alçak huylu kimse, dilenci. (Yüzbin nefrin Avrupa kâselislerinin başına) (Mek).
+#KASEM: قسم	Yemin. Ahdetme.
+#KASEMÂT: قسمات	Ahdler, yeminler.
+#KÂSEMÂT-I KUR'ÂNİYE: قسماتِ قرآنيه	Kur'andaki ahitler, yeminler.
+#KASI'Â: قاسعاء	(A, uzun okunur) Yaban fâresinin ini, yuvası ve bu yuvadaki iki deliğinden âşikâr olanıdır. Diğeri gizlidir. (Bak: Nâfika)
+#KASID: قاصد	(A, uzun okunur) Kasd eden, niyet eden, isteyen.
+#KASIF: قاصف	(A, uzun okunur) Kasırga. Rastladığı şeyi kıran şiddetli rüzgâr * Şiddetli seslenen. Çok gürleyen.
+#KASIM: قاسم	(A, uzun okunur) Taksim eden, ayıran, bölen.
+#KASIM: قاصم	(A, uzun okunur) Kırıcı, ezici, ufaltan.
+#KASIR: قاسر	(A, uzun okunur) Zorla işleten, yaptıran.
+#KASIR: قاصر	(A, uzun okunur) Kısa, eksik. Kusur işleyen. Kusurlu.
+#KASIRÂT-ÜL-TARF: قاصرات الطرف	Cennet kadınlarının bir vasfı; kocasından başkasına aslâ bakmayan. Hûriler.
+#KASIR-UL-AKL: قاصر العقل	Düşüncesi noksan, kısa akıllı.
+#KASIR-ÜL-BASAR: قاصر البصر	Görüşü kısa. Kısa görüşlü, dar düşünceli.
+#KASIR-ÜL-FEHM: قاصر الفهم	Anlayışı noksan, kısa anlayışlı. Anlayışsız.
+#KASİ: قاسى	(A, uzun okunur) (Kasiye) Duygusuz. Katı, hissiz, taş gibi katı.
+#KÂSİB: كاسب	Kazanç sahibi. Kazanmak için çalışan. Kesbeden. Marifet için çalışan.
+#KÂSİD: كاسد	Kesat olan, eksik olan, verimsiz olan.
+#KASİDE: قصيده	(C: Kasâid) Onbeş beyitten az olmamak üzere, her beyit kafiyeli olarak, büyük kimseleri veya herhangi bir şeyi medh ü senâ eden, öven manzûme şekli. Büyük zatları ve daha çok Cenab-ı Hakkı veya Peygamber (A.S.M.)'i medheden manzûme.
+#KASİDE-İ BÜRDE: قصيدهِٔ برده	Hazreti Peygamber (A.S.M.) önünde meşhur Arab Şâiri Züheyr'in oğlu Ka'b'ın okuduğu kasidenin adı olup, bu kasideyi Peygamber Aleyhisselâm beğenmiş, mükâfat ve iltifat eseri olarak da kendi hırkasını ona giydirdiğinden bu isimle meşhur olmuştur.
+#KASÎDE-İ ERCÛZE: قصيدهِٔ أرجوزه	(Ürcûze): Hz. İmâm-ı Ali (R.A.) tarafından bahr-ı recez vezni üzere yazılan ve istikbalden haber veren meşhur kasidenin adı.
+   (Mecmuât-ül Ahzâbın 582. sahifesinden 597. sahifesine kadar o Ercûzedir. O Ercûzenin mevzûu ve içindeki maksad-ı asli; İsm-i A'zamın tazammun eden altı ismin ehemmiyetini beyan etmek, hem o münâsebetle istikbaldeki bir kısım umûr-u gaybiyeye ve te'sis-i İslâmiyette bir kısım mücâhedâtına işâret etmektir. Evet, Hz.İmâm, Üstâdı olan Habibullah (A.S.M.)'den aldığı dersin bir kısmını işâri bir sûrette zikrediyor.) (Lem. 18)
+#KÂSİR: كاثر	Çok olan, kesir, bol olan.
+#KASÎR: قصير	(Kasr. dan) Kısa, boynuz, ufak boylu.
+#KASİR-ÜL BÂ': قصير الباع	Kısa boylu, beceriksiz, zavallı.
+#KASÎTİN: قاسطين	(A, uzun okunur) Zulmeden ve haktan sapanlar * Haklı olanlar * Kısımlara bölenler.
+#KASR: قصر	Köşk. Yüksek ve ferah bina. Taştan veya kârgir küçük saray.
+#KASR: قصر	Kısa olmak. Kısa kesmek * Birisini bir hususa, bir işe tahsis etmek * Bir işte tembellik etmek * Akşamlamak * Hapseylemek * Yekpâre taş * Beyazlatmak * Gevşetmek * Noksanlaştırmak.
+#KASR: قسر	Men'etmek. Zorla bir şeyi yaptırmak. Galip olmak.
+#KASR-I MÜŞEYYED: قصرِ مشيد	Tahkim edilmiş, sağlam yapılmış büyük bina. Büyük apartman.
+#KASR-I SALÂT: قصرِ صلات	Seferde olanın, dört rek'atlı farz namazları ikişer rek'at kılması. Namazı kısaltmak.
+#KASR-ÜL-KELÂM: قصرالكلام	Sözü az etmek. Kısa konuşmak.
+#KASTALANİ: قسطلانى	(Hi. 821-923) (İmam-ı Ahmed İbn-i Muhammed) Büyük şafii âlimlerindendir. Mısır'da vefat etmiş çok eser yazmıştır. En meşhur eseri Mevahip-ül-ledüniyye'dir.
+#KASVERE: قسوره	Yaşça büyük olmak * Şecaatli, kuvvetli, Aslan * Bir nebat ismi.
+#KASVET: قسوت	Katılık. Sıkıntı. İç sıkıntısı * kalb katılığı. (Bak: Kasavet)
+#KAŞ': قشع	(Kış') Şaşkın ve ahmak adam. Zayıf adam * Açmak * Gidermek. Dağıtmak * Kuru deri. deriden olan çadır * Hamam pisliği * Deriden yapılmış döşek * Balgam.
+#KÂŞÂNE: كاشانه	f. Büyük, süslü ve gösterişli ev. Saray. Kışlık, rahat ve mükemmel ev, oda.
+#KAŞ'ARİRE: قشعريره	Ürpermek, titremek.
+#KÂŞİF: كاشف	Keşfedici. Keşfeden. Gizli bir şeyi meydana çıkarıp, izah eden. Açıklayan.
+#KAT': قطع	Kesme, ayırma, geçme. Yol almak. Yüzerek geçmek * Delil ve bürhan ile ilzam etmek. Edb. Sözün te'sirini arttırmak ve dinleyenin anlayışına bırakmak, söz bitmeden kesivermek.
+#KAT'A: قطعا	Asla, hiçbir zaman.
+#KATADE: قتاده	(C: Kutad) Dikenli ot. Gever. Mugaylan dikeni.
+#KATALOĞ: قاطالوغ	Fr. Kitaplık halinde, yahut neşriyata tabi' bulunan bir şeye ait etraflı geniş liste, eşya listesi.
+#KATARÂT: قطرات	(Katr. c) Katreler, su damlaları.
+#KATB: قطب	(Katub) Daim çatık çehreli, ekşi yüz * Bir kimseyi darıltmak * Birikmek, biriktirmek, doldurmak * Dolu çuval taşımak, götürmek için hazırlamak * Arslan.
+#KATERE: قتره	Bir şey üzerine çökmüş toz. İs gibi bir karalık..
+#KAT-I ALÂKA: قطعِ علاقه	Alâkayı kesme.
+#KAT-I MERATİB: قطعِ مراتب	Mertebeleri aşıp geçme.
+#KAT-I NAZAR: قطعِ نظر	Bakmamak. İtibar etmemek. Alâkayı kesmek.
+#KATI'A: قاطعه	(A, uzun okunur) Kesen, kesici.
+#KATIBE: قاطبه	(A, uzun okunur) Hepsi, kat'iyle. Cümleten. Bütün hallerde.
+#KATI-UT-TARİK: قاطع الطريق	Yol kesen, eşkiya.
+#KAT'İ: قطعى	Mutlak. Şüphesiz. Tereddütsüz kat'i.
+#KAT'İ DELÂLET: قطعى دلالت	Şüphesiz kat'i delil.
+#KAT'İ METİN: قطعى متين	Şeksiz, sağlam. Şüphesiz çok sağlam.
+#KÂTİB: كاتب	Yazan, yazıcı, kitâbet eden. Usta yazıcı.
+#KÂTİB-İ EZELİ: كاتبِ أزلى	Her şeyin hayatının mukadderatını ezelden bilip yazan Cenab-ı Hak (C.C.)
+#KÂTİB-İ VAHY: كاتبِ وحى	Kur'an-ı kerim âyetlerini yazan. Vahy kâtibi.
+#KATİL: قاتل	(A, uzun okunur) Öldüren. İnsanın ölümüne sebep olan insan.
+#KATİL: قتيل	Öldürülmüş, vurulmuş. Maktûl.
+#KATİR: قتير	İhtiyarlık, saç ağarmak. Perçin yapılan çivi uçları..
+#KAT'İY-ÜD-DELÂLE: قطعى الدلالت	Bir ibârenin ifâde ettiği manaya veya hükme delâletinin kat'i, şeksiz olması. Delilin kat'i, şüphesiz oluşu.
+#KAT'İY-ÜL-METİN: قطعى المتين	Metnin, ibârenin kat'i şüphesiz oluşu. Âyet gibi.
+#KATL: قتل	Öldürmek.
+#KATL-İ ÂM: قبلِ عام	Bir yerde çoklarının öldürülmesi. Herkesi kılıçtan geçirme.
+#KATMER: قاتمر	t. Bir şeyin kat kat olması. Çok yapraklı oluşu. Gülün, çiçeğin, böreğin, elbisenin kat kat olduğu gibi.
+#KATOLİK: قاتوليك	Fr. Hristiyanlardan bazılarınca Hz. İsa (A.S.)'ın vekili telakki ettikleri papazın reisliği altında Hristiyanlıkta bir mezheb ve bu mezhebe bağlı olanlar. (Bu mezhep dörtyüz sene dahilî ihtilâllere sebep oldu. Katolik mezhebi aklı azleder, ehl-i tefekkürü susturur, taklitçiliğe alıştırır). (Mek).
+#KATR: قطر	Damlamak. Damlatmak. Damlayan şey. Develeri katarlamak. Birisini şiddet ve hiddetle yere çalmak.
+#KATRAN: قطران	(Katıran) Siyah, çirkin ve sert kokulu, süratle yanan, hararetli, keskin ve suda erimeyen bir madde.
+#KATRE: قطره	Damla. Su damlası. Bir damla olan şey.
+#KATRE-İ GEVHER: قطرهِٔ گوهر	Cevher damlası; inci tanesi * Pek kıymetli şey.
+#KATUB: قطب	(Bak: Katb)
+#KATÛF: قطوف	Yürüyüşü yavaş olan hayvan.
+#KAVAD: قواد	(Bak: Kavvad.)
+#KAVÂİD: قواعد	(Kaide. c) Kaideler. Hareket programları. Dil öğreten bir kitaptaki kaideler. Arab lisanındaki kaidelerin dercedildiği gramer kitabı.
+#KAVÂNİN: قوانين	(Kanun. c) Kanunlar. Devlet idare kaideleri. Şeriatın her bir mes'elesi.
+#KAVÂNİN-İ HADSİYE: قوانينِ حدسيه	Hadse ait düstur ve kanunlar. (Bak: Desâtir.)
+#KAVÂRI': قوارع	(Karia. c) İnsan öleceği zaman, halet-i nezi'de okunan âyet-i kerime.
+#KAVÂRİR: قوارير	(Karûre. c) Şişeler.
+#KAVEME: قومه	(Kavme) Namazda, rükü'dan kıyama kalkıp, bir kere "Sübhâne Rabbiyel-Azim" diyecek kadar durmak.
+#KAVÎ: قوى	Sağlam, metin, zorlu, kuvvetli, güçlü. Varlıklı, zengin, sâlih, emin, mûtemed, sâhih.
+#KAVÎM: قويم	Doğru, dik, ayakta. Dürüst. İsâbetli. Boyu düzgün ve güzel.
+#KAVİYYEN: قويًا	Kuvvetle, kat'i olarak. Şüphesiz olarak.
+#KAVİYYEN ME'MUL: قويًا مأمول	Çok kuvvetli ümid edilen.
+#KAVL: قول	Söz. Anlaşma. Sözleşme. Konuşulan söz. Söz cümlesi. İtikad, delâlet. Tarif. İlham.
+#KAVLEN: قولاً	Söyleyerek. Söz ile. Anlaşarak.
+#KAVL-İ LEYYİN: قَولِ لين	Yumuşak söz. Sert olmayan söz. Enâniyetli olmayan söz.
+#KAVL-İ MÜCERRED: قَولِ مجرّد	Delilsiz söz.
+#KAVL-İ RÂCİH: قَولِ راجح	Daha makbul ve daha önde olan söz, kanâat, fikir.
+#KAVL-İ ŞÂRİH: قَولِ شارح	Mânasını açıklayan söz. Şerheden söz. Tarif.
+#KAVM: قوم	(Kavim) Bir peygambere tâbi ve bağlı insan topluluğu * Aralarında dil, âdet, örf, kültür birliği olan cemâat, topluluk. Millet * Ayak üzere kalkıp oturmak * Bir işe başlamak * Pazar kurmak. Müşteri ile anlaşmak.
+#KAVMÎ: قومى	Kavme ait ve müteallik.
+#KAVMİYET: قوميت	Kavimcilik. Milliyetçilik. Bir kavmin hususiyetleri.
+#KAVMİYETÇİLİK: قوميتجليلك	İslâmiyetin, âyeti kerime ve hadis-i şerifle men'ettiği, soy sop üstünlüğü ileri sürerek, kendi kavminden olmayanlardan ayrılmak ve onları hakir görmek. (Bak: Asabiyet-i câhiliye.)
+#KAVS: قوس	Yay. Eğri, yay biçiminde olan şey * Dokuzuncu burcun adı.
+#KAVSEYN: قوسين	İki yay.
+#KAVS-I KUZAH: قوسِ قزح	(Kavs-i kuzeh) Gök kuşağı. Alâim-i semâ. Ebem kuşağı.
+#KAVSÎ: قوسى	Yay biçiminde olan, yay gibi olan.
+#KAVVÂD: قواد	Arsız, pezevenk, deyyus, kaltaban, gayretsiz.
+#KAY': قئ	Kusma, istifrağ. Hastalıktan dolayı ağızdan çıkan hazmolmamış gıdâ maddesi.
+#KAYD: قيد	Kelepçe, bağ. Bağlamak. Bir şeyi bir yere yazmak. Deftere geçirmek. Sınırlamak. Şart.
+#KAYDETMEK: قيد ايتمك	Yazmak * Bağlamak * Alâkalanmak.
+#KAYD-I HAYAT: قيدِ حيات	ömür boyunca, yaşadığı müddetçe.
+#KAYDİYYE: قيديه	Deftere kaydetme ücreti.
+#KAYLÛLE: قيلوله	Kerâhet vakti olmayan kuşluk vakti uykusu, öğle uykusu. Kestirme * Şekerleme.
+#KAYS: قيس	Leylâ ile Mecnun hikâyesinin erkek kahramanı olan Âmirinin adı.
+#KAYSER: قيصر	Eski Roma ve Bizans imparatorlarının lakabı.
+#KAYYIM: قيم	İnsanları birbirine kardeşlikte ve sevgide bir araya toplayıp dünya ve âhirette necat ve iyilikler yolunda cem' edici olduğundan bütün iyilikleri, haseneleri toplayıcı ve muhtaçlara çok ihsân edici mânasında Peygamberimiz Resul-i Ekrem (A.S.M.)'a verilen bir isim.
+#KAYYİME: قيمه	Müstakim, âdil, çok değerli.
+#KAYYÛM: قيوم	Başlangıç, nihâyet ve yeniden oluş gibi hallerden münezzeh ve ezelden ebede kâim, dâim ve var olan Allah (C.C.) Bütün eşyanın ancak kendisi ile kâim olduğu Cenâb-ı Hak. (Ey nefis! Seni tutup düşmekten muhafaza eden zât-ı kayyûma dayan. Senin mevcûdiyetinden dokuz yüz doksan dokuz parça Onun uhdesindedir. Senin elinde yalnız bir parça kalır. En iyisi o parçayı da O'nun hazinesine at ki, rahat olasın). (M.N).
+#KAYYÛMİYET: قيومية	Allahın ezelî ve ebedî oluşu, dâimî mevcûdiyeti, bâkiliği, (Kâinattan bir dakikacık nisbet-i Kayyûmiyet kesilse, kâinat mahvolur.) (Lem.)
+#KAZÂ: قضآء	Birdenbire olan musibet. Beklenmedik belâ * Vaktinde kılınmayan namazı sonradan kılmak * Allahın takdirinin ve emrinin yerine gelmesi * Hâkimlik, hâkimin hükmü. İstemeden yapılan zarar. (Hükmeylemek, hüküm, bir şeyi birbirine lâzım kılmak beyan eylemek, ahdini yerine getirmek. Ödemek, edâ etmek. Emir, takdir, zamm. İcab. Ölüm * kader, takdir; kaza, tafsil ve kat' eylemektir. Kader, bir defter-i icmal kazâ, onun tevzi ve taksimi gibidir.) (L.R). * Şeriat Hâkimi olan Kadı'nın hükümetinin hududu olan memleket. (Yâni, eskiden bir hâkimin şeriat namına da'valara baktığı memlekete "kaza merkezi" denir). (Fık: İnsanlar arasında vukubulan dâva ve muhasamayı şer'i hükümler dâiresinde fasletmek, halletmek..
+#KAZÂEN: قضآءً	Kaza olarak, tesadüfen. İstemiyerek. Bilerek değil. Beklenmedik halde.
+#KAZA-İ HÂCET: قضاءِ حاجت	İhtiyacını gidermek. Büyük abdest bozmak.
+#KAZÂRÂ: قضارا	f. Kazâ olarak. Rastlayarak.
+#KAZÂYÂ: قضايآء	(Kaziye. C) Kaziyeler. Hükümler.
+#KAZÂYÂ-YI MAKBÛLE: قضاياىِ مقبوله	(Bak: Kaziye-i makbûle).
+#KAZÂ-ZEDE: قضازده	Kazaya uğramış, başına felâket gelmiş.
+#KAZEİN: قازهاين	Fr. Sütte bulunan albüminli maddeler.
+#KAZF: قذف	İftira atmak. Atmak. Ehl-i namus bir kadına zina isnad etmek. Buna "kazf-ı müsennâ" da denir. (Bak: Kebâir)
+#KÂZIM: كاظم	Öfkesini yenen, meydana vurmayan.
+#KÂZIMÎN: كاظمين	Öfkesini yenenler. Hırsını yenenler.
+#KAZÎ: قاضى	(A, uzun okunur) Da'valara hüküm ve kaza eden. Şeriat kanunlarına göre davâlara bakan hâkim. Kadı * Yapan, yerine getiren.
+#KÂZİB (E): كاذب	Yalancı. Yalan söyleyen.
+#KAZÎYE: قضيه	Man: Hüküm, bir hükmü ifâde eden kelâm * Kârar. Fikir. İfâde * Hak veya bâtıl ma'na ifade eden söz * Hükmeylemek. Hükûmet.
+#KAZİYE-İ MAHKÛMUN BİHÂ: قضيهِٔ محكوم بها	(Bak: Kaziye-i muhkeme.)
+#KAZİYE-İ MÛCİBE: قضيهِٔ موجبه	Man: Müsbet bir şeyin doğruluğunu kabul eden. Müsbet.
+#KAZİYYE-İ BEDÎHİYYE: قضيهِٔ بديهيه	Man: Delil ile isbâta muhtaç olmaksızın, aklın cezmen hüküm ve tasdik eylediği hüküm. Bu iki kısma ayrılır: 1- Kaziyye-i bedihiyye-i akliyye: Aklın hârice danışmayarak ve havâssın (hislerin) tavassut ve yardımına muhtaç olmayarak tasdik eylediği kaziyyeye denilir ki; akıl mücerret mevzû ve mahmulünü tasavvur edince beyinlerindeki nisbet-i hükmüyeyi cezmen tasdik ediverir ve bunlara 'Ulûm-u müteârife' denir. Bu da ya evveliye veya fıtrıyye olur. 2- Kaziyye-i bedihiyye-i akliyye-i evveliye: Aklın mücerret tarafeyni tasavvur ile beynindeki nisbet-i hükmiyeyi cezmen tasdik ettiği kaziyyeye denir. (L.R).
+#KAZİYYE-İ BEDİHİYYE-İ FITRİYYE: قضيهِٔ بديهيهِٔ فطريه	Man: Aklın tarafeyni tasavvur ederken zihinde hâzır olan bir hadd-i vasat vasıtası ile nisbet-i hükmüyyeyi cezmen tasdik eylemesinden ibaret olan kaziyyeye denir.
+#KAZİYYE-İ CEHLİYYE: قضيهِٔ جهليه	Man: Esası cehl üzere mebni olan bâtıl kaziyyedir. (L.R).
+#KAZİYYE-İ CÜZ'İYYE: قضيهِٔ جزئيه	Man: Hükmü, mevzûun bazı efradına şâmil olan kaziyye. "Bâzı şeyler serttir" gibi.
+#KAZİYYE-İ HAMLİYYE: قضيهِٔ حمليه	Man: Mahmûlün (yâni haberin), mevzua (yani, mübtedaya) sübût veya nef'i ile hükmü hâvi olan kaziyye, tabir-i diğerle; Mahmûlün mevzua kayıtsız ve şartsız olarak isnad olunduğu kaziyyeye denir. "Dünya fânidir", gibi.
+#KAZİYYE-İ İHTİMALİYYE: قضيهِٔ احتماليه	Man: Bir şey'in olması veya olmaması mümkün olmak ihtimâli üzerine bina olunan kaziyye.
+#KAZİYYE-İ KÜLLİYE: قضيهِٔ كليه	Man: Hüküm mevzuunun cemi' efradına şâmil olan kaziyye: "İnsanların cümlesi nâtıktır" gibi.
+#KAZİYYE-İ MA'DULE: قضيهِٔ معدوله	Man: Selb, ya mevzuundan ya mahmulünden ikisinden cüz' olan, yani kendinde hem isbat ve hem de nefi kaziyyelerdir. "Nefs-i Nâtıka gayr-i mürekkebdir" gibi.
+#KAZİYYE-İ MAHSÛSA: قضيهِٔ مخصوصه	Man: Mevzuu yalnız bir fertten ibaret olup da hüküm onun üzerine olan kaziyyedir; buna Kaziyye-i şahsiyye dahi denir. "İstanbul en büyük şehirlerin birincisidir" gibi.
+#KAZİYYE-İ MAKBÛLE: قضيهِٔ مقبوله	Kabûle mazhar olmuş hüküm ve iddia.. İtimad edilir zâtların söyledikleri ve bu itimada binâen kabul edilen kaziyye.
+#KAZİYYE-İ MEŞHÛRE: قضيهِٔ مشهوره	Man: Herkesce sâbit olduğu hasebiyle hükm olunan kaziyye.
+#KAZİYYE-İ MEVHÛME: قضيهِٔ موهومه	Man: Mâkul işler üzerine kuvve-i vahimenin hükmeylediği kâzib kaziyyedir.
+#KAZİYYE-İ MÛCİBE: قضيهِٔ موجبه	Man: Mahmûlün mevzua sübutiyle hükmolunan, yâni bir şeye isbat ile hükmeden kaziyye'dir. "küre-i arz müteharriktir" gibi.
+#KAZİYYE-İ MUHAYYELE: قضيهِٔ مخيله	Man: Kizb olduğu malum iken nefsini ya münbasit ya mûnkabız olduğu kaziyye. Hayali olan hüküm.
+#KAZİYYE-İ MUHKEM: قضيهِٔ محكمه	(Bak: Muhkem kaziyye) tam, sağlam hüküm. Temyizin tasdikinden geçmiş, değişmez hale gelmiş mahkeme kararı ki, böyle bir karara mazhar olan herhangi birşey hakkında tekrar dava açılamaz; dâva mevzuu yapılamaz. Aksi takdirde kanun namına kanunsuzluk yapılmış olur. Buna "Kaziye-i mahkûmun biha" da denir.
+#KAZİYYE-İ MUTLAKA: قضيهِٔ مطلقه	Man: Hiç bir ihtimal gösterilmeyip, bir şeyin şöyle olduğuna veya olmadığına açıktan açığa hükmolunan kaziyye'dir.
+#KAZİYYE-İ MÜMKİNE: قضيهِٔ ممكنه	Mümkün olan hüküm, kaziyye: (Meselâ: Kim iki rekât namazı filan vakitte kılsa bir hac kadardır. İşte iki rekat namaz bazı vakitte bir hacca mukabil geldiği hakikattır. Her bir iki rekât namazda bu mâna külliyet ile mümkündür. Demek şu nev'ideki rivâyetler vukuu bilfiil dâimî ve küllî değil, zira kabûlün madem şartları vardır. Külliyet ve daimilikten çıkar. Belki ya bilfiil muvakkattır, mutlaktır veya mümkinedir, külliyedir. Demek şu nev'i ehadisteki külliyet ise, imkân itibariyledir...) (S.)
+#KAZİYYE-İ NAZARİYYE: قضيهِٔ نظريه	Man: Aklın bir delil ile tasdik eylediği kaziyye. Delilinin mukaddematı yakiniyyattan ise, yakiniyye'dir ve illâ zanniye olur.
+#KAZİYYE-İ SÂLİBE: قضيهِٔ سالبه	Man: Mevzuun mahmulünden selbiyle hükmolunan, yâni: Bir şey'e nefi ile hükmeyleyen kaziyyedir. "Kamerin ziyası kendinden değildir" gibi.
+#KAZİYYE-İ ŞARTİYYE: قضيهِٔ شرطيه	Man: İki cümleden ibâret, fakat bunlardan birinde olan hüküm diğerinde gösterilen şarta mütevakkıf olan, yâni; beynlerinde mülâzemet ve irtibat bulunan kaziyedir.
+#KAZİYYE-İ ŞARTİYYE-İ MUTTASILE: قضيهِٔ شرطيهِٔ متصله	Man: Mevzu ile mahmulü birer cümle olmakla, birinde bir şeyin üzerine olunan hüküm, diğerinde gösterilen şarta mütevakkıf olan kaziyyedir. (Eğer bir cisim ağır ise bir yerde yerleştirilmedikçe düşer) gibi.
+#KAZİYYE-İ ŞARTİYYE-İ MÜNFASILE: قضيهِٔ شرطيهِٔ منفصله	Man: Mahmülü, birden ziyade olmakla bu mahmullerin biri elbette mevzua isnad olunmak lâzım geldiğine hükmolunan kaziyyedir. "Adet ya tektir, ya çifttir" gibi.
+#KAZİYYE-İ TAKLİDİYYE: قضيهِٔ تقلديه	Man: Mücerred başkasından duymakla hükmolunan kaziyye.
+#KAZİYYE-İ YAKÎNİYYE: قضيهِٔ يقينيه	Man: Yâkini ifade eden kaziyyeye denir. Ya bedihiyye veya nazariyye olur.
+#KAZİYYE-İ ZANNİYE: قضيهِٔ ظنيه	Man: Karineler ve emârelerden alınmış olan kaziyye'ye denir ki; akıl galip zan ile hüküm eylerse de, onun nakzını dahi tecviz eder, bu cihetle zanniyatın cümlesi nazari'dir.
+#KAZİYYE-İ ZARURİYYE: قضيهِٔ ضروريه	Man: Tasdikat-i akliyyeden olmakla zıddı mümkün olamıyacak sûrette kat'i olan bir nev'i kaziyyedir.
+#KAZURÂT: قاذورات	Pislikler, süprüntüler. İnsan pisliği.
+#KE: ك	Gibi: (Arapça teşbih edâtı) kelimenin başına getirilir. (Bunun gibi: "kezâlik" كذالك misâlinde olduğu gibi. Harfin ve kelimenin sonuna gelirse "sen" zamiri yerindedir. كتابك (Kitâbu-ke) (senin kitabın) ve "Le-ke" sana.. gibi.
+#KEBÂİR: كبائر	(Kebire. c) Büyük şeyler, büyük günahlar. (Bak: Mübik)
+   Kebâirin sıralanışı:
+   -Allahı inkâr etmek.
+   -Allaha şirk koşmak.
+   -Kat'iyyen sâbit olan dini bir hükme inanmamak.
+   -Allahın Rahmetinde ümidini kesmek,
+   - Allahın cezâsından, mekrinden ve azâbından emin olmak.
+   -Günah üzerinde ısrar etmek. Yâni, herhangi bir günahı devamlı işleyip durmak.
+   -Namazı, orucu terketmek * Allah yolunda cihâddan kaçmak.
+   -Anaya, babaya âsi olmak * Yalan yere şehadet veya yemin etmek.
+   -Bir kimseyi haksız yere öldürmek. Bir kimsenin bir uzvunu haksız yere kesmek veya muattal bir hale koymak.
+   -İffetli kadınlara fuhuş isnad etmek. Nemmamlık etmek.
+   -Ribâda (fâizde) ve hırsızlıkta bulunmak * Rüşvet almak.
+   -Yetim malı yemek.
+   -Zinâ ve livâta denilen günahları işlemek.
+   Bu sayılan günahlar hulâsa edilse, "yedi kebâir"i ifâde eder. Baştan üçü -eliyâzu billah- küfürdür. Sonrakiler ise, üzerine İlâhi cezâ terettüb edip, hadd-i şer'iyi icab ettiren, açıkça ve kat'î olarak nehyedilmiş bulunan büyük günahlardır.
+#KEBB: كب	Hor ve zelil etmek, yüzü üstüne bırakmak, helâk etmek.
+#KEBED: كبد	Ciğer ağrısı. Kara ciğer * Meşakkat. Şiddet. Mihnet * Karının şişmesi.
+#KEBÎR: كبير	Büyük, âli, yüce.
+#KEBİRE: كبيره	Müe. (Bak: Kebâir) Büyükler. Büyük günahlar.
+#KEBİSE: كبيسه	Dört senede bir def'a Şubat ayına eklenen gün.
+#KEBŞ: كبش	Koç. Erkek koyun..
+#KEBÜTER: كبوتر	f. Güvercin.
+#KEDDERE: كدر	Bulandırdı (mealinde fiil.)
+#KEDER: كدر	Tasa, kaygı, can sıkıntısı. Bulantı. Gam.
+#KEDERNÂK: كدرناك	Keder verici, kederli.
+#KEDH: كدح	Amel, cehd. Sa'y.. Isırmak veya yırtma ile hasıl olan iz..
+#KE-EN LEM YEKÜN: كأن لم يكن	Güyâ olmadı. Sanki olmadı.
+#KE-ENNE: كانه	(Ke-ennehü) (Bak: İnne) Teşbih edatıdır. Sanki, güyâ, öyle gibi.
+#KEF: كف	f. Köpük.
+#KEFÂET: كفائه	Denklik. Denk olmak. Berâberlik. Bir şeye yeterlik. Küfüv oluş. Fık: Evlenen erkeğin, alacağı kadına neseb, diyanet, hürriyet ve mal hususlarında müsâvi ve daha üstün olması husûsu. (Bunun en mühimmi de diyânet noktasındadır).
+#KEFAF: كفاف	Ancak yaşayabilecek kadar olan rızık * Misil, miktar * Beraberlik.
+#KEFÂLET: كفالةا	Kefillik; bir kimse kendine âid bir işi yapamadığı veya borcunu ödeyemediği takdirde, yerine onun işini göreceğini kabul etmek. Birine kefil olmak. İşini üzerine almak.
+#KEFÂLETEN: كفالتًا	Kefil olarak. Kefillik suretiyle.
+#KEFÂRET: كفارة	(Keffâret). Mahv ve izâle. Fık: Dinî bir suçu affettirmek ümidi ile Allah rızâsı yolunda bir şey vermek veya oruç tutmak.
+#KEFE: كفه	(Keffe) Terâzinin bir gözü.
+#KEFERE: كفره	(Kâfir. c) Kafirler.
+#KEFETEYN: كفتين	Terâzinin iki tarafı.
+#KEFF: كف	Vaz geçme, el çekme, çekinmek, men' etmek, imtina' etmek, sâkit olmak * Avuç, el avuç içi * Nimet.
+#KEFFÂRET-İ HALK: كفارةِ حلق	Hâc için ihrâma girip de bir özre mebni saçlarını vaktinden evvel tıraş ettiren kimsenin tutacağı üç günlük oruçtan ibârettir.
+#KEFFÂRET-İ SAVM: كفّارةِ صوم	Ramazân-ı Şerifde özürü bulunmaksızın muayyen şartlar dâhilinde orucunu bozan bir mükellefin, müslim veya gayr-i müslim bir köle veya câriye azâd etmesinden; Buna kadir değilse, iki ay muttasıl oruç tutmasından; bunu da kadir değilse; altmış fakîre yemek yedirmesinden ibârettir. Keffâret-i yemin: Yaptığı bir yemine sadık kalmayıp bozan bir müslümana lâzım gelen keffâret' demektir ki: Muktedir ise, müslim veya gayr-ı müslim bir köle veyâ câriye azad etmekten, muktedir değil ise; on fakiri akşamlı sabahlı doyurmaktan, veya on fakire birer parça libas giydirmekten, bu üç şeyden birine kadir olamayana da üç gün muttasıl oruç tutmaktan ibârettir. Keffâret-i katl: Bir müslümanı veya bir zımmiyi amden değil de bir hata neticesi olarak öldüren bir müslümana lâzım gelen keffârettir ki; muktedir ise; bir mü'min köle âzad etmekten, buna muktedir değilse; iki ay muttasıl oruç tutmaktan ibârettir.
+#KEFFÂRET-İ ZIHAR: كفارةِ ظهار	Karısını veya karısının tamamını veya bir uzvunu kendine müebbeden haram olan veya ona haram olana veya onun haram olan bir uzvuna benzetmekle karısı ona haram olduğunda lâzım gelen keffâret demektir. Keffâret-i zıharın vâcib olmasının şartı kudrettir. Muktedir olan köle azad eder, olmasa iki ya oruç tutar, buna da kudretli olmasa altmış fakire yemek verir.
+#KEFFÂRET-ÜZ-ZÜNÛB: كفارة الذنوب	Günâhların keffâreti. Mü'min insanların çeşitli hastalık ve musibetlerine denir, çünkü, günahlardan affına vesile olabilir. (Huk. İslâmiye ve İst. Fık. K.)
+#KEFÎL: كفيل	(Kefâlet. ten) Birisinin bir borcu ifâsı lazım gelirken, ifâ etmediği takdirde, o borcu ifâyı kendi üzerine alan kimse. Kefâlet eden kimse.
+#KEFÎL-Bİ-T-TESLÎM: كفيل بالتسليم	Bir malın teslimine kefil olan kimse.
+#KEH: كه	f. Saman, saman çöpü.
+#KEHÂ: كها	f. Mahcub, utangaç.
+#KEHÂNET: كهانة	Gâibden haber vermek. Falcılık. Kâhinlik etmek. İlâhi ihbârât-ı gaybiyyeye istinâd etmeden, gaybdan haber vermek ve falcılık ve kahinlik etmek dinen kat'iyyetle haramdır.
+#KEHENE: كهنه	(Kâhin. c) Kâhinler.
+#KEHF: كهف	Mağara, in. Sığınacak yer altı. Tıb: Verem hastalığında, akciğerde açılan oyuk.
+#KEHF-MİSÂL: كهف مثال	Mağaraya benzer şekilde, mağara gibi sesi aksettiren.
+#KEHKEŞÂN: كهكشان	f. Samanyolu. Saman uğrusu. Hacılar yolu. (Gökte sık yıldız ışıklariyle hasıl olan yol biçimi uzayıp giden ışıklı manzara.)
+#KEHL: كحل	(Bak: Kâhl.)
+#KEHL: كهل	Otuz yaşını geçmiş, saçına aklık karışmış kimse. (Bak: Kühûlet)
+#KEHRÜBÂ: كهروبا	f. (Kehribar) Elektrik. Saman çöpü gibi şeyleri cezbetmek hassası olan, elektrikli, yarı şeffaf sarı taş.
+#KEHRÜBÂİ: كهربائى	Kehribar gibi, cezbedici, elektrikli olan.
+#KEHÛLET: كهولة	(Bak: Kühület).
+#KEKRE: ككره	t. Ekşi, acımtırak.
+#KELÂET: كلائة	(Bak: Kilâet.)
+#KELÂL: كلال	Yorgunluk. Bitkinlik. Usanç * Göz nuru zayıf olmak, yorgun olmak.
+#KELÂLET: كلالة	Yorgunluk. Bitkinlik. Usançlık. Bıçak ve kılıç gibi şeylerin kesmez olması. Akrabâlığı uzak olanlar, amcazâdeler topluluğu gibi. * kör ve kesmez olan.
+#KELÂM: كلام	Söz. Bir mânayı ifâde eden, bir maksadı anlatan ifâde. Allaha mahsus bir sıfat. Fık: Allah (C.C.) kelâm sıfatını da hâizdir. Onun kelâmı harften ve savttan (ses'ten) münezzehtir, ezelidir, ebedi'dir. Ist: Hikmet ve mantık esaslar ile Allahın (C.C) varlığı, birliği ve İslâmiyetin doğruluğu ve hakkaniyyetinden bahseden ilim. (Bak: İlm-i kelâm ve kelâmullah)
+#KELÂM-I AHSAR: كلامِ اخصر	En kısa ve veciz söz.
+#KELÂM-I KADÎM: كلامِ قديم	Kur'an-ı Kerim, Kadîm kelâm.
+#KELÂM-I KİBÂR: كلامِ كبار	Büyük, akıllı ve veli ve meşhur zâtların güzel, veciz ve çok kıymetdar olan sözleri ve kelâmı.
+#KELÂM-I NEFSÎ: كلامِ نفسى	Cenab-ı Hakkın lafz, harf ve ses olmayan zâtî kelâmı. İçten konuşma.
+#KELÂM-I RESÛL: كلامِ رسول	Hadis, Peygamberimizin sözü.
+#KELÂM-I TÜND: كلامِ تند	f. Sert söz.
+#KELÂMİYYÛN: كلاميون	Kelâmcılar. İlm-i kelâm âlimleri. (Bak: Mütekellimin).
+#KELÂMULLAH: كلام اللّه	Allah kelâmı, Kur'ân-ı Kerim: (Bak: Kur'an.) (Kur'ân başka kelâmlarla kâbil-i kıyas olamaz. Çünki, kelâmın tabakaları, ulviyet ve kuvvet ve hüsn-ü cemal cihetinden dört menbaı var. Biri mütekellim, biri muhâtab, biri maksad, biri makamdır. Ediblerin yanlış olarak, yalnız makam gösterdikleri gibi değildir. Öyle ise, sözde "Kim söylemiş? Kime söylemiş? Ne için söylemiş? Ne makamda söylemiş"? ise Bak: Yalnız söze bakıb durma.
+   Madem kelâm kuvvetini, hüsnünü bu dört menba'dan alır; Kur'ânın menbaına dikkat edilse, Kur'ânın derece-i belagati, ulviyet ve hüsnü anlaşılır. Evet, madem kelâm mütekellime bakıyor; eğer o kelâm emir ve nehy ise; mütekellimin derecesine göre irâde ve kudreti de tazammun eder. O vakit söz mukavemet-sûz olur, maddi elektrik gibi tesir eder. Kelâmın ulviyet ve tesiri o nisbette tezâyüd eder. (S.)
+#KELÂNÎ: كلانى	Sakladı ve beni muhafaza etti, eder, (meâlinde. Kilâet'den)
+#KELB: كلب	Köpek.
+#KELBÎ: كلبى	Köpeğe ait, köpekle alâkalı. Köpek cinsinden olan ve köpeğe müteallik.
+#KELB-İ AKUR: كلبِ عقور	Azgın, saldırgan köpek.
+#KELBÎYUN: كلبيون	Kalenderâne yaşamayı itiyâd eden, meşhur Diyojenin de içinde bulunduğu bir fırka. Bunlara Kelbiye tâifesi veya Melâmiyyun da denir.
+#KELEF: كلف	Yüzdeki benek. Şiddetli sevgi.
+#KELİLE: كليله	(Kelîl): Körleşmiş. Az gören, donuk gören göz. Uzağı, yakını iyi göremiyen göz. Miyop veya hipermetrop göz * Kesmez olan âlet * Çakal.
+#KELÎM: كليم	Kendine söz söylenilen, kendine hitâb olunan. Hz. Mûsa (A.S.)'ın bir ünvânı.
+#KELÎMÂT: كلمات	(Kelime. c) Kelimeler.
+#KELİMÂT-I NAHVİYE: كلماتِ نحويه	Nahv ilmine âit kelimeler. Cümle teşkilinde mânâya te'sir eden harfler ve kelimeler.
+#KELİME: كلمه	Gr: Mânası olan en küçük söz veya cümle yapısını teşkil eden unsurlardan birisidir. Kelime, isim, fiil ve harf olmak üzere dilbilgisinde üç kısma ayrılmıştır. "Bir tek söze" de kelime denir.
+#KELİME-İ MENHÛTE: كلمهِٔ منحوته	Aslı iki kelime olan bir tâbirin bir kelime ile söylenişi: "El-Hamdülillâh" yerine Hamdele söylenmesi gibi. "Bismillâh" yerine "besmele" gibi.
+#KELİME-İ ŞEHÂDET: كلمهِٔ شهادت	Şehâdet ifâdesini hülâsa eden (Eşhedü en Lâ İlâhe İllallâh ve eşhedü enne Muhammeden Abdûhû ve Resûluhu) cümlesi.
+#KELİME-İ TAYYİBE: كلمهِٔ طيبه	Allah ve Resûllullah kelâmı. Dua, niyaz ve salâvatlar gibi kelâmlar. Meselâ (Sübhânallah velhamdülillah ve Lâilâhe illallah vallahü Ekber, Kelime-i tayyibedir).
+#KELİME-İ TEVHİD: كلمهِٔ توحيد	Tevhid-i İlâhiyi ifade eden "Lâilâhe illallah, Muhammedün Resûlullâh" cümle-i kudsiyesidir. (Bak: Tevhid.)
+#KELİMULLÂH: كليم اللّه	"Cenâb-ı Hakkın hitab eylediği zat" (meâlindedir.) Hazret-i Mûsâ (A.S.)'ın bir ünvânıdır. Çünkü O, Tûr-u Sînâda Cenâb-ı Hakkın kelâmını, hitâbını duymak mazhariyetine erişmiştir * Resul-i Ekrem (A.S.M.) mi'rac-ı şerifinde Cenab-ı Hak ile tekellüme mazhar olduğundan bir ismi de Kelimullah'tır.
+#KELLA: كلا	Öyle değil.
+#KEM: كم	f. Az, noksan, eksik. Kötü. Ayarı bozuk. Fakir, hakir, fenâ.
+#KEM: كم	Gr. Ne kadar? Kaç? (Mikdar için soru ifâdesinde kullanılır). (F. da: Çend?.)
+#KEM GÖZ: كمكوز	Kötü niyetle bakan göz.
+#KEMÂ: كما	(KE ile MÂ edatlarından mürekkebdir) "Gibi" mânasına gelir.
+#KEMÂ HİYE: كماهيه	(Kemâ hüve): Onun gibi, nitekim, olduğu gibi.
+#KEMÂ KÂNE: كما كان	Eskiden olduğu gibi, eski tarzda.
+#KEMÂ KÂNE FİS-SÂBIK:  كما كان فى السابق	Eskisi gibi, eskisindeki gibi.
+#KEMÂ YENBEĞİ: كما ينبغى	İcabettiği gibi, uygun olduğu üzere, lâyıkı gibi.
+#KEMÂHİYE HAKKUHÂ: كماهية حقها	Gereği gibi.
+#KEMAL: كمال	Kâmillik, olgunluk. Olgunlaşma. Erginlik. Bütün güzel sıfatlarla muttasıf olmak. Fazilet. Değer, bahâ. Fazlalık. Sıdk ile yapılan güzel iş.
+#KEMÂLÂT: كمالات	(Kemâl. c) Faziletler, iyilikler, mükemmellikler. Ahlâk ve huy güzellikleri. Terbiyelilik, edeplilik, (Mâdem mevcûdât, zeminin yüzünde büyük bir nehir gibi, kemâlâtın lem'alarıyla parlar geçer; o nehir, güneşin cilveleriyle parladığı gibi, şu seyl-i mevcûdat dahi, hüsün ve cemâl ve kemâlin lem'alarıyla muvakkaten parlar gider. Arkalarından gelenler aynı parlamayı, aynı lem'aları gösterdiklerinden anlaşılıyor ki: Cereyan eden suyun kabarcıklarındaki cilveler, güzellikler, nasıl kendilerinden değil; belki bir güneşin ziyasının, güzellikleri cilveleridir. Öyle de şu seyl-i kâinattaki muvakkat parlayan mehâsin ve kemâlât Bir Şems-i Sermedinin Lemeât-ı Cemâl-i Esmâsıdır.) (S.)
+#KEMÂL-İ METÂNET: كمالِ متانت	Tam sağlamlıkla, sarsılmadan.
+#KEMÂL-İ RAHMET: كمالِ رحمت	Rahmet ve merhametin nihâyet kemâlde olması.
+#KEMER: كمر	f. Yay gibi eğik olan yapı. Bele bağlanan kuşak. İç çamaşırın bele rastlayan kısmı.
+#KEMER-BESTE: كمربسته	f. Kuşak bağlamış, hazır olmuş. Hazır olup emri bekler halde olan.
+#KEMERBESTE-İ UBÛDİYET: كمربستهِٔ عبوديت	Cenab-ı Hakkın huzuruna çıkıp, kollarını önden bağlar şekilde, emre hazır vaziyette bekleyip, kulluğunu ifâde ve ilân etmek, namazdaki gibi.
+#KEMİNE: كمينه	Hakir. Aşağı. Dûn. Âciz. Noksan. Eksik.
+#KEMMEN: كمًا	Sayıca az veya çokluk cihetiyle. Sayıca.
+#KEMMÎ: كمى	Azlık veya çokluğa dâir. Kemmiyete ait ve müteallik. Cesur. Yiğit. Silâhlı.
+#KEMMİYET (KEMÎYET): كمية	Miktar, sayı, nice oluş. Az veya çok oluş.
+#KEMTER: كمتر	f. Âciz. Fakir. İtibarsız. Başka şeylere göre daha az olan. Pek aşağı.
+#KEMTERÂNE: كمترانه	f. Fakirce. Âcizce. Çok küçük nisbette.
+#KENÂİS: كنائس	Kenîseler, kiliseler.
+#KENET: كينت	(Esâsı: Kinettir). İki sert cismi biribirine bağlamak için çakılan iki ucu kıvrık maden parça..
+#KENNÂS: كناس	Süpürgeci.
+#KENZ: كنز	Define, hazine. Yer altında saklı kalmış kıymetli eşya, para veya altın gibi şeyler.
+#KER': كرع	(C: Kürû) Suyu yerinde ağzı ile içmek. * Yağmur suyu * Davarın ayakları denî ve sefil olmak * Kız, erkek istemek..
+#KERÂHET: كراهة	(Bak: Mekruh) İğrenme, iğrençlik, mekruh oluş. İslâmiyetce iyi sayılmayan şey. İstenmiyerek, zorla, Fık: Şer'an yapılmaması sevablı ve hayırlı olan bir şey'in terk edilmeyip yapılması.
+#KERAHET VAKTİ: كراهت وقتى	Güneşin doğuş, batış ve zeval vakti.
+#KERAHETEN: كراهةً	Kerahet olarak, makbul olmayarak, istenmiyerek.
+#KERÂHİYYET: كراهية	Mekruh oluş. Kerih ve çirkin olan işin hali.
+#KERÂMÂT: كرامات	(Kerâmet. c) Kerâmetler.
+#KERÂMET: كرامة	Allah (C.C.) İndinde makbul bir veli abdin (Yâni, âdi beşeriyyetten bir derece tecerrüd edebilen zatların) lutf-u İlâhi ile gösterdiği büyük mârifet. Velâyet mertebelerinde yükselen bir abdin hilâf-ı âdet hali.
+#KERÂMET-İ ALEVİYE: كرامةِ علويه	(R.A.) Hz. Ali Efendimize âid kerâmetler. (Bak: Kaside-i Ercûze.)
+#KERÂMET-İ İLMİYE: كرامةِ علميه	İktisab sûretiyle olmayıp, vehbi, Cenab-ı Hakkın atiyyesi olarak vâsi' bir ilme mazhariyetten hâsıl olan ilmî keramet. (İlim tahsili ile çok büyük ilim sâhibi olan bir allâmeden çok daha yüksek vâsi' ve harikulâde bir ilme mazhar bulunan, hem ilmî dehâsı ve fart-ı zekâsı tecrübelerle ve harika eserleri ile sâbit ve müsellem olarak bir ferd-i ferid-i zaman halinde zuhur ve iştihar eden ender evliyâullahtan vücûda gelen ve zuhur eden, nûr-efşân, hikmet-feşan ilmi kerâmet, ilmi harika. Z. Gündüzalp).
+   (Velilerde zuhur eden kerametler de Peygamber (A.S.M.)'in Hak olduğuna bir delildir. Çünkü bu veliler ona tabi' olmakla böyle harika hallere mazhar olurlar). (Şua).
+#KERÂMET-İ KEVNİYE: كرامةِ كونيه	Kudret-i Rabbâniyenin ihsanı ile letafet kesbedip havada uçmak, uzun yolu kısa zamanda gitmek, bir mü'minin bir sıkıntısı halinde Cenab-ı Hakka dua edip İnd-i İlâhide makbul bir zâttan yardım istemekle, o zatın, izn-i İlâhi ile o muzdar kimsenin imdadına yetişmesi, kale gibi muhkem bir yerde üzerinden kilitli muhkem bir hücresinde hapis olan bir zatın, orada ibâdet ve taatla meşgul olduğu bir zamanda görüldüğü halde, aynı zat aynı zamanda çarşıda halk arasında veya cami'de görülmesi ve bir zâta şiddetli ve kesretli zehirlemelerle su'-i kasdlar yapıldığı halde, ona zehir tesir etmemesi, va ona düşmanları tarafından kurşun isâbet ettirilmemesi ve tayy-ı mekân ve bast-ı zaman gibi harika hallere mazhar olması gibi hadiselere o zatın "kerâmet-i kevniyesi" denilmektedir. Bu gibi harika haller Cenab-ı Hak indinde ve Resûl-i Ekrem (A.S.M.) yanında makbul ve mahbûb olan ender velilerde zuhur eder. (Z. Gündüzalp).
+#KERAN: كران	f. Kenar, uç, âhir, son, nihâyet. Bi-kerân: Sonsuz.
+#KERB: كرب	Gam, gussa, tasa, keder, endişe.
+#KERBELÂ: كربلاء	Irakta Seyyid-üş şühedâ Hz. İmam-ı Hüseyin (R.A.) efendimizin meşhed-i mübârekleri olan yer.
+   (Cibril var haber ver Sultân-ı Enbiyâya.
+   Düştü Hüseyin atından sahra-yı kerbelâya). (Kâzım)
+#KEREM: كرم	Nefâset, izzet, şeref. Âli-cenâbâne ihsan, inâyet. Kıymetli şeyleri kemal-i rıza-i nefisle vermek * Mecd ve şeref. خساسة kelimesinin zıddıdır * Cenab-ı Hakka atfolunursa eltaf ve ihsan-ı İlâhi kasdedilmiş olur * İnsan hakkında vasıf sûreti ile zikrolunursa; mehasin-i ahlâk ve ef'al kasdolunur. (K.O).
+#KEREM ETMEK: كرم ايتمك	Müsâade etmek, lûtfetmek. Râzı olmak.
+#KEREM-ALLAHU-VECHE: كرم اللّه وجهه	Allah vechini mükerrem kılsın, meâlinde dua olup Hz. Ali (R.A.) hiç putlara secde ve ibâdet etmediği ve çocukluktanberi Allaha secde ettiğinden, onun ismi anıldığında hürmeten söylenir. (Bak: İmâm-ı Ali R.A).
+#KERH: كره	İğrenmek, hoşlanmayıp tiksinmek. Zorlama. Bir şey sonradan nâ-hoş ve kerih olmak.
+#KERHEN: كرهاً	İstemiyerek, tiksinerek, zoraki.
+#KERİH: كريه	İğrenç, tiksindirici, Muharebe ve cenkte olan şiddet. Pis, çirkin, fena şey. Nefse kerahetlik verecek kabahat.
+#KERİM: كريم	Her şeyin iyisi, faydalısı. Kerem ile muttasıf olan, ihsan ve inayet sâhibi. Şerefli ve izzetli. Muhterem, cömert, müsamahakâr. (Kurân-ı Kerim tâbirindeki kerim; Muazzez, mükerrem mânasınadır. Kur'ân-ı Kerimde bu kelime Yirmi yedi def'a geçer ve ancak iki def'a Cenab-ı Hak hakkında kullanılmıştır).
+#KERİMÂNE: كريمانه	f. Kerim olana mahsus halde. Lutfederek. Kerime hâs bir suretde.
+#KERİME: كريمه	Kız evlâd * Kendine ikram edilmiş kimse. Şerefli. Güzide, intihab edilmiş kıymetli şey * Vücudun kıymettar yerlerinden her biri.
+#KERR: كر	Çekilerek yeniden hücum etmek. Bir şeyden vaz geçtikten sonra tekrar ona, o işe yönelmek.
+#KERR U FERR: كروفر	Muharebede geri çekilerek tekrar hücûm etmek.
+#KERRÂR: كرار	Harbde çekilip tekrar saldırmak. Döne döne saldırmak.
+#KERRÂT: كرات	Kerreler. Def'alar. Çarpım cedveli.
+#KERRE: كره	Bir def'a. Bir âdet. Bir.
+#KERRÛBİ: كروبى	Meleklerin büyüğü.
+#KERRUBİYÛN: كروبيون	(Mukerrebûn) Sadece ibadetle meşgul olan melekler. Allaha en yakın olan Melekler. Büyük Melekler. Kerrubiyyûn yalnız hamele-i Arş'tır diyenler olduğu gibi, Kerrubiyyun diyenler de olmuştur. Aslı Kerûbiyun'dur.
+#KERÛB: كروب	Allaha en yakın olan melek.
+#KERVÂN: كروان	f. Birbirini takib ederek giden insan veya hayvan sürüsü. Kafile ve hey'etle giden yolcular takımı.
+#KES: كس	f. İnsan. Kişi.
+#KE'S: كأس	Kadeh. Dolu kadeh.
+#KESÂD: كساد	Alış veriş durgunluğu. Kıtlık. Eksiklik. Verimsizlik.
+#KESÂFET: كثافة	Kesiflik. Koyuluk. Bulanıklık. Kir. Açık veya berrak olmamak. Kalınlık. Yoğunluk. Şeffaf olmamak.
+#KESÂLET: كسالة	Tembellik. Üşenmek. Uyuşukluk. Rehâvet
+#KESÂN: كسان	f. Adamlar. İnsanlar. Kişiler.
+#KESB: كسب	Kazanç. Çalışmak. Sa'y ve amel ile kazanmak. Elde etmek. Edinmek. Kazanç yolu. Fık: Bir insanın kendi kudreti ve iktidarını bir işe sarfetmesi.
+#KESBİ: كسبى	Çalışmakla kazanılan. Sonradan elde edilen. Doğuştan olmayan. Vehbi olmayan.
+#KESB-İ MUÂREFE: كسبِ معارفه	Bir mevzuda çalışarak ihtisas sahibi olmak. Birbirini tanımak ve alışmak.
+#KESB-İ ŞER: كسبِ شر	Şerli bir işi işlemek veya o işe âlet olmak yahut da tarafdar olmak.
+#KESB-İ VUKUF: كسبِ وقوف	Haberi olma. Vukuf sahibi olmak. Bilgi elde etmek.
+#KESE: كسه	Kısa yol. Kestirme yol. (Para kesesi manasında olan kelime için: Bak: Kise) (On altın.)
+#KESEL: كسل	Tembellik. Uyuşukluk. Yorgunluk.
+#KESELÂN: كسلان	Tembellik. Yorgunluk. Uyuşukluk.
+#KE'SEN DİHÂK: كأسًا دحاق	(Kulpsuz) dolu kadehler.
+#KESİ: كسى	f. Bir kimse.
+#KESİF: كثيف	Koyu. Çok sık ve sert. Şeffaf olmayan.
+#KESİR: كسير	(Kesr. den) Kırılmış.
+#KESİR: كثير	Çok. Bol olan. Kesret üzere olan. Türlü. Çeşit.
+#KESR: كسر	Kırmak. Parçalamak. Parçalara ayırmak. Mat: Bir bütünün parçalarından her biri.
+#KESRE: كسره	Kur'ân-ı Kerim yazısında harfin altına konarak, o harfi "İ" veya "I" diye okutan ve bir adı da "esre" olan işâret.
+#KESRE-İ HAFİFE: كسرهِٔ خفيفه	"İ" diye okunan kesre.
+#KESRE-İ SAKİLE: كسرهِٔ ثقيله	"I" diye, okunan kesre.
+#KESRET: كثرة	Çokluk, sıklık. Bir şeyin ekserisi ve muazzamı. Bolluk. (Bunun zıddı kıllettir.)
+#KESRET-İ ETBA': كثرةِ اتباع	Tâbi' olanların çokluğu. Tarafdarların kesretli oluşu.
+   (Hayat, kesrette bir çeşit tecell-i vahdettir. Onun için ittihada sevkeder. Hayat, bir şey'i her şeye mâlik eder. Mek).
+   (...Hem bütün âlemlerin Rabbi kesret tabakatında Vahdaniyeti ilan etmek istemesine mukabil; en azami bir derecede bütün merâtib-i tevhidi ilân eden, yine bizzârûre O Zâttır.. S.)
+#KESR-İ ÂDİ: كسْرِ عادى	Ondalık olmayan kesir. Meselâ: 3/8, 7/20 gibi.
+#KESR-İ ÂŞÂRİ: كسْرِ اعشارى	Ondalık kesir. Mahreci (paydası) on veya onun her hangi bir kuvvetinden ibâret olan kesir. Meselâ: 0,15 - 0,007 gibi. Bâsit kesir: Sûreti (Pay'ı) mahrecinden (Paydasından) küçük kesir. 2/5 gibi.
+#KESSARE: كثاره	Çoğaltan. Artıran.
+#KEŞ: كش	f. (Keşiden) Çekmek. Fiilinin emir kökü.
+#KEŞF: كشف	Açmak. Olacak bir şeyi evvelden anlamak. Gizli kalmış bir şeyi meydana çıkarmak. Gizli bir şeyin Cenab-ı Hak tarafından birisine ilhâm olunması ile o gizli şeyin meydana çıkarılması.
+#KEŞF-İ RÂZ: كشفِ راز	f. Gizli bir şeyi meydana çıkarmak, açıklamak.
+#KEŞFİYAT: كشفيات	(Keşf. c) Keşifler. Bulup meydana çıkarılan şeyler. (Cenab-ı Hakkın ihsan ve ilhamı ile evliyâullahın, husûsan evliya-ı izâm hazeratının ve hasseten Kur'ân-ı Hakimin irşadı ile ve feyzi ile ve Rüesa-i Evliyâ ve Server-i Kâinat olan Peygamberimiz Resûl-ü Ekrem (A.S.M.) Efendimizin dersi ile ferd-i ferid-i a'zam makamının zirve-i âlisine yükselen büyük hâdinin vâkıf oldukları mâziye, hâle, istikbale müteallik, kevni, mânevi sırlar, keşifler. Z. Gündüzalp.)
+#KEŞF-ÜL-KUBÛR: كشف القبور	Kabirdeki ölünün halinden anlamak, ölünün azab çekip çekmediği ve sair bazı hususların bâzı veli kimselerce bilinmesi.
+#KEŞİDE: كشيده	f. Çekilen, çekilmiş. Çekmek. Tartılmış. Dizilmiş. Tertib edilmiş. Yazılmış.
+#KEŞİŞ: كشيش	f. Papaz. Manastır rahibi. (Arabçası) Kıssîs.
+#KEŞKEŞE: كشكشه	Şin harfini kaf gibi okumak * Yılan ötüşü.
+#KEŞMEKEŞ: كشمكش	f. Kararsızlık. Karışıklık. Tereddüd. Kavga. Çekişme.
+#KEŞR: كشر	Gülünce dişlerin görünmesi.
+#KEŞŞÂF: كشاف	Keşfeden. Gizli şeyleri bulup meydana çıkaran. Meşhur bir tefsir ismi * İzci.
+#KEŞT: كشت	Seyir ve temâşâ etmek. Gezmek.
+#KEŞT: كشط	Soymak. Keşfetmek * Fazlalığı kesmek. Koparmak. Açmak. Deriyi yüzmek. Yüzden perdeyi kaldırmak.
+#KETEBE: كتبه	Kâtipler. Yazıcılar. Bir hattatın yazdığı eserinde imza yerinde "ketebehû" Onu yazdı mânasında kullanılır.
+#KETF: كتف	Omuz. Omuz Kemiği. Parça parça kesmek ve bağlamak.
+#KETM: كتم	Saklamak. Gizlemek.Sır tutmak. Söylememek.
+#KETÛM: كتوم	Sır saklayan. Her şey'i gizleyen. Herkese her şey'i konuşmayıp sırrını belli etmiyen.
+#KEVAHİN: كواهن	Kâhinler. Falcılar. Gaibten haber verenler. (Kâhin. c) Âlimler.
+#KEVÂİB: كواعب	Yeni yetişmiş turunç memeli kızlar. (Kâib. c)
+#KEVAKİB: كواكب	(Kevkeb. c) Yıldızlar.
+#KEVÂRE: كواره	(Kevar) f. Meyve ve üzüm küfesi * Bal arısı gömeci, petek * Geceleri havada peyda olan bulut. Sis.
+#KEVKEB: كوكب	Yıldız * Parıldamak.
+#KEVKEBE: كوكبه	Necm, yıldız * İnsan cemâatı. Süvâri alayı. F. da: Fevkalâde tantana, ihtişam, şöhret.
+#KEVN: كون	Hudûs. Varlık, var olmak. Vücud, âlem, kâinat. Mevcûdiyet.
+#KEVN Ü FESÂD: كون و فساد	Var olup sonra bozulmak.
+#KEVN Ü MEKÂN: كون و مكان	Kâinat, âlem, dünyâ.
+#KEVNEYN: كونين	İki âlem, dünyâ ve âhiret.
+#KEVNİ: كونى	Oluşa ait ve müteallik. Kâinat ilmine dâir. Varlıkla alâkalı.
+#KEVNİYYÂT: كونيات	Kâinat ilmi, (Kozmoloji) * Mevcûdat, varlıklar, vücûda gelmeler.
+#KEVSER: كوثر	Kıyâmete kadar gelecek Âl ve Ashâb ve Etbâ' ve onların iyilikleri, hayırları * Bereket. Kesretten mübâlağa. Çokluğun gayesine varan şey. Pek çok hayır. Gayet çok şey. Hikmet, ilim. Kûr'ân, İslâm, tevhid. İlm-i ledün. Ma'rifetullah. Cennet ırmaklarının kaynakları * Cennette bir havuz veyâ nehir.
+#KEY: كى	Eski Acem padişahlarının nâmıdır. F. Ne vakit? Ne zaman? (soru içindir)
+#KEY: كى	Arabçada muzâri fiilini nasbeden (son harfini üstün okutan) ve "hangi ve nasıl" yerinde kullanılan harf. (Bak: Hurûf-u nasibe.)
+#KEYD: كيد	Tuzak, kötülük, hile oyun, dolap. Men' eylemek.
+#KEYFE: كيف	Arabçada sual cümlesinin başına gelir. Nasıl? Nice? manalarınadır.
+#KEYFE HÂLÜK: كيف حالك	Hâlin nasıl.? Nasılsın.?
+#KEYFEMÂ YEŞÂ': كيف ما يشاء	Nasıl isterse, istediği gibi.
+#KEYFİ (KEYFİYYE): كيفى	Keyfe, arzuya bağlı. İsteğe âid ve müteallik.
+#KEYFİYYET: كيفيت	Bir şey'in esâsı ve iç yüzü. Nasıl olduğu ciheti. Kalite. Madde. Hak. Kemmiyetin zıddı.
+#KEYL: كيل	Ölçme. Kile. Hububat ölçüsü. Ölçek.
+#KEYT: كيت	(Keyti, Keyte) Şöyle şöylece, keza ve keze..
+#KEYYEFE: كيف	(Tekyif. den mâzi fiili) İnceleyip içi yüzünü bildi, idrâk etti, mânasınadır.
+#KEZÂLİK: كذالك	Bunun gibi. Böylece. Bu da böyle..
+#KEZİM: كظيم	Öfke ve kızgınlığını yenen.
+#KEZZÂB: كذاب	Yalancı. Çok yalan söyleyen.
+#KIBLE: قبله	Kâbe-i Muazzamanın bulunduğu Mekke-i Mükerreme ciheti. Kıble tarafı, güney. Cenubdan esen rüzgâr.
+#KIBLE-NÜMÂ: قبلهنما	f. Kıblenin tâyinine yarayan pusula. Kıblenâme. Cihet, yön gösteren âlet.
+#KIDEM: قدم	Önce ve eskilik. Evveli bulunmamak. Ezeli olmak. Başkasından daha önce olmak. Zamanca daha evvelki olmak. Rütbece daha yüksek olmak * Cenab-ı hakkın "kıdem" sıfatı, yâni; Ebedî ve ezelî oluşu.
+#KIDVE: قدوه	İlimde ileri olup kendisine uyulan. Kendisine itimad edilip ardınca gidilecek olan. Pişivâ. Pişrev.
+#KIFÂR: قفار	Çöller. Susuz, otsuz yerler.
+#KILÂDE: قلاده	Gerdanlık. Boyna takılan kıymetli şey.
+#KILLET: قلت	Azlık. Nadirlik. Kıtlık.
+#KIMME: قمه	(c. Kumem) Boy, kamet. Beden.
+#KIRÂAT: قرائة	Okuma. düzgün ve çabuk okuma. Okuma kitabı. Fık: Namazda Kur'an-ı Kerim'den bir miktar okumak.
+   (İnsan bir yazıyı ya kendi kendine yahut başkasına dinletmek üzere okur. Hususi mütâlaa nâsıl olsa olur. Fakat dinletmekten maksad anlatmak olduğu için o yolda okumanın dikkat edilecek bazı noktaları vardır.
+   Bir eser mensûr ise onu okumağa Kırâet manzum ise inşâd denir. (Bak: İnşad) Gerek kırâeti, gerek inşâdı "mihâniki" (mantikî), (bediî) diye üçe ayırıyorlar.
+   Bediî kırâet: Mantıkî kırâet şartlarına riâyet ettikten başka rikkat mevkiinde sesini indirmek, şiddet makamında yükseltmek, -acemi aktör tavrı takınmaksızın- mevzuu ses ve işaretle canlandırmaktır.
+   Mantıkî kırâet: Acele etmeyerek fakat yazı işâretlerine dikkat ederek, yâni virgüllerde biraz, noktalı virgüllerde biraz daha durmak teâcüb ve istifhamları anlatmak muhaverelerde konuşanların sözlerini ayırmak suretiyle okumaktır.
+   Mihanikî kırâet: Kelimeleri, terkibleri doğru telâffuz etmekle berâber ezber dersi dinletiyormuş gibi çabuk çabuk okumaktır. Böyle okuyuş dinleyene bir şey anlatmaz. Ancak okuyanın mevzuu kavramış olduğunu anlatır. Öyle kıraet bir makinanın duygusuz işlemesine benzetilir. Edb: S.)
+#KIRAAT-I SEB'A: قرائةِ سبعه	Kur'an-ı Kerim'in yedi türlü okuma tarzı. Yedi türlü okuma. Mana değişmemek üzere Kur'an-ı Kerimin Kureyş, Huzeyl, Havâzin, Kinane, Sakîf, Temîm, Yemen lehçeleriyle "sırat, mâlik, cibril" gibi kelimelerin yedi türlü okunmasına denir.
+#KIRBA: قربه	Saka tulumu. Deriden su kabı. Tıb: Çocuklarda karın şişmesi (C: Kıreb, kırebât) Süt tulumuna da kırba denir. 13 bin dirhemlik, veya 32 okıyyelik bir kab.
+#KISAR: قصار	(Kasir. c) Kısalar. Kasr olanlar.
+#KISAS: قصص	Kıssalar. Fıkralar. Hikâyeler.
+#KISÂS: قصاص	Cinayette ödeşmek. Bir suç işliyenin aynı şekilde cezalandırılması. Öldürme veya yaralanmada suçlu olana aynı şey'in yapılması. Suçsuz yere adam öldürene veyâ yaralayana şeriatın aynı cezayı tatbiki.
+#KISIM: قسم	Bir parça, bölük, takım, kesim. Kapalı avucunun alabildiği miktar.
+#KISIM-I SÂNİ: قسم ثانى	İkinci kısım.
+#KISMET: قسمت	Bölmek ve Ayırmak. Bahşetmek. Taksim etmek. * Fık: Hıssa-i Şâyi'ayı yani, taksim olunmamış maldaki hisseleri sahiplerine tahsis etmektir.
+#KISSA: قصّه	Fıkra. Hikâye. İbret verici hikâye. Vak'a. Mâcerâ. Rivâyet.
+#KISSÂT: قصات	(Kıssa. c) Kıssalar.
+#KISSİS: قسيس	Keşiş. Papaz. Hristiyan din adamı.
+#KIST: قسط	Pay. Kısım. Mizân. Rızık. Hisse. Nasib. Kısım kısım verilen bir ödeneğin her def'ada verilen bir parçası. Tartı ve ölçüde doğruluk. Adalet etmek.
+#KISTÂS: قسطاس	Mizan. Terazi. Ölçü. Mânevi değer ve kıymet ölçüsü. Büyük terazi. İnsaf. Mizan. Taksit ile ödenen şey. Taksit. En doğru tartan. Yevm-i kıyametteki büyük terâzi.
+#KIŞ': قشع	(Bak: Kaş'.)
+#KIŞR: قشر	(Kışır) Kabuk. Dış taraf * Libâs.
+#KIŞRÎ: قشرى	Kışra, kabuğa dâir. Dış yüze âit ve müteallik yüzünden. Derinden ve esastan olmayan. Künhü ve esası olmayan.
+#KIT'A: قطعه	(C: Kıtaat) Dünyanın kara parçalarından her biri. Memleket. Ülke. Mat: Bir dâirenin bir yayı ile onun çapı arasındaki kısım. Tıb: Kesik organın vücudda kalan parçası * Askerlikte: Çok kalabalık olmayan asker kuvveti * Edb: En az iki beyitten yapılmış manzume parçası * Bir dönüm arâziden az olan yer * Parça, cüz. Bölük. Kısım * Taraf.
+#KITÂDE: قتاده	Geven, dikenli ot.
+#KITÂL: قتال	Muharebe. Kavga. Öldüresiye yapılan karşılıklı harp.
+#KITF: قطف	Üzüm salkımı. Salkım. Toplanmış yemiş.
+#KITMİR: قطمير	Ashâb-ı Kehfin köpeğinin adı * Hurma ile çekirdeğinin arasındaki ince zar. Çekirdeğin arasındaki ince pürüz. Hakir ve küçük olan şeylerde mesel olmuştur.
+#KITR: قطر	Erimiş bakır.
+#KIVÂM: قوام	Olgunluk derecesi. Her şeyin en uygun hali. Mâyi bir şeyin koyulaşmış hali * Tav * Durma * Çağ * Bir şeyin nizamı * Doğrular. Dikler. Dik ve doğru çizgiler.
+#KIY'A: قيعه	Düz yer, arz-ı müstevi.
+#KIYÂM: قيام	Ayakda durmak. Ayağa kalkmak. Ayaklanmak. * İsyan * Ölümden sonra tekrar dirilmek. * Bir işe başlamak, devam etmek * Satılan bir mal hakkında müşteri ile anlayıp kararlaşma * Canlanmak * Kıyamet günü (manasına da gelir).
+#KIYÂMET: قيامة	Dünyânın yıkılıp harâb olması. Her şeyin mahvolması. Dünyânın sonu ve mahşer meydânına bütün insanların dirilip toplanacağı zaman * (Bak: HAŞİR) Mc: Büyük belâ * Fazla sıkıntı.
+   (..Yevm ve sene vesaire gibi her nevi'de bir kıyâmet-i mükerrere vardır. Ve keza beşerdeki istidad kıyamete bir remizdir. İ.İ).
+#KIYÂM-I BİNEFSİHİ: قيامِ بِنفسه	Fık: Varlığı, durması kendi zâtı ile olmak mânasında bir sıfat-ı İlâhidir. Şöyle ki: Hak Teâlâ'nın Ezelî ve Ebedî olan varlığı kendi Zâtı ile kaimdir. Kendi varlığı, kendi hüviyetinin, kendi mukaddes Zâtının muktezâsıdır. Aslâ başkasının değildir. Bunun için Allah Teâlâya "Vâcib-ül-Vücûd" denir.
+#KIYÂM-I BİZÂTİHİ: قيامِ  بِذاته	Fık: Varlığı, durması kendi zâtı ile olmak mânasında bir sıfat-ı İlâhidir. Şöyle ki: Hak Teâlâ'nın Ezelî ve Ebedî olan varlığı kendi Zâtı ile kaimdir. Kendi varlığı, kendi hüviyetinin, kendi mukaddes Zâtının muktezâsıdır. Aslâ başkasının değildir. Bunun için Allah Teâlâya "Vâcib-ül-Vücûd" denir.
+#KIYÂS: قياس	Benzetmek, karşılaştırmak, mukâyese. İki şeyi birbiri ile karşılaştırmak. Benzeterek hüküm ve muhâkeme etmek. Mân: Doğru kabul edilen iki hükümden bir üçüncü hükmü çıkarmak. Fık: İki belli şeyden birinin mahsus olan, hükmünü, yâni, bu hükmün mislini, aralarındaki müttehid illetten dolayı, diğerinde de ictihad ile izhâr etmektir.
+#KIYÂS-I BİNNEFS: قياسِ بالنفس	Nefsini misâl alarak, nefsine kıyaslayarak. Bir şeyin bizzat kendini kıyas ederek yapılan kıyas.
+#KIYÂS-I FUKAHÂ: قياسِ فقها	Hakkında açıkça Âyet Hadis bulunmayan meselelere dair, ilim ve irfanda allâme ve mütebahhir, ilmi ile amelde ve Sünnet-i Seniyyeye ittiba' ve imtisalde, ibadet ve taatta, takva ve verada, züht ve azîmet ve riyazette terakki ve teâlî eden müçtehid fukaha tarafından kıyas ile verilen hüküm.
+#KIYÂS-I HAFİYYE: قياسِ خفيه	Man: Sebebi gizli olan, zihne birden gelmeyen kıyas Fık: Te'siri kavi olan kıyastır. Veyahut, sıhhatı zâhir, fesâdı gizli olan kıyastır.
+#KIYÂS-I İSTİSNÂÎ: قياسِ استثنائى	Bir hükmün neticesinin aynı veya nakzı mukaddemelerinden birinde bilfiil zikredilirse, ona kıyâs-ı istisnâi denilir. Başka bir tâbirle: Neticesi veya zıddı bizzat kendisinde zikredilen kıyas. "Eğer bu cisim ise, mutlaka bir yer tutar" gibi. Veya; "Güneş doğmuş ise, gündüz olmuştur" gibi.
+#KIYAS-I MAALFÂRIK: قياسِ مع الفارق	Birbirine benzemiyen şeyler arasında, yapılan kıyas, Yâni, doğru olmayan ve hakikata uymayan mukayese.
+#KIYAS-I MUKASSİM: قياسِ مقسم	Man: İki şıkkı bulunan ve her iki şıkkın neticesi aynı olan kıyas. (Sultan Fatihin babasına gönderdiği şu haber buna güzel bir nümunedir. Padişah sen isen ordunun başına geç, yok padişah ben isem, sana emrediyorum ordunun başına geç).
+#KIYÂS-I MÜREKKEB: قياسِ مركب	Man: İkiden ziyade mukaddemenin mürekkeb kıyas.
+#KIYMET: قيمة	Değer, paha, semen, bedel.
+#KIYMETŞİNAS: قيمتشناس	f. Kıymet bilir. İnsaniyetli, değer bilir.
+#KIYYE: قيه	Okka. Eskiden kullanılan bir ağırlık ölçüsü. Kıyye-i atika da denir. Şimdiki 1282 Gram. (Bak: Okıyye.)
+#KIZIL: قزل	t. Kırmızı, âl renk * Kıldan yapılan ip * Aşırı, müfrit.
+#KIZIL TEHLİKE: قزل تهلكه	Dinsizlik, anarşistlik ve komünistlik tehlikesi.
+#KIZILBAŞ: قزل باش	Râfizîlere verilen bir isim.
+#KIZILELMA: قزل ألما	Eski Romaya verilen bir isim.
+#KİBÂR: كبار	(Kebir. c) İnce ve nârin yapılı. Terbiyeli ve nezaket sahibi. Hassas. Kebîrler. Büyük rütbeliler. Büyükler.
+#KİBER: كبر	Büyüklük. Yaşlılık.
+#KİBİR: كبر	(Kibr) Kendisini büyük gösteriş. Büyüklük. Kendisini başkalarından üstün olmadığı halde üstün görme ve tutma hastalığı. Şeref ve şan. Bir şeyin muazzamı. Büyük.
+#KİBRİT-İ AHMER: كبريتِ احمر	Kırmızı kibrit * Cisimleri altın haline koyacak derecede tesirli olduğu söylenen şey. İksîr. Tas: Mürşid. Kıymeti çok yüksek olan.
+#KİBRİYÂ': كبريآء	Azamet. Cenâb-ı Allahın Azameti ve Kudreti, her cihetle büyüklüğü.
+#KİFÂF: كفاف	(Aslı: Kefaftır) Yetecek kadar olma. İhtiyaca yetecek kadar azık. Bir şeyin güzîde ve hayırlısı.
+#KİFÂF-I NEFS: كفاسِ نفس	Yalnız kendisi için yetecek kadar (Bunun aslı kefâf-ı nefsdir) Ölmeyecek kadar olan azık, gıdâ.
+#KİFÂH: كفاح	Din için muharebe.
+#KİFÂYET: كفاية	Lüzûmu kadar olmak. Yetişmek. Yararlık. Bir işe yetecek kadar olmak. İktidar. Liyâkat.
+#KİFL: كفل	Nazîr, benzer. Nasib, ecîr * Oturma yeri..
+#KİHANET: كهانة	(Bak: Kehânet)
+#KÎL U KAL: قيل و قال	Dedikodu.
+#KİL Ü KAL: قيل و قال	(Ka, uzun okunur. Dedikodu.
+#KİLÂ: كلاء	Her ikisi. Her iki (Mânasında olup dâima izâfet olur.)
+#KİLÂB: كلاب	(Kelb. c) Köpekler.
+#KİLÂET: كلائة	Korumak. Gözlemek. Muhafaza.
+#KİLE: كيله	40 litrelik hububat ölçüsü. Eski bir ağırlık ölçüsü.
+#KİLK: كلك	f. Kalem, Kamış kalem * Kamıştan ok.
+#KİMYÂ: كمياء	Basit cisimlerin hususiyetlerini, bu cisimlerin birbirlerine olan te'sirlerini ve bundan ileri gelen birleşmeği inceleyen ilim. Basit maddelerdeki değişikliği anlamağa çalışan ilim kolu. Edb: Aşk. İlâç. Tas. Mevcud olana kanaat ve elde edilmesi mümkün olmayana ait arzuyu terk etmek.
+#KİMYAGER: كمياگر	Kimyacı.
+#KİMYA-YI AVAM: كمياىِ عوام	Dünyanın kıymetsiz ve fâni olan şeylerini âhiret met'alarına feda etmek.
+#KİMYA-YI HAVAS: كمياىِ خواص	Kendinden geçip Allaha tam teslim olmak ve dönmek.
+#KİMYA-YI SAADET: كمياىِ سعادات	Rezaletlerden sakınıp nefsi tehzib ve tezkiye ve faziletleri kazanmak sûreti ile nefsi tahliye etmek, süslemek, tezyin etmek. İmâm-ı Gazalînin bir eserinin ismi.
+#KİN: كين	f. Gizli düşmanlık. Garaz. Buğz. Adâvet.
+#KİNÂİYYÂT: كنائيات	(Kinâye. c) Temsillerle anlatılan imalı ve dokunaklı sözler.
+#KİNAN: كنان	(C: Eknan, Ekinne) Perde, örtü, kıt'a.
+#KİNAS: كناس	(C: Künüs) Geyik yatağı.
+#KİNÂYE: كنايه	Dolayısı ile, dokunaklı söz. Maksadı dolayısı ile anlatan söz. Üstü örtülü dokunaklı söz. Açıktan olmayıp hakikî mânâyı başka ifâde ile dokunaklı konuşmak.
+#KİNE-DÂR: كينهدار	f. Kindâr, kin güden, düşmanlık besliyen.
+#KİRÂM: كرام	Benzetmeli, kinâyeli. (Kerim. c) Kerîmler. Şerefliler.
+#KİRÂMEN KÂTİBÎN: كرامًا كاتبين	İnsanların iki tarafında sevabı ve günahlarını yazan meleklerin adı.
+#KİRDİ-KÂR: كردكار	f. Sânî. Yapan Allah (C.C.)
+#KİRPİK: كيرپيك	Göz kapağının kenarındaki kıllar * Bir nevi taş * Hayvan ve nebatların beden yapısında bâzı küçük ve ince uzantılar.
+#KİRPİK-İ AKIL: كيرپيكِ عقل	Mc: Akıl gözünün kirpiği. Aklın hakikatleri anlamasına engel olan şey.
+   (.. Zevâli bir ihtiyar yemin etti ki; "Gördüm." Halbuki gördüğü kirpiğinin takavvus etmiş beyaz bir kılı idi. O kıl oldu onun hilâli. O mukavves kıl nerede? Hilâl olmuş kamer nerede? Ger anladın şu remzi;
+   Zerrattaki harekat, kirpik-i aklın olmuş birer kıl-ı zulmettar, kör etmiş maddi gözü.
+   Teşkil-i cümle enva' failini göremez, düşer başına dalâl.
+   O harekât nerede? nazzam-ı kevn nerede. Onu ona vehm etmek muhal ender muhal). (Lemaat'ten)
+#KİSB: كسب	(Bak: Kesb.)
+#KÎSE: كيسه	(Kîs, kese) f. Küçük, büyük torba kab. Para kesesi. Kumaştan çanta biçiminde torba kab. Yoğurt kesesi * Para, para hesabı. Öz para * kestirme yol.
+#KİSEF: كسف	(Kisf. c) Kıt'alar, parçalar, kısımlar.
+#KİSRÂ: كسرى	Eski İran Padişahının nâmı * İran hükümdarı.
+#KİST: كيست	f. Kimdir? mânâsına, sorma edâtı.
+#KİSVE: كسوه	Elbise. Kılık. Hususî kıyafet. Küsve. Kisbet.
+#KİSVE-İ İLMİYE: كسوهِٔ علميه	İlim adamlarına, hocalara âit elbise.
+#KİTAB: كتاب	Kitab * Levh-i mahfuz * Kur'ân.
+#KİTÂBE: كتابه	Kabartılarak veya oyularak sert levhalar üzerine yazılan yazı. Levha olarak yazılan manzum olmayan nesir halinde levha yazma ilmi.
+#KİTÂBET: كتابة	Yazmak. Kâtiplik. Usûlüne göre bir şeyi yazmak.
+#KİTÂBET-İ FITRÎYE: كتابتِ فطريه	Fıtrî olan yazılmış şeyler. Kâinat sahifelerinin kitab gibi oluşu.
+#KİTÂBÎ: كتابى	Kitaba dar ve müteallik. Kitaba Tabi' olan. Kitâba uygun. Kur'ân, İncîl, Tevrat kitablarından birine inanan (Kitâb-ı Mübin: Bak: Mübîn.)
+#KİTÂBÜ-NÂ: كتابنا	"Kitabımız," misalinde olduğu gibi, kelimenin veya fiilin sonuna eklenen bitişik zamirdir. نحن "Nahnü" (Biz) yerine.
+#KÎTİ: كيتى	f. Dünya. Yer. Cihan. Âlem (Gîtî) Dü-kîtî: İki âlem, iki cihan.
+#KİTLE: كتله	Kütle. Yığın. Küme. Mâden. Taş gibi şeylerden toplu şey.
+#KİYÂSET: كياست	Zeki. Uyanıklık. Zekâ. Ferâset. Zeyreklik.
+#KİZB: كذب	Yalan. Yalan söylemek. (Sıdkın zıddı.)
+#KLÂSİK: قلاسيك	Fr. Çok eskiden yazıldığı halde değerini kaybetmeyen eser veya san'at eseri * Âdet hâline gelmiş usül.
+#KLİNİK: قلينك	Yun. Hastaya bakılan er. Ders gösterilen hastane koğuşu
+#KOF: قوف	İçi boş. Kovuk. Aklı ve ilmi olmayan. Câhil.
+#KOMBİNEZON: قومبنازون	Fr. Tertip düzenlemek * Çâre * Kadın iç gömleği.
+#KOMEDİ: فومهدى	Yun: Cemiyetin gülünç ve kusurlu hallerini ortaya koyan tiyatro eseri. Uydurma, yapmacık hareket veya söz. Gülünecek hareketler.
+#KOMEDİYEN: قومهديهن	İki yüzlü, riyakârlık gösteren. Komedi oynayan tiyatro oyuncusu. Maskara.
+#KOMİSYON: قوميسيون	Fr. Meclis şübesi. Husûsi sûrette teşkil olunan meclis, ticârette vasıtalık etme, dellâllık ücreti.
+#KOMİTA: قوميتا	(Slavca) Maksadına ulaşmak için ekseri silâh kullanan, siyâsî gizli ihtilâlci cemiyet. Eşkiyâ.
+#KOMİTE: قوميته	Fr. Bir komisyon arasından seçilmiş âzası bulunan, bir iş için toplanan hey'et. Meclis şûbesi. Hey'et.
+#KOMPLEKS: قومپلكس	Fr. Bir anda kavranamıyacak şekilde çeşitli sebeblerden unsurlardan meydana gelmiş. İnsanların davranışlarına, ruh hallerine yön veren birbirine bağlı şuur altı hayallerinin bütünü.
+#KOMPLO: قومپلو	Fr. Bir kişiye karşı toplu olarak alınan karar. Tuzak. Suikast.
+#KOMPRİME: قومپريمه	Fr. Toz halinde iken sıkıştırılıp ufak hap haline getirilmiş ilaç.
+#KONSOLİT: قونسوليد	(Konsolide) Fr. Ana sermayenin ödeme tarihi belli olmayan ve yalnız faizi ödenen devlet tahvili.
+#KONTENJAN: قونتنژان	Fr. Alâkalıların her birine düşen miktar veya yer. Pay miktarı.
+#KOR: قور	t. Her tarafı iyice yanıp içine kadar ateş hâline gelmiş kömür veya odun parçası. Askeriyede Kolordu..
+#KOZMOĞRAFYA: قوزموغرافيا	(Yun.) Yıldızların yerlerinden ve hareketlerinden bahseden ilim. Felekiyât. İlm-i hey'et.
+#KOZMOZ: قوزموز	(Kozmos) Yun. Kâinât. Bütün gökler.
+#KÖLE: كوله	t. Bütün târihî devirde başka milletlerden, yabancılardan zorla kaçırılıp hürriyetten mahrum hale getirilerek hizmette kullanılan erkek.. (İslâmiyet köleliği en âdil usullerle kaldırmağa çalışmış ve Resûl-i Ekrem (A.S.M.) insanları kölelikten kurtarmayı ibadet olarak ilân etmiştir.)
+#KRİTİK: قريتك	Yun. Tenkid. Sıkışık durum, sıkıntılı. Tıb: Hastalığın en kötü zamanı..
+#KUBBE: قبه	Yarım küre şeklinde yapılan bina damı.
+#KUBBE-İ ÂLİYE: قبهِٔ عاليه	Yüksek kubbe.
+#KUBBE-İ HADRÂ: قبهِٔ خضرا	Yeşil kubbe.
+#KUBBE-İ MÎNA: قبهِٔ مينا	Gökyüzü. Gök kubbesi.
+#KUBH: قبح	Günah ve çirkin hareket. Kabahat. Suç. Ist. Fık: Aklen ve şer'an müstehcen olup dünyada zemme, âhirette azâba ve itâba mahal olan şey.
+#KUBHİYYÂT: قبحيات	(KUBH. C) Çirkin hareketler ve işler. Günah ve çirkin şeyler.
+#KÛDAM: كدام	f. Hangisi? Hangileri?.. Mânasına soru.
+#KUDÂT: قضات	(Kadı. c) Kadılar. Şerîat kanunlarıyla hâkimlik edenler.
+#KUDDÛS: قدوس	Kusur ve noksanlıklardan müberrâ olan en mukaddes. Hiç eksiği olmayan, pâk, temiz. Mübârekliğin hadsiz derecesini ifâde eder. "En mukaddes" gibi... Cenab-ı Hakkın sıfatlarındandır.
+#KUDDÛSÎ: قدوسى	Cenab-ı Hakkın Kuddûs sıfatına dair ve müteallik. Kusursuz olan Cenab-ı Hakkâ ait.. Kudsî ve temiz olana ve ona müteallik.
+#KUDEMÂ: قدما	(Kadim. c) Kadîmler. Eski Büyükler. Eski adamlar. İleri gelen büyükler. Eski zamanda gelmiş olanlar.
+#KUDRET: قدرت	Güç. Takat. Her yeri kaplayan Kudretûllah. Varlık. Ehliyet. Becerebilme. Zenginlik. Kabiliyet. İlm-i Kelâmda: Kudret Allah (C.C) Teâlâya mahsus ezelî ve ebedî ve bütün kâinatta tasarruf eden sıfâttır (Arkadaş bir kelime-i vâhidenin işitilmesinde; bir adam, bin adam birdir. Yaratılış hususunda -Kudret-i Ezeliyyeye nisbeten- bir şey bin şey birdir. Nev ile fert arasında fark yoktur.) (M.N).
+#KUDRET-İ KÜLLİYE: قدرةِ كليه	Cenab-ı Hakkın küllî ve mutlak olan kudreti.
+#KUDS: قدس	Mübâreklik. Kudsîlik. Nezâfet. Pâk olmak. Noksanlardan uzak olmak.
+#KUDSİYÂN: قدسيان	Kudsîler. Melekler. Melâike tâifesi.
+#KUDÛM: قدوم	Uzak ve uzun bir yoldan gelmek. Ayak basmak. İleri ileri geçmek. İlerilik.
+#KUDÛRÎ: قدورى	(Hi: 362-428) Bağdadlıdır. Ahmed ibn-i Muhammed Bağdâdî diye de anılır. Hanefî fıkıh âlimlerindendir. Bu zatın fıkha dâir meşhur kitabının ismi.
+#KÛFİYYUN: كوفيون	Eski arabca âlimlerinin ayrıldığı iki büyük şûbeden biri olup diğerine Basriyyûn denirdi. (O.L).
+#KUFL: قفل	(C: Ekfâl, Akfâl) Kilit, sürgü.
+#KÛH: كوه	f. Dağ.
+#KÛH-I TÛR: كوهِٔ طور	Tur dağı. Sina dağı. (Bak: Tûr.)
+#KUL: قل	De, söyle, bildir (meâlinde emirdir) ("kul" kelimesi Kur'ân'ın çok yerlerinde mezkûr veya mukadderdir. "kul" emri risâlet ve nübüvvete işârettir). (İ.İ). Türkçede "kul" emri dinleyen hizmetkâr; Allahın mahluku, Allaha itâat ve ibâdet eden veya köle mânasındadır.
+#KUM (KUMÎ): قم، قمى	(Kavm. den) Kalk (mânasına emir).
+#KUMİSTAN: قومستان	f. Kumluk çöl veya arâzi.
+#KUMME: قمه	Arslan ağzı ile aldığı şey.
+#KUMPANYA: قومپانيا	Şirket. 
+#KUNBUL(E): قنبله	(C: Kanâbil) Kalın vücudlu kimse, sinirli ve hiddetli olan * 30 ilâ 40 yaş arasındaki kimse * At. Bomba.
+#KUNDAK: قونداق	Küçük çocukları sıkı bağlamaya yarıyan bezler takımı. Yangın çıkarmak için bir yere sokulan tutuşturulmuş yağlı bez çıkısı.
+#KUNDAK SOKMAK: قونداق صوقمق	Mc: Ara bozacak bir söz söylemek veya böyle bir harekette bulunmak * Yangın çıkarmak.
+#KUNNE(T): قنه	(C. Kanan, kunen, kınân, diye de okunur.) Dağ başı. Dağın kalesi.
+#KUNÛT: قنوت	İbâdet. Duâ. Yatsı ve Sabah namazlarında ayakta okunan duâ. İbâdet eylemek. Taat. Şükür eylemek. Namazda dünya kelâmında imsâk eylemek.
+#KUNÛT: قنوط	Ümidsizlik. Ye'se kapılma. Nevmîd.
+#KURA: قرى	(Karye. c) Karyeler. Köyler. Kasabalar.
+#KUR'A: قرعه	Tâli' tecrübe maksadı ile fal açmak.
+#KUR'AN: قرآن	Allah (C.C.) tarafından Hz. Muhammed Aleyhissalâtu Vesselâma Cebrâil Aleyhisselâm vasıtası ile (yani vahiyle) gönderilen ve beşeriyetin bütün saadet düsturlarını hâvi en mukaddes ve en son kitâb-ı semâvidir. Din ve dünyanın nizâmını en iyi şekilde bildirir, kâinatın neden ve niçin yaratıldığını ve hikmetlerini beyan eder, başı boşluk ve serserilikten kurtarıp ibâdet ve taata emniyet ve nizâma ve saadete sevkeder ve insanın ebedi selâmetine vesile olur. Lugatta; Kur'ân, Kıraatten; tilâvet, okumak, cem' ve zammolunmuş, okunmuş mânâlarına gelir. Fürkan, Zikir, Hüdâ, Hitab, Kitab, Mushaf, Nur, Necm, Hüdâ, Mev'iza, Aziz, Besâir, Bürhan.. gibi elli beş kadar isimle de anılır.
+#KUR'AN-I HAKİM: قرآنِ حكيم	Hakim olan Kur'ân-ı Kerim, (.... Nasıl ki mükemmel bir eczâhane ki, her kavanozunda harika ve hassas mizanlarla alınmış hayattar macunlar ve tiryaklar var. Şüphesiz gayet maharetli ve kimyager ve hakim bir eczacıyı gösterir. Öyle de, küre-i arz eczahanesinde bulunan dört yüz bin çeşit nebatat ve hayvanat kavanozlarındaki zihayat macunlar ve tiryaklar cihetiyle, bu çarşıdaki eczahaneden ne derece ziyade mükemmel ve büyük olması nisbetinde, okuduğunuz fenn-i tıb mikyasıyla küre-i arz eczahane-i kübrasının eczacısı olan Hakîm-i Zülcelâli hattâ kör gözlere de gösterir, tanıttırır. S.)
+#KUR'ÂN-I MU'CİZ-ÜL-BEYAN: قرآنِ معجز البيان	Beyan ve ifadesi mu'cize olan Kur'ân. (Kur'ân; Şu kitâb-ı kebir-i kâinatın bir tercüme-i ezeliyesi.. ve âyât-ı tekviniyeyi okuyan mütenevvi dillerin tercüman-ı ebedisi... ve şu âlem-i gayb ve şehâdet kitabının müfessiri.. Ve zeminde ve gökde gizli Esmâ-i İlâhiyenin mânevî hazinelerinin keşşâfı.. ve sutûr-u hâdisatın altında muzmer hakaikin miftahı.. ve âlem-i şehâdette âlem-i gaybın lisanı.) (S.)
+   Kur'ân-ı Kerim, (Bütün mebâhis-i esâsiyeyi ve mühimmeyi öyle bir tarzda beyan eder ki, o beyan, bütün kâinatı bir saray gibi idâre eden ve dünyâyı ve âhireti iki oda gibi açıp kapayan; ve zemin bir bahçe ve semâ, misbahlarıyle süslendirilmiş bir dam gibi tasarruf eden; ve mâzi ve müstakbel bir gece ve gündüz gibi nazarına karşı hazır iki sahife hükmünde temâşa eden; ve ezel ve ebed, dün ve bugün gibi silsile-i şuûnatın iki tarafı birleşmiş, ittisal peydâ etmiş bir sûrette, bir zamân-ı hâzır gibi onlara bakan Bir Zât-ı Zülcelâle yakışır bir tarz-ı beyandır.
+   Nasıl bir usta, binâ ettiği ve idâre ettiği iki haneden bahseder, programını ve işlerinin liste ve fihristesini yapar; Kur'ân dahi, şu kâinatı yapan ve idâre eden ve işlerinin listesini ve fihristesini tâbir câiz se; programını yazan, gösteren Bir Zâtın beyânına yakışır bir tarzdadır. Hiç bir cihetle eser-i tasannu ve tekellüf görünmüyor. Hiç bir şâibe-i taklîd veyâ başkasının hesâbına ve onun yerinde kendini farzedip konuşmuş gibi bir hud'anın emâresi olmadığı gibi, bütün ciddiyetiyle, bütün safvetiyle, bütün hulûsiyle sâfî, parlak beyânı, nasıl gündüzün zıyâsı "Güneşten geldim" der. Kur'ân dahi, (Ben Hâlık-ı Âlemin beyânıyım ve kelâmıyım" der.
+   Evet şu dünyâyı antika san'atlarla süslendiren ve lezzetli nîmetlerle dolduran ve san'atperverâne ve nimetperverâne şu derece san'atının acîbeleriyle şu derece kıymettar nîmetlerini dünyânın yüzüne serpen, sıravâri tanzim eden, ve zemînin yüzünde seren, güzelce dizen bir Sâni', bir Mün'imden başka şu velvele-i takdir ve istihsanla, ve zemzeme-i hamd ve şükranla dünyâyı dolduran, ve zemîni bir zikirhâne, bir mescid, bir temâşâgâh-ı san'at-ı İlâhiyeye çeviren Kur'ân-ı Mu'ciz-ül-Beyan kime yakışır ve kimin kelamı olabilir? Ondan başka kim ona sâhib çıkabilir? Ondan başka kimin sözü olabilir? Dünyayı ışıklandıran, ziyâ, güneşten başka hangi şeye yakışır?.. Tılsım-ı kâinatı keşfedip âlemi ışıklandıran beyân-ı Kur'ân, Şems-i Ezelîden başka kimin nûru olabilir? Kimin haddine düşmüş ki ona nazire getirsin? Onun taklidini yapsın?
+   Elhak, bu dünyâyı san'atlarıyla zinetlendiren bir san'atkârın, san'atını istihsan eden insanla konuşmaması muhaldir. Mâdem ki, yapar ve bilir, elbette, konuşur.. Mâdem konuşur, elbette konuşmasına yakışan Kur'ândır. Bir çiçeğin tanziminden lâkayd kalmayan bir Mâlik-ül-Mülk, bütün mülkünü velveleye veren bir kelâma karşı nasıl lâkayd kalır.? Hiç başkasına mal edip hiçe indirir mi?). (S.)
+   .. Kur'ân-ı Hakim yirmi üç sene mütemadiyen damarlara dokunduracak ve inadı tahrik edecek bir tarzda meydan okudu ve der idi ki: "Şu Kur'ânın Muhammed-ül Emîn gibi bir Ümmîden nazirini yapınız ve gösteriniz, haydi bunu yapamıyorsunuz, o zât ümmî olmasın. Gayet âlim ve kâtip olsun, haydi bunu da getiremiyorsunuz; bir tek zât olmasın, bütün âlimleriniz, beliğleriniz toplansın, birbirine yardım etsin, hattâ güvendiğiniz âliheleriniz size yardım etsin. Haydi bununla da yapamıyacaksınız, eskiden yazılmış beliğ eserlerden de istifade edip, hattâ gelecekleri de yardıma çağırıp, Kur'ânın nazîrini gösteriniz. Yapınız. Haydi bunu da yapamıyorsunuz; Kur'ânın mecmu'una olmasın da, yalnız On Sûresinin nazirini getiriniz. Haydi On Sûresine mukabil hakiki doğru olarak bir nazire getiremiyorsunuz; haydi hikâyelerden asılsız kıssalardan terkib ediniz. Yalnız nazmına ve belâgatına nazire olsun getiriniz. Haydi bunu da yapamıyorsunuz, bir tek sûresinin nazîrini getiriniz. Haydi Sûre uzun olmasın, kısa bir Sûre olsun, nazîrini getiriniz. Yoksa, din, mal, can, iyalleriniz, dünyada da âhirette de tehlikeye düşecektir.". (Mek).
+   Amerikalı Filozof Karlyle şöyle demektedir: Kur'ân-ı bir kerre dikkatle okursanız, O'nun hususiyetlerini izhara başladığını görürsünüz. Kur'ân-ı güzelliği diğer bütün edebî eserlerin güzelliklerinden kabil-i temyizdir. Kur'ânın başlıca hususiyyetlerinden biri, o'nun asliyyetidir. Benim fikir ve kanaatıma göre Kur'ân serâpa samimiyyet ve hakkaniyyetle doludur. Hz. Muhammedin (A.S.M.) cihana tebliğ ettiği dâvet, hak ve hakikattır. (Bak: Kelâmullah.)
+#KURB: قرب	Yakınlık. Yakında oluş. Yakın olmak. Yakınlık kazanmak. Zamanda, mekânda, nisbette, hatvede ve kuvvette kullanılır. Tıp; Böğür. Karnın yumuşaklığına kadar olan yer.
+#KURBET: قربه	Yakınlık. Fık: Allaha manevî yakınlığa sebeb olan amel-i sâlih.
+#KURBİYYET: قربيت	Yakınlık kazanmak. Yakınlık. Bir şeye kendi gayretiyle yakınlaşmak. (Bak: Akrebiyyet.)
+   (... Sahabelerin kurbiyet-i ilâhiye noktasındaki makamlarına velâyet ayağıyla yetişilmez. Çünki: Cenab-ı Hak bize akrebdir. Ve herşeyden ziyade yakındır.) (S.)
+#KURB-U MESÂFE: قربِ مسافه	Yer, mekân yakınlığı.
+#KURENA: قرناء	Bir padişâhın yakınında bulunan ve onun sohbetine iştirak edenler. Yakınlar. Arkadaşlar.
+#KUREVÎ: قروى	(Kurâ. dan) Köylü. Köye âit, köye dâir.
+#KUREYŞ: قريش	Kökü Hz. İbrahim (A.S.)'a dayanan Peygamberimiz Hz. Muhammed Aleyhiselâmın mensub olduğu Arab kabilesi.
+#KUREYŞİ: قريش	Küreyş kabilesinden olan. Kureyşe mensub.
+#KURRÂ: قرآء	(Kari'. c) Okuyucular. Kur'ân-ı Kerîmi usul ve tecvidine göre okuyanlar. Dindar ve sâlih kimse.
+#KURRE: قره	Parlaklık. Tâzelik. Gözün parlak ve nurlu olması * Ağlamaktan sonraki serinlik * Dilşâd olmak * Bir atımlık şey * Kurbağa.
+#KURRE-TÜ A'YUN: قرةِ اعين	Gözlerin nuru. Çok sevilen ve göz aydınlığına sebeb olanlar.
+#KURÛN: قرون	(Karn. c) Asırlar. Devirler. Çağlar.
+#KURÛN-I ÂHİRE: قرونِ آخره	Son asırlar. İstanbul'un Sultan Fatih tarafından zabtedildiğinden sonraki zaman. Hicrî 857, Mi. 1453.ncü yıldan sonraki devir.
+#KURÛN-U ÛLÂ: قرونِ اولى	Eski Roma Devletinin ikiye ayrılması zamanına kadar olan eski devir. İlk çağ.
+#KURUN-U VUSTÂ: قرونِ وسطى	Eski Roma Devletinin ikiye ayrılmasından, İstanbul'un Müslümanlar tarafından zabtedildiği tarihe kadar olan zaman'dır. Orta Asırlar.
+#KUSS İBN-İ SÂİDE: قس بن ساعده	İslâmiyetten önce Arabistanda yaşamış İYÂD Kabilesi ileri gelenlerinden, mühim hakîkatlı bir şâirdir. Cârud gibi hakperesttir. Henüz Hazret-i Muhammed Aleyhisselâtu Vesselâm genç iken Sûk-ı Ukaz panayırındaki hitabeti ile meşhurdur. Onda bir Hak Peygamber geleceğini ve onun en güzel bir din üzere olacağını müjdelemişti. (K. En. Sayfa: 61)
+#KUSÛR: قصور	Noksanlık. Eksiklik. Noksan ve âcizlik. İhmal. Tedbirsizlk. (Kasr. c) Kasırlar. Saraylar. Köşkler. * Cem' olmalar * Pahalanmak * Eksilmek * Şiddetli olan şey'in yavaşlayıp sâkin olması * Bereketlenmek * İmtina, âciz olmak * Bir hesabın üstü. Artan kısmı.
+#KUSÛT: قسوط	Hakdan sapmakla cebr ve zulmetmek. Birşeyi kısımlara ayırmak, tefrik etmek.
+#KUSVÂ: قصوى	Nihayet uzak. Nihayet. Son.
+#KUT: قوت	Yaşatacak gıda, rızık. Kuvvetlendirmek.
+#KUTB (KUTUB): قطب	Dünyanın şimâl veya cenub uçları. (Güney ve kuzey taraflarının son kısımları). * Elektrik cerayânını meydana getiren veya mıknatısın uçlarından her biri * Dinî bir meslek veya gurubun başı. Bir çok müslümanların kendisine bağlandıkları azîm ve büyük evliyaullahtan zamanın en büyük mürşidi.
+#KUTBEYN: قطبين	İki Kutub. Şimal ve cenub kutbu.
+#KUTB-U RİSÂLET: قطبِ رسالت	Risâletin başı Hz. Muhammed (A.S.M.)
+#KUTB-UL AKTÂB: قطب الأقطاب	Kutubların başı, Hilafet-i mâneviye-i Muhammediye (A.S.M.). Velâyet-i mâneviye makamlarının en yükseği, nübüvvet-i Muhammediyeye (A.S.M) veraset makamı olup, bu makama ancak Cenab-ı Hakkın bir atiyyesi olarak nâil olunur. Bu makamda bulunan zât Hakikat-ı Muhammediyenin (A.S.M) mazharı ve Esma-i İlâhiyyenin cami'dir. Her asırda bir tane bulunan bu zatların sonuncusu mezkür sıfatların en ekmeline mazhardır. Bu makam hakkında GAVS ve KUTBİYYET-İ Kübrâ tabirleri de kullanılır.
+#KUTB-UL-AKTÂB: قطب الاقطاب	Kutubların başı, kutbu (Bak: Âktâb.)
+#KUTB-ÜL-ÂRİFİN: قطب العافين	Âriflerin en ileri geleni en büyüğü. Maddî, manevî, ve ilâhi ilim sahiblerinin başı. Âriflerin kutbu. (Bak: Âktâb.)
+#KUTB-ÜZ-ZAMAN: قطب الزمان	Zamanın en ileri gelen ve en büyük ârif ve mürşidi. (Bak: Aktâb.)
+#KÛT-I LÂ-YEMÛT: قوتِ لا يموت	Ölmeyecek kadar olan rızık, yiyecek.
+#KUTİLE: قتل	(Katil. den) Katledildi veyâ kahroldu, kahrolası meâlindedir.
+#KUTR: قطر	(Kutur): Taraf. Cânib. Nahiye. Mahal. Arzın veya semânın bir ciheti * Çap * Bölük. Bölge. Hendesede: Dâirenin merkezinden geçip onu iki müsâvi kısma bölen doğru parçası, (çizgi)
+#KUÛD: قعود	Oturmak. Namazın oturarak kılınan kısmı. Secdede iken kalkıp oturmak. Cülûs.
+#KUVÂ: قوى	(Kuvvet. c) Kuvvetler. Hisler. Hasseler. Tâkatlar. Şeriatın birer hükmü. Güçler.
+#KUVÂ-I DİNİYE: قواهِٔ دينيه	Dinî kuvvetler.
+#KUVÂ-I HAMSE: قواهِٔ خمسه	Beş duygu.
+#KUVVE: قوه	Kuvvet. Güç. Salâhiyyet. * İktidar * Fikir. Niyet * Hasse. His. Duygu. Meleke. * Kabiliyyet * Za'fiyyetin zıddı.
+#KUVVE-İ AN-İL-MERKEZİYYE: قوهِٔ عن المركزيه	Cisimlerin kendi mihveri üzerine hareketi zamanında merkezinde hâsıl olan kuvvete denilir. Bu merkezde dönen bir tekerleğin etrafında yapışık veyahut üstünde taşıdığı cisimlerin etrafa yayılıp dağılması ânında bu kuvvetin mevcudiyyeti anlaşılır. (Merkezkaç kuvvet.)
+#KUVVE-İ AZM: قوهِٔ عزم	f. Azim kuvveti. Emele muvaffak olmak için gösterilen azim, cehd kuvveti.
+#KUVVE-İ BÂSIRA: قوّهِٔ باصره	Görme duygusu. Göz.
+#KUVVE-İ DÂFİ'A: قوهِٔ دافعه	Zararlı şeyleri men'etme ve onlardan korunma hissi.
+#KUVVE-İ HÂFIZA: قوهِٔ حافظه	f. Zihinde, hıfzetme, belleme kuvveti.
+#KUVVE-İ HAMSE-İ BÂTINA: قوهِٔ خمسهِٔ باطنه	(Bak: Havas) İçteki beş his, beş duygu.
+#KUVVE-İ İLEL-MERKEZÎYE: قوهِٔ الى المركزيه	Muhîtten (etraftan) merkeze doğru gelen çekme kuvveti (kuvve-i anil-merkezinin zıddıdır).
+#KUVVE-İ KUDSİYE: قوهِٔ قدسيه	Evliyâ kuvveti. Cenab-ı Hakkın yardımına mazhar olan kuvvet. Hakaık-ı îmâniye ve Kur'ânîyeyi gayet ince ve derin bir feraset ve dirâyetle anlayabilme kuvveti.
+#KUVVE-İ LÂMİSE: قوهِٔ لامسه	Dokunmak. Hissetmek duygusu. Sert ve yumuşaklığı anlama duygusu.
+#KUVVE-İ MUHASSILA: قوهِٔ محصله	Muhtelif kuvvetlerin ağırlık merkezî.
+#KUVVE-İ MUSAVVİRE: قوّهِٔ مصوّره	Cenab-ı Hakkın izni ve kanunu ile maddiyatın şekil ve sûretini alma kabiliyeti. (bak: Madde-i musavvire).
+#KUVVE-İ MUTASARRIFA: قوهِٔ متصرفه	Mütehayyile vasıtasıyla zihinde hazırlanan şeyleri tertib kuvveti.
+#KUVVE-İ MÜDRİKE: قوهِٔ مدركه	İdrak kuvveti. Beş duygunun, hissin zihinde duyulması, anlaşılması.
+#KUVVE-İ MÜMEYYİZE: قوهِٔ مميزه	İnsanın iç âleminde hissedilenleri birbirinden ayırdetme kudreti * Hayır ve şerri anlayıp ayıran bir duygu ve kuvvet.
+#KUVVE-İ MÜTEHAYYİLE: قوهِٔ متخيله	Hiss olunan şeyin gıyabında resim ve tasvir kuvveti. Hayal kuvveti.
+#KUVVE-İ MÜVELLİDE: قوهِٔ مولده	Tevlîd edici kuvvet, meydana getirici kuvvet.
+#KUVVE-İ NÂTIKA: قوهِٔ ناطقه	Konuşma, güzel ifade etmek kudreti.
+#KUVVE-İ SEBÛİYE: قوهِٔ سبعيه	İnsandan başkalarına hücum ve zararları defetmek kuvvesi.
+#KUVVE-İ SEBÛİYE-İ GADABÎYE: قوهِٔ سبعيهِٔ غضبيه	Zararlı şeyleri def'e sevkeden his ve kuvvet.
+#KUVVE-İ ŞÂMME: قوهِٔ شامه	Koku alma, koklama duygusu. Burun.
+#KUVVE-İ ŞEHEVİYE: قوهِٔ شهويه	Cinsî istek kudreti, yemek içmek, konuşmak, uyumak gibi kabiliyetler.
+#KUVVE-İ VÂHİME: قوهِٔ واهمه	Vehim ve hayal duygusu. Kuruntu hassesi.
+#KUVVE-İ ZÂKİRE: قوّهِٔ ذاكره	Hafıza. Ezberleme kuvveti. Ezber edici kuvvet. (Bellek.)
+#KUVVET: قوة	Sükûnette bulunan cisimleri harekete, harekettekileri sükûnete getirmeğe muktedir olan sebeb. (kuvvet te'sir ettiği cisimlerin hâricindedir).
+#KUVVET-ÜZ-ZAHR: قوة الظهر	Arka veren kuvvet, yardımcı, imdadcı kuvvet. (Bak: Zahr)
+#KÛY: كوى	f. Karye, mahalle, sokak * Yol. Semt.
+#KUYÛD: قيود	(Kayd. c) Kayıtlar. Resmî muâmelelerin veya herhangi bir şey'in kayıtları, deftere geçirilmeleri, yazılmaları.
+#KUYÛDAT: قيودات	Kayıtlar.
+#KUYUD-U İHTİRAZİYYE: قيودِ احترازيه	(Bak: İhtiraz). Korunmak için ilerisine âid tedbir kayıtları. Bazı hakları kullanabilme şartı.
+#KUZÂT: قضات	(Bak: Kudât) Şeriat nâmına hükmeden hâkimler. Kadılar.
+#KUZEH: قزح	Renk renk çizgiler. Bulutları idâreye me'mur bir melek ismi. Kavs-ı kuzey. (Bak: Kavs.)
+#KÜBERÂ: كبرآء	(Kebir. c) Büyükler. Ulular.
+#KÜBRÂ: كبرى	(Ekber'in müe). Daha büyük, en büyük. Büyük. Man: İkinci kaziye (İkinci Önerme), Yâni, Hadd-i ekberin bulunduğu cümle (bak: Hadd-i Ekber.)
+#KÜCÂ: كجا	f. Nereye? Nasıl? (yerinde soru için.)
+#KÜDÛRET: كدورت	(Keder. den) Bulanıklık. Koyuluk, kesiflik. Kaygı. Tasa. Kederlilik.
+#KÜFFÂR: كفار	(Kâfir. c) Gâvurlar. Hak din olan, İslâmiyeti inkâr edenler.
+#KÜFR: كفر	Örtmek mânâsınadır. Kalbe âit bir sıfattır. Hak dini inkâr edip, hakkı inkâr edene ve gizleyene "kâfir" denilir. Kâfirliğin sıfatı küfürdür. İmânsızlık. Allaha (C.C.) yakışmayan sıfatlar uydurmak. Müslümanlığa uymayan şeylere inanmak. Nankörlük, dinsizlik, günah, kaba ve ayıp söz (Bak: Kebâir ve Kâfir.)
+#KÜFR Ü DALÂL: كفر و ضلال	Kâfirlik ve sapıklık. Dinsizlik.
+#KÜFRÂN: كفران	Nankörlük etmek. ALLAH'ın ihsan ve inayetine mukabil teşekkür etmeyip fiilen veya kavlen inkâr etmek.
+#KÜFRÂN-I Nİ'MET: كفرانِ نعمة	Cenâb-ı Hakkın ihsan ettiği ni'metleri bilmemek ve hürmetsizlikte bulunmak.
+   (... Bazan tevâzu, küfrân-ı ni'meti istilzâm ediyor; belki küfrân-ı ni'met olur. Bazan da tahdis-i ni'met iftihar olur. İkisi de zarardır. Bunun çare-i yegânesi ki, ne küfran-ı ni'met çıksın ne de iftihar çıksın. Meziyyet ve kemalâtları ikrar edip, fakat temellük etmiyerek, Mün'im-i Hakikinin eser-i in'âmı olarak göstermektir.) Mek.
+#KÜFR-İ CUHÛDİ: كفرِ جحودى	Kalb ile ve dil ile ikrar etmemektir. Şeytan gibi.
+#KÜFR-İ İNÂDÎ: كفرِ عنادى	İnâdî dinsizlik, inâdî küfür, hakîkat isbat edildiği halde yine imâna gelmemek. Bilip de kabul etmez olmak. Kalben bildiğini ve dil ile kabul ettiğini söylediği halde gayet fena ve ebedi felâketi mûcib bir inadla dindar olmamak. Ebûcehil gibi.
+#KÜFR-İ İNKÂRÎ: كفرِ انكارى	Aslâ Cenab-ı Hakkı tanımayıp, İslâmiyyet hakîkatlarını ikrar ve tasdik etmemektir.
+#KÜFR-İ MUTLÂK: كفرِ مطلق	Hiç bir îmâni hükmü olmamak, dîne âit hiç bir hakikatı, Allah'ın varlığına âit hiç bir delili kabul etmemek. İhsan ve inayet-i İlâhiyyeye karşı şükür etmiyerek fiilen ve kavlen inkâr etmek, "neûzü billâh" dine söğmek gibi. Küfrü îcabettiren bazı çirkin sözlere de "küfür" denilmiştir. ("Küfür, gayr-i mütenâhi nimetlere küfran olduğundan, gayri mütenâhi bir cinâyettir". (İ.İ).
+#KÜFR-İ NİFÂKÎ: كفرِ نفاقى	Dil ile imânı ikrar edip kalb ile itikad etmemektir.
+#KÜFRİYYAT: كفريات	Küfre sebep olan işler ve sözler.
+#KÜFÜRBAZ: كفرباز	f. Küfür sözü söyleyen. Ahlâksız. Küfrü âdet edinmiş olan.
+#KÜFÜV: كفو	(Küfv): Şerîk. Nazîr. Akran. Denk. Eş. Benzer. Misil. Hemtâ. (Fık. da küfüv için Bak: Kefâlet.)
+#KÜHL: كحل	Sürme, göz için sürme boyası.
+#KÜHÛLET: كهولة	Orta yaşlılık (35-40 yaş arası) Olgunluk çağı. Bazılarına göre: Yirmibir ile Altmış yaşa kadar olan insanın hayat devresi. Veyâ otuz ile elli arası.
+#KÜLÂH: كلاه	Kalpak, baş örtüsü. Kazıkların toprağa girmesini kolaylaştırmak için uçlarına geçirilen huni şeklindeki demir gömlek.. Takke.
+#KÜLFET: كلفة	Zahmet. Sıkıntı. Yorgunluk. Zahmetli iş. Âdetten ve lüzümundan ziyade yorgunlukla çalışmakla iş işlemek.
+#KÜLHÂN: كلخان	f. Hamam ocağı. Hamamda su ısıtmak için ateş yakılan yer..
+#KÜLL: كل	Hep, bütün. Çok, tüm. Cüzlerden meydana gelen.
+   Bütün cüzlerin şûmul ve istiğrak üzere ifadeleri. (L.R).
+#KÜLLİ: كلى	Küll'e mensup, müteallik. Cüz'iyât ve ferdlerden meydana gelmiş olan. Man: İnsan, dediğimiz zaman "küll'ü ve küllîyi ifade etmiş oluyoruz. İnsanın eli, ayağı, kolu, gözü.. dersek cüz' ve cüz'iyi ifâde etmiş oluruz. Dünya, denirse küll; dünyanın karaları, kıt'aları, veyahut denizleri, dediğimiz zaman küll'ün cüz'iyyâtını ifade etmiş oluyoruz. Küll, cüz'lerden meydana geliyor).
+#KÜLL-İ A'ZAM: كلِ اعظم	En büyük bütün. En büyük küll.
+#KÜLLİYÂT: كليات	(Külliyet. c) Bütün. Hepsi. Hepsi birden. Bir müellifin bütün eserleri.
+#KÜLLİYEN: كلياً	Kâmilen. Tâmamen. Cüz'î olmamak üzere. Büsbütün. Tamâmiyle. Toptan. Kâffesi. Küllü-dâin: Bütün hastalıklar. Bütün dertler.
+#KÜLTÜR: كولتور	Fr. Her türlü fikir, san'at ve âdet varlıklarının hepsi. Bir kimsenin umumî bilgi seviyesi. Terbiye. Ziraat. Tıp: Tecrübe veya ilâç yapmak için mikrop besleme ve çoğaltmak.
+#KÜMAN: گمان	f. Bak: Gümân.
+#KÜMMEL: كمل	(Kâmil. c) Kâmiller. Olgunlar. İlmen, dinen ve manen, kâmil olan büyük zatlar. Büyük maneviyat ve Fazilet sahibi insanlar.
+#KÜMMELİN: كملين	(Kâmil ve Kümmel. c) Kâmiller.
+#KÜMUN: كمون	Pusulanıp gizlenmek. Tıp: "gümne" denilen bir dumanlı hastalık görünmesi.
+#KÜN: كن	Ol, (mânasında emir.) ALLAH (C.C.) bir şeye kün, ol, dese O, şey olur. Her şeyi (kün) emri ile yaratmıştır ALLAH (C.C.)
+#KÜNÂSE: كناسه	Süpürüntü, zibil, çöp.
+#KÜNC: گنج	f. Günç. Köşe. Bucak. Bodrum. Günc-i kanaat: Kanaat köşesi.
+#KÜNGÂN: كنكان	f. Toprak ve Çimento gibi şeylerle yapılan su borusu, su yolu.
+#KÜNH: كنه	Bir şeyin aslı, cevheri, mikdarı Dip. Kök. Özü, nihâyeti, vechi.
+#KÜNNES: كنس	(Bak: Hunnes, künnes) Gündüzün gizlenen gece görünen seyyar yıldızlar.
+#KÜNÜZ: كنوز	(Kenz. c) Hazineler. Defineler. Künûzât: Kenzler. Hazineler.
+#KÜNYE: كنيه	Bir kimsenin nereden ve kimden olduğunu bildiren ve hüvviyeti yazılı olan kayıt.
+#KÜRBET: كربة	(Kerb. den) Sıkıntı. Tasa. Keder. Belâ. Musibet.
+#KÜRE: كره	(Kürre yanlıştır) Yuvarlak cisim. Hendesede: Şeklin sathındaki bütün noktalar merkeze aynı uzaklıktadır. Dünya da yuvarlak olduğundan "küre-i arz" denilmiştir. "küre-i zemin" de denir.
+#KÜRE-İ HAVA: كُرهِٔ هوا	Dünyayı kaplayan hava tabakası (Atmosfer.)
+#KÜREMÂ: كرمآء	(Kerim. c) Kerimler.
+#KÜREVİYÂT: كرويات	(Küreviyet. c) Küre gibi oluşlar. Küreler. Yuvarlaklıklar.
+#KÜREVİYET: كروية	Yuvarlaklık. Küre gibi oluş.
+#KÜREYVÂT: كريوات	Kandaki küçük yuvarlak cisimler. Küçük küreler.
+#KÜREYVÂT-I BEYZÂ: كريواتِ بيضاء	Kandaki beyaz renkte ve çok küçük kürecikler. Kan ve lenf gibi vücud mâyilerinde bulunan çekirdekli ve yuvarlak hücreler. Kırmızı küreciklere nisbetle ekalliyettedirler. Vazifeleri hastalık gibi düşmanlara karşı asker gibi müdafaadır. Ne zaman müdafaaya girseler Mevlevi gibi iki hareket-i devriye ile sür'atli bir vaziyet-i acibe alırlar.
+#KÜREYVÂT-I HAMRÂ: كريواتِ حمراء	Kırmızı kan kürecikleri. Kana kırmızı rengini veren, çekirdeksiz, yuvarlak, küçük hücrecikler olup kanın her mm. küpünde beş milyon kadar bulunurlar, beden hücrelerine erzak dağıtırlar ve bir kanun-u ilâhi ile hücrelere erzak yetiştirirler, tüccar ve erzak mamurları gibi.
+#KÜRH: كره	Sıkıntı, meşakkat. Zahmet.
+#KÜRSİ: كرسى	Oturulacak yüksekce yer. Câmi'lerde vâizin, medreselerde müderrisin oturduğu yer. Taht, serir. Erike. Koltuk. Kaide. Merkez. Makarr. Vazife. Saltanat, kudret ve mülk. Mânevi makam. Arşın altına bir semâ tabakası. (Bak: Arş.)
+#KÜRÜB: كروب	(Kerb. c) Kederler, tasalar, kaygılar. Gamlar.
+#KÜSSAR (E): كسار	Kırılan şeyin parçaları.
+#KÜSÜF: كسوف	Güneş tutulması. Ay'ın dünya ile güneş arasına gelerek dünya üzerinde gölge yapması. Mc: Birisinin felâketli halinde çok teessür göstermesi hâli.
+#KÜSÜR: كسور	(Kesir. c) Artan parçalar, geri kalan âdetler. Artık, adet.
+#KÜŞÂ: كشا	f. (Küşâden: كشادن) (Açmak mastarından) Açan, açıcı.
+#KÜŞAD: كشاد	(Küşât) f. Açış. İlk açılış merasimi. Açma, fethetme.
+#KÜŞÂDE: كشاده	(Kuşûde): Açış. Açılmış. Ferahlı.
+#KÜŞÂDETMEK: كشاد ايتمك	Açmak. Açık merâsimi.
+#KÜŞÂYİŞ: گشايش	f. Açıklık. Ferahlık.
+#KÜŞTEN: كشتن	f. Öldürmek.
+#KÜTEH: كوته	f. Kutah. Kısa.
+#KÜTLE: كتله	(Kitle) Bir cismi terkib ve teşkil eden kısımların bütün hey'etine denir. Toplu şey. Deste. Yığın. Külçe.
+#KÜTTÂB: كتاب	(Kâtib. c) Kâtipler.
+#KÜTÜB: كتب	(Kitâb. c) Kitaplar.
+#KÜTÜB-İ MÜNZELE: كتبِ منزله	Vahiy ile Cenab-ı Hak tarafından indirilmiş, ihsan edilmiş mukaddes kitaplar (Bak: Kütüb)
+   (... Kur'anı nâzil eden Zât-ı Zül-Celâl, Mu'cizat-ı Ahmediye (A.S.M.) ile Kur'an vahiy olduğunu gösterir; isbat eder. Ve nâzil olan Kur'ân dahi üstündeki i'caz ile gösterir ki; Arştan geliyor.. Ve Münzel-i aleyh olan Resul-i Ekrem (A.S.M.)'in bidayet-i vahiydeki ve nüzûl-i vahy vaktindeki vaziyet-i bihuşu ve herkesten ziyade Kur'ana karşı ihlâs ve hürmeti gösteriyor ki; vahiy olup ezelden geliyor. O'na misafir oluyor. Mek).
+#KÜTÜB-İ SEMÂVİYYE: كتبِ سماويه	Mukaddes kitaplar. Tevrat, Zebur, İncil, Kur'ân.
+#KÜTÜB-Ü MENSÛHA-İ SEMÂVİYYE: كتبِ منسوخهِٔ سماويه	İslâma ve bütün beşeriyete gönderilen Kur'ân-ı Kerimden evvel eski Peygambere gelen -Tevrat, İncil, Zebur- namlarındaki şimdi hükmü kalkmış olan mukaddes kitablar.
+#KÜTÜB-Ü MUKADDESE: كتبِ مقدّسه	Mukaddes kitablar. (Bak: Kütüb)
+#KÜTÜB-Ü SÂLİFE: كتبِ سالفه	Geçmişteki eski mukaddes kitaplar.
+#KÜTÜB-Ü SİTTE-İ HADİSİYYE: كتبِ ستهِٔ حديثيه	Hadise dâir Altı Kitab: Bu eserler en çok tetkik edilmiş en sahih ve en doğru mu'teber hadis kitaplarıdır. I- Sahih-i BUHÂRİ, Müellifi: Hâfız Ebu Abdullah Muhammed İbn-i Câfi-il Buhâri'dir. Sahih hadisleri tesbit için islâm ilim merkezlerini dolaşmış, hadis âlimlerinden istifade etmiştir. Cumhurun telâkkisine göre Kur'ân-ı Kerim'den sonra en sahih kitab ve ilim menbaıdır. Hicrî: 256 da vefat etmiş olup bu mezkûr kitâbında 7395 adet Hadis nakletmiştir. 2- Sahih-i Müslim, Müellifi: (Hi: 204-261) İmam-ı Müslim bin El-Haccac.. Kitab-us-sahihini yüzbin hadisten seçmiş ve onbeş senede vücuda getirmiştir. Mezkûr eserinde 2775 hadis nakletmiştir. 3- İbn-u MÂCE (Sünen-i İbn-i Mâce) Müellifi: (Ebu Abdullah Muhammed Yezidî Kazvinîdir. Vefatı: Hicri 273. üncü senesidir. 4- Ebû DÂVUD (Sünen-i Ebû Dâvud 4800 hadisi muhtevidir) Müellifi: EBU DÂVUD Süleyman ES-SİCİSTÂNİ'dir. Hicrî 275'e kadar yaşamıştır. "Câmi-üs-Sünen" isimli kitabı meşhurdur. 500 bin hadis yazmıştır. İslâm hukukçuları arasında çok mühim yeri vardır. 5- Tirmizî (Sünen-i Tirmizî) Müellifi: Hâfız Ebu İsâ Et-tirmizî olup Hicrî 275'e kadar yaşamıştır. 6- NESAİ (Sünen-i Nesai) Müctebâ da denir. Müellifi Hâfız Ebu Nesâi olup Hicri 303 tarihine kadar yaşamıştır. Buhari ile Müslim Hadis Kitablarında "Sahihân" diğer dört Hadis kitabına da "Sünen" tâbir edilir.
+#KÜVAR: كوار	(Kivar) f. Petek, bal peteği. Kiler. (Bak: Kevâre)
+#KÜVVİRET: كورت	(Tekvir. den) Toplanmak, dürülmek meâlindedir.
+#KÜVVİRET SÛRESİ: كورت سورهسى	Kur'an-ı Kerim'de 81. Sûredir. "İzeşşemsü Küvviret veya Tekvir Sûresi" de denir. Mekkîdir.

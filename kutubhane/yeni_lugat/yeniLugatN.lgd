@@ -1,0 +1,760 @@
+#NÂ: نا	Arabçada: "Biz" zamiri.
+#NÂ: نا	Farsçada; nefi edâtıdır. Müsbet mânayı menfi yapar. Kelimenin başına getirilir. Meselâ:
+#NÂ MAHREM: نامحرم	Şer'an nikâh düşmekle kendisinden kaçınılan, görüşülmesi haram olan yabancı.
+#NAÂM: نعم	(Bak: Neâm.)
+#NAAT: نعت	(Bak: Na't)
+#NÂ-BE MAHAL: نابمحال	f. Yerinde olmadan, Mahallinde olmayan. Münasebetsiz. Yersiz.
+#NÂ-BECÂ: نابجا	f. Yersiz, uygunsuz, münasebetsiz.
+#NÂ-BEKÂR: نابكار	İşsiz, işe yaramaz.
+#NABIZ: نبض	Atar damarın vuruşu. Şah damarının atması, kırmızı kan damarının oynaması hali.
+#NÂBİ: نابى	Haber veren, haberci * Urfalı kıymetli bir şâirin ismi (Mi: 1626-1712)
+#NÂBİĞA: نابغه	Üstün zekâlı, harika ve çok fasih kimse.
+#NÂBİĞAT-UZ ZÜBYÂNİ: نابغة الزبيانى	Câhiliyet Devrinde meşhur ve Suk-u Ukazda hakemlik yapmış Arab Şâirlerindendir. Tahminen (Mi: 535-604) de yaşamıştır.
+#NÂBİĞAT-ÜL-CA'Dİ: نابغة الجعدى	Resûl-i Ekrem Aleyhissalâtü Vesselâmın duasına mazhar olmuş mühim bir Arab şâiridir. İran'ın fethinde bulundu, rivâyete göre Mi: 684 de İsfehan'da Rahmet-i Rahmana kavuştu.
+#NÂBİT: نابت	Ağaç ve nebat gibi bitip büyüyen.
+#NÂBUD: نابود	(Nâ-bud) f. Ma'dum, yok olan, bulunmayan. İflâs etmiş. Perişan olmuş.
+#NA'BÜDÜ: نعبد	"Biz ibâdet ederiz". (Manasında fiil): (Bak: Nun-u na'büdü).
+#NÂCÎ: ناجى	Kurtulan. Necat bulan. (Mi: 1949-1893) Muallim Nâci diye meşhur olan bir İstanbullu şâir.
+#NACİ(YE): ناجيه	Kurtulmuş, necat bulmuş. Cennetlik olan.
+#NÂCİL: ناجل	Nesli kerim, şerefli olan, soyu temiz.
+#NÂCİLEYN: ناجلين	Ana ve baba, ecdad ve evlâd, dedeler ve babalar.
+#NÂCİZ: ناجذ	Azı dişi.
+#NÂ-ÇÂR: ناحار	f. Çaresiz, elinden iş gelmeyen. Mecbur kalmış olan.
+#NÂÇİZ: ناچيز	(Nâ-çiz) f. Çok küçük, ehemmiyetsiz şey, değersiz, hükümsüz.
+#NAÇİZÂNE: ناچزانه	f. Çok ehemmiyetsiz olarak. Pek ufak olarak.
+#NÂ-DÂN: نادان	f. Cahil, bilmez, haddini bilmez.
+#NADÂNÎ: نادانى	f. Terbiyesizlik, haddini bilmezlik. Cahillik.
+#NÂ-DÂRÎ: نادارى	f. Olmamazlık, bulunmayış.
+#NÂDC: نضج	Kıvam, bülüğa erme. Pişmek. Bulma.
+#NADDÂHATÂN: نضاختان	(Nazzâhatân) Püsküren ve çift olan.
+#NADH: نضح	Su serpmek, sulamak, su içip kanmak * Musallat olanı defetmek * Suyun feverân etmesi, püskürmesi (Hı ile de aynı mânada kullanılmıştır).
+#NÂDİ: نادى	Nidâ eden, haykıran, çağıran * Encümen.
+#NADÎD: نضيد	Salkımları sık üzüm veya muz * İçi doldurulmuş yastık, minder, şilte gibi şeyler.
+#NÂ-DİDE: ناديده	f. Az bulunur, çok değerli. Az görülen, görülmemiş.
+#NÂDÎDE: ناديده	f. Benzeri az görülen, görülmedik.
+#NÂDİM: نادم	Nedamet etmiş, pişman.
+#NÂDİMÂNE: نادمانه	f. Pişmanlıkla, nedamet getirene yakışır şekilde.
+#NÂDİR(E): نادر	Az bulunan. Seyrek. Nadirât: Az bulunan şeyler.
+#NADİRET: نضرة	Güzellik, parlaklık, tazelik. Hoş ve lâtif.
+#NÂ-EHİL: نااهل	f. Ehliyetsiz, beceriksiz.
+#NÂF: ناف	f. Göbek. Mc: Orta.
+#NAFAKA: نفقه	Yiyecek parası. Geçim için lüzumlu olan şey. Geçindirmeğe mecbur olduğu kimselere veya çoçuklarına mahkeme kararıyla verilen iaşe parası.
+#NÂ-FERCAM: نافرجام	f. Asıl ve esastan ârî olan, akibetsiz olan. Faydasız.
+#NÂFIK: نافق	Geçer para
+#NÂFIZ: نافض	Çok titreten, sıtma.
+#NÂFÎ: نافى	(Nefiy.den) Giderici, yok eden, nefyeden, menfi yapan.
+#NÂFİ': نافع	Menfaatli. Faydalı. Yarar. Şifalı. Esma-i Hüsnadan bir isim.
+#NÂFİA: نافعه	İnşaat işleri, Faydalı işler, menfaatlı olanlar.
+#NÂFİKA: نافقاء	(C. Nevâfık, Nüfeka) Arab tavşanının, diğer adı; Tarla faresi (Cerbûh) dedikleri hayvanın iki yuvasından gizli olanın adıdır. Bunun tavanını yer yüzüne çok yakın yapar. Belirli olan Kasia dedikleri yuvasında tehlike hissederse hemen nâfıkanın tavanını delerek kaçar. Münafıklar buna benzediği için nifak, münafık kelimeleri bu kelimeden gelmiştir. (Kamus.)
+#NÂFİLE: نافله	Fık: Farz ve vâcibden gayrı mecburiyet olmadığı halde fazladan yapılan iş. Menfaati olmayan. Ziyâdeden olan * Torun * Ganimet malı. Bahşiş. Atiyye.
+#NÂFİR: نافر	Nefret eden. Ürken, korkan. Sevmeyen * Galib olan.
+#NÂFİS: نافس	Kaldıran, gideren. (Bak: Nefes)
+#NÂFİS: نافث	Okuyup, üfüren.
+#NÂFİS-ÜL-KERB: نافس الكرب	Sıkıntı ve belâlara, göz değmesine, nazara tesir edip kaldıran.
+#NÂFİZ: نافذ	İçe işleyen. Delip geçen. İçeri giren. Sözü geçen, kendine itaat edilen. Tesirli, nüfuzlu.
+#NÂGÂH: ناگاه	f. Birdenbire, ansızın, hemen, nâgeh, nâgehan, (nagehâne, nagehâni.)
+#NAGS: نغص	Kederli, gamlı olmak.
+#NAĞME: نغمه	(C: Nağamât) Ahenk, güzel ses, âvaz, ezgi, teganni.
+#NAĞME-HİZ: نغمهخيز	f. Nağme uyandıran.
+#NAĞMESAZ: نغمهساز	f. Ahenkle söyleyen, terennüm eden.
+#NÂ-HAK: ناحق	f. Haksız, beyhude, boş.
+#NÂHİ: ناهى	(Nehy.den) Nehyeden, yasak eden, önleyen.
+#NAHÎB: نخيب	Korkak, cebin.
+#NAHÎB: نحيب	Avaz avaz ağlamak, feryad ile ağlamak.
+#NÂHİB: ناهب	(Nehb.den) Yağma eden, talan eden, çapulcu.
+#NÂHÎDE: ناهده	Yeni yetişmiş kız. Zühre (Venüs) Yıldızı.
+#NAHÎF: نخيف	Sümkürüldüğünde genizde gelen ses.
+#NAHÎF: نحيف	Çelimsiz, zayıf, ince. Arık.
+#NAHÎL: نخيل	Hurma ağaçları, hurma ağacı, hurmalık.
+#NAHİRE: نخره	Ufalanmış. Çürümüş. Rüzgârla savrulur, yel estikçe ses verir, delik deşik olmuş.
+#NÂHİYE: ناحيه	Yan taraf, kenar, civar, çevre. Küçük yer, bölge. İdari taksimatımızda, kazadan küçük, köyden büyük olan kasaba.
+#NAHÎZ: نحيض	Eti çok olan.
+#NAHL: نخل	Hurma ağacı. Gelinler için yapılan süs ağacı. Un elemek.
+#NAHL: نحل	Bal arısı * Bedelsiz bir şey vermek veya bedelsiz verilen şey * Sövmek, iftira etmek.
+#NAHLE: نخله	Tek hurma fidanı.
+#NAHLİYE: نخليه	Hurmalar.
+#NAHNU: نحن	Biz. (Cemi'.)
+#NÂ-HOŞ: ناخوش	f. Hoş olmayan, hoşa gitmeyen.
+#NAHR: نحر	Boğazlamak. Bir hayvanın göğsü üstünden bıçak vurup boğaz damarını kesmek * İki şeyin birbirine göğüs göğüse olması * Boyun, boğaz çukuru * Sadır * Gündüzün evveli * Namazda sağ eli sol elin üstüne koymak.
+#NAHR-ÜN-NEHAR: نحر النهار	Gündüzün evveli.
+#NAHR-ÜŞ-ŞEHR: نحر الشهر	Ayın evveli.
+#NAHS: نحس	Uğursuzluk. Bahtsız.
+#NAHU: نخو	(Kürdçe) Öyle ise.
+#NAHV: نحو	(Nahiv) Yol, cihet, etraf, yön * Misâl * Miktar * Kasd ve azmeylemek (Gr.): Kelimelerin birbirine rapt ve izafet ve amel eylemelerine mütâallik olan kaideleri içine alan ilim. Nahiv ilmi ile Arapça kelimelerin yeri ve usûlü bilinir, yani cümle tahlili yapılır.
+#NAHVÎ: نحوى	Nahiv ilmine ait ve müteallik. Arapça gramere ait. Nahiv ilmini iyice bilen.
+#NAHVÎ LİSAN: نحوى لسان	Kaidelere bağlı olan çok tertipli ve ince ve geniş mânalı lisan.
+#NAHVİYYUN: نحويون	Kelime dizimi ve nahiv ilminin ehli olan âlimler. Arapça dil âlimleri, gramerciler.
+#NAİB: نائب	(Nevb.den) Vekil, birinin yerine geçen. Şeriat hâkimi olan kadı vekili. Nöbet bekleyen. Gr: Nâib-i fâil: Meçhul fiilin mevzuu olan kelime, harekesi merfu' olur. Küsirel-kalemü: "Kalem kırıldı" cümlesinde "kalem" "naib-i fail" olmuş ve failin yerine geçmiştir.
+#NÂİB-ÜL-ÂM: نائب العام	Cumhuriyet Müdde-i Umumisi.
+#NAÎF(E): نظيفه	Temiz, pâk, nazik.
+#NAİK: نعيق	Karga ötüşü veya horoz sesi. Çobanın koyuna bağırması.
+#NÂİL(E): نائل	Murâda eren, nâil olan, ele geçiren. Erişmiş.
+#NÂİLİYET: نائليت	Ele geçirmek, murada ermek, elde etmek.
+#NAÎM: نعيم	Bolluk ve bahtiyarlık içinde yaşayış. Nizam-ü hal ve mal. Cennetin sekiz kısmından dördüncü tabakası.
+#NÂİM: نائم	Uyuyan, uykuda olan.
+#NÂİM: ناعم	Taze, körpe, kılçıksız, yumuşak, kemiksiz. Etli sebze.
+#NAİMÂNE: نائمانه	f. Uyur gibi, uyuklayarak, uyurcasına.
+#NÂİME: ناعمه	Rahatlık içinde nazlı büyütülmüş, kadın. Yumuşak yapılı hayvancıklar.
+#NAİYE: ناعيه	Ölüm haberini götüren, kötü haber veren.
+#NÂK: ناك	f. Nisbet edâtı olarak kelimelere eklenir, sıfat meydana getirilir. Meselâ: Gamnâk: Gamlı, kederli. Elemnâk: Elemli, gibi.
+#NÂKA: ناقه	Dişi deve * bir yıldızın ismi * Sivilce.
+#NÂ-KABİL: ناقابل	f. Mümkün olmayan. Kabil olmayan.
+#NA-KÂFİ: ناكافى	f. Kâfi olmayan. Yetersiz, kafi değil.
+#NAKAİS: نقائس	(Noksan. c) Eksiklikler.
+#NÂ-KÂM: ناكام	f. Murâdına eremeyen, tali'siz.
+#NAKARÂT: نقرات	(Nakra. c) Durmadan tekrarlanan usandırıcı şeyler. Edb: Şarkının belli yerlerinde tekrarlanan bestesi değişmeyen parça.
+#NAKD: نقد	(Nakid) Mâdeni para, akça. Bir şeyin bedelini peşinen ödemek. Para olarak bulunan servet. Vezin ve ayarı tamam olan para. Bir şeye hırsızlamasına bakmak.
+#NAKDEN: نقدًا	Para olarak, peşin, elden.
+#NAKDÎ: نقدى	Paraca, peşin para ile. Para ile alâkalı ve paraya müteallik.
+#NÂKES: ناكس	f. Hasis olan, zelil, insaniyetsiz, alçak, denî.
+#NÂKIS: ناقس	Noksan, eksik. Tamam olmayan (Bak: Kâmil) Gr: Yalnız son harfi (Lam-ül fiili) harf-i illet olan kelime. سعى، عنى، سهو gibi. (Mat:Eksi, negatif).
+#NAKÎ: نقى	(Nâkiye: ناقيه) Temiz, pak, çok takvalı, temiz insan. Has undan yapılmış beyaz ekmek.
+#NAKÎB: نقيب	Vekil. Bir kavim veya kabilenin reisi veya vekili. Halkın hayırlısı. En eski derviş veya dede. Müfettiş.
+#NAKÎBE: نقيبه	Akıl. Nefs.
+#NAKİD: نقد	(Bak: Nakd.)
+#NÂKİL: ناقل	İleten, taşıyan, aktaran, nakleden, tercüme eden. İşittiğini anlatan.
+#NÂKİLE: ناقله	Nakleden * Cereyan geçiren.
+#NAKÎR: نقير	Bir insanın hemcins ve aslı * Gayet fakir * Bir nevi kara sinek * Ağzı dar olan küçük kab. * Hurma çekirdeğinin arkasındaki beyaz çukur * Kıymetsiz şey.
+#NÂKİS: ناكس	Bayağı, alçak, baş aşağı sarkan adam.
+#NÂKİS: ناكث	Bozan, çözen, üzen veya dağıtan. Rücû eden. Dönen.
+#NAKÎSE: نقيصه	Kusur, ayıp, eksiklik, kabahat, noksanlık, gıybet.
+#NAKÎZ(E): نقيضه	(Nakz.dan) Zıt, karşı, biribirine karşı zıt olan şey veya iş. Man: Bir şeyin, bir kaziyenin hükmüne, mânasına muhalif olan veya ondan başka kaziye. Bir şeyi ref'eden şey. Meselâ: "Her insan hayvandır. Bazı insan hayvan değildir". Kaziyeleri birbirinin nakizidir. Nakiz ile zıd beyninde fark vardır, nakizeyn, ne cem' olurlar ne de ma'dum. Zıddeyn: Cem' olmazlar, ikisi de bir arada olmazlar, ma'dum olurlar.
+#NÂKİZEYN: ناقضين	Karşılıklı iki zıt şey.. Aks-ün nakiz: (Bak: Aks.) Birbirine zıt olan iki şey.
+#NAKKAD: نقاد	(Bak: Nekkad) Nakd eden; paranın kalpını, sağlamını ayıran * Tenkidçi, bir şeyin iyisini kötüsünü ayıran.
+#NAKKAŞ: نقاش	Nakış yapan, duvar nakışları yapan usta. Süsleme san'atkârı.
+#NAKKAŞE: نقاشه	Nakış yapan kadın. Nakışçı.
+#NAKKAŞ-I EZELÎ: نقاشِ أزلى	Ezelî Nakkaş. Ezelî olup her şeyin nakşını yapan (ALLAH) (C.C.)
+#NAKL: نقل	Bir şeyi başka bir yere götürmek, taşımak yer değiştirmek. * Anlatmak, duyduğu bir şeyi başkasına hikâye etmek, rivâyet etmek * Bir dilden başka dile çevirmek, terceme etmek * Eski mest ve çizme * Yırtık elbiseyi yamamak.
+#NAKLEN: نقلاً	Nakil yoluyla. Anlatmak veya hikâye etmek suretiyle.
+#NAKL-İ SAHİH: نقلِ صحيح	Doğru, şüphesiz gelen haber nakli.
+#NAKLİYÂT: نقليات	Nakil işleri, taşıma işleri * Anlatılanlardan öğrenilenler * Nakiller.
+#NAKM: نقم «نقمه»	(Nakmet) İntikam, öc alma, Eza vererek cezalandırma.
+#NAKS: نقص	Eksiklik, noksan, kusur. (Bak: Nâkıs)
+#NAKS: نقس	Çan çalmak, çana vurmak.
+#NAKŞ: نقش	Bir şeyi çeşitli renklerle boyamak. Resim. Tezyin etmek * Bedene batmış dikeni çıkarmak * Bir şeyin esasını araştırmak * Yaymak. * Suda ıslanmış hurma.
+#NAKŞ-BEND: نقشبند	f. Kumaşların nakışlarını bağlayarak ipek tellerle tezgâhı hazırlayan. Nakış işleyen Ressam. Musavvir.
+#NAKŞ-BENDÎ: نقشبندى	f. Kalpte zikir yoluyla, tefekkür ile İlâhi sevgiyi, uyanıklılığı nakşa çalışan mânasiyle, Şeyh Bahâüddin Nakşbendî nâmındaki azîm bir velinin kurduğu ve en ziyade harfi zikre dayanan tarikata mensub olan.
+   (.. Bir mu'cize-i Kur'âniye daha şudur ki; nasıl bütün mu'cizât-ı Enbiyâ Kur'anın bir nakş-ı İ'câzını göstermiştir. Öyle de Kur'an bütün mu'cizatiyle bir mucize-i Ahmediye (A.S.M.) olur. Ve bütün mu'cizât-ı Ahmediye (A.S.M.) dahi Kur'ân'ın bir mu'cizesidir ki, Kur'ânın Cenab-ı Hakka karşı nisbetini gösterir. Ve o nisbetin zuhuriyle her bir kelimesi bir mu'cize olur. Çünkü o vakit bir tek kelime bir çekirdek gibi bir şecere-i hakâikı mânen tazammun edebilir. Hem merkez-i kalb gibi hakikat-ı uzmânın bütün âzasına münasebettar olabilir. Hem bir ilm-i muhite ve nihâyetsiz bir irâdeye istinad ettiği için, hurûfiyle hey'etiyle, vaziyetiyle, mevkiiyle hadsiz eşyaya bakabilir. S.)
+#NAKŞ-I KİLKÎ: نقشِ كلكى	Kalemle yapılan nakış.
+#NÂKUR: ناقور	(Sûr gibi) Üfürülecek boru.
+#NÂKUS: ناقوس	Kilisenin büyük çanı.
+#NAKZ: نقض	Bozmak. Çözmek. Kırmak. Bir sözleşmeyi yok saymak. * Kalın bir şeridi çözüp dağıtmak * Parmak ve âzada oynak yerleri. Kiriş. Palan, deri.
+#NAKZEN: نقضًا	Bozarak, hükmü bozulmuş olarak.
+#NAKZEYN: نقضين	İki zıt, zıtlar. Birbirine muhalif iki şey.
+#NAKZ-I AHD: نقضِ اهد	Anlaşma, muâhede hükümlerini bozmak. Verilen sözde durmamak. Nebz-i ahd da denir.
+#NA'L: نعل	Nal, ayağa giyilen tahta ayakkabı veya hayvanların ayağına çakılan demir.
+#NÂL(E): ناله	f. İnilti, figân. Kamış kalem. Kamış düdük.
+#NÂLÂN: نالان	f. İnleyen, sızlayan, figân eden.
+#NÂ-LÂYIK: نالايق	f. Lâyık olmayan.
+#NÂLEKÂR: نالهكار	f. İnleyen, figân eden, feryad eden.
+#NÂM: نام	f. İsim, ad, Lâkab. Ün. Şan. Vekillik. Adres.
+#NA'MÂ: نعمآء	Rahatlık, nimet. Minnet ve ihsan ve atiyye. İyi halde bulunmak.
+#NA-MA'DUD: نامعدود	f. Sayılmaz, çok. Sayısız. (Sutûr-u hâdisât-ı dehridir, âsâr-ı na-ma'dud.)
+#NA-MAĞLUB: نامغلوب	f. Yenilmez, mağlub edilmez.
+#NA-MAHDUT: نامحدود	f. Hudutsuz, sınırsız, sonsuz.
+#NA-MAHREM: نامحرم	f. Aralarında evlenmeğe mani olacak kadar yakınlık bulunmayan. Şer'an, evlenmeğe mani akrabalığı olmayan erkek veya kadın.
+#NÂ-MAHSÛR: نامحصور	f. Sonu olmayan, sınırlanmamış, sonsuz.
+#NÂ-MAKBÛL: نامقبول	f. Makbûle geçmez, kabul olmayan. Kabul edilmeyen.
+#NAMAZ: نماز	f. Duâ. * Zikir * Kur'ân * Kunut * Rükû' * Salât * Şükür * Tesbih * Secde * Hamd. (Bak: Salât.)
+#NAMAZGÂH: نمازگاه	Namaz kılınan yer. İbâdetgâh.
+#NÂMDÂR: نامدار	f. Ünlü, şöhretli, meşhur.
+#NÂME: نامه	f. Mektub. Risâle. Kitap.
+#NÂME-İ NÛR: نامهِٔ نور	Nûrun mektubu, Saâdet verici mânalar yazılı kağıt.
+#NÂ-ME'MÛL: نامأمول	f. Umulmadık, beklenmedik anda.
+#NÂ-MERD: نامرد	f. Korkak * İnsaniyetsiz, sözünde durmayan * Alçak, insanlık hislerinden habersiz.
+#NÂ-MEŞHÛD: نامشهود	f. Gözle görülmemiş, şâhit olunmamış.
+#NÂ-MEŞRÛ': نامشروع	f. Meşru olmayan, şeriat harici, Kanunsuz, uygunsuz. Günah olan şeyler.
+#NÂM-I MÜSTEAR: نامِ مستعار	Takma isim.
+#NÂMIK: نامق	Kâtib, yazıcı.
+#NAMIK KEMÂL: نامق كمال	(Mi: 1840-1888) Tekirdağ'lı olup İslâm mücahidlerindendir. Yeni Osmanlılık hareketine vatan mefhumunu sokmuş, "Firâkı, hapsi, nefyi, kadr-i nâmusumla gördüm hep" diye haklı olduğu davasının dâima müdafaa etmiştir. Ehl-i kemal bir zat olduğunu istikameti ve samimiyetinden anlaşılır. Hayatının sonlarına doğru Osmanlı İmparatorluğunun ve İslâm dünyasının kurtuluşunu "İttihad-ı İslâm"da görmüş ve bu uğurda gayret göstermiştir. Bu emelini yazdığı "Celâleddin Harzemşah, Salahaddin-i Eyyubi, Yavuz Sultan Selim ve Fâtih Sultan Mehmed" isimli eserlerinde ortaya koymuştur. Mezarı Bolayırdadır. N.Ş).
+#NÂMİ(YE): ناميه	Büyüyen, artan, üreme kuvveti olan. Nebat ve hayvandaki büyüyüp gelişme kuvveti. Farsçada: Namlı, şöhretli, ünlü.
+#NÂ-MURAD: نامراد	f. Mahrum kalan, muradına eremeyen.
+#NÂMÛS: ناموس	Irz, İffet, edeb, hayâ * Şeriat * Melâike * İrade-i İlâhiyenin tecellisi * Nizâm * Emniyet ve istikamet gibi faziletlerin muhassalası olan pek kıymetli haslet * Bir kimsenin mahrem, gizli esrarı olup işleri ve hallerinin içi yüzüne vakıf ve muttali kimseye denir. Veyahud hayırlara ait gizli hallerinin hâmil ve vakıfı olan. Bu mânada Cebrâil Aleyhisselâma ıtlak olunur. Sair melâikenin vakıf olmadıkları vahyin sırlarına vakıf ve mahrem olması cihetiyle ona namus-u ekber denilmiştir. Hâzık * Mahir * Av ve tuzak * Nemmam mânasiyle fitneci ve koğucu * birisinin hilesine siper ettiği şeye ve arslan yatağına da bu mâna verilmiştir. (Bak: Desâtir) (L.R).
+#NÂMUS-U MÜCESSEM: ناموسِ مجسم	Çok Nâmuslu olan.
+#NÂ-MÜSÂİD: نامساعد	f. Elverişsiz. Müsâid olmayan.
+#NÂ-MÜSTAİD: نامستعد	f. Müstaid olmayan. Olgunlaşma kabiliyeti olmayan. İstidatsız.
+#NÂ-MÜTENAHİ: نامتناهى	f. Sonsuz, ucu bucağı olmayan. Nihayetsiz.
+#NAMZED: نامزد	(Nâm-zed): f. İsteyen veya istenilen kimse. Sözlü. Nişanlı. Bir vazifeye, tayin edilmesini isteyen veya istenilen (Aday.)
+#NAN: نان	f. Ekmek.
+#NANKÖR: نانكور	Gördüğü iyiliği, unutan, nimeti inkâr eden. Nimetin şükrünü eda etmiyen, gafil.
+#NÂ-PÂK: ناپاك	f. Temiz olmayan, pis, kirli.
+#NÂ-PEYDA: ناپيدا	f. Görünmeyen, açıkta değil, belirsiz.
+#NÂ-PEZÎR: ناپزير	f. Olmaz, olamaz, kabul etmez.
+#NÂR: نار	Ateş. Cehennem. Bir meyve adı. Mc. Gadab-ı İlâhi. Yakıcı, azab verici her şey. Şer. Dalâlet. Sefâhat. (Cemi'i: Nîran, envar, niyere, niyâr.)
+#NA'RA: نعره	(C: Na'rat) Yüksek sesle uzun bağırma.
+#NARÂT: نعرات	(Bak: Na'ra)
+#NÂ-RESİDE: نارسيده	Yetişmemiş, körpe.
+#NÂ-REVA: ناروا	f. Yakışıksız reva olmayan. Münasib ve layık olmayan.
+#NARH: نرخ	(Aslı "Nirh"dir): Yiyecek maddelerine belediyenin koyduğu fiat.
+#NÂR-I BEYZA: نارِ بيضاء	"Akkor, beyaz ateş" mânasında olan bu tabir fizikte: 1800 derece kadar olan hararette erimeyen cismin sıcaklık hâli demektir * Bir meyve adı.
+#NAR-I HAYÂT: نارِ حيات	Canlıya lüzumlu bulunan sıcaklık. Vücudun harareti. (Bak: Hararet-i gariziyye.)
+#NÂRÎN: نارين	f. İnce, zayıf, nâzik. İç oda.
+#NARİYYE: ناريه	Nar ile alâkalı, nara mensub ve müteallik. Ateşten, yanıp tutuşur, patlar olan şey.
+#NA'S: نعس	Uykusu gelmek. Uyku bastırmak.
+#NÂS: ناس	f. İnsanlar. Farsçada: Nasân denir.
+#NASÂRA: نصارى	Hristiyanlar * Nasrâniler. Hz. İsâ (A.S.)'ya ilk önceleri Nâsıra Karyesindeki ahâli beraber bulunarak yardım ettiklerinden onlara "Nasâra" ismi verilmiştir.
+#NASAYİH: نصايخ	(Nasihat. c) Nasihatlar. Ögütler.
+#NÂ-SÂZ: ناساز	Münâsebetsiz.
+#NASB: نصب	Dikmek, bir rütbe alma, bir memurluğa tayin edilme. Gr: Arapçada ismin i'rabının mensub (üstün.) olması, ya'ni (E,A), diye okunuşu.
+#NASBETMEK: نصب ايتمك	Kelimenin son harfinin harekesini (E) diye okutmak. Tâyin etmek.
+#NASB-ÜL AYN: نصب العين	Göz dikilmesi. Bir şeye hırsla ve şiddetli arzu ile bakmak, göz dikmek.
+#NÂ-SEZÂ: ناسزا	f. Münasib olmayan, layık olmayan.
+#NASFET: نصفت	(Nasafet) İnsaf, haklılık. Bir şeyin yarısını almak. Hakkaniyet; İnsanları kanunların şumûlüne girmeyen hakları temin ve ifasına zorlayan fıtrî adâlet hissi.
+#NÂSIR: ناصر	Yardımcı, yardım eden, nusret veren. Resul-i Ekrem (A.S.M.)'ın bir ismi.
+#NÂSİ: ناسى	Unutan, nisyan eden.
+#NASİB: ناصب	Nasbeden, bir şeyi bir şeye diken. Gr: Harfi (E), üstün okutan.
+#NASİB: نصيب	Pay, hisse, kısmet.
+#NASİBE: ناصبه	Müfrit Haricilerden ve Emevilerden ve Hz. Ali (R.A.)'a çok muhalif olan zümrenin adı.
+#NASİBE: نصيبه	(c. Nasâib) Yollara dikilen işaret taşı. Bir yere dikilen.
+#NASÎH: ناصح	Nasihat veren, öğüt veren, İçi temiz adam.
+   (... Hastalık ise birden gözünü açtırır. Vücuduna ve cesedine der ki; "lâyemut değilsin, başıboş değilsin, bir vazifen var. Gururu bırak seni yaradanı düşün. Kabre gireceğini bil öyle hazırlan" İşte hastalık bu nokta-i nazardan hiç aldatmaz bir nâsih ve ikaz edici bir mürşiddir. Ondan şekva değil, belki bu cihette ona teşekkür etmek; eğer fazla ağır gelse sabır istemek gerektir. Lem).
+#NÂSİH: ناسخ	(Nesh.den) Battal eden, hükümsüz bırakan * Kitabın kopyasını çıkaran.
+#NASİHAT: نصيحت	İbret verici ders, tavsiye, ihtar, öğüt.
+#NASÎR: نصير	Nusret eden, zafer veren, yardımcı. Muîn.
+#NÂSİR: ناثر	Nesir yazan * Saçan, yayan.
+#NÂSİYE: ناصيه	Çehrenin gösterişi, alın, yüz.
+#NASİYYE: نصيه	Nass oluş. Kat'ilik şüphesizlik, kesinlik. (Bak: Nass).
+#NASL: نصل	Okun ucundaki sivri demir.
+#NASR: نصر	Yardım, üstünlük, yenme, galip kılmak * Yağmurun her yeri sulaması.
+#NASRÂNÎ: نصرانى	(Bak: Nasârâ.) Hristiyanlıkla alakalı ve ona mensub olan. Hristiyanlardan olan.
+#NASRÂNİYET: نصرانيت	Hıristiyanlık. (Nasrâniyet, ya intifa veya ıstıfa edip İslâmiyete karşı terk-i silâh edecektir. Nasraniyet, birkaç def'a yırtıldı, protestanlığa geldi. Protestanlık da yırtıldı, tevhide yaklaştı. Tekrar yırtılmağa hazırlanıyor, ya intıfa bulup sönecek veya hakiki Nasraniyetin esasını câmi' olan Hakaik-ı İslâmiyeyi karşısında görecek, teslim olacaktır.
+   İşte bu sırr-ı azîme Hz.. Peygamber (A.S.M.) işâret etmiştir ki; "Hz İsâ nâzil olup gelecek, ümmetinden olacak, şeriatımla amel edecektir". (Mek.).
+#NASREDDİN HOCA: نصر الدّين خواجه	(Mi: 1208-1284) Mizahlı, güldürücü sözleri ile meşhur bir zattır. Akşehir, Sivrihisar Medreselerinde okumuş, Selçuklular zamanında yaşamıştır.
+#NASS: نصّ	Kat'ilik, keskinlik, açıklık. Te'vile ihtimali olmayan söz veya delil. Kur'ân-ı Kerim veya Hadis-i Şerifde bir iş ve mes'ele hakkında olan açıklık ve bu şekilde açık kelâm ve Âyet. Akide. Bir haberi kimden aldığını söyleyerek, görüp haber verene kadar kaldırmak.
+   Bazılarınca istihraç ve izhar mânalarından me'huzdur. Bir şeyin belağ ve nihayetine denir. Bundan başka: Delil, haber, seyr-i şedid, ref', hüccet, bürhan, zuhur mânalarına da gelir.
+#NASS-I HADİS: نصِّ حديث	Hadisin açık, gerçek ifadesi. Muhtemeli olmayan sağlam mânaya delâlet eder lafız. Delil manasına olan "Nass-ül-fukaha" bundan alınmıştır.
+#NASSÎ: نصى	Nass'a ait ve mensûb. Her türlü şüphe ve tereddüdün ve tenkidin üstünde tutulacak şekilde olan keskinlik, kât'ililik açıklık. Bedâhet. Âyet ve hadisle doğruluğu sabit olan.
+#NAST: نصت	Sükût. Konuşurken dinlemek için susmak.
+#NASÛH: نصوح	Hâlis. Temiz. Kesin. Kat'i. Çok nasihat eden.
+#NÂSÛS: نصوص	(Bak: Nusûs.)
+#NÂSÛT: ناسوت	İnsanlık, insanlar ve onlarla alakalı şeyler. Âlem-i nâsut: İnsanlar âlemi ve dünya hayatı. Mahlûkiyet. Âlem-i lâhut'un zıddı.
+#NA'Ş: نعش	Kefene sarılıp tabuta konmuş ölü. Cansız vücud.
+#NÂ-ŞÂD: ناشاد	f. Sevinçli olmayan, mahzun, tasalı, kederli.
+#NÂŞÎ: ناشى	Neş'et eden, yeniden vücuda gelen, yetişen, yetişmiş. Delil, dolayı, ötürü, sebebiyle * Geceleyin meydana gelip zahir olan şey * Yetişmiş oğlan veya kız.
+#NÂŞİE: ناشئه	Delil, zuhur * Gündüz veya gecenin evvelki saatı. Uykudan sonra kalkmak hali ve uyanık olduğumuz hal.
+#NÂŞİR: ناشر	Neşreden, yayan. Bir müellifin eserini bastırıp çıkartan (Editör.)
+#NÂŞİTAT: ناشطات	Meleklerden bir tâife.
+#NÂŞİZE: ناشزه	Kocasına karşı üstünlük taslayan kadın * Kabarmış, şişmiş.
+#NA'T: نعت	Medih ve senâ ederek, vasıflarını göstererek bir şeyi anlatmak * Peygamberimiz Aleyhissalatü Vesselâmı medhederek, yazılan kaside.
+#NAT': نطع	Meşinden sofra bezi, yayılan döşek.
+#NATAKTE: نطقت	Söyledin (Mânasına karşısındakine hitaptır). Ve bi-l-hakki natakte: Hak ile söyledin, hakkı söyledin, Haksın, sâdıksın. (Zira o, لاَ اِلٰه اِلا اللّٰه der, dâva eder. Bütün sağ ve sol, yani mâzi ve müstakbel taraflarında saf tutan o nurani zâkirler, aynı kelimeyi tekrar ederek, icma' ederek manen "Sadakte ve bi-l-hakkı natakte" derler. Hangi vehmin haddi var ki, böyle hesapsız imzalarla te'yid edilen ve müddeaya parmak karıştırsın. Mek).
+#NÂ-TAMAM: ناتمام	f. Tamamlanmamış, bitmemiş, yarı kalmış.
+#NÂ-TEVAN: ناتوان	f. (Bak: Natûvan.)
+#NATH: نطح	Süsmek. Hayvanın başı ile saldırması.
+#NÂTIK: ناطق	Konuşan. Söz eden, söyleyen, beyan eden. İdrâk eden. Bildiren. Fikir ederek düşünen * Altın ve gümüş gibi olan mal.
+#NÂTIKA: ناطقه	Düşünüp söylemek hassası. Fesahat ve belağatla söyleme kuvveti, talâkat-i lisan, güzel konuşabilme kabiliyeti.
+#NÂTIR: ناطر	(Nâtûr) Bekçi. Bağ ve bostan bekçisi.
+#NATURA: ناطوره	Lât. Her canlının yapılış hususiyeti, bünye, yaratılış hali.
+#NÂ-TUVAN: ناتوان	(Natuvân): f. İktidarsız, zayıf, halsiz, kudretsiz.
+#NAY: ناى	Ney. Kamış düdük. (Bak: Ney)
+#NA'Y: نعى	Ölüm haberi getirmek.
+#NÂZ: ناز	f. Bir şeyi beğenmeyiş, şımarıklık. Beğendirmek maksadiyle kendini ağır satmak. Celb-i muhabbet için edilen nezâket ve letafet ve zarafet.
+#NAZÂİF: نظائف	(Nazif. c) Nazifler, nezâfetli, temiz kimseler.
+#NAZÂİR: نظائر	(Nazire. c) Nazireler. Benzerler, örnekler.
+#NAZAN: نازان	f. Nazlı. Nazdâr.
+#NAZAR: نظر	Göz atmak, mülahaza, düşünmek, bakmak, imrenerek bakmak, düşünce, yan bakış, kötü bakış. Bir türlü kabul etmek. Gözdeğmesi.
+#NAZAR-ENDÂZ: نظرأنداز	f. Göz atmak, gözatan, bakan, nazar eden.
+#NAZARGÂH: نظرگاه	f. Bakılan yer. Nazar edilen yer.
+#NAZAR-I ŞUHÛD: نظرِ شهود	Şâhidlerin, şehâdet edenlerin görmesi ve tetkikleri.
+#NAZARİ: نظرى	Nazara, görünüşe ait ve müteallik. Yalnız görüş halinde bulunan, tatbik edilmemiş halde olan bilgi.
+#NAZARİYYÂT: نظريات	(Nazariye. c) Görüşler. Düşünceler. Doğruluğu isbat edilmemiş ilmi görüşler.
+#NAZDÂR: نازدار	f. Nazlı. Şımarık
+   (İşte ubûdiyetin esası olan, acz ve fakr ve kusur ve naksını bilmek ve niyaz ile dergâh-ı Ulûhiyete karşı secde etmeğe bedel, naz ve fahr sûretinde gidenler; zerrecik kalbini arşa müsavi tutar, katre gibi makamını deniz gibi evliyanın makamatı ile iltibas eder; kendini o büyük makamata yakıştırmak ve o makamda kendini muhafaza etmek için tasannuata, tekellüfata, manasız hodfüruşluğa ve birçok müşkülâta düşer. Lem).
+#NAZENİN: نازنين	f. İnce, nazlı, zaıf, lâtif, hoş eda olan, nazlı yetişmiş, şımarık. Oynak. Nazik endamlı. * Mâhût.
+#NÂZIM: ناظم	Nizamlayan, nazmeden. Manzûme yazan, düzenleyen.
+#NÂZIR: ناظر	Nazar eden, bakan, idare eden, bir işin idaresine me'mur reis. Kabine azâlarından her biri. (Bir noktayı tam yerinde icadetmek için, bütün kâinatı icad edecek bir kudret-i gayr-ı mütenâhî lazımdır. Zira, şu kitab-ı kebir-i kainatın her bir harfinin, bâhusus zihayat herbir harfinin, herbir cümlesine müteveccih birer yüzü, nâzır birer gözü vardır. Mek).
+#NÂZIR: ناضر	Taze, tazeleşen.
+#NÂZİÂT: نازعات	Hz. Azrâil (A.S.)'ın avenesi olan bir taife melâike ki; şerli ve kötü ruhlu insanların canlarını şiddetle alırlar. * Nez'edenler. Çekip koparanlar..
+#NÂZİK: نازك	f. Nezâketli. Terbiyeli. Zarif. İnce, dayanıksız * Ehemmiyet verilmesi icap eden. Tehlikeli husus.
+#NÂZİKÂNE: نازكانه	f. Nazik kimseye yakışır şekilde, kibarlılıkla, terbiyelice.
+#NAZİK-EDÂ: نازكأدا	f. Nazik tavırlı, kibar.
+#NÂZİL: نازل	(Nüzul.dan) Nüzul eden, inen, yukardan aşağıya inen, bir yere konan. Bir yerde konaklıyan.
+#NÂZİLE: نازله	Belâ, sıkıntı * İnme, nüzul * Nezle hastalığı.
+#NAZÎR(E): نظيره	Bir şeye benzemek üzere yapılan şey, denk, eş, örnek benzeyen * Edb: Bir şairin manzumesine başka bir şair tarafından aynı vezin ve kâfiyede olmak üzere yapılan benzer.
+#NAZİRE: نظره	Mühlet vermek, te'hir etmek.
+#NAZM: نظم	Sıra, tertip; kâfiyeli, vezinli söz, şiir * Dizili olan şey. Kur'an âyetleri. * Ülker, top yıldızları.
+#NAZMEN: نظمًا	Nazım olarak, manzume halinde. Sıralı ve tertibli olarak.
+#NAZM-I CELÎL: نظمِ جليل	Pek büyük kıymetli nazm edilmiş güzel söz. Kur'an-ı Kerim'in bir vasfı * Celil olan Cenab-ı Hakkın nazmı.
+#NAZZAM: نظام	En çok nazmedici, en güzel nazmedici, en güzel tanzim eden.
+#NE: نه	f. Değil, yok (mânasına) nefi edâtıdır.
+#NEÂM: نعم	"Evet, olur" manasında cevap edâtıdır. * Pek iyi, aferin, manalardan tasdik ve tahsin kelimesidir. * At, deve, sığır, koyun gibi dört ayaklı hayvana da denir.
+#NEAMÂ': نعماء	Nimetler, ihsan atiyye. Rahatlık. Refah-ı hâle sebep olan şey.
+#NEBÂ': نبع	Kaynak olmak, pınardan su çıkmak, su akması * Akçaağaç.
+#NEBAH: نباح	(Nibâh, Nübâh.) Köpek havlaması * Yılan seslenişi * Keçi ve geyik inleyişi.
+#NEBÂLE: نباله	Okçuluk. Nebbâl de denir. Ok yapıp satan.
+#NEBÂLET: نبالة	Zekâ, fazilet ve neciblik sahibi olmak * Azim, büyüklük * İyi olmak.
+#NEBAT: نبات	(C: Nebâtât) Toprakta yetişen, biten her çeşit şey (Bitki.)
+#NEBÂTÎ: نباتى	Nebat cinsinden, nebata mensub ve nebata ait, yerden biten cinsten olan.
+#NEBE': نبأ	Haber. (Peygam.)
+#NEBEÂN: نبعان	Kaynayıp yerden çıkmak, pınar suyunun çıkışı. Fışkırmak. (Demek ki; Şu enharın nebe'anları âdi ve tabiî ve tesadüfi bir iş değildir, belki pek harika bir surette Fatır-ı zülcelâl onları hazine-i gaybdan akıttırıyor. S.)
+#NEBEVÎ: نبوى	Nebiye ait. Peygambere dâir ve müteallik. Peygamberle alâkalı.
+#NEBÎ: نبى	Haber getiren, Peygamber. Yeni bir kitap ve şeriatla bir ümmete gönderilen Zâta Resûl dendiği gibi Mürsel de denir. (Bak: Resül.)
+#NEBİ-Yİ EFHÂM: نبىِ افخام	En büyük, en kıymetli olan Hz. Peygamber (A.S.M.)
+#NEBİYYU-R RAHMET: نبى الرحمة	Bütün ALemler için Rahmete vesile olduğundan Peygamber Efendimiz için söylenmiş bir isimdir.
+#NEBİYYÜ-L HARAM: نبى الحرام	Resûl-i Ekrem (A.S.M.)'in bir ismi. (Mescid-i Haram Nebisi mealinde.)
+#NEBİYYÜ-T-TEVBE: نبى التوبه	Resûl-i Ekrem (A.S.M)'ın bir ismi. Ümmetinin tevbelerinin kabul edileceğini işâreten bu isim verilmiştir.
+#NEBL: نبل	Ok, ok hazırlamak.
+#NEBRÂS: نبارس	(Nibrâs): (c: Nebâris.) Süryânice. Kandil. Çıra. Lamba. Mc: Nur merkezi.
+#NEBS: نبث	Yeri kazıma, toprağı kazma * Eser, nişan.
+#NEBVE: نبوه	Uzaklaşmak * Ok hedefe varamamak * Bir yerin havasının mizaca uygun olmaması * Kılıncın vurulan şeye saplanmayıp geri sıçraması * Pek çirkin, kötü sûretten gözün kaçması.
+#NEBZ: نبز	Bir kimseyi ayıplamak. Kötü lâkabı takmak, istihzâ etmek * İhtiyarlık işareti belirmek.
+#NEBZE: نبذه	Az miktar, cüz'i, bir şeyin artığı.
+#NECÂBET: نجابت	Neciblik, temiz soyluluk. Huy temizliği.
+#NECAH: نجاح	Zafer bulmak. Murada ermek. İhtiyaçlarını temine muvaffak olmak.
+#NECÂİB: نجائب	(Necib. c) Şerefli, necib, asil, temiz kimseler.
+#NECÂSET: نجاست	Pislik, kazurat, murdarlık. (Bak: Habes)
+#NECÂSET-İ GALİZA: نجاستِ غليظه	Pisliği hakkında şer'î bir delil mevcut olup hilâfına başka bir delil bulunmayan necâsettir. (Bak: Necâset-i galize.) Lâşe gibi.
+#NECÂSET-İ GAYR-İ MER'İYE: نجاستِ غيرِ مرئيه	Câmid, bir hacmi olmayan veya bulaştığı yerde görülmeyen her hangi bir pis maddedir. Sidik gibi. Görünmez halde olan pisliktir.
+#NECÂSET-İ HAFİFE: نجاستِ خفيفه	Hanefi mezhebine göre pis olduğuna dair şerî bir delil mevcud olan şeydir. Diğer bir tabire göre murdar olmadığı rivayet edilen şeydir. Eti yenen hayvanların bevlleri gibi. Bedenin veya libasın veya elbisenin dörtte birinden az miktarı namaza mani olmaz.
+#NECÂSET-İ KALİLE: نجاستِ قليله	Câmid şeylerden ile miskalden, mayi ise el ayası sahasından geniş olan necâset, namaza manidir. Bu miktardan fazlası necâset-i galizadır.
+#NECÂSET-İ MER'İYE: نجاستِ مرئيه	Hacmi olan veya kuruduktan sonra görülen herhangi bir pis maddedir. Akmış kan gibi.
+#NECÂSETTEN TAHÂRET: نجاستدن طهارت	Pislikten temizlenmek. (Bak: Taharet.)
+#NECAŞÎ. (NÎCAŞÎ): نجاشى	Habeş Melikî olan "Eshame" nin lâkabıdır. Kamus Şârihinin dediğine göre, mutlaka bu isim "Habeş Meliklerinin has isimleridir."
+#NECÂT: نجات	Kurtuluş, selâmet. Hırs ve hased * Yüksek mekân * Ağaç budağı * Mantar.
+#NECCİNÂ: نجنا	Bizi kurtar, bize selâmet ver. Bizi hıfzeyle (mealinde dua.)
+#NECD: نجد	Açık ve işlek yol * Yüksek yer. Minder, döşeme gibi oturacak şeyler * Ağaçsız mekân * Hazık ve mahir kılavuz * Yiğitlik hali. Gamlılık, gussa, Hasma galip gelmek * Çok terlemek * Meme, (L.R).
+#NECDET: نجدة	Yiğitlik, şecaat, kahramanlık * Harp ve kıtal * Yeis, korku.
+#NECÎB: نجيب	Soyu ve nesli temiz, aslı kerim olan. Cömert. Asılzade. Güzel huylu ve ahlâklı.
+#NECİD: نجد	Kahraman, bahadır. * Arabistan'da bir memleket ismi. Münbit ve fitne ve nifak yeri olan memleket.
+#NECÎH: نجيح	Galip ve muzaffer. Sabırlı. Sağlam rey.
+#NECİS: نجس	Pis, murdar, şifa bulmaz dert. (bak: Habes.)
+#NECÎS: نجيث	Yavaş hareketli insan veya hayvan * Gizli olan şeyi halk içinde ifşa etmek * Gizlenen sır, nişan * Bir nevi yeşillik.
+#NECÎS-ÜL-AYN: نجيس العين	Pisliğin ta kendisi.
+#NECİY: نجى	Sırdaş, sır saklayan.
+#NECİYYA: نجيًا	(Münâcât.tan) Gizli yalvararak, gizli söyleyerek.
+#NECİYYU-LLÂH: نجى اللّه	Resûl-i Ekrem (A.S.M.)'in bir ismi. (Devamlı Cenâb-ı Hakka karşı teveccühle meşgul ve münacaatla ilâhi feyizlerle inşirah bulan, mealinde)
+#NECM: نجم	(Necim) Yıldız, ahter, kevkeb. Ülker yıldızına da denir. Ülker onbir yıldızdır, altısı görünür, gözü kuvvetli olan yedinciyi de görebilir (Peygamberimiz (A.S.M.) hepsini de görür idi) * Mahdut ve muayyen olan vakit * (Araplar vakti yıldızlarla tahdit ederlerdi). * kabak ve hıyar gibi yayvan nebat * Muayyen vakitte edâ olunan vazife. Vâsıl. Bünyad * Kur'an-ı Kerim. Ceste ceste, kısım kısım oluş. Kur'ân-ı Kerim'in her defa inzâl edildiği kısım.
+#NECM Ü HİLÂL: نجم و حلال	Ay yıldız.
+#NECMEDDÎN-İ KÜBRÂ: نجم الدينِ كبراى	(Mi: 540-618) İran Mutasavvıflarının en mühim şahsiyetlerindendir. Kübreviyye veya Zehebiyye ismi ile anılan tarikatın müessisi sayılır. İsmi; Ahmed bin Ömer Eb-ulCenab Necmeddin Kübrâ el-Hivaki el-Harezmi. Münazara ve mübaheseyi çok sevdiği ve her münazarada hasımlarını yendiği için kendisine "Ettâmmet-ül Kübrâ" lâkabı verilmiş, sonradan sadece "Kübrâ" denilmiştir. Moğolların Harzem'i istilâsında şehri terk etmiyerek, onlara karşı kahramanca çarpışarak şehid düşmüştür. (K.S).
+#NECMÎ: نجمى	Yıldıza dair ve müteallik, yıldızlarla alâkalı.
+#NECM-İ SÂKIB: نجمِ ثاقب	Karanlığı delerek geçen, parlak yıldız.
+#NECM-ÜD-DÎN: نجم الدين	İSimdir. Bizde daha çok Necmeddin şeklinde telâffuz olunur. Dinin, necmi, yıldızı mealindedir.
+#NECS: نجس	(Neces) Pis ve murdar olan, habes, Şer'an pis olup gözle görülen şey.
+#NECVÂ: نجوا	Gizli fısıltı. İki kişi arasında fısıldamak * Ağız koklamak * İki kişi arasındaki sır.
+#NEDÂ: ندى	Rutûbet, çiğ, nem.
+#NEDÂMET: ندامت	(Nedm.den) Pişmanlık, nedâmet etmek.
+#NEDRET: ندرت	Azlık, seyreklik, az bulunmak.
+#NEF': نفع	Fayda, yararlılık. Fls. Faydacı, çıkar, menfaat.
+#NEF Ü ZARAR: نفعِ ضرار	Kâr ve zarar.
+#NEFÂD: نفاد	(Nefed) Bitip tükenmek, yok olmak.
+#NEFASET: نفاست	Beğenilir olma, değerlilik, çok güzellik, pek iyilik. Nefis ve merğub olmak.
+#NEFC: نفج	Çıkmak, hurûc etmek.
+#NEFEÂN: نفعًا	Faydalı olarak.
+#NEFEÂN Lİ'L-UMUM: نفعًا للعموم	Herkes için faydalı oluş.
+#NEFER: نفر	Bir kişi, tek kişi. Asker, er (Bazılarınca insan cemaati, ona kadar olan adam topluluğuna denir. Üçten ona kadar olan kişilere "Reht" denir.)
+#NEFES: نفس	Soluk, üfürülen hava. Soluma, soluk verip almak * Uzun söz * Bolluk * Hased etmek * Edb: Bektaşi tekkelerinde okunan manzûm söz.
+#NEFFÂC: نفاج	Mütekebbir. Kendini beğenen. Mağrur. Şişkin.
+#NEFFÂS: نفاس	Sihir yapan, üfüren, üfürükçü.
+#NEFH: نفخ	Üflemek, şişmek, üfürük * kaba kuşluk vaktine varmak.
+#NEFHA: نفخه	Üfürmek. Üfürük * Şişmek. * Kabarık olan.
+#NEFHA: نفحه	Güzel koku. Rüzgarın hafif esişi.
+#NEFH-İ SÛR: نفخِ صور	İsrafil Aleyhisselâmın Kıyamet gününde "Sûr" denilen boruyu üflemesi. Kıyâmet kopması. (Bak: Acbüzzeneb.)
+#NEFÎ: نفى	(Bak: Nefy) Birisini kendi rızâsı olmadan, bir yerden başka bir yere nakletmek, sürmek. Gr: Bir şeyin olmadığını ifâde eden (olumsuzluk) edâtı Müsbetin zıddı, menfi olan. Bir şeyin yokluğunu veya olmadığını iddia.
+   (İşte küffarın ve ehl-i dalâletin bir hakikat-ı imâniyeyi inkâr ve nefyetmelerinde kuvvet yoktur. Çünkü, nefi sırriyle ittifakları kuvvetsizdir. Bin nefyediciler, bir tek hükmündedir. Meselâ: Bütün İstanbul ahalisi, Ramazanın başında Ayı görmediğinden nefyetse, iki şahidin isbâtiyle o cemm-i gafirin nefi ve ittifakı sukut eder. M.N).
+#NEF'Î: نفعى	Menfaat ile alâkalı, faydacı * Sihâm-ı kaza nâmındaki hicivli şiirleri ile meşhur Erzurum-Hasankaleli olup İstanbulda yaşamış bir şairin adıdır. 1634 de 4. Murad devrinde bir hicviyesinden dolayı boğdurulup denize atılmıştır.
+#NEFÎR: نفير	Cemaat, topluluk. Harp için seferber olan cemaat.
+#NEFÎS(E): نفيس	(Bak: Nefs) Pek beğenilen, pek güzel, pek iyi.
+#NEFİSPEREST: نفسپرست	Şeriat kanunlarına aykırı olarak, ahlâk kaidesini tanımadan nefsinin isteklerine uyan. Nefsine taparcasına düşkün olan.
+#NEFİS-PERVER: نفسپرور	f. Nefsini çok sevip besleyen, nefsi isteklerine çok düşkün.
+#NEF'İYYET: نفعيت	(Nef'i) (Fels) Faydacı, faydacılık.
+#NEFİZ: نفذ	(Nefeze) Okun geçmesi gibi içe geçmek, işlemek. Sözü geçer olmak.
+#NEFL: نفل	Sevab için yapılan ibadet. Emredilmemiş, farz veya vâcib olmadan yapılan ibâdet. Nâfile * Birisine ganimet malı veya atiyye, ihsan vermek * yemin etmek.
+#NEFRET: نفرت	Tiksinmek, ürküp kaçmak * Birisinin yakını ve akrabası.
+#NEFRÎN: نفرين	Lânet, beddua. Söğüp saymak. (Hassasiyet-i ilmiyenin tezâyüdüyle ve her günde otuz bin cenazeyi gösteren mevtin ikazâtiyle gaflet perdesi parçalanıyor. Ecnebilerin tağutlarıyla ve fünun-u tabiîyeleriyle dalâlete gidenlere ve onları körü körüne taklid edip ittiba' edenlere binler nefrin ve teessüfler. M.N).
+#NEFS: نفس	(Nefis) Can, kişi, kendi, öz varlık. Bir şeyin zatı olan, kendisi * Şehvet ve gadabın mebdei olan kuvve-i nefsâniye: Fıtrî meyl, bedenin hissî istekleri * Ruh, hayat, asıl * Maya * Hamiyet. (Evet, nefsini beğenen ve nefsine itimad eden bedbahttır. Nefsinin ayıbını gören, bahtiyardır. S.)
+#NEFS: نفث	Üfürmek, üflemek.
+#NEFSÂNÎ: نفسانى	Bedeni arzu ve isteklerle alâkalı. Zaruret olmadığı halde keyf için olan istek ve arzuya ait. Garaz ile ve kendine ait ve mensub.
+#NEFSÂNİYET: نفسانيت	Nefsini çok beğenmişlik *. Gizli düşmanlık, garez, kin.
+#NEFSÎ: نفسى	Nefis ile, kendisi ile alâkalı, şahsa ait, nefse dair ve müteallik.
+#NEFS-İ AMEL: نفسِ عمل	Amelin ta kendisi.
+#NEFS-İ EMMÂRE: نفسِ أماره	İnsanın çirkin ve şeytanın teşviklerine itirazsız ve mücahedesiz tâbi olması hali.
+   (Nefs-i emmârenin istibdad-ı rezilesinden selâmetimiz İslâmiyete istinad iledir. O kopmaz zincire yapışmak iledir. Ve haklı hürriyetten hakkiyle istifâde etmek imandan istimdat iledir.. Mek).
+#NEFS-İ HAYVANÎ: نفسِ حيوانى	Hayvanî istekler. Canlılardaki yaşama ve hareket kuvvetleri.
+#NEFS-İ İHBÂR: نفسِ اخبار	Tam haber. Haberin tam esası.
+#NEFS-İ LEVVÂME: نفسِ لوامه	(Bak: Nefs-i levvâme.)
+#NEFS-İ LEVVÂME: نفسِ لوانه	Kötülüğü işledikten sonra fenâlığını hatırlayarak insanı rahatsız eden, pişmanlık hali ve vicdan rahatsızlığı. İNsanın kendine ait kötülük ve günahını görüp fenalığını bilen ve hayra meyleden iradesi.
+#NEFS-İ MARDİYE: نفسِ مرضيه	(Marziyye): Kusurlarını bilen, kendisinden razı olunan nefis. Rabbinin indinde makbul.
+#NEFS-İ MÜLHEME: نفسِ ملهمه	Tas: Lüzumu halinde Cenab-ı Hak tarafından kendisine hakikatlar ilham edilen, tasaffi ve tekâmül etmiş nefis.
+#NEFS-İ MÜTMAİNNE: نفسِ مطمئنه	İyiliği kötülükten ayırt ettirerek insanlık vazifesini tanıttıran ve vicdanına rahatlık veren hal. İnsanı Allah'a yaklaştıran hal. Günaha meyleden kötü sıfatlardan temizlenmiş ve güzel ahlâk ile muttasıf olarak kurb-u İlâhiye itmi'nan ve istikrar kazanmış olan insan iradesi. Nefsin, Allah'ın emirleri altında sakin ve şehevata muâraza ederek ızdıraptan kurtulmuş olma hali.
+#NEFS-İ NÂTIKA: نفسِ ناطقه	Aklî ve naklî meselelerin münasebetlerini hissetmeğe ve anlamağa istidadı olan zâtî ve cevherî hassası. Zatında maddeden mücerred, fiilinde maddeye mukarin olan cevher, insan ruhu.
+#NEFSÎ NEFSÎ: نفسى نفسى	"Benim nefsim," "nefsim nefsim" mânasına yalnız kendini düşünmeği ve kendisiyle olan alâkayı ifade eden bir tabir.
+#NEFS-İ RÂDİYE: نفسِ راضيه	f. Rabbinden râzı ve hoşnud olanın nefsi.
+#NEFS-ÜL-EMİR: نفس الأمر	Hakikatın kendisi. İşin hakikatı.
+#NEFT: نفط	Neft yağı.
+#NEFY: نفى	(Bak: Nefi.) Sürgün etmek.
+#NEFY EDÂTI: نفى أداتى	Arabçada "Lâ, Farsçada, "Nâ" gibi "Olumsuzluk" bildiren edât.
+#NEHA: نها	Pek akıllı adam * İhtiyacı terkeylemek. (Güya kendi nefsi cihetinden menedilmiş demektir).
+#NEHÂR: نهار	Gündüz. Gün. Yevm.
+#NEHÂR-I EBYAZ: نهارِ أبيض	Gündüzün, beyazlığı, gündüze benzeyen beyazlık. Beyazlığın parlaklığı.
+#NEHÂR-I ÖRFÎ: نهارِ عرفى	Güneşin tulûundan gurubuna - doğuşundan batışına - kadar olan zaman.
+#NEHÂR-I ŞER'Î: نهارِ شرعى	Fecr-i sadıktan güneşin batışına kadar olan müddet.
+#NEHB: نهب	Yağma, yağmacıılık. Çapul * At oynatmak, koşturmak * Kahr ile bir kişinin malını elinden almak.
+#NEHEM: نهم	(Nehim, Menhum) Aç gözlü oluş. Şikemperver olmak, doymak bilmemek. Bir şeye çok düşkün, şehvetli, haris.
+#NEHİRE: نخره	Çürümüş ufalanmış rüzgarla savrulur, yahud delik deşik, göz göz olmuş. Rüzgâr esdikçe ses verir kemik, çürümüş kemik. (Nâhir de denir).
+#NEHİY: نهى	Yasak etmek. Menetmek. Gr: Emrin menfi şekli.
+#NEHK: نهق	Eşek bağırışı.
+#NEHMET: نهمت	Himmet, maksat, yüksek himmet. Harislik. Şehvet.
+#NEHR: نهر	Çay, ırmak * Vüs'at, bolluk. Genişlik.
+#NEHR-ÜS-SEMÂ: نهر السماء	Samanyolu. Kehkeşan.
+#NEHÜSET: نحوست	(Bak: Nühûset.)
+#NEHVÂ: نحوا	Bir şey kasdetmek. Bir şey söylemeği istemek * Bir şey yapmağa evvelden hazırlanmak.
+#NEHY-İ AN-İL-MÜNKER: نهىِ عن المنكر	Allah'ın haram kıldığı şeyleri işlemekten men' etmek, haram işleri yaptırmamak ve buna çalışmak.
+#NEHZ: نهض	Ayağa kalkmak, deprenip kalkmak.
+#NEKAHET: نقاهت	Hastalıktan yeni kalkıp henüz iyileşmiş, iyiliğe yüz tutmuş olmak hali. Hastalıkla sıhhat arasındaki hal * Fehmetmek, anlamak, bilmek * Seri' intikal etmek. Çok çabuk anlayış.
+#NEKAİS: نقائس	(Nakise. c) Nakiseler. Noksanlar.
+#NEKÂİZ: نقائض	(Nakize. c) Nakizeler. Birbirine zıd şeyler.
+#NEKÂL: نكال	Şiddetli azab. İşkence ve ukubet * İbret.
+#NEKAM: نقام	(A, uzun okunur.) Bir kimseyi kötü bir fiilinden dolayı şiddetle cezalandırmak. İntikam almak.
+#NEKÂYÂT: نكايات	Çarklar * Vakitler.
+#NEKHET: نكهة	(Bak: Nükhet.)
+#NEKÎR: نكير	Bilinmemiş olan. Muayyen olmayan * Mezarda iki sual meleğinden birisinin adı. Diğerinin ki, münkerdir.
+#NEKKAD: نقاد	Bir şeyin iyisini, kötüsünü seçen kimse. Paranın sağlamını kalpından ayıran.
+#NEKMET: نقمه	(Bak: Nikmet.)
+#NEKR: نكر	Zeki, akıllı kimse. Pek zeyrek olan * Düha, fetânet.
+#NEKRE: نكره	Belirsiz olan * Çıban ve yaradan çıkan kan ve irin. * Garip ve gülünç fıkralar * Hoşsohbet ve hazır cevap kimse. Gr: Belirtilmemiş isim, neye delâlet ettiği belli olmayan (Harf-i tarifsiz) isim.
+#NEKRE-İ MEVSÛLE: نكرهِٔ موصوله	İki kelime veya mânayı biribirine bağlayan kelimedir.
+#NEKRE-İ TAMME: نكرهِٔ تامه	Mübhem mâna ifade eden kelime. (Bak: Mevsûl.)
+#NEKS: نكث	Sözünden dönmek, bozmak. Çözmek * Üzmek * Dağıtmak * Münhal ve muhtel olmak.
+#NEKS: نكص	Çok çekinmek, kaçınmak.
+#NEKS: نكس	Aynı hastalığın geri gelmesi. (Bak: Nüks.)
+#NEKŞ: نكش	Kuyunun çamurunu temizlemek * Bir şeyi bitirmek. Bir işden fâriğ olmak * Bir şey üzerine gelip toplanmak.
+#NEKÜS: نكس	(Nekis). (Neküs) Baş aşağı etmek.
+#NEM: نم	f. Rütübet, az yaşlık. Hafif ıslaklık.
+#NEMÂ: نما	Gelişme, büyüme, uzamak, artmak, çoğalmak, üremek. Fâiz.
+#NEMÂRIK: نمارق	(Nemraka. c) Yastıklar.
+#NE-MİDÂNEM: نميدانم	Bilmiyorum (olur.)
+#NEMÎDÂNEM: نميدانم	(Bak: Ne).
+#NEMÎM: نميم	Fısıltı, koğuculuk, koğucu. Nemmamlık etmek.
+#NEMİME: نميمه	Söz götürme. Bir kimse aleyhindeki sözleri ifsad maksadiyle kendisine eriştirmek.
+#NEML: نمل	Karınca.
+#NEMLE: نمله	Bir tek karınca.
+#NEMMAM: نمام	Koğuculuk ve nemimecilik eden.
+#NEMRUD: نمرود	Zâlim ve gaddâr olarak tanınmış ve Allah'a karşı kibir ve isyan ile büyüklük taslamış bir kralın ismidir. Milâddan evvel 2640 yılında yaşadığı sanılmaktadır. Peygamber İbrahim Aleyhisselâm zamanında yaşamış ve onu ateşe atarak yakmak istemiş, mu'cize ile İbrahim Aleyhiselâm ateşten kurtulmuştur.
+#NERDBÂN: نردبان	f. Merdiven. Yukarıya, yükseğe çıkmak için basamaklı yol. Mıs'âd.
+#NERGİS: نرگس	(Nerges, Nercis) İri papatya biçiminde ortası yeşil veya sarı, yaprakları gri ve sarı bir çiçek. Suyu uyuşturucudur. Mahmur bakışı andırır. Mc: Güzelin gözü.
+#NERM: نرم	(Nermi, Nermin) f. Yumuşak.
+#NESÂİ: نسائ	(bak: Kütüp.)
+#NESÂİC: نسائج	(Nesc. c) Etten yapılan, deriden hasıl olan nescler (dokular) (Bak: Nesc.)
+#NESÂİH: نسايح	(Nesâyih) (Nasihat. c) Nasihatlar, öğütler.
+#NESÂR: نسار	(C: Nüsür, ensür) Bir kuş adı. Gerges de denir.
+#NESC: نسج	(Nesic) Dokunuş, dokuma * Canlı mahlûklardaki hücrelerin, Allah'ın (C.C.) kudretiyle ve kanunu dairesinde yanyana gelip birleşerek uzuvların yapılışı. Meselâ: Hayvanlarda deri, kemik, et vesâir kısımların yapılışı gibi.
+#NESCÎ: نسجى	Nesc ile alâkalı, nesce dair ve müteallik.
+#NESCOLMAK: نسج اولمق	Dokunmak, örülmek, örülü hale gelmek, kumaş dokunması, bez dokunması. Canlıların vücudundaki nescolunmak gibi.
+#NESEB: نسب	Sülâle, hısımlık, karabet, soy. Baba soyu, atalar zinciri * Vuslat.
+#NESEBEN: نسبًا	Soyca, sülalece, soy bakımından.
+#NESEL: نسل	Soluk, ruh, nefis, hayat ve rahatı mucib halet, Rüzgârın lâtif hoş esmesi.
+#NESEM: نسم	Soluk, ruh, nefis, hayat ve rahatı mûcib hâlet * rüzgarın latif, hoş esmesi.
+#NESH: نسخ	Ist: Şer'î bir hükmü yine şer'î bir emirle kaldırmaktır * (İtikada ait olan ve zamanla değişmeyen hükümlerde nesih olmaz; bunlar sabit birer hakikattırlar). Bir şeyin aynını kopya etmek, aynını çoğaltmak * İptal etmek, hükümsüz bırakmak, değiştirmek * Nakletmek, kaldırmak, bir şeyi zâil kılmak, güneşin gölgeyi giderdiği gibi.
+#NESHİ: نسخى	Nesihle alakalı, neshe ait ve müteallik. Bir nevi yazı.
+#NESİ: نسى	Unutkan. Unutulan. Unutulmuş olmak.
+#NESÎB: نسيب	Asil kadının vasfı. Edb: Kasidenin âşıkâne olan mukaddemesi.
+#NESÎE: نسيئه	Veresiye almak. Satın alınan şeyin bedelini vermeyip sonraya bırakmak.
+#NESÎKE: نسيكه	Hak yoluna kesilen kurban * Altın veya gümüş külçesi. (Bak: Akika.)
+#NESÎM: نسيم	Hoşa giden, hafif ve lâtif esen rüzgar. Hava-i nesim: (Bak: Hevâ-i nesîm)
+#NESL: نسل	Soy, sop. Zürriyet, döl, kuşak * Halk * Çocuk hâsıl etmek * Kıl yolmak * Mumsuz, süzme bal.
+#NESNE: نسنه	Şey, herhangi bir şey.
+#NESR: نثر	(Nesir) Çoğaltmak, saçmak, yaymak * Manzum olmayan söz veya yazı.
+#NESR: نسر	Akbaba, kartal * Nuh kavminin putlarından birisinin ismi * Yarayı deşmek * Kuşun eti didiklemesi * Birinin aleyhinde konuşmak. * Cenupta bir parlak yıldız. Buna Nesr-ül Vâki' denir. Garpteki yıldıza ise; Nesr-üt-Tâir denir. * Atın tırnağının içi veya tırnağın üstündeki et.
+#NESREN: نثرًا	Nesir olarak, manzum olmadan yazılan yazı * Çoğaltmak sûretiyle.
+#NESSAC: نساج	Dokuyucu, dokuyan, çuhacı.
+#NESSÂR: نثار	Dağıtan, saçan, neşreden * Parlatan.
+#NESTAİNU: نستعين	"Biz senden yardım, inâyet dileriz, istiâne ederiz * mealinde duâ.
+#NEŞÂİD: نشائد	(Neşide. c) Meşhûr kaside ve beyitler, mısralar.
+#NEŞAT: نشاط	Sevinç, şen ve şâd ve hoşdil olmak, sürur, keyf * Bir iş işlemek, Çalışmak.
+#NEŞD: نشد	(Nişdan) Zâyî olan şeyi aramak * Bir şeyi gereği gibi bilmek.
+#NEŞ'E: نشئه	Gönül açıklığı, sevinç * Yeniden meydana gelmek, yüksek olmak. Yeniden olan şey * Yiğit olmak.
+#NE-ŞEBEM: نهشبم	f. Ben karanlık gece gibi nursuz değilim. (meâlinde.)
+#NEŞ'E-İ UHRÂ: نشئهِٔ اخراى	Ölümden sonra mahşerde yeniden dirilmek. Buna "Neş'e-i sâniye" de denir.
+#NEŞ'E-İ ÛLÂ: نشئهِٔ اولى	İlk hayat, ruhun bedene girmesi. Dünyaya gelmek.
+#NEŞ'E-İ ULYÂ: نشئهِٔ عليا	Âhiretteki yüksek dereceli hayat, âhiret hayatı, (... Peygamber (A.S.M.)'in emrettiği gibi, "Neş'e-i ûlâyı gören adam, neş'e-i uhrayı inkâr edebilir mi"? Çünkü ikinci teşekkül, yani ikinci yapılış birinci teşekkülden daha kolaydır. İ.İ). (Bak: Taaccüb)
+#NEŞ'ET: نشئت	Meydana gelmek, vücuda gelmek. Büyüyüp kat ve kamet sahibi olmak, yetişmek, ileri gelmek. Çıkmak. Kaynak olmak.
+#NEŞ'E-Yİ UHRÂ: نشئهِٔ اخرى	Diğer diriliş. Öbür gelir. Âhiret.
+#NEŞ'E-Yİ ÛLÂ: نشئهِٔ اولٰى	İlk yaratılış. Evvelki neş'et. Dünyâ hayatı.
+#NEŞF: نشف	İçmek, suyu emerek içmek * Sızmak. Sünger gibi sızmak.
+#NEŞİDE: نشيده	Meşhûr manzûme veya beyit. Manzûme. Şiir * Yüksek sesle okunan şiir.
+#NEŞİR: نشير	Dağıtma, yayma, herkese duyurmak.
+#NEŞÎT: نشيط	Neş'eli, sevinçli, şenlikli. Faal.
+#NEŞR: نشر	Neşretmek, yaymak, bir haberi fâşetmek, şâyi kılmak * Başıboş cemaat * Bulutlu günde yel esmek * İzhar etmek * Katetmek * Mecnun veya hastaya duâ yazmak veya okumak.
+#NEŞREN: نشراً	Yayılmak suretiyle, neşir yoluyla, yazarak, dağıtarak.
+#NEŞR-İ SUHÛF: نشرِ صحف	Sahifelerin neşri * Haşirde, insanların hesab görülmek için dirildiklerinde amel defterlerinin meydana çıkarılıp herkesin amelenin belli oluşu.
+#NEŞRİYÂT: نشريات	Gazete, kitap, radyo ve sair vasıtalarla neşrolunmuş, yayılmış şeyler.
+#NEŞT: نشط	İpi bağlamak.
+#NEŞTER: نشتر	Ameliyat bıçağı. Hekim bıçağı.
+#NEŞÛR: نشور	Ziyadesiyle neşreden. Fazla yayan. Dağıtan.
+#NEŞV: نشو	f. Canlıların büyümesi, yetişmesi, boy atması * Yeniden hayata gelmek.
+#NEŞV Ü NEMÂ: نشوونما	Büyümek ve gelişmek.
+#NEŞV Ü NEMÂ: نشو و نما	Büyümek ve yetişmek.
+#NEŞVE: نشوه	(Nişve, nüşve) Sevinç, keyf * Büyümek ve yetişmek * Koklamak. Rayiha. Bir şeyi tekrarlamak. Mest ve sarhoş olmak. * İyice duyup vâkıf olmak.
+#NETÂİC: نتائج	(Netâyic) (Netice. c) Neticeler.
+#NETİCE: نتيجه	Son, gaye. Semere, hülâsa * Döl, evlâd.
+#NETİCE-İ HİLKAT: نتيجهِٔ خلقت	Yaratılışın sonu, gayesi. Yaratılmanın neticesi.
+#NETÎCE-İ MÂKÛSE: نبيجهِٔ معكوسه	Aksi netice, ters netice.
+#NETN: نتن	Fenâ kokmak; kötü, kerih koku.
+#NEÛZÜ: نعوذ	"Sığınırız" Mealinde fi'il.
+#NEÛZÜ-BİLLÂH: نعوذ باللّه	"Allah'a sığınırız, Allah korusun".
+#NEV: نو	f, Yeni, tâze, cedid.
+#NEV': نوع	Çeşit, sınıf, cins. Taleb etmek, meyletmek, eğilmek, iki yana sallanmak.
+#NEVÂ: نوا	f. Âhenk, ses, güzel, sadâ, nağme, avaz. Musikîde bir makam ismi * İntizamlı hal * Azık, zâhire, rızık.
+#NEVÂBİT: نوابت	(Nabite. c) Nebatlar. Bitkiler * imar ve ihdas * dünya ahvalinden habersiz. Taze, genç kimse.
+#NEVÂDİR: نوادر	Az olanlar, nadirler.
+#NEVÂFİL: نوافل	(Nâfile. c) Farz ve vâcib olandan başka ibâdetler, nâfile (yani sevab için kılınan) namaz veya tutulan oruçlar.
+#NEVAHİ: نواهى	(Nehy.den) Yasak edilmiş şeyler. Allah (C.C.) tarafından menedilmiş olanlar.
+#NEVAHÎ: نواحى	(Nahiye. c) Taraflar, yanlar, nahiyeler.
+#NEVAHÎ-İ MEKKE: نواحئِ مكه	Mekke civarı. Mekkenin yakınları, nahiyeleri.
+#NEVAİB: نوائب	(Naibe. c) Musibetler, kazalar, belâlar.
+#NEVÂİB-İ EYYAM: نوائبِ أيام	Günlerin belâları.
+#NEVAKIS: نواقص	(Noksan. c) Eksiklikler.
+#NEVAL(E): نواله	Bahşiş, kısmet, tâli'; nasib yiyecek içecek.
+#NEVÂMÎS: نواميس	(Nâmus. c) Nâmuslar, kanunlar, şeriatlar. (Bak: Desâtir.)
+#NEV'AN: نوعًا	Cins bakımından, çeşitce. Biraz.
+#NEVAT: نواة	Çekirdek, hurma çekirdeği * Yirmi veya on adet. Bir veya on okka altın. Beş dirhem altın * Düşman.
+#NEVÂ-Yİ NEY: نواىِ نى	Ney sesi.
+#NEVÂZ: نواز	f. Okşayıcı, taltif edici iyi edici. (Bak: Nüvaz.)
+#NEVÂZIL: نوازل	Nezleler * Hâdiseler. Belâlar.
+#NEVÂZİŞ: نوازش	(Nüvaziş) f. Okşayış, iltifat.
+#NEVBET: نوبت	Nöbet, sıra. Sıra ile görülen iş.
+#NEVCİVAN: نوجوان	f. Genç, delikanlı.
+#NEVCİVANİ: نوجوانى	Gençlik, delikanlılık.
+#NEVEYÂT: نويات	(Nevâ) Nüveler, çekirdekler.
+#NEVHA: نوحه	Ölüye sesle ağlamak * Nağme ile güvercin ötmesi.
+#NEVHAT: نوخط	Sakalı yeni çıkmış genç.
+#NEV'İ: نوعى	Nev'e ait ve müteallik, çeşit ile alâkalı.
+#NEV-İ BEŞER: نوعِ بشر	İnsanlar, beşer nev'i.
+#NEV-İ ŞAHSINA MÜNHASIR: نوعى شخصڭه منحصر	Sadece şahsına benzer çeşit, başka benzeri olmayan. Eşi bulunmaz olan.
+#NEVÎD-İ VASL: نويدِ وصل	Kavuşma müjdesi.
+#NEVM: نوم	Uyku, Rüya. Uyumak * Sönmek. Sükûn. Sükün ve itmi'nan bulmak.
+#NEVMİ: نومى	Uyku ile alâkalı, uykuya ait ve nevme müteallik.
+#NEVMÎD: نوميد	f. Ümitsiz, me'yus, mükedder, cesareti kırılmış.
+#NEVMÎDÂNE: نوميدانه	f. Ümitsizce, kederli ve ümitsiz olarak.
+#NEVMÎDÎ: نوميدى	Ümidsizlik, cesaret kırıklığı.
+#NEVNİHAL: نونهال	f. Taze fidan, yeni filiz.
+#NEVRES: نورس	(Nevreside, Nevreste) f. Yeni yetişmiş, yeni yetişen, yeni biten., Genç, taze.
+#NEV-RESİDE: نَوْرَسيده	Yeni yetişmiş, genç.
+#NEVROZ: نوروز	Fr: Tıb: Sinir sistemi bozukluğu, Sinirlilik hastalığı.
+#NEVRÛZ: نوروز	f. Baharın ilk günü sayılan, güneşin Hamel (Kuzu) Burcuna girdiği 22 Marta rastlayan gün. Bu tarihte gece ve gündüz müsâvi olur. İranlıların yılbaşısı.
+#NEVRÛZİYE: نوروزيه	Nevruz gününe ait olan. Husûsan o gün için yazılan, söylenen manzûme.
+#NEVŞ: نوش	Bir şeyi el uzatıp almak ve istemek * Yürümek * Sür'atle deprenip kalkmak * Alıp yemek. Yenilmek. Tenâvül.
+#NEVŞE: نوشه	f. Genç hükümdar * Yeni damat. (Bak: Nûşe)
+#NEVVAH: نواح	Ağlayan, çığlık koparan.
+#NEVVAR(E): نواره	Nurlu, aydın. Aydınlık.
+#NEVZAD: نوزاد	f. Yeni doğmuş, çocuk.
+#NEV-ZÂD: نوزاد	Yeni doğmuş.
+#NEV-ZUHÛR: نوظهور	f. Yeni çıkma. Moda.
+#NEY: نى	(Bak: Nay) Kamıştan yapılan damaksız düdük. Kamış kalem. Mc: Kâmil insan. f: Yokluk.
+#NEYT: نيط	Cenâze. Ölüm * Duâda tazarru' etmek. Tıb: Kalbin asılı olduğu damar.
+#NEYYİF: نيف	Küsûr. Ziyade. Artık. Yakın. Fazla. İhsan.
+#NEYYİR: نير	(Nur. dan) Nurlu, parlak, ışıklı cisim. Yıldız. Cisim halindeki nur.
+#NEYYİRÂT: نيرات	(Neyyir.c) Nurlular, nur saçanlar.
+#NEZ': نزء	Halkı birbirine düşürmek, ifsâd, bozmak.
+#NEZ': نزع	Çekip koparmak, ayırmak * Can çekişmek * Çekip almak. Kuyudan kovayı çekip çıkarmak * Saymak.
+#NEZÂFET: نظافت	Temizlik, paklık. Pakizelik.
+#NEZÂHET: نزاهت	Ahlâk temizliği, temizlik.
+#NEZÂİR: نظائر	(Nâzire. c) Nazireler, benzerler, emsâl olan zevât.
+#NEZÂKET: نزاكت	Naziklik, incelik, zariflik. Kaba olmamak. Edeb, terbiye.
+#NEZARET: نظارت	(Nezâre) (Nazardan) Bakmak, seyir, bakış. Nâzırlık etmek. Göz etmek * Tenezzüh * Reislik.
+#NEZARET: نضارت	(Nedâret) Tazelik. Parlaklık. Letâfet.
+#NEZD: نزد	f. Yan. Yakın. Karib. Göre, nazarında, fikrince. Arapçadaki "İnd" mânasınadır.
+#NEZF: نزف	Kuyunun suyunu tamamen boşaltmak. Aklı gitme, sarhoş olmak, zevale gitmek.
+#NEZĞ: نزغ	İfsad etmek, halk içine fitne ve fesad bırakmak. Vesvese.
+#NEZH, (NEZİH): نزه، نزيه	Nezihlik, temizlik, saflık. Hiçbir kötü hareketi olmamak. Kerim, pak, pakize.
+#NEZİHÂNE: نزيهانه	f. Temizce, iyice, güzelce.
+#NEZİL: نزيل	Misafir. İnen. Konan.
+#NEZİR: نذير	(Nezr.den) Bir iş için korkulacak bir şey söyleyip gözdağı vermek. İlerdeki hesap için korkutmak. "Beşir"in zıddıdır * Peygamberimiz Aleyhissalâtu Vesselâmın bir vasfı olup Allaha (C.C.) inanıp itaat etmeyenlere cehennemden haber verdiği için "nezir" denmiştir.
+#NEZİRE: نذيره	Nezredilmiş olan şey, adak.
+#NEZR: نذر	Adak adamak. Fık: Cenab-ı Hakka ta'zim için mübah bir fiilin yapılmasını deruhde etmek, öyle bir işin yapılmasını kendi nefsine vacib kılmaktır.
+#NEZZÂM: نظام	Nizâm veren, düzenleyen, tertipleyen.
+#NEZZÂRE: نظاره	Seyirci, seyreden, bakan, nezaret eden, müfettiş, mürakabe ve kontrol eden. Vekillik eden.
+#NIKK: نق	Kurbağa sesi.
+#NIKMET: نقمة	(Bak: Nikmet)
+#NISF: نصف	Yarım, yarı.
+#NISFET: نصفت	(Bak: Nasfet)
+#NISF-I KUTR: نضفِ قطر	f. Dairenin merkezinden geçen ve onu iki müsâvi kısma ayıran doğru çizginin yarısı. (Yarı çap).
+#NISF-ÜL-LEYL: نصف الليل	Gece yarısı.
+#NISF-ÜN-NEHAR: نصف النهار	Günün yarısı, öğle vakti, zeval hattı, zeval çizgisi. Meridyen.
+#Nİ: نه	f. (Bak: Ne, na) Nefi edatı.
+#NİÂM: نعام	(Nî'met. c) İyilikler, yiyecekler, nî'metler * Hidâyetler.
+#NİÂM-I ESÂSİYE: نعمِ أساسيه	Esas ni'metler; en lüzumlu maddeler, ve ya îman, din gibi şeyler. (Birinci yaradılış ve ebediyet, ikinci yaradılış ve ebedîyet)
+#NİBAL: نبال	(Nebl. c) Oklar.
+#NİBRAS: نبراس	(Süryânice) Lâmba, çıra.
+#NİCÂD: نجاد	Kılıç bağı.
+#NİDÂ': نداء	Seslenmek, çağırmak, haykırmak, bağırmak.
+#NİDÂL: نضال	(Nizâl) Özür beyan ederek bir zararı def etmek.
+#NİDD: ند	Aynı, eş. Benzer, denk.
+#NİFAK: نفاق	Müslüman gibi görünüp kâfir olmak. İki yüzlülük. Bozuşukluk, ara açılmak * Dinde riyâ etmek * İhtiyaca sarfolunacak şeyler.
+#NİFÂS: نفاس	Yeni doğurmuş kadının hali. Lohusalık. Böyle bir kadına "Nüfesâ" da denir. Hanefi Mezhebine göre bu hal kırk gün devam eder.
+#NİGÂH: نگاه	(Nigeh) f. Bakmak, nazar etmek. Bakış.
+#NİGÂR: نگار	f. Güzel yüzlü sevgili * Nakış, Resim. Nakşeden.
+#NİGEHBÂN: نگاهبان	f. Gözcü, gözetici, bekçi.
+#NİGERAN: نگاران	f. Bakıveren, bakıcı.
+#NİH: نه	f. (Nihâden: "Koymak" mastarından emir kökü) "Koy" mânasına * Memleket, şehir, belde.
+#NİHÂD: نهاد	f. Huy, tabiat, hilkat, bünye, yaratılış.
+#NİHÂDE: نهاده	f. Konmuş, konulmuş.
+#NİHÂİ: نهائى	(Nihâiye) Sona ait, son ile alâkalı, sonuncu.
+#NİHÂL: نهال	f. Taze, düzgün. Fidan, sürgün.
+#NİHÂN: نهان	f. Gizli, saklı, bulunmayan. Mevcut olmayan, sır.
+#NİHÂNÎ: نهانى	f. Gizlilik, saklılık.
+#NİHÂVEND: نهاوند	İran'ın batı tarafından meşhur bir şehir adı. Musîkide bir makam.
+#NİHÂYET: نهايت	Son, uç, son derece. Çok.
+#NİHÂYET-PEZÎR: نهايتپزير	Son bulan. Nihâyet bulur olan.
+#NİHLE: نحله	Cenab-ı Hakkın ihsanı. Atıyye. * Millet. * Yol. Tarik * Diyânet. Mezheb.
+#NÎK: نيك	f. İyi, güzel, hoş.
+#NÎK Ü BED: نيك و بد	İyi ve kötü.
+#NİKAB: نقاب	Yüz ortüsü, peçe, perde,
+#NİKÂH: نكاح	Evlenme. Şeriata uygun şekilde evlenmek. Resmî evlenme muâmelesi. (Bak: Mücâhede)
+#NİKÂL: نكال	(Bak: Nekâl)
+#NİKÂL: نكال	f. Ateşli kömür parçası.
+#NİKAM: نقام	(Nikmet. c) İntikamlar, öc almalar.
+#NİKAŞE: نقاشه	(A uzun okununur) Nakış yapma sanatı, nakışçılık.
+#NİKÂT: نكات	(Nükte. c)	Nükteler. İnce mânalar.
+#NÎKBİN: نيكبين	f. İyi gören, iyimser, her şeyi iyi tarafından gören.
+#NİKMET: نقمة	Şiddetli ceza, hoş olmayan muamemelerle olan mücâzat. Ukubetle ceza.
+#NİK-NİHÂD: نيكنهاد	İyi huylu.
+#NİL: نيل	Mısır'da bir nevi' hayat menbaı ve en büyük nehrin ismi.
+#NÎLÎ: نيلى	Mavi, çivit rengi.
+#NÎM: نيم	f. Yarım, nısf, buçuk, yarı.
+#Nİ'ME: نعم	Ne iyi, ne âlâ, ne güzel.
+#Nİ'ME-L-MEVLÂ: نعم المولى	Ne iyi sâhib ve malik, ne iyi Allah (C.C.)
+#Nİ'ME-L-RAKÎB: نعم الرقيب	Ne iyi gözetici, koruyucu.
+#Nİ'ME-L-VEKİL: نعم الوكيل	Ne güzel, ne iyi vekil.
+#Nİ'ME-L-VESÎLE: نعم الوسيله	Ne güzel sebeb, vesile.
+#Nİ'MET: نعمة	(Nîmet) İyilik, lütûf, ihsan. Saâdet. Hidâyet * Giyecek şeyler. Yiyecek, içecek faydalı şey, rızık.
+   (Eğer dünyanın veya vücudun mülkiyeti; zılliyeti sende ise, taahhüd, tahaffüz, korku, külfetleriyle nimetlerden lezzet alamazsın, dâima rahatsız olursun. Çünkü noksanları tedarik mevcutları telef olmaktan muhafaza ile dâimâ evham, korkular, meşakkatlere mahal olursun. Halbuki o nimetler Mün'im-i Kerim'in taahhüdü altındadır. Senin işin O'nun sofra-i ihsanından yeyip içmekle şükretmektir. Şükürde bir zahmet yoktur. Bilâkis nimetin lezzetini artırır. Çünkü şükür, nimette in'âmı görmek demektir. İn'amı görmek, nimetin zevalinden hâsıl olan elemi defeder. Zira nimet zâil olduğundan Mün'im-i Hakiki, onun yerini boş bırakmaz, misliyle doldurur ve teceddütden lezzet alırsın. M.N).
+#NÎMET-ŞİNÂS: نعمتشناس	f. Kendine yapılan iyiliği bilip unutmayan.
+#NİM-ZİNDE: نمزنده	Yarı canlı, Ölü ile diri arası.
+#NÎRAN: نيران	(Nur, Nâr. c) Nurlar, ziyalar, ateşler, nârlar.
+#NİSÂ: نساء	(C: Nisvân) Kadınlar.
+#NİSAB: نصاب	Zekât ölçüsü, ölçü miktarı. Üzerine zekât verilmesi vacib olan mal miktarı * Asıl, esas, sermaye, mal, derece, had. (Bak: Zekât.) Fık: Altının nisabı 20 miskal, gümüşün ki 200 dirhem, (yani, altıyüz gram) koyun ile keçinin 40 adet; sığır, manda 30 ve devenin nisabı da 5'dir * Bir mecliste görüşmeye başlanabilmek, yahut karar verebilmek için bulunması şart olan âza sayısı.
+#NİSÂÎ: نسائ	(Nisâiye) Kadınlarla alâkalı, kadınlara dair, ait ve müteallik.
+#NİSÂR: نشار	Saçmak, dağıtmak. * İ'ta etmek. Vermek *. Burnunu karıştırmak.
+#NİSBET: نسبت	Münasebet, yakınlık, mensubiyet, bağlılık, ölçü. Rağmen.
+#NİSBÎ: نسبى	(Nisbiye) Kıyaslama ile olan; diğerine, öncekine göre. Diğerlerine göre, kıyaslıyarak olan. Nisbete, ölçüye göre.
+#NİSEB: نسب	Nisbetler, kıyaslamalar ve ölçüler.
+#NİSVAN: نسوان	(Nisâ. c) Kadınlar. Nisvân-ı zelîl: Ahlâken ve dinen düşmüş, zelil olmuş kadınlar.
+#NİSYAN: نسيان	Unutmak, hatırdan çıkarmak.
+#NİŞÂD: نشاد	Bir kimseye yemin vermek.
+#NİŞÂN(E): نشان	f. İz. Nişan. Alâmet. İşaret. Yara izi * Hedef, vurulması istenen nokta * hâtıra için dikilen taş * Taltif için verilen madalya * Evlenmeden önceki anlaşma ve karar işareti veya merasim.
+#NİŞÂNE-İ TASDİK: نشانهِٔ تصديق	Kabul edildiğine dair işaret, tasdik işareti. Mu'cizeler.
+   (Kabir, ehl-i îman için bu dünyadan daha güzel bir âlemin kapısı olduğunu ihbar eden yüzyirmi dörtbin muhbir-i sâdık, ellerinde nişâne-i tasdik olan mu'cizeler bulunan Enbiyalar ve o Enbiyaların haber verdikleri aynı haberleri, keşif ve zevk ve şuhud ile tasdik eden ve imza basan yüzyirmidört milyon evliyanın aynı hakikate şehadetleri ve o had ve hesaba gelmeyen muhakkiklerin kat'î delilleriyle o Enbiya ve Evliyanın aklen ilmelyakîn derecesinde isbat ettikleri ve yüzde doksandokuz ihtimal-i kat'î ile "i'dâm ve zindan-ı ebedîden kurtulmak ve o yolu saadet-i ebediyeye çevirmek, yalnız îmân ve itaatledir diye ittifaken haber veriyorlar. S.) (Bak: Muhbir-i sâdık.)
+#NİŞİN: نشين	f. Oturan, oturmuş, gibi mânaya gelir ve başka kelimelerle birleşir.
+#NİYÂBET: نيابت	Naiblik, vekillik. Kadı vekilliği.
+#NİYÂT: نيات	(Niyet. c) Niyetler.
+#NİYÂZ: نياز	f. Yalvarma, yakarma. Dua. Rağbet ve istek. Hacet, ihtiyaç.
+#NÎYÂZ-İ MISRÎ: نيازئِ مصرى	(Mi: 1618-1694) Şâir ve tasavvufçu olup Halveti tarikatının Niyazîye veya Mısrîye Şûbesini kurmuştur. 1618 tarihinde Malatyanın Soğanlı köyünde doğdu. Mısır Câmi'ül-Ezher'de tahsil gördü. 1646 da İstanbul'a döndü ve Sokullu Mehmed Paşa Medresesinde irşada başladı. Eserlerinden bazıları şunlardır: Risale-i Hasaneyn, Mevâid-ül-İrfân ve Avâid'ül-İnsan Hidayetül-İhvan, Mektûbat vs. gibi eserleri ve birde şiirlerini câmî divânı vardır. (K. A'lâm)
+#NİYAZKÂR: نيازكار	f. Yalvarıp yakaran, dua eden, ihtiyacı olan.
+#NİYET: نيت	Kasd, kalbin bir şeye yönelmesi. Fık: Niyet, yapılan bir vazife ile Cenâb-ı Hakka taatta bulunmağı ve O'na mânen yaklaşmağı kasdetmektir. (Niyet, ölü ve meyyit olan hâletleri ihya eden ve canlı, hayatlı ibadetlere çeviren bir ruhtur. Ve keza niyette öyle hâsiyet vardır ki; seyyiâtı hasenâta ve hesenâtı seyyiâta tahvil eder. Demek niyet, bir ruhtur. O ruhun ruhu da ihlâsdır. Öyle ise necat, halâs ancak ihlâs iledir. İşte bu hasiyete binaendir ki; az bir zamanda çok ameller husûle gelir. Buna binâendir ki; az bir ömürde, Cennet bütün lezâiz ve mehasiniyle kazanılır. Ve niyet ile insan, daimi bir şakir olup, şükür sevâbını kazanabilir. M.N).
+#NİZA': نزاع	Çekişme, kavga.
+   (... "dünya öyle bir meta' değil ki; bir nizâ'a değsin, "Çünkü fâni ve geçici olduğundan kıymetsizdir" Koca dünya böyle ise dünyanın cüz'i işleri ne kadar ehemmiyetsiz olduğunu anlarsın. 22. Mek).
+#NİZÂM: نظام	Sıra, dizi, düzen, dizilmiş olan şey, sıralanmış. İcaba göre yapılan kanun. Bir kaideye binaen tertib olunmak ve ona binaen tertip olundukları kaide. Bir işin sebat ve kıyamına medar, sebep olan şey ve hâlet. Sîret. Hüdâ. Tarikat. Âdet. De'b. Tertip.
+   (Nizam-ı âlem, saadet-i ebediyeye işâret ediyor. S.)
+#NİZÂMÂT: نظامات	(Nizam. c) Nizamlar, muntazam şeyler, düzenler.
+#NİZÂM-I CEDİD: نظامِ جديد	Yeni nizam. Osmanlı Devletinde III. Sultan Selim zamanında yeni nizamla yetiştirilen bir askerî teşkilat.
+#NİZÂR: نزار	Zayıf, arık, düşkün, bitkin.
+#NÎZE: نيزه	Mızrak.
+#NOKTA: نقطه	Benek * Durak, mevki * Göze ârız olan leke * Durak işareti. Mahal * Tek karakol, tek nöbetçi * Yazıdaki durak işâreti. Mat: Hiçbir uzunluğu olmayan şekil.
+#NOKTA-İ MİHRAKİYE: نقطهِٔ محراقيه	Yanma noktası. (Odak noktası) * Çok Esmâ-i İlâhiyyenin tecellisinin toplandığı nokta.
+#NOKTA-İ NAZAR: نقطهِٔ نظر	Görüş, bir nevi fikir. (Bak: Rasyonalizm)
+#NOKTA-İ TEKATU': نقطهِٔ تقاطع	Kesişme noktası.
+#NOKTA-İ TELÂKÎ: نقطهِٔ تلاقى	Karşılaşma noktası. Uygun ve karşılıklı nokta. Buluşma noktası, yeri * Münasebet. Uygunluk.
+#NORMAL: نورمال	Fr: Kanun, usul ve adetlere uygun olan. Uygun. Mat: Bir eğri çizgiye değecek çizginin değme noktasından çizilen dik çizgi.
+#NOTA: نوطه	Emir ve istek bildiren yazı * Bir şeyi sonradan hatırlamak için konan işaret * Resmî ve siyasi mektup, muhtıra * Mülâhazat * Hesap pusulası * Müziğe ait yazı. (İtalyancadan)
+#NUAS: نعاس	Uyuklama, uyuşukluk. (Bak: Nüâs.)
+#NUH: نوح	(Aleyhisselâm) Kur'ân-ı Kerim'de adı geçen bir peygamber ismi. (Elli yaşında iken kavmini îmana dâvete memur edilmiş ve kavmi kendisini dinlemediğinden, îman etmiyenlere ceza olarak dünyayı kaplayan su tufanı olmuş ve zalimler mahvolmuşlar; îman edenler Nuh Peygamber (A.S.)'ın yaptığı gemiye alınarak kurtulmuşlardır).
+#NUHAS: نحاس	Bakır. Bakır para * Kızgın maden * Kıtr. Ateş. Tunç ve demir döğülürken sıçrayan şerâre * Dumansız alev * Bir şeyin aslı * Tütün.
+#NUHÛL: نحول	Zayıflık, arıklık.
+#NUHÛR: نحور	(Bak: Nahr. c) Ayların evvelleri * Göğüsler.
+#NUHÜM: نهم	Dokucuncu.
+#NUKAT: نقاط	(Nokta. c) Noktalar.
+#NUKÛD: نقود	(Nakid. c) Nakidler, paralar, akçeler, madenî paralar.
+#NUKUL: نقول	Nakiller, rivâyetler. Başkasından anlatılanlar. Hikâyeler.
+#NUKUŞ: نقوش	Resimler, nakışlar.
+#NU'MÂN: نعمان	(Niam. c) Dört ayaklı hayvanlar * Kan * İmâm-ı A'zam Hz.lerinin adı * Şakayık-ı nu'man denen bir lâle çiçeği.
+#NUMÎD: نميد	f. (Bak: Nevmid)
+#NÛMÛD: نمود	f. (Bak: Nümûd)
+#NUMÛDE: نموده	f. Gösterilmiş, gözükmüş olan. Nişan verilmiş. (Bak: Nümûne.)
+#NÛN: نون	Kur'an alfabesinde yirmibeşinci harf. Ebced hesabına göre değeri ellidir * Divid, kalem * Kılıcın ağzı. Kılıç * Çene çukuru. * Balık.
+#NUN-I MÜTEKELLİM-İ MAA-L GAYR: نونِ متكلّمِ مع الغير	Mütekellim-i maalgayrın "nun" harfi. Fiildeki cemi' sigasındaki nun. (Bak: Mütekellim.)
+#NUN-U NA'BÜDÜ: نِ نعبد	(bak: Na'büdü)
+   (.... "Arkadaş" Na'büdü, deki Nun-un ifâde ettiği cem' ve cemâat; fikri ve kalbi ayık olan musallinin nazarında, sath-ı arzı bir mescid şekline getirir ve bütün mü'minlerden teşekkül etmiş, şarktan garba kadar dizilmiş safları havi o cemaat-i kübra içinde namaz kıldığını ihtar ettirir. M.N).
+#NUR: نور	Aydınlık. Parıltı. Parlaklık. Her çeşit zulmetin zıddı. Işık. Kur'ân-ı Kerim. Îman. İslâmiyet. Peygamber Aleyhisselâm. Zulmeti defeden, şûle, ışık. (Bazılarınca ziya, nurdan daha sağlamdır ve daha hasdır. Nur, dünyevi ve uhrevi olmak üzere iki nevidir. Dünyevi olanı da iki çeşittir. Biri: Envar-ı İlâhiyeden intişar eden nurdur. Akıl ve nur-u Kur'ân gibi. İkincisi: Görmekle hissedilir ki, nurlu cisimlerden ibarettir, güneş, ay ve yıldız gibi. Uhrevi nur: يسعى نورهم -ilâ âhir - âyet-i kerimesinde mensus olan nurdur. Nur, âlemin mânen aydınlığına sebep olan Hazret-i Peygamber Aleyhisselâma da denir. قد جائكم... نور و كتاب âyetinde beyan olunduğu gibi, eşyânın hakikatını olduğu gibi beyan eden şeye de "nur denir. Meşhur bir zata "nuri" denmiştir; bunun sebebi her ne zaman vaaza ve nasihata başlasa gayb âleminden nurun şimşek gibi parıltısı ona tecelli ederdi) L.R.
+#NURÂNÎ: نورانى	Nurlu, ışıklı, nura yakışır, parlak, münevver.
+#NÛRÂNİYYET: نورانيت	Nurlu olanın hâli, parlaklık, nurluluk.
+#NÛRBAHŞ: نوربخش	f. Işık saçan, aydınlatan, parlatan.
+#NÛR-EFŞÂN: نورأفشان	f. Nur saçan, aydınlatan.
+#NÛR-I AYN: نورعين	f. Göz nuru, pek sevgili olan.
+#NÛRÎ: نورى	Nûra mensub, nûra âit.
+#NÛR-İ MÜCESSEM: نورِ مجسم	Çok parlak ve güzel olan. Canlı kılığına girmiş gibi olan nûr.
+#NÛR-U ÇEŞM: نورِ چشم	Göz nûru. Gözün iyi görür olması Mc: Saâdet.
+#NUR-U KASD: نورِ قصد	Kast ve irâdenin nûru. Kasd ve iradeden gelen parlaklık; Bir istek ve kasıtla yapıldığına âit alâmet ışığı. Zînnûreyn: (Bak: Zinnûreyn)
+#NÛRUN ALÂ NÛR: نور على نور	Daha, âla. Daha iyi, nur üstüne nur.
+#NÛR-ÜL-ENVÂR: نور الأنوار	Nurların nuru.
+#NUSB: نصب	(C: Ensâb) Meşakkat, zahmet, elem * Zehir * Belâ * Put, heykel.
+#NUSH: نصح	Nasihat, öğüt.
+#NUSHA: نسخه	(Bak: Nüsha)
+#NUSRET: نصرت	(Nusrat) Yardım, Cenab-ı Hakkın yardımı, Hususen ruhani muavenet, zafer, galebe ve fetih, üstünlük, başarı, düşmana galib olmak.
+#NUSÛS: نصوص	(Nass. c) (Bak: Nass) Nasslar.
+#NÛŞ: نوش	f. İçen, içici * Tatlı şerbet gibi içilecek şey * Zevk ve sefa. (Nûşiden): "İçmek" mastarından. İçen ve içici gibi manalara gelir.
+#NÛŞE: نوشه	f. Şâd ve sevinçli. Mesrûr olan.
+#NÛŞİRVAN: نوشيروان	İran'da Milâdi 531-597 tarihi arasında hükümdarlık etmiş Sâsâni padişahı olup adalet ve doğruluğu ile meşhur olmuştur.
+#NUTFE: نطفه	Duru ve sâfi su * Meni. Rahimde iki yarım ve yarı cinsten hücrelerin birleşmişi * Taşmış dökülmüş su * deniz.
+#NUTK: نطق	(Nutuk) Söyleyiş, söyleme kabiliyeti, konuşma, söz, hitâbet * Dervişlerce büyüklerin manzum sözleri.
+#NUÛT: نعوت	(Na't. c) Vasıflar, keyfiyetler, umuma şâmil sıfatlar * Peygamberimiz Aleyhissalatü Vesselâm hakkındaki medhiyeler.
+#NÜÂS: نعاس	Uyuklamak, uyku gelip basmak ve hislere ârız olan uyuşuklu ve fütûr. Pineklemek.
+#NÜBLE: نبله	İhsan, atiyye, fazl.
+#NÜBÜVVET: نبوت	(Neb. den) Peygamberlik, nebi olmak, nebilik. Allah'ın (C.C.) emriyle vazifeli olarak insanları doğru yola çağırmak. (Bak: Resûl ve Muhammed A.S.M).
+   (... Hem madem nev'i beşerde nübüvvet vardır. Ve yüzbinler zât -nübüvvet dâva edip mu'cize gösterenler- gelip geçmişler. Elbette umumun fevkinde bir kat'iyyet ile nübüvvet-i Ahmedîye (A.S.M.) sabittir. Çünki İsa (A.S.) ve Musa (A.S.) gibi umum resûllere nebi dedirten ve risâletlerine medar olan delâil ve evsâf ve vazifeler ve ümmetlerine karşı muameleler, Resûl-i Ekrem (A.S.M.) da daha ekmek, daha câmi bir sûrette mevcuddur... (S.)
+   Enbiya-yı Sâlifinde nübüvvete medar ve esas tutulan noktalar ve onların ümmetleriyle olan muâmeleleri hakkında yalnız zaman ve mekânın tesiriyle bazı hususat müstesnâ olmak şartiyle yapılacak tam bir teftiş ve kontrol neticesinde Hazret-i Muhammed Aleyhissalâtü Vesselâmda daha ekmel, daha yükseği bulunmakta olduğu tahakkuk eder. Binaenaleyh nübüvvet mertebesine nâil olanların hey'et-i mecmuâsı mu'cizeleriyle vesair ahvalleriyle, lisan-ı hal ve kal ile nev-i beşerin sinn-i kemâle geldiğinde Üstad-ül beşer ünvânını taşıyan Hazret-i Muhammed Aleyhissalâtü Vesselâmın sıdk-ı nübüvvetine ilân-ı şehadet etmişlerdir. O Hazret de (A.S.M.) bütün mu'cizleriyle Saniin vücub ve vahdetini nurlu bir bürhan olarak âleme ilân etmiştir.
+   O Zat'ın (A.S.M.) ahvâl ve harekâtı birer birer yani tek tek O'nun sıdk ve hakkaniyetini gösterirse hey'eti mecmûası O'nun sıdk-ı nübüvvetine öyle bir delil olur ki; şeytanları bile tasdike mecbur eder. M.N).
+   (Bil ki nev-i beşerde nübüvvet, beşerdeki hayır ve kemâlâtın fezlekesi ve esasıdır. Din-i hak saadetin fihristesidir. İman bir hüsn-ü münezzeh ve mücerreddir. Mâdem şu âlemde parlak bir hüsün, geniş ve yüksek bir feyiz, zâhir bir hak, fâik bir kemâl görünüyor. Bilbedâhe hak ve hakikat, nübüvvet içindedir ve nebiler elindedir. Dalâlet, şer ve hasâret, onun muhâlifindedir. Lem).
+#NÜBÜVVET-PENAH: نبوتپناه	Peygamber, nebi. Nübüvvet kendisine istinad eden zât. (A.S.M.).
+#NÜCEYM: نجيم	Yıldızcık. Küçük parıltısı olan. Küçük yıldız.
+#NÜCÛM: نجوم	(Necm. c) yıldızlar.
+#NÜCUM-PEREST: نجومپرست	f. Yıldıza tapanlar.
+#NÜCUM-U SEYYARE: نجومِ سياره	Seyyar, gezici yıldızlar.
+#NÜFÛR: نفور	Ürküp kaçmak, dağılmak, firar etmek, intikal etmek * Hacıların Mina'dan Mekke'ye doğru gitmeleri.
+#NÜFUS: نفوس	(Nefs. c) Nefisler, canlar, şahıslar, Nefesler.
+#NÜFUS-U SEB'A: نفوسِ سبعه	1-Nefs-i emmare, 2- Nefs-i levvame, 3- Nefs-i mülhime, 4- Nefs-i mutmainne, 5- Nefs-i râdiye, 6- Nefs-i mardiyye, 7- Nefs-i sâfiye: (bak: Nefs)
+#NÜFÛZ: نفوذ	Sözü geçer olmak. Sözü dinlenmek. Vücudundan işleyip geçmek, içine alan.
+#NÜH: نه	f. Dokuz.
+#NÜHA: نهى	Yüksek olmak. Miktar. Bir kimse hakkında olan yasak ve men'. Ul-ün-nühâ: Sultanlar, hâkimler, idrak ve akıl sahipleri, zâbitler, vesaire.
+#NÜHÂS: نحاس	(Bak: Nuhâs.)
+#NÜHÛD: نحوض	(Nuhûz) Kalkmak, kıyam etmek, yerinden yükselmek * Şiddetle muharebe etmek.
+#NÜHÛL: نحول	(Bak: Nuhûl). Arık, zayıf olmak.
+#NÜHÛSET: نحوست	Yaramazlık, uğursuzluk, mübârek'in zıddı.
+#NÜHUST: نخوست	f.. İlk gelen, evvel doğan, evvelki olan.
+#NÜKÂT: نكات	(Bak: Nikât veya nüket.)
+#NÜKET: نكت	(Nükte. c) Nükteler.
+#NÜKHET: نكهة	Râyiha. Ağız kokusu * Günahlı sözler. Hoş olmayan günah olan söz, kelime.
+#NÜKR: نكر	Anlayışı, fikri, ferâseti iyi olmak * Zorluk, İnkâr.
+#NÜKS: نكس	Hastalığın geri dönmesi, depreşmesi.
+#NÜKTE: نكته	İnce mânalı söz, idraki ve anlaşılması nezâket ve zarifliğe dayanan nazik husus. İbarenin asıl mânasından başka olan nazik ve lâtif mâna; dikkatle anlaşılabilen ince mâna * Yeri ağaçla örüp eser bırakmak.
+#NÜKTE-DÂN: نكتهدان	Nükte yapan, nükte bilir.
+#NÜKTE-PERDAZ: نكتهپرداز	Nükte söyleyen. Lâfız-perdâzâne: Söz söyleyerek. Söz tertib etmek suretiyle. Laf düzerek.
+#NÜKTE-PİRÂ: نكتهپيرا	f. Nükteye süs veren.
+#NÜMÂ: نما	f. Gösteren veya gözüken mânasında olup, birleşik kelimeler yapılır.
+#NÜMAYÂN: نمايان	f. Görünen, aşikâr olan, gözükücü olan. Parlayan.
+#NÜMÛD: نمود	f. (Numuden; Göstermek mastarından) Gösteren, görünen, benzeyen.
+#NÜMÛN: نمون	f. Gösteren, benzer, müşabih olan.
+#NÜMÛNE: نمونه	f. Örnek, misal, misal olarak gösterilen. Düstur ve misal olacak şey.
+#NÜMÛZEC: نموزج	f. Enmûzec. Örnek.
+#NÜMÜVV: نمو	Bereketlenip artmak. Canlılarda büyümek, yetişmek, gelişmek.
+#NÜSAH: نسخ	Nüshalar, sahifeler, yazılı şeyler.
+#NÜSHA: نسخه	Yazılı şey, duâlı kâğıt, muska, sahife.
+#NÜSHA-İ KÜBRA: نسخهِٔ كبرى	Büyük sahife kainat dünya çok mana ifade eden alem...
+#NÜSHA-İ SUĞRA: نسخهِٔ صُغرا	Küçük sahife, küçük nüsha. Küçük mâna ifade eden, küçük mahlûk, âlemin küçük bir nüshası mânasında insan.
+#NÜSÛR: نثور	(Nesr. c) Nesirler, manzum olmayan yazılar, dağıtmalar.
+#NÜSÜK: نسك	(Nüsk). Allah (C.C.) için ibadet etmek.
+#NÜŞÛR: نشور	Neşirler, yaymak, dağıtmak. Öldükten sonraki dirilmeler..
+#NÜŞÛZE: نشوزه	Kadının kocasından nefret edip kaçması. Fık: Kocasına karşı üstünlük iddia eden kadın.
+#NÜUT: نعوت	(Bak: Nuut.)
+#NÜVAH: نواح	Ölü için sesle ağlama.
+#NÜVÂT: نوات	(Nüve. c) Nüveler.
+#NÜVÂZ: نواز	f. Okşayıcı, taltif edici, iyi edici mânasına kelimenin sonuna gelebilir. Dil-nüvaz: Gönül okşayan..
+#NÜVE: نوه	Çekirdek, asıl, menba.
+   (Sayısız hatemlerden canlı mahlûkata vaz' edilen hayat hâtemine bakınız. Evet canlı bir mahlûk, câmiîyeti itibariyle kâinata küçük bir misâldir. Şecere-i âleme güzel ve tatlı bir meyvedir. Kevn ve vücuda bir nüvedir ki; Cenab-ı Hak o nüvede pek çok âlemlerin örneklerini dercetmiştir. Sanki o zihayat, gayet hakimâne muayyen mizânlar ile bütün vücutlardan sağılmış bir katre veya bir noktadır. Bu itibarla bir zihayatı halketmek, bütün kâinatı yed-i tasarrufuna alan Cenab-ı Haktan maada hiçbir şeye isnâd edilemez. M.N).
+#NÜVİD: نويد	f. Müjde, beşaret. Hayırlı haberlerle tebşir.
+#NÜVÎD-İ VASL: نويدِ وصل	Kavuşma müjdesi.
+#NÜVÎS: نويس	f. Yazan, yazıcı. (Novişten: Yazmak. tan)
+#NÜZHET: نزهة	f. İç açıklığı, safa, eğlenme, gönül ferahlığı. Temizlik, paklık. Karışık, bulaşık kalabalık yerlerden uzak olmak. Buûd.
+#NÜZHETGÂH: نزهتكاه	Seyir yeri, gezinti, eğlence yeri.
+#NÜZÛR: نذور	(Nezir. c) Nezirler. Adaklar. (Bak: Nezir.)
+#NÜZÜL: نزول	(Nüzl) İniş. İnmek, aşağı inmek, konaklamak. Nüzül, felç hastalığı * Hacıların Minâ'ya gelip konaklamaları.
