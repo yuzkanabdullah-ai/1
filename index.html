@@ -3,9 +3,12 @@
 <head>
     <meta charset="UTF-8" />
     <meta id="appViewportMeta" name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=4.0, user-scalable=yes, viewport-fit=cover" />
-    <meta name="theme-color" content="#f4efe6" />
-    <link rel="icon" type="image/png" href="favicon.png" />
     <title>Risale-i Nur; Ayet Hadis</title>
+    <meta name="theme-color" content="#f4efe6" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="format-detection" content="telephone=no" />
+    <link rel="icon" type="image/png" href="favicon.png" />
     <link rel="stylesheet" href="css/style.css" />
 </head>
 <body class="theme-light">
@@ -143,6 +146,20 @@
                                 <span>Eser yükleniyor...</span>
                             </div>
                             <article id="readerContent" class="reader-content"></article>
+                        </div>
+
+                        <!-- Google Drive Tarzı Hızlı Kaydırma Tutamacı & Canlı Fihrist/Sayfa Balonu -->
+                        <div id="readerFastScroll" class="reader-fast-scroll hidden" dir="ltr" aria-hidden="true">
+                            <div id="fastScrollBubble" class="fast-scroll-bubble hidden" role="status" aria-live="off">
+                                <span id="fastScrollTitle" class="fast-scroll-title hidden"></span>
+                                <span id="fastScrollPage" class="fast-scroll-page">1/1</span>
+                            </div>
+                            <div id="fastScrollThumb" class="fast-scroll-thumb" role="slider" aria-label="Hızlı sayfa kaydırma" aria-orientation="vertical" tabindex="-1">
+                                <svg viewBox="0 0 24 30" width="18" height="24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M7.5 9.5L12 5l4.5 4.5" />
+                                    <path d="M7.5 20.5L12 25l4.5-4.5" />
+                                </svg>
+                            </div>
                         </div>
 
                         <!-- Bölünmüş Ekran Sürüklenebilir Yükseklik Tutamacı -->
@@ -325,7 +342,7 @@
                                 <span class="acc-icon acc-icon-os">عث</span>
                                 <span class="settings-menu-text">
                                     <span class="acc-title">Osmanlıca Font Ayarı</span>
-                                    <span id="accSummaryOttoman" class="settings-menu-sub">Klasik (Nesih) • 49</span>
+                                    <span id="accSummaryOttoman" class="settings-menu-sub">Klasik (Nesih) • 42</span>
                                 </span>
                             </span>
                             <span class="settings-menu-arrow" aria-hidden="true">›</span>
@@ -336,7 +353,7 @@
                                 <span class="acc-icon acc-icon-ar">ع</span>
                                 <span class="settings-menu-text">
                                     <span class="acc-title">Arabi Font Ayarı</span>
-                                    <span id="accSummaryArabic" class="settings-menu-sub">Klasik • 49</span>
+                                    <span id="accSummaryArabic" class="settings-menu-sub">Klasik • 42</span>
                                 </span>
                             </span>
                             <span class="settings-menu-arrow" aria-hidden="true">›</span>
@@ -446,7 +463,7 @@
                             <div class="set-row-top">
                                 <label id="setLatinSizeVal" class="set-lbl set-size-label" for="setLatinSize">Büyüklük = 27</label>
                             </div>
-                            <input id="setLatinSize" class="modern-range" type="range" min="14" max="48" step="1" value="27" />
+                            <input id="setLatinSize" class="modern-range" type="range" min="8" max="48" step="1" value="27" />
                         </div>
                     </div>
                 </div>
@@ -459,7 +476,7 @@
                             <select id="setOttomanFont" class="modern-select">
                                 <option value="klasik-nesih" selected>Klasik (Nesih)</option>
                                 <option value="osman-taha">Osman Taha</option>
-                                <option value="seyh-hamdullah">Şeyh Hamdullah</option>
+                                <option value="traditional-naskh">Traditional Naskh</option>
                                 <option value="mumtaz">Mümtaz (Nesih)</option>
                                 <option value="rika">Maarif Rika</option>
                             </select>
@@ -484,9 +501,9 @@
                         </div>
                         <div class="set-row set-row-col">
                             <div class="set-row-top">
-                                <label id="setOttomanSizeVal" class="set-lbl set-size-label" for="setOttomanSize">Büyüklük = 49</label>
+                                <label id="setOttomanSizeVal" class="set-lbl set-size-label" for="setOttomanSize">Büyüklük = 42</label>
                             </div>
-                            <input id="setOttomanSize" class="modern-range" type="range" min="22" max="76" step="1" value="49" />
+                            <input id="setOttomanSize" class="modern-range" type="range" min="12" max="76" step="1" value="42" />
                         </div>
                     </div>
                 </div>
@@ -499,7 +516,7 @@
                             <select id="setArabicFont" class="modern-select">
                                 <option value="klasik" selected>Klasik</option>
                                 <option value="osman-taha">Osman Taha</option>
-                                <option value="seyh-hamdullah">Şeyh Hamdullah</option>
+                                <option value="traditional-naskh">Traditional Naskh</option>
                             </select>
                         </div>
                         <div class="set-row">
@@ -513,11 +530,11 @@
                         <div class="set-row">
                             <span class="set-lbl">Renk</span>
                             <div class="color-row">
-                                <button class="color-swatch active" type="button" data-arabic-swatch="#ff0000" style="background:#ff0000" aria-label="Kırmızı"></button>
+                                <button class="color-swatch active" type="button" data-arabic-swatch="#ee0000" style="background:#ee0000" aria-label="Kırmızı"></button>
                                 <button class="color-swatch" type="button" data-arabic-swatch="#b5231b" style="background:#b5231b" aria-label="Bordo"></button>
                                 <button class="color-swatch" type="button" data-arabic-swatch="#165b41" style="background:#165b41" aria-label="Zümrüt"></button>
                                 <button class="color-swatch" type="button" data-arabic-swatch="#1e3a8a" style="background:#1e3a8a" aria-label="Lacivert"></button>
-                                <input id="setArabicColor" class="color-picker-input" type="color" value="#ff0000" aria-label="Özel Arapça metin rengi" />
+                                <input id="setArabicColor" class="color-picker-input" type="color" value="#ee0000" aria-label="Özel Arapça metin rengi" />
                             </div>
                         </div>
                         <div class="set-row">
@@ -527,17 +544,17 @@
                                     <input id="setHarakaSame" type="checkbox" />
                                     <span>Aynı</span>
                                 </label>
-                                <button class="color-swatch active" type="button" data-haraka-swatch="#0000ff" style="background:#0000ff" aria-label="Mavi Hareke"></button>
+                                <button class="color-swatch active" type="button" data-haraka-swatch="#0000cc" style="background:#0000cc" aria-label="Mavi Hareke"></button>
                                 <button class="color-swatch" type="button" data-haraka-swatch="#1e6fd9" style="background:#1e6fd9" aria-label="Açık Mavi Hareke"></button>
                                 <button class="color-swatch" type="button" data-haraka-swatch="#d97706" style="background:#d97706" aria-label="Altın Hareke"></button>
-                                <input id="setHarakaColor" class="color-picker-input" type="color" value="#0000ff" aria-label="Özel Hareke rengi" />
+                                <input id="setHarakaColor" class="color-picker-input" type="color" value="#0000cc" aria-label="Özel Hareke rengi" />
                             </div>
                         </div>
                         <div class="set-row set-row-col">
                             <div class="set-row-top">
-                                <label id="setArabicSizeVal" class="set-lbl set-size-label" for="setArabicSize">Büyüklük = 49</label>
+                                <label id="setArabicSizeVal" class="set-lbl set-size-label" for="setArabicSize">Büyüklük = 42</label>
                             </div>
-                            <input id="setArabicSize" class="modern-range" type="range" min="22" max="76" step="1" value="49" />
+                            <input id="setArabicSize" class="modern-range" type="range" min="12" max="76" step="1" value="42" />
                         </div>
                     </div>
                 </div>
@@ -995,6 +1012,11 @@
         <!-- Arapça İfade Meali Konumlu Popup -->
         <div id="mealPopup" class="meal-popup hidden" role="dialog" aria-label="Arapça İfade Meali">
             <div id="mealPopupText" class="meal-popup-text"></div>
+        </div>
+
+        <!-- Osmanlıca Kelime Türkçe Okunuş Balonu (Yalnızca Okunuş) -->
+        <div id="ottomanReadingPopup" class="os-reading-popup hidden" role="dialog" aria-label="Türkçe Okunuş">
+            <span id="ottomanReadingText" class="os-reading-text"></span>
         </div>
 
         <!-- Geçiş Yap Modalı (Aktif Dil Dışındaki İki Paralel Dil) -->
