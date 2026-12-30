@@ -1513,6 +1513,126 @@
             spineText: "TUHFETÜ'L-AHVEZÎ"
         },
         {
+            id: 'zehiretul_ukba',
+            title: "Zehîretü'l-Ukbâ (Nesâî Şerhi)",
+            shortTitle: "ZEHÎRETÜ'L-UKBÂ",
+            author: 'Muhammed b. Ali el-İsyûbî',
+            subtitle: 'ذخيرة العقبى في شرح المجتبى',
+            category: 'hadis_serh',
+            rtlBook: true,
+            uniformArabic: true,
+            parts: [
+                'kutubhane/hadis_serhleri/zehiretul_ukba1.and',
+                'kutubhane/hadis_serhleri/zehiretul_ukba2.and',
+                'kutubhane/hadis_serhleri/zehiretul_ukba3.and',
+                'kutubhane/hadis_serhleri/zehiretul_ukba4.and'
+            ],
+            fihristPath: 'kutubhane/hadis_serhleri/zehiretul_ukbaF.txt',
+            mealIndexPath: null,
+            osmanlica: null,
+            coverTheme: 'navy',
+            coverImage: 'covers/zehiretul-ukba.jpg',
+            spineText: "ZEHÎRETÜ'L-UKBÂ"
+        },
+        {
+            id: 'misbahuz_zucace',
+            title: "Misbâhu'z-Zücâce (İbn Mâce Zevâidi)",
+            shortTitle: "MİSBÂHU'Z-ZÜCÂCE",
+            author: 'Ahmed b. Ebî Bekr el-Bûsîrî',
+            subtitle: 'مصباح الزجاجة في زوائد ابن ماجه',
+            category: 'hadis_serh',
+            rtlBook: true,
+            uniformArabic: true,
+            parts: [
+                'kutubhane/hadis_serhleri/misbahuz_zucace.and'
+            ],
+            fihristPath: 'kutubhane/hadis_serhleri/misbahuz_zucaceF.txt',
+            mealIndexPath: null,
+            osmanlica: null,
+            coverTheme: 'burgundy',
+            coverImage: 'covers/misbahuz-zucace.jpg',
+            spineText: "MİSBÂHU'Z-ZÜCÂCE"
+        },
+        {
+            id: 'mesarikul_envar',
+            title: "Meşâriku'l-Envâr (Kâdî İyâz)",
+            shortTitle: "MEŞÂRİKU'L-ENVÂR",
+            author: 'Kâdî İyâz el-Yahsubî',
+            subtitle: 'مشارق الأنوار على صحاح الآثار',
+            category: 'hadis_serh',
+            rtlBook: true,
+            uniformArabic: true,
+            parts: [
+                'kutubhane/hadis_serhleri/mesarikul_envar.and'
+            ],
+            fihristPath: 'kutubhane/hadis_serhleri/mesarikul_envarF.txt',
+            mealIndexPath: null,
+            osmanlica: null,
+            coverTheme: 'navy',
+            coverImage: 'covers/mesarikul-envar.jpg',
+            spineText: "MEŞÂRİKU'L-ENVÂR"
+        },
+        {
+            id: 'fethul_mennan',
+            title: "Fethu'l-Mennân (Dârimî Şerhi)",
+            shortTitle: "FETHU'L-MENNÂN",
+            author: 'Nebîl b. Hâşim el-Gamrî',
+            subtitle: 'فتح المنان شرح وتحقيق كتاب الدارمي',
+            category: 'hadis_serh',
+            rtlBook: true,
+            uniformArabic: true,
+            parts: [
+                'kutubhane/hadis_serhleri/fethul_mennan1.and',
+                'kutubhane/hadis_serhleri/fethul_mennan2.and'
+            ],
+            fihristPath: 'kutubhane/hadis_serhleri/fethul_mennanF.txt',
+            mealIndexPath: null,
+            osmanlica: null,
+            coverTheme: 'burgundy',
+            coverImage: 'covers/fethul-mennan.jpg',
+            spineText: "FETHU'L-MENNÂN"
+        },
+        {
+            id: 'et_temhid',
+            title: "et-Temhîd (Muvatta Şerhi)",
+            shortTitle: "ET-TEMHÎD",
+            author: 'İbn Abdilberr el-Kurtubî',
+            subtitle: 'التمهيد لما في الموطأ من المعاني والأسانيد',
+            category: 'hadis_serh',
+            rtlBook: true,
+            uniformArabic: true,
+            parts: [
+                'kutubhane/hadis_serhleri/et_temhid1.and',
+                'kutubhane/hadis_serhleri/et_temhid2.and'
+            ],
+            fihristPath: 'kutubhane/hadis_serhleri/et_temhidF.txt',
+            mealIndexPath: null,
+            osmanlica: null,
+            coverTheme: 'burgundy',
+            coverImage: 'covers/et-temhid.jpg',
+            spineText: "ET-TEMHÎD"
+        },
+        {
+            id: 'fethur_rabbani',
+            title: "el-Fethu'r-Rabbânî (Müsned Şerhi)",
+            shortTitle: "EL-FETHU'R-RABBÂNÎ",
+            author: 'Ahmed el-Bennâ es-Sââtî',
+            subtitle: 'الفتح الرباني لترتيب مسند الإمام أحمد',
+            category: 'hadis_serh',
+            rtlBook: true,
+            uniformArabic: true,
+            parts: [
+                'kutubhane/hadis_serhleri/fethur_rabbani1.and',
+                'kutubhane/hadis_serhleri/fethur_rabbani2.and'
+            ],
+            fihristPath: 'kutubhane/hadis_serhleri/fethur_rabbaniF.txt',
+            mealIndexPath: null,
+            osmanlica: null,
+            coverTheme: 'crimson',
+            coverImage: 'covers/fethur-rabbani.jpg',
+            spineText: "EL-FETHU'R-RABBÂNÎ"
+        },
+        {
             id: 'tantavi',
             title: "et-Tefsîrü'l-Vasît (Tantâvî)",
             shortTitle: 'TEFSÎR-İ TANTÂVÎ',

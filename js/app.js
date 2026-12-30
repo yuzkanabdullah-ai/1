@@ -497,15 +497,22 @@
             '<span class="shelf-vertical-label">' + safeTitle + '</span>' +
             '</div>' +
             '<div class="shelf-carousel-track" data-shelf-track="' + safeMode + '">' + cardsHtml + '</div>' +
-            '<span class="shelf-collapse-indicator" aria-hidden="true">' +
-            '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"></polyline></svg>' +
-            '</span>' +
+            '<button class="shelf-collapse-indicator" type="button" aria-label="' + safeTitle + ' rafını kapat">' +
+            '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="18 15 12 9 6 15"></polyline></svg>' +
+            '</button>' +
             '</div>' +
             '</div>' +
             '</div>' +
             '<div class="shelf-plank"></div>' +
             '</div>';
     }
+
+    const FIXED_OPEN_SHELVES = {
+        'kuran-sunnet': true,
+        'kulliyat': true,
+        'tefsirler': true,
+        'hadis-serhler': true
+    };
 
     function loadLibraryScrollState() {
         try {
@@ -518,7 +525,9 @@
                     tracks: (parsed.tracks && typeof parsed.tracks === 'object') ? Object.assign({}, parsed.tracks) : {}
                 };
                 if (parsed.collapsedShelves && typeof parsed.collapsedShelves === 'object') {
-                    state.collapsedShelves = Object.assign({}, parsed.collapsedShelves);
+                    const cleaned = Object.assign({}, parsed.collapsedShelves);
+                    Object.keys(FIXED_OPEN_SHELVES).forEach(function (k) { delete cleaned[k]; });
+                    state.collapsedShelves = cleaned;
                 }
             }
         } catch (e) {
@@ -601,7 +610,7 @@
     }
 
     function toggleAccordionShelf(sectionId) {
-        if (!sectionId) return;
+        if (!sectionId || FIXED_OPEN_SHELVES[sectionId]) return;
         saveLibraryScrollPosition();
         if (state.collapsedShelves[sectionId]) {
             delete state.collapsedShelves[sectionId];
@@ -677,7 +686,7 @@
         if (els.kuranSunnetShelves) els.kuranSunnetShelves.innerHTML = buildCarouselShelfHtml(kuranSunnetBooks, 'kuran-sunnet', "Kur'an-ı Kerim ve Sünnet");
         if (els.kulliyatShelves) els.kulliyatShelves.innerHTML = buildCarouselShelfHtml(kulliyatBooks, 'kulliyat', 'Külliyat');
         if (els.tefsirlerShelves) els.tefsirlerShelves.innerHTML = buildCarouselShelfHtml(tefsirBooks, 'tefsirler', 'Tefsirler');
-        if (els.hadisSerhlerShelves) els.hadisSerhlerShelves.innerHTML = buildCarouselShelfHtml(hadisSerhBooks, 'hadis-serhler', 'Hadis Şerhleri', { collapsible: true });
+        if (els.hadisSerhlerShelves) els.hadisSerhlerShelves.innerHTML = buildCarouselShelfHtml(hadisSerhBooks, 'hadis-serhler', 'Hadis Şerhleri');
         if (els.islamFikhiShelves) els.islamFikhiShelves.innerHTML = buildCarouselShelfHtml(islamFikhiBooks, 'islam-fikhi', 'İslam Fıkhı', { collapsible: true });
         if (els.digerShelves) els.digerShelves.innerHTML = buildCarouselShelfHtml(digerBooks, 'diger', 'Diğer', { collapsible: true });
         if (els.osmanlicaShelves) els.osmanlicaShelves.innerHTML = buildCarouselShelfHtml(osmanlicaBooks, 'osmanlica', 'Osmanlıca', { collapsible: true });

@@ -736,19 +736,30 @@ body.theme-dark .shelf-accordion-chevron {
     pointer-events: auto;
 }
 
+.shelf-carousel-unit.is-collapsible .shelf-carousel-track {
+    padding-top: 32px;
+}
+
 .shelf-collapse-indicator {
     position: absolute;
-    top: 8px;
-    right: 10px;
-    width: 24px;
-    height: 24px;
+    top: 2px;
+    right: 8px;
+    width: 32px;
+    height: 28px;
+    padding: 4px;
+    margin: 0;
+    border: none;
+    border-radius: 6px;
+    background: transparent;
     display: flex;
     align-items: center;
     justify-content: center;
     color: #6a3d20;
-    opacity: 0.72;
-    pointer-events: none;
+    opacity: 0.78;
+    cursor: pointer;
+    pointer-events: auto;
     z-index: 4;
+    -webkit-tap-highlight-color: transparent;
 }
 
 .shelf-collapse-indicator svg {
