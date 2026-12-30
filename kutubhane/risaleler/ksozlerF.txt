@@ -1,0 +1,23 @@
+KÜÇÜK SÖZLER
+	Birinci Söz
+	İkinci Söz
+	Üçüncü Söz
+	Dördüncü Söz
+	Beşinci Söz
+	Altıncı Söz
+	Yedinci Söz
+	Sekizinci Söz
+	Dokuzuncu Söz
+		1.Nükte
+		2.Nükte
+		3.Nükte
+		4.Nükte
+		5.Nükte
+	Yirmibirinci Söz'ün Birinci Makamı
+		1.İkaz
+		2.İkaz
+		3.İkaz
+		4.İkaz
+		5.İkaz
+	Hâtime
+	Mukaddime
