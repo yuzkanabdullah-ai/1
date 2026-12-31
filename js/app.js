@@ -846,6 +846,7 @@
             global.RisaleReaderUi.updateParallelNavUi(meta);
         }
 
+        els.appBarTitle.classList.remove('app-bar-title-home');
         els.appBarTitle.textContent = meta ? meta.title : 'Okuma';
         els.appBarSubtitle.textContent = 'Yükleniyor...';
         els.appBarSubtitle.classList.remove('hidden');
@@ -1876,7 +1877,8 @@
         if (els.btnParallelBack) els.btnParallelBack.classList.add('hidden');
         if (els.btnAskQuestion) els.btnAskQuestion.classList.remove('hidden');
         if (els.btnLiveStream) els.btnLiveStream.classList.remove('hidden');
-        els.appBarTitle.textContent = 'Risale-i Nur; Ayet Hadis';
+        els.appBarTitle.classList.add('app-bar-title-home');
+        els.appBarTitle.innerHTML = '<span class="app-bar-title-line-1">Risale-i Nur; Ayet Hadis</span><span class="app-bar-title-line-2">Kütübhanesi</span>';
         els.appBarSubtitle.classList.add('hidden');
         renderLibraryShelves();
         restoreLibraryScrollPosition();

@@ -405,6 +405,34 @@ body.theme-dark .app-bar {
     text-overflow: ellipsis;
 }
 
+.app-bar-title.app-bar-title-home {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-size: clamp(13.5px, 3.8vw, 16px);
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: 0.15px;
+    white-space: normal;
+    overflow: visible;
+    text-overflow: clip;
+}
+
+.app-bar-title-line-1,
+.app-bar-title-line-2 {
+    display: block;
+    max-width: 100%;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    font-weight: 700;
+}
+
+.app-bar-title-line-2 {
+    margin-top: 1px;
+}
+
 .app-bar-subtitle {
     display: block;
     font-size: 11.5px;
