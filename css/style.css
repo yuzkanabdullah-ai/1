@@ -2873,6 +2873,19 @@ body.theme-dark .nav-folder-badge.has-items {
     transform: rotate(180deg);
 }
 
+.nav-external-link {
+    text-decoration: none;
+    box-sizing: border-box;
+}
+
+.nav-external-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    color: currentColor;
+}
+
 .nav-accordion-body {
     padding: 4px 0 2px;
 }

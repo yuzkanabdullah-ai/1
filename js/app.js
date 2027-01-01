@@ -25,6 +25,8 @@
     const LIVE_STREAM_FORM_URL = "";
     // Soru Sor & Cevaplar form bağlantısı (doldurulduğunda harici tarayıcıda açılır)
     const ASK_QUESTION_FORM_URL = "";
+    // Masaüstü uygulaması indirme bağlantısı
+    const DESKTOP_APP_DOWNLOAD_URL = "https://drive.google.com/drive/folders/149tFrj7nYhtgd6r23EI5QXKLBHGYC8GY?usp=sharing";
 
     const state = {
         view: 'library', // 'library' | 'reader'
@@ -5073,6 +5075,13 @@
                 } else if (action === 'bookmark-current') {
                     closeNavDrawer();
                     openBookmarkSaveModal(null);
+                } else if (action === 'desktop-app') {
+                    ev.preventDefault();
+                    openExternalFormUrl(
+                        DESKTOP_APP_DOWNLOAD_URL,
+                        'Masaüstü uygulaması bağlantısı tanımlı değil.',
+                        closeNavDrawer
+                    );
                 }
                 return;
             }
