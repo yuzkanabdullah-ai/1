@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8" />
     <meta id="appViewportMeta" name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=4.0, user-scalable=yes, viewport-fit=cover" />
-    <title>Risale-i Nur; Ayet Hadis Kütübhanesi</title>
+    <title>Risale-i Nur; Ayet-Hadis kütübhanesidir.</title>
     <meta name="theme-color" content="#f4efe6" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-status-bar-style" content="default" />
@@ -27,7 +27,7 @@
             </div>
 
             <div class="app-bar-center">
-                <h1 id="appBarTitle" class="app-bar-title app-bar-title-home"><span class="app-bar-title-line-1">Risale-i Nur; Ayet Hadis</span><span class="app-bar-title-line-2">Kütübhanesi</span></h1>
+                <h1 id="appBarTitle" class="app-bar-title app-bar-title-home"><span class="app-bar-title-line-1">Risale-i Nur; Ayet-Hadis</span><span class="app-bar-title-line-2">kütübhanesidir.</span></h1>
                 <span id="appBarSubtitle" class="app-bar-subtitle hidden"></span>
             </div>
 
@@ -61,8 +61,13 @@
             <section id="libraryView" class="view library-view active">
                 <!-- Birleşik Ahşap Kitaplık Rafları (Dikey Başlıklı, Arada Yalnızca Raf Tahtası) -->
                 <div class="bookcase-stack">
-                    <!-- 1. Raf: Kur'an-ı Kerim ve Sünnet -->
-                    <div class="shelf-section" data-section="kuran-sunnet" aria-label="Kur'an-ı Kerim ve Sünnet">
+                    <!-- Üst Sekmeli Raf: Son Okunanlar / Çok Okunanlar / Özel Raf -->
+                    <div class="shelf-section" data-section="smart-shelf" aria-label="Son Okunanlar, Çok Okunanlar ve Özel Raf">
+                        <div id="smartShelfContainer" class="shelf-section-body"></div>
+                    </div>
+
+                    <!-- 1. Raf: Kur'an ve Sünnet -->
+                    <div class="shelf-section" data-section="kuran-sunnet" aria-label="Kur'an ve Sünnet">
                         <div id="kuranSunnetShelves" class="shelf-section-body"></div>
                     </div>
 
@@ -218,7 +223,7 @@
                 </button>
                 <div class="nav-divider"></div>
                 <div class="nav-group-header">
-                    <div class="nav-group-label">KLASÖRLER</div>
+                    <div class="nav-group-label">İŞARET KLASÖRLERİ</div>
                     <button id="btnAddFolder" class="nav-add-folder-btn" type="button">+ Yeni Klasör</button>
                 </div>
                 <div id="navFolderList" class="nav-folder-list"></div>
@@ -228,6 +233,15 @@
                         <span>Notlarım</span>
                     </span>
                     <span id="navNotesHlCount" class="nav-count-pill">0</span>
+                </button>
+                <button id="btnNavPerformance" class="nav-item" type="button" data-nav="performance">
+                    <span class="nav-item-icon nav-item-icon-svg" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="9" />
+                            <polyline points="12 7 12 12 15.5 14" />
+                        </svg>
+                    </span>
+                    <span>Okuma Sürelerim</span>
                 </button>
                 <div class="nav-divider"></div>
                 <div class="nav-accordion-section">
@@ -261,6 +275,23 @@
                             <button class="theme-pill" type="button" data-theme="sepia">Sepya</button>
                             <button class="theme-pill" type="button" data-theme="dark">Gece</button>
                         </div>
+                    </div>
+                </div>
+                <div class="nav-divider"></div>
+                <div class="nav-accordion-section">
+                    <button class="nav-accordion-toggle" type="button" aria-expanded="false" aria-controls="navUiFontSizeBody" data-nav-accordion="navUiFontSizeBody">
+                        <span class="nav-accordion-label">UYGULAMA YAZI BOYUTU</span>
+                        <span class="nav-accordion-chevron" aria-hidden="true">▾</span>
+                    </button>
+                    <div id="navUiFontSizeBody" class="nav-accordion-body hidden">
+                        <div class="theme-switcher ui-font-switcher" role="group" aria-label="Uygulama Yazı Boyutu">
+                            <button class="theme-pill ui-font-pill" type="button" data-ui-font-scale="s1" aria-pressed="false" aria-label="1. Kademe (Küçük)">1</button>
+                            <button class="theme-pill ui-font-pill" type="button" data-ui-font-scale="s2" aria-pressed="false" aria-label="2. Kademe (Orta)">2</button>
+                            <button class="theme-pill ui-font-pill active" type="button" data-ui-font-scale="s3" aria-pressed="true" aria-label="3. Kademe (Varsayılan)">3</button>
+                            <button class="theme-pill ui-font-pill" type="button" data-ui-font-scale="s4" aria-pressed="false" aria-label="4. Kademe (+1 Büyük)">4</button>
+                            <button class="theme-pill ui-font-pill" type="button" data-ui-font-scale="s5" aria-pressed="false" aria-label="5. Kademe (+2 Çok Büyük)">5</button>
+                        </div>
+                        <div id="uiFontScaleCaption" class="ui-font-caption">3. Kademe (Varsayılan)</div>
                     </div>
                 </div>
             </nav>
@@ -910,6 +941,123 @@
             <div id="nhItemsList" class="nh-items-list"></div>
         </section>
 
+        <!-- Okuma Sürelerim Ekranı -->
+        <section id="performanceOverlay" class="search-overlay nh-overlay perf-overlay hidden" role="dialog" aria-modal="true" aria-label="Okuma Sürelerim">
+            <header class="search-header">
+                <button id="btnClosePerformance" class="icon-btn" type="button" aria-label="Okuma Sürelerimi Kapat">
+                    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M15 18l-6-6 6-6" />
+                    </svg>
+                </button>
+                <h2 class="search-header-title">Okuma Sürelerim</h2>
+                <span id="perfTotalBadge" class="nh-total-badge">0</span>
+            </header>
+
+            <div class="nh-filters-bar perf-summary-bar">
+                <div class="perf-summary-row">
+                    <span class="perf-summary-label">Toplam Açık Kalma Süresi</span>
+                    <span id="perfSummaryText" class="perf-summary-value">0 gün 0 saat 0 dakika</span>
+                </div>
+                <div class="perf-actions-row">
+                    <button id="btnResetReadingDurations" class="perf-reset-btn" type="button">Listeyi sıfırla</button>
+                </div>
+            </div>
+
+            <div id="perfItemsList" class="nh-items-list perf-items-list"></div>
+        </section>
+
+        <!-- Soru & Cevap Sayfası (Moderasyon Onaylı) -->
+        <section id="forumOverlay" class="search-overlay nh-overlay forum-overlay hidden" role="dialog" aria-modal="true" aria-label="Soru ve Cevap">
+            <header class="search-header forum-header">
+                <button id="btnCloseForum" class="icon-btn" type="button" aria-label="Soru ve Cevap Ekranını Kapat">
+                    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M15 18l-6-6 6-6" />
+                    </svg>
+                </button>
+                <h2 class="search-header-title">Soru &amp; Cevap</h2>
+                <div class="forum-header-actions">
+                    <button id="btnForumModEntry" class="icon-btn forum-mod-icon-btn" type="button" aria-label="Moderatör Girişi" title="Moderatör Girişi">
+                        <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                        </svg>
+                        <span id="forumModBadge" class="forum-mod-badge hidden">0</span>
+                    </button>
+                </div>
+            </header>
+
+            <div class="nh-filters-bar forum-controls-bar">
+                <input id="forumSearchInput" class="forum-search-input" type="search" aria-label="Soru, konu veya kaynak ara" placeholder="Soru, konu veya kaynak ara..." autocomplete="off" />
+                <div id="forumFilterRow" class="forum-filter-row" role="tablist" aria-label="Kategori Filtreleri"></div>
+                <div id="forumModBar" class="forum-mod-bar hidden">
+                    <button id="btnForumToggleModPanel" class="forum-btn-primary forum-btn-sm" type="button">Bekleyenler (0)</button>
+                    <button id="btnForumModLogout" class="forum-btn-ghost forum-btn-sm" type="button">Moderatör Çıkışı</button>
+                </div>
+                <div id="forumStatusBanner" class="forum-status-banner hidden"></div>
+            </div>
+
+            <div class="forum-scroll-body">
+                <!-- Yeni Soru Gönderme Formu (pending_questions) -->
+                <form id="forumComposePanel" class="forum-compose-card">
+                    <div class="forum-compose-head">Yeni Soru Gönder</div>
+                    <label class="forum-field">
+                        <span class="forum-field-label">Rumuz</span>
+                        <input id="forumUsernameInput" class="forum-input" type="text" maxlength="32" placeholder="Boş bırakılırsa Misafir" autocomplete="off" />
+                    </label>
+                    <label class="forum-field">
+                        <span class="forum-field-label">Kategori</span>
+                        <select id="forumCategorySelect" class="forum-select">
+                            <option value="Fıkıh">Fıkıh</option>
+                            <option value="Arapça">Arapça</option>
+                            <option value="Tarih">Tarih</option>
+                            <option value="Tefsir &amp; Kur'an">Tefsir &amp; Kur'an</option>
+                            <option value="Hadis">Hadis</option>
+                            <option value="Akaid &amp; Kelam">Akaid &amp; Kelam</option>
+                            <option value="Risale-i Nur">Risale-i Nur</option>
+                            <option value="Tasavvuf &amp; Ahlak">Tasavvuf &amp; Ahlak</option>
+                            <option value="Genel" selected>Genel</option>
+                        </select>
+                    </label>
+                    <label class="forum-field">
+                        <span class="forum-field-label">Soru metni</span>
+                        <textarea id="forumQuestionInput" class="forum-textarea" rows="3" maxlength="2500" placeholder="Sorunuzu yazın..." required></textarea>
+                    </label>
+                    <div class="forum-compose-actions">
+                        <button id="btnForumSubmitQuestion" class="forum-btn-primary" type="submit">Onaya Gönder</button>
+                    </div>
+                </form>
+
+                <!-- Moderatör Paneli: Bekleyen Sorular ve Bekleyen Cevaplar -->
+                <div id="forumModPanel" class="forum-mod-panel hidden">
+                    <div class="forum-section-title">Bekleyen Sorular</div>
+                    <div id="forumPendingQuestionsList" class="forum-list-stack"></div>
+                    <div class="forum-section-title">Bekleyen Cevaplar</div>
+                    <div id="forumPendingAnswersList" class="forum-list-stack"></div>
+                </div>
+
+                <!-- Onaylanmış Sorular ve Onaylı Cevaplar -->
+                <div id="forumPublishedHeading" class="forum-section-title">Onaylanmış Sorular</div>
+                <div id="forumPostsList" class="forum-list-stack"></div>
+            </div>
+        </section>
+
+        <!-- Moderatör Giriş Modalı -->
+        <div id="forumModBackdrop" class="backdrop hidden"></div>
+        <div id="forumModModal" class="note-modal forum-mod-modal hidden" role="dialog" aria-modal="true" aria-labelledby="forumModModalTitle">
+            <div class="note-modal-header">
+                <span id="forumModModalTitle" class="note-modal-title">Moderatör Girişi</span>
+                <button id="btnCloseForumModModal" class="lugat-close-btn" type="button" aria-label="Kapat">✕</button>
+            </div>
+            <div class="forum-mod-modal-body">
+                <p id="forumModHint" class="forum-mod-hint"></p>
+                <input id="forumModIdentifierInput" class="bm-text-input" type="text" aria-label="Moderatör e-posta" placeholder="Moderatör e-posta" autocomplete="username" />
+                <input id="forumModPasswordInput" class="bm-text-input" type="password" aria-label="Moderatör şifresi" placeholder="Şifre" autocomplete="current-password" />
+            </div>
+            <div class="note-modal-actions">
+                <button id="btnCancelForumMod" class="note-btn note-btn-secondary" type="button">Vazgeç</button>
+                <button id="btnConfirmForumMod" class="note-btn note-btn-primary" type="button">Giriş Yap</button>
+            </div>
+        </div>
+
         <!-- Üst Yüzer Lügat Popup -->
         <div id="lugatPopup" class="lugat-popup hidden" role="dialog" aria-label="Lügat Anlamı">
             <div class="lugat-popup-top">
@@ -1187,6 +1335,23 @@
             </div>
         </div>
 
+        <!-- Özel Raf Ekle / Çıkar Menüsü -->
+        <div id="customShelfBackdrop" class="backdrop hidden"></div>
+        <div id="customShelfModal" class="note-modal custom-shelf-modal hidden" role="dialog" aria-modal="true" aria-labelledby="customShelfModalTitle">
+            <div class="note-modal-header">
+                <span id="customShelfModalTitle" class="note-modal-title">Özel Raf</span>
+                <button id="btnCloseCustomShelf" class="lugat-close-btn" type="button" aria-label="Kapat">✕</button>
+            </div>
+            <div class="custom-shelf-modal-body">
+                <div id="customShelfBookName" class="custom-shelf-book-name"></div>
+                <div id="customShelfMeta" class="custom-shelf-meta"></div>
+            </div>
+            <div class="note-modal-actions custom-shelf-modal-actions">
+                <button id="btnCancelCustomShelf" class="note-btn note-btn-secondary" type="button">Vazgeç</button>
+                <button id="btnToggleCustomShelf" class="note-btn note-btn-primary" type="button">Özel Rafa Ekle</button>
+            </div>
+        </div>
+
         <!-- Gelişmiş Arama: Çoklu Raf Seçim Menüsü (Modal) -->
         <div id="searchShelfBackdrop" class="backdrop search-shelf-backdrop hidden"></div>
         <div id="searchShelfModal" class="search-shelf-modal hidden" role="dialog" aria-modal="true" aria-labelledby="searchShelfModalTitle">
@@ -1377,6 +1542,7 @@
     <script src="js/highlights.js"></script>
     <script src="js/gestures.js"></script>
     <script src="js/reader-ui.js"></script>
+    <script src="js/forum.js"></script>
     <script src="js/app.js"></script>
 </body>
 </html>

@@ -1421,6 +1421,322 @@
         }
     }
 
+    /* ==================== DİL GEÇİŞİ SONRASI İLK GÖRÜNÜR KELİME 3 SN VURGUSU ==================== */
+    const LANG_SWITCH_WORD_REGEX = /[A-Za-zÀ-ÖØ-öø-ÿĀ-ž\u0130\u0131\u015E\u015F\u011E\u011F\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF\uFB50-\uFDFF\uFE70-\uFEFF0-9]+(?:['’\-][A-Za-zÀ-ÖØ-öø-ÿĀ-ž\u0130\u0131\u015E\u015F\u011E\u011F\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF\uFB50-\uFDFF\uFE70-\uFEFF0-9]+)*/g;
+    const LANG_SWITCH_PURE_MARKS_REGEX = /^[\u064B-\u065F\u0670\u06D6-\u06ED\u0640\s]+$/;
+    const LANG_SWITCH_HIGHLIGHT_MS = 3000;
+
+    let langSwitchHighlightTimer = null;
+    let langSwitchHighlightRaf1 = null;
+    let langSwitchHighlightRaf2 = null;
+    let langSwitchHighlightSeq = 0;
+    let langSwitchHighlightRef = null; // { el: HTMLElement, wrapped: boolean }
+    let langSwitchScrollCleanup = null;
+
+    function normalizeLangSwitchWord(str) {
+        return String(str || '')
+            .replace(/[\u064B-\u065F\u0670\u06D6-\u06ED\u0640]/g, '')
+            .replace(/[أإآٱ]/g, 'ا')
+            .replace(/ة/g, 'ه')
+            .replace(/[ىی]/g, 'ي')
+            .replace(/ک/g, 'ك')
+            .replace(/['’\-.,;:!?()«»"“”﴿﴾✽۞]/g, '')
+            .trim()
+            .toLocaleLowerCase('tr-TR');
+    }
+
+    function clearLangSwitchWordHighlight() {
+        langSwitchHighlightSeq++;
+        if (langSwitchHighlightTimer) {
+            clearTimeout(langSwitchHighlightTimer);
+            langSwitchHighlightTimer = null;
+        }
+        if (langSwitchHighlightRaf1) {
+            cancelAnimationFrame(langSwitchHighlightRaf1);
+            langSwitchHighlightRaf1 = null;
+        }
+        if (langSwitchHighlightRaf2) {
+            cancelAnimationFrame(langSwitchHighlightRaf2);
+            langSwitchHighlightRaf2 = null;
+        }
+        if (typeof langSwitchScrollCleanup === 'function') {
+            try { langSwitchScrollCleanup(); } catch (e) {}
+            langSwitchScrollCleanup = null;
+        }
+        if (langSwitchHighlightRef && langSwitchHighlightRef.el) {
+            const el = langSwitchHighlightRef.el;
+            const wrapped = !!langSwitchHighlightRef.wrapped;
+            langSwitchHighlightRef = null;
+            if (el.isConnected) {
+                if (wrapped && el.parentNode) {
+                    const parent = el.parentNode;
+                    while (el.firstChild) {
+                        parent.insertBefore(el.firstChild, el);
+                    }
+                    parent.removeChild(el);
+                    try { parent.normalize(); } catch (e) {}
+                } else {
+                    el.classList.remove('lang-switch-word-highlight');
+                }
+            }
+        }
+    }
+
+    function collectWordTokensInBlock(blockEl) {
+        const tokens = [];
+        if (!blockEl) return tokens;
+        const walker = document.createTreeWalker(blockEl, NodeFilter.SHOW_TEXT, {
+            acceptNode: function (node) {
+                if (!node || !node.nodeValue || !node.nodeValue.trim()) {
+                    return NodeFilter.FILTER_REJECT;
+                }
+                const parent = node.parentElement;
+                if (parent && parent.closest('.rn-ar-sep, .rn-ar-sep-inline, .rn-hadis-sep, .rn-page-marker')) {
+                    return NodeFilter.FILTER_REJECT;
+                }
+                return NodeFilter.FILTER_ACCEPT;
+            }
+        });
+        let textNode = walker.nextNode();
+        while (textNode) {
+            const text = textNode.nodeValue || '';
+            LANG_SWITCH_WORD_REGEX.lastIndex = 0;
+            let m;
+            while ((m = LANG_SWITCH_WORD_REGEX.exec(text)) !== null) {
+                const raw = m[0];
+                if (!raw || LANG_SWITCH_PURE_MARKS_REGEX.test(raw)) continue;
+                tokens.push({
+                    node: textNode,
+                    start: m.index,
+                    end: m.index + raw.length,
+                    text: raw,
+                    norm: normalizeLangSwitchWord(raw),
+                    index: tokens.length
+                });
+            }
+            textNode = walker.nextNode();
+        }
+        return tokens;
+    }
+
+    function isElementRtl(el) {
+        if (!el) return false;
+        const dirEl = el.closest('[dir]');
+        if (dirEl) {
+            const d = (dirEl.getAttribute('dir') || '').toLowerCase();
+            if (d === 'rtl') return true;
+            if (d === 'ltr') return false;
+        }
+        try {
+            return global.getComputedStyle(el).direction === 'rtl';
+        } catch (e) {
+            return false;
+        }
+    }
+
+    function captureFirstVisibleWordSnapshot(sourceLang) {
+        if (!ctx || !ctx.els || !ctx.els.readerScrollContainer || !ctx.els.readerContent) return null;
+        const sc = ctx.els.readerScrollContainer;
+        const scRect = sc.getBoundingClientRect();
+        const visTop = scRect.top + 4;
+        const visBottom = scRect.bottom - 4;
+        const visLeft = scRect.left;
+        const visRight = scRect.right;
+
+        const blocks = ctx.els.readerContent.querySelectorAll('[data-block-id]');
+        const range = document.createRange();
+
+        for (let b = 0; b < blocks.length; b++) {
+            const blockEl = blocks[b];
+            const bRect = blockEl.getBoundingClientRect();
+            if (bRect.height <= 0 || bRect.bottom <= visTop || bRect.top >= visBottom) continue;
+
+            const tokens = collectWordTokensInBlock(blockEl);
+            if (tokens.length === 0) continue;
+
+            const visibleTokens = [];
+            for (let t = 0; t < tokens.length; t++) {
+                const tok = tokens[t];
+                try {
+                    range.setStart(tok.node, tok.start);
+                    range.setEnd(tok.node, tok.end);
+                    const r = range.getBoundingClientRect();
+                    if (r.width <= 0 || r.height <= 0) continue;
+                    if (r.top < visTop - 2 || r.bottom > visBottom + 2) continue;
+                    if (r.right <= visLeft || r.left >= visRight) continue;
+                    visibleTokens.push({ tok: tok, rect: r });
+                } catch (e) {}
+            }
+            if (visibleTokens.length === 0) continue;
+
+            // İlk görünür satırı (en üstteki kırpılmamış satır) bul
+            let minTop = visibleTokens[0].rect.top;
+            let refHeight = visibleTokens[0].rect.height;
+            for (let i = 1; i < visibleTokens.length; i++) {
+                if (visibleTokens[i].rect.top < minTop) {
+                    minTop = visibleTokens[i].rect.top;
+                    refHeight = visibleTokens[i].rect.height;
+                }
+            }
+            const lineTol = Math.max(8, refHeight * 0.55);
+            const firstLine = visibleTokens.filter(function (v) {
+                return v.rect.top <= minTop + lineTol;
+            });
+            const rtl = isElementRtl(blockEl);
+            firstLine.sort(function (a, b) {
+                return rtl ? (b.rect.right - a.rect.right) : (a.rect.left - b.rect.left);
+            });
+            const chosen = firstLine[0].tok;
+            return {
+                blockId: blockEl.dataset.blockId || '',
+                wordIndex: chosen.index,
+                wordCount: tokens.length,
+                wordRatio: tokens.length > 1 ? (chosen.index / (tokens.length - 1)) : 0,
+                rawWord: chosen.text,
+                normWord: chosen.norm,
+                sourceLang: sourceLang || 'tr'
+            };
+        }
+        return null;
+    }
+
+    function pickMatchingTokenInBlock(blockEl, sourceWordInfo, isReturn) {
+        const tokens = collectWordTokensInBlock(blockEl);
+        if (tokens.length === 0) return null;
+        if (!sourceWordInfo) return tokens[0];
+
+        const approxIdx = isReturn
+            ? Math.max(0, Math.min(sourceWordInfo.wordIndex || 0, tokens.length - 1))
+            : Math.max(0, Math.min(Math.round((sourceWordInfo.wordRatio || 0) * (tokens.length - 1)), tokens.length - 1));
+
+        // Normalize edilmiş kelime eşleşmesi varsa konumca en yakın eşleşmeyi seç
+        const targetNorm = sourceWordInfo.normWord || '';
+        if (targetNorm && targetNorm.length >= 2) {
+            let bestTok = null;
+            let bestDist = Infinity;
+            const maxWindow = isReturn ? tokens.length : Math.max(6, Math.ceil(tokens.length * 0.35));
+            for (let i = 0; i < tokens.length; i++) {
+                if (tokens[i].norm === targetNorm) {
+                    const dist = Math.abs(i - approxIdx);
+                    if (dist <= maxWindow && dist < bestDist) {
+                        bestDist = dist;
+                        bestTok = tokens[i];
+                    }
+                }
+            }
+            if (bestTok) return bestTok;
+        }
+        return tokens[approxIdx] || tokens[0];
+    }
+
+    function applyLangSwitchHighlightToToken(token) {
+        if (!token || !token.node || !token.node.isConnected) return null;
+        const textNode = token.node;
+        const parentEl = textNode.parentElement;
+        if (!parentEl) return null;
+
+        // Çift katmanlı Arapça/Osmanlıca tek-kelime span'larında (hareke ::after katmanını korumak için) DOM bölmeden doğrudan sınıf ekle
+        const isExistingWordSpan = parentEl.matches &&
+            parentEl.matches('.rn-ar-body-w, .rn-osm-w, .rn-ar-w, .rn-word') &&
+            parentEl.childNodes.length === 1 &&
+            (textNode.nodeValue || '').trim() === token.text.trim();
+
+        if (isExistingWordSpan) {
+            parentEl.classList.add('lang-switch-word-highlight');
+            langSwitchHighlightRef = { el: parentEl, wrapped: false };
+            return parentEl;
+        }
+
+        const fullVal = textNode.nodeValue || '';
+        if (token.start < 0 || token.end > fullVal.length || token.start >= token.end) return null;
+
+        const targetTextNode = token.start > 0 ? textNode.splitText(token.start) : textNode;
+        const len = token.end - token.start;
+        if (len < (targetTextNode.nodeValue || '').length) {
+            targetTextNode.splitText(len);
+        }
+        const span = document.createElement('span');
+        span.className = 'lang-switch-word-highlight';
+        span.setAttribute('data-lang-switch-hl', '1');
+        parentEl.insertBefore(span, targetTextNode);
+        span.appendChild(targetTextNode);
+        langSwitchHighlightRef = { el: span, wrapped: true };
+        return span;
+    }
+
+    function scheduleLangSwitchWordHighlight(expectedBookId, targetBlockId, sourceWordInfo, isReturn) {
+        clearLangSwitchWordHighlight();
+        if (!ctx || !ctx.els || !ctx.els.readerScrollContainer || !ctx.els.readerContent) return;
+        const sc = ctx.els.readerScrollContainer;
+        const seq = langSwitchHighlightSeq;
+        let userInteracted = false;
+
+        function onUserInteract() {
+            userInteracted = true;
+        }
+        sc.addEventListener('touchstart', onUserInteract, { passive: true, once: true });
+        sc.addEventListener('wheel', onUserInteract, { passive: true, once: true });
+        sc.addEventListener('pointerdown', onUserInteract, { passive: true, once: true });
+        langSwitchScrollCleanup = function () {
+            sc.removeEventListener('touchstart', onUserInteract);
+            sc.removeEventListener('wheel', onUserInteract);
+            sc.removeEventListener('pointerdown', onUserInteract);
+        };
+
+        langSwitchHighlightRaf1 = requestAnimationFrame(function () {
+            langSwitchHighlightRaf1 = null;
+            langSwitchHighlightRaf2 = requestAnimationFrame(function () {
+                langSwitchHighlightRaf2 = null;
+                if (typeof langSwitchScrollCleanup === 'function') {
+                    langSwitchScrollCleanup();
+                    langSwitchScrollCleanup = null;
+                }
+                if (seq !== langSwitchHighlightSeq) return;
+                if (!ctx || ctx.state.view !== 'reader' || ctx.state.activeBookId !== expectedBookId) return;
+
+                let chosenToken = null;
+                if (targetBlockId) {
+                    const targetBlockEl = ctx.els.readerContent.querySelector('[data-block-id="' + targetBlockId + '"]');
+                    if (targetBlockEl) {
+                        chosenToken = pickMatchingTokenInBlock(targetBlockEl, sourceWordInfo, isReturn);
+                    }
+                }
+
+                // Hedef blokta kelime bulunamadıysa hedef ekrandaki ilk görünür kelimeyi seç
+                if (!chosenToken) {
+                    const visibleSnap = captureFirstVisibleWordSnapshot('');
+                    if (visibleSnap && visibleSnap.blockId) {
+                        const visBlockEl = ctx.els.readerContent.querySelector('[data-block-id="' + visibleSnap.blockId + '"]');
+                        if (visBlockEl) {
+                            const visTokens = collectWordTokensInBlock(visBlockEl);
+                            chosenToken = visTokens[visibleSnap.wordIndex] || visTokens[0] || null;
+                        }
+                    }
+                }
+
+                const hlEl = applyLangSwitchHighlightToToken(chosenToken);
+                if (!hlEl) return;
+
+                // Kullanıcı manuel kaydırma başlatmadıysa ve kelime görünüm dışında kaldıysa yumuşakça hizala
+                if (!userInteracted) {
+                    const scRect = sc.getBoundingClientRect();
+                    const hlRect = hlEl.getBoundingClientRect();
+                    if (hlRect.top < scRect.top + 8 || hlRect.bottom > scRect.bottom - 8) {
+                        try {
+                            hlEl.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                        } catch (e) {}
+                    }
+                }
+
+                langSwitchHighlightTimer = setTimeout(function () {
+                    if (seq === langSwitchHighlightSeq) {
+                        clearLangSwitchWordHighlight();
+                    }
+                }, LANG_SWITCH_HIGHLIGHT_MS);
+            });
+        });
+    }
+
     async function transitionToParallelLanguage(targetLang, selectionSnapshot) {
         if (!ctx || parallelTransitionBusy) return;
         const state = ctx.state;
@@ -1444,15 +1760,19 @@
             return;
         }
 
+        clearLangSwitchWordHighlight();
         parallelTransitionBusy = true;
         try {
             closeGecisModal();
             closeGecisViewerModal();
             closeLugatPopup();
 
+            const firstWordSnap = captureFirstVisibleWordSnapshot(curLang);
             const anchor = (selectionSnapshot && selectionSnapshot.blockId)
                 ? { anchorBlockId: selectionSnapshot.blockId, anchorRatio: 0 }
-                : (typeof ctx.detectVisibleAnchorBlock === 'function' ? ctx.detectVisibleAnchorBlock() : null);
+                : (firstWordSnap && firstWordSnap.blockId
+                    ? { anchorBlockId: firstWordSnap.blockId, anchorRatio: 0 }
+                    : (typeof ctx.detectVisibleAnchorBlock === 'function' ? ctx.detectVisibleAnchorBlock() : null));
             const currentPage = (selectionSnapshot && selectionSnapshot.page)
                 || (typeof ctx.detectCurrentVisiblePage === 'function' ? ctx.detectCurrentVisiblePage() : '')
                 || '';
@@ -1474,7 +1794,8 @@
                 anchorBlockId: (anchor && anchor.anchorBlockId) || '',
                 anchorRatio: (anchor && typeof anchor.anchorRatio === 'number' && isFinite(anchor.anchorRatio)) ? anchor.anchorRatio : 0,
                 scrollTop: currentScrollTop,
-                page: currentPage
+                page: currentPage,
+                firstVisibleWord: firstWordSnap
             };
 
             const dstBook = await global.RisaleParser.loadBook(targetBookId);
@@ -1497,9 +1818,11 @@
                 chapterIndex: targetLoc.chapterIndex,
                 blockId: targetLoc.blockId || undefined,
                 openFihrist: false,
-                isParallelTransition: true
+                isParallelTransition: true,
+                skipBlockFlash: true
             });
             updateParallelNavUi();
+            scheduleLangSwitchWordHighlight(targetBookId, targetLoc.blockId || '', firstWordSnap, false);
         } catch (err) {
             ctx.showToast('Paralel metin açılamadı: ' + (err && err.message ? err.message : 'Hata'));
         } finally {
@@ -1519,6 +1842,7 @@
             return false;
         }
 
+        clearLangSwitchWordHighlight();
         parallelTransitionBusy = true;
         try {
             closeGecisModal();
@@ -1530,9 +1854,11 @@
                 anchorRatio: prev.anchorRatio || 0,
                 scrollTop: prev.scrollTop,
                 openFihrist: false,
-                isParallelReturn: true
+                isParallelReturn: true,
+                skipBlockFlash: true
             });
             updateParallelNavUi();
+            scheduleLangSwitchWordHighlight(prev.bookId, prev.anchorBlockId || '', prev.firstVisibleWord || null, true);
             return true;
         } catch (err) {
             updateParallelNavUi();
@@ -2596,6 +2922,7 @@
         closeGecisViewerModal: closeGecisViewerModal,
         transitionToParallelLanguage: transitionToParallelLanguage,
         returnFromParallelTransition: returnFromParallelTransition,
+        clearLangSwitchWordHighlight: clearLangSwitchWordHighlight,
         updateParallelNavUi: updateParallelNavUi,
         resolveParallelLocation: resolveParallelLocation,
         openSplitAyetView: openSplitAyetView,

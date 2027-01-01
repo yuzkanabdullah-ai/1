@@ -222,10 +222,9 @@
 }
 
 :root {
-    --safe-top: env(safe-area-inset-top, 0px);
-    --safe-bottom: env(safe-area-inset-bottom, 0px);
-    --safe-left: env(safe-area-inset-left, 0px);
-    --safe-right: env(safe-area-inset-right, 0px);
+    --safe-top: 0px;
+    --safe-bottom: 0px;
+    --ui-font-scale: 1.24;
     --reader-font-family: "RnSouvenir", "ITC Souvenir", Georgia, serif;
     --reader-font-size: 27px;
     --reader-font-weight: 400;
@@ -352,14 +351,14 @@ body {
     align-items: center;
     justify-content: space-between;
     gap: 8px;
-    padding: calc(var(--safe-top) + 8px) calc(var(--safe-right, 0px) + 10px) 10px calc(var(--safe-left, 0px) + 10px);
+    padding: 8px 10px 10px;
     background: var(--bg-surface);
     color: var(--text-primary);
     border-bottom: 1px solid var(--border-subtle);
     box-shadow: 0 2px 8px rgba(38, 22, 10, 0.08);
     z-index: 30;
     flex-shrink: 0;
-    max-height: calc(110px + var(--safe-top));
+    max-height: 110px;
     overflow: hidden;
     transition: max-height 0.24s ease, padding 0.24s ease, opacity 0.2s ease, border-color 0.2s ease;
 }
@@ -590,6 +589,351 @@ body.theme-dark .shelf-vertical-label {
     color: #e4caa0;
 }
 
+/* ==================== ÜST SEKMELİ RAF (SON OKUNANLAR / ÇOK OKUNANLAR / ÖZEL RAF) ==================== */
+/* 1. Kapalı Raf Durumu: İslam Fıkhı kapalı şeridi gibi yatay, 3 eşit bölme + ince dikey ayırıcılar */
+.smart-shelf-closed-bar {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    align-items: stretch;
+    width: 100%;
+    min-height: 42px;
+    max-height: 54px;
+    background: linear-gradient(90deg, rgba(44, 24, 16, 0.11), rgba(44, 24, 16, 0.03) 72%, transparent);
+    overflow: hidden;
+    opacity: 1;
+    user-select: none;
+    -webkit-user-select: none;
+    transition:
+        max-height 0.26s cubic-bezier(0.22, 1, 0.36, 1),
+        min-height 0.26s cubic-bezier(0.22, 1, 0.36, 1),
+        opacity 0.2s ease;
+}
+
+body.theme-dark .smart-shelf-closed-bar {
+    background: linear-gradient(90deg, rgba(0, 0, 0, 0.28), rgba(0, 0, 0, 0.08) 72%, transparent);
+}
+
+.smart-shelf-unit.is-expanded .smart-shelf-closed-bar {
+    min-height: 0;
+    max-height: 0;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.smart-shelf-htab {
+    position: relative;
+    appearance: none;
+    min-width: 0;
+    width: 100%;
+    margin: 0;
+    padding: 10px 6px;
+    border: none;
+    outline: none;
+    background: transparent;
+    box-shadow: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    user-select: none;
+    -webkit-user-select: none;
+    -webkit-touch-callout: none;
+    -webkit-tap-highlight-color: transparent;
+}
+
+.smart-shelf-htab:hover,
+.smart-shelf-htab:active,
+.smart-shelf-htab:focus,
+.smart-shelf-htab:focus-visible,
+body.theme-dark .smart-shelf-htab:hover,
+body.theme-dark .smart-shelf-htab:active,
+body.theme-dark .smart-shelf-htab:focus,
+body.theme-dark .smart-shelf-htab:focus-visible {
+    background: transparent;
+    box-shadow: none;
+    outline: none;
+    border: none;
+    -webkit-tap-highlight-color: transparent;
+}
+
+.smart-shelf-htab:not(:last-child)::after {
+    content: "";
+    position: absolute;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 1px;
+    height: 58%;
+    background: rgba(110, 65, 32, 0.28);
+    pointer-events: none;
+}
+
+body.theme-dark .smart-shelf-htab:not(:last-child)::after {
+    background: rgba(235, 210, 175, 0.22);
+}
+
+.smart-shelf-htab-content {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    max-width: 100%;
+    min-width: 0;
+}
+
+.smart-shelf-htab-label {
+    display: block;
+    max-width: 100%;
+    font-size: clamp(10.5px, 3vw, 13.5px);
+    font-weight: 700;
+    letter-spacing: 0.1px;
+    line-height: 1.2;
+    color: #4f2c16;
+    text-align: center;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+body.theme-dark .smart-shelf-htab-label {
+    color: #e4caa0;
+}
+
+.smart-shelf-down-chevron {
+    width: 14px;
+    height: 14px;
+    flex: 0 0 14px;
+    vertical-align: middle;
+}
+
+/* 2. Açık Raf Durumu: Mevcut akordeon geçişi + Tefsirler/Hadis Şerhleri/Diğer ile birebir dikey isimlikler */
+.smart-shelf-open-body {
+    display: grid;
+    grid-template-rows: 0fr;
+    opacity: 0;
+    pointer-events: none;
+    transition:
+        grid-template-rows 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+        opacity 0.22s ease;
+}
+
+.smart-shelf-unit.is-expanded .smart-shelf-open-body {
+    grid-template-rows: 1fr;
+    opacity: 1;
+    pointer-events: auto;
+}
+
+.smart-shelf-open-inner {
+    overflow: hidden;
+    min-height: 0;
+}
+
+.smart-shelf-row {
+    display: flex;
+    flex-direction: row;
+    align-items: stretch;
+    min-height: 168px;
+    position: relative;
+    z-index: 2;
+    overflow: hidden;
+}
+
+/* Mevcut .shelf-vertical-title ile birebir aynı genişlik, font, renk, doku ve dikey yazım */
+.smart-shelf-vtab {
+    appearance: none;
+    flex: 0 0 34px;
+    width: 34px;
+    margin: 0;
+    padding: 4px 2px;
+    border: none;
+    border-right: 1px solid rgba(110, 65, 32, 0.18);
+    background: linear-gradient(90deg, rgba(44, 24, 16, 0.14), rgba(44, 24, 16, 0.04) 85%, transparent);
+    outline: none;
+    box-shadow: none;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2px;
+    cursor: pointer;
+    user-select: none;
+    -webkit-user-select: none;
+    -webkit-touch-callout: none;
+    -webkit-tap-highlight-color: transparent;
+    z-index: 3;
+    order: 0;
+}
+
+.smart-shelf-vtab.is-active {
+    justify-content: flex-start;
+}
+
+.smart-shelf-vtab.is-active .shelf-vertical-label {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    max-height: 140px;
+}
+
+.smart-shelf-up-chevron {
+    display: none;
+    width: 15px;
+    height: 15px;
+    flex: 0 0 18px;
+    color: #6a3d20;
+    opacity: 0.82;
+    align-items: center;
+    justify-content: center;
+}
+
+.smart-shelf-vtab.is-active .smart-shelf-up-chevron {
+    display: inline-flex;
+}
+
+.smart-shelf-up-chevron svg {
+    width: 15px;
+    height: 15px;
+}
+
+body.theme-dark .smart-shelf-up-chevron {
+    color: #d8b786;
+}
+
+body.theme-dark .smart-shelf-vtab {
+    background: linear-gradient(90deg, rgba(0, 0, 0, 0.30), rgba(0, 0, 0, 0.08) 85%, transparent);
+    border-right-color: rgba(235, 210, 175, 0.12);
+}
+
+/* Buton/aktif/hover/focus/pressed parlak dolgu ve açık renk tepkisi kesin olarak sıfır */
+.smart-shelf-vtab:hover,
+.smart-shelf-vtab:active,
+.smart-shelf-vtab:focus,
+.smart-shelf-vtab:focus-visible,
+.smart-shelf-vtab.is-active,
+.smart-shelf-vtab.is-active:hover,
+.smart-shelf-vtab.is-active:active,
+.smart-shelf-vtab.is-active:focus {
+    background: linear-gradient(90deg, rgba(44, 24, 16, 0.14), rgba(44, 24, 16, 0.04) 85%, transparent);
+    box-shadow: none;
+    outline: none;
+    -webkit-tap-highlight-color: transparent;
+}
+
+body.theme-dark .smart-shelf-vtab:hover,
+body.theme-dark .smart-shelf-vtab:active,
+body.theme-dark .smart-shelf-vtab:focus,
+body.theme-dark .smart-shelf-vtab:focus-visible,
+body.theme-dark .smart-shelf-vtab.is-active,
+body.theme-dark .smart-shelf-vtab.is-active:hover,
+body.theme-dark .smart-shelf-vtab.is-active:active,
+body.theme-dark .smart-shelf-vtab.is-active:focus {
+    background: linear-gradient(90deg, rgba(0, 0, 0, 0.30), rgba(0, 0, 0, 0.08) 85%, transparent);
+    box-shadow: none;
+    outline: none;
+    -webkit-tap-highlight-color: transparent;
+}
+
+/* Açık rafta: seçilen dikey isimlik solda (order: 0), kitaplar ortada (order: 1), diğer ikisi sağda (order: 2) */
+.smart-shelf-unit.is-expanded .smart-shelf-vtab.is-active {
+    order: 0;
+}
+
+.smart-shelf-unit.is-expanded .smart-shelf-vtab:not(.is-active),
+.smart-shelf-unit.is-expanded .smart-shelf-vtab:not(.is-active):hover,
+.smart-shelf-unit.is-expanded .smart-shelf-vtab:not(.is-active):active,
+.smart-shelf-unit.is-expanded .smart-shelf-vtab:not(.is-active):focus {
+    order: 2;
+    border-right: none;
+    border-left: 1px solid rgba(110, 65, 32, 0.18);
+    background: linear-gradient(270deg, rgba(44, 24, 16, 0.14), rgba(44, 24, 16, 0.04) 85%, transparent);
+    box-shadow: none;
+    outline: none;
+}
+
+body.theme-dark .smart-shelf-unit.is-expanded .smart-shelf-vtab:not(.is-active),
+body.theme-dark .smart-shelf-unit.is-expanded .smart-shelf-vtab:not(.is-active):hover,
+body.theme-dark .smart-shelf-unit.is-expanded .smart-shelf-vtab:not(.is-active):active,
+body.theme-dark .smart-shelf-unit.is-expanded .smart-shelf-vtab:not(.is-active):focus {
+    border-left-color: rgba(235, 210, 175, 0.12);
+    background: linear-gradient(270deg, rgba(0, 0, 0, 0.30), rgba(0, 0, 0, 0.08) 85%, transparent);
+    box-shadow: none;
+    outline: none;
+}
+
+.smart-shelf-panel {
+    order: 1;
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    align-items: stretch;
+    overflow: hidden;
+}
+
+.smart-shelf-empty {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    padding: 16px 14px;
+    text-align: center;
+    user-select: none;
+    -webkit-user-select: none;
+}
+
+.smart-shelf-empty-text {
+    font-size: 13.5px;
+    font-weight: 600;
+    color: #6b4931;
+    line-height: 1.3;
+}
+
+.smart-shelf-empty-hint {
+    font-size: 11.5px;
+    color: #8b6a4e;
+    line-height: 1.35;
+}
+
+body.theme-dark .smart-shelf-empty-text {
+    color: rgba(238, 218, 186, 0.82);
+}
+
+body.theme-dark .smart-shelf-empty-hint {
+    color: rgba(226, 202, 166, 0.58);
+}
+
+.custom-shelf-modal {
+    max-width: 340px;
+}
+
+.custom-shelf-modal-body {
+    padding: 14px 16px 6px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.custom-shelf-book-name {
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--text-primary);
+    line-height: 1.35;
+}
+
+.custom-shelf-meta {
+    font-size: 12.5px;
+    color: var(--text-secondary);
+    line-height: 1.4;
+}
+
+.custom-shelf-modal-actions {
+    justify-content: flex-end;
+    gap: 8px;
+}
+
 .shelf-carousel-track {
     flex: 1;
     min-width: 0;
@@ -680,8 +1024,8 @@ body.theme-dark .shelf-vertical-label {
 .shelf-accordion-bar {
     display: flex;
     align-items: center;
-    justify-content: space-between;
-    gap: 10px;
+    justify-content: flex-start;
+    gap: 6px;
     min-height: 42px;
     max-height: 54px;
     padding: 10px 14px;
@@ -711,6 +1055,8 @@ body.theme-dark .shelf-carousel-unit.is-collapsible.is-collapsed:active .shelf-a
 }
 
 .shelf-accordion-bar-title {
+    display: inline-flex;
+    align-items: center;
     font-size: 14.5px;
     font-weight: 700;
     letter-spacing: 0.15px;
@@ -723,9 +1069,11 @@ body.theme-dark .shelf-accordion-bar-title {
 }
 
 .shelf-accordion-chevron {
-    width: 18px;
-    height: 18px;
-    flex: 0 0 18px;
+    width: 16px;
+    height: 16px;
+    flex: 0 0 16px;
+    margin-inline-start: 2px;
+    vertical-align: middle;
     color: #6a3d20;
     transition: transform 0.26s cubic-bezier(0.22, 1, 0.36, 1);
 }
@@ -765,25 +1113,40 @@ body.theme-dark .shelf-accordion-chevron {
 }
 
 .shelf-carousel-unit.is-collapsible .shelf-carousel-track {
-    padding-top: 32px;
+    padding-top: 14px;
 }
 
-.shelf-collapse-indicator {
-    position: absolute;
-    top: 2px;
-    right: 8px;
-    width: 32px;
-    height: 28px;
-    padding: 4px;
-    margin: 0;
-    border: none;
-    border-radius: 6px;
-    background: transparent;
+/* Kapanabilir raflar açıkken yukarı ok ikonu sol dikey isimlik üzerinde konumlanır */
+.shelf-vertical-title.is-collapsible-title {
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 2px;
+    padding: 4px 2px;
+}
+
+.shelf-vertical-title.is-collapsible-title .shelf-vertical-label {
+    flex: 1;
     display: flex;
     align-items: center;
     justify-content: center;
+    max-height: 140px;
+}
+
+.shelf-collapse-indicator {
+    position: static;
+    width: 24px;
+    height: 18px;
+    flex: 0 0 18px;
+    padding: 0;
+    margin: 0;
+    border: none;
+    border-radius: 4px;
+    background: transparent;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
     color: #6a3d20;
-    opacity: 0.78;
+    opacity: 0.82;
     cursor: pointer;
     pointer-events: auto;
     z-index: 4;
@@ -791,8 +1154,8 @@ body.theme-dark .shelf-accordion-chevron {
 }
 
 .shelf-collapse-indicator svg {
-    width: 17px;
-    height: 17px;
+    width: 15px;
+    height: 15px;
 }
 
 body.theme-dark .shelf-collapse-indicator {
@@ -811,6 +1174,9 @@ body.theme-dark .shelf-collapse-indicator {
     align-items: center;
     width: 100%;
     text-align: center;
+    user-select: none;
+    -webkit-user-select: none;
+    -webkit-touch-callout: none;
     transition: transform 0.18s ease;
 }
 
@@ -860,6 +1226,8 @@ body.theme-dark .shelf-collapse-indicator {
     object-position: center;
     border-radius: inherit;
     user-select: none;
+    -webkit-user-select: none;
+    -webkit-touch-callout: none;
     -webkit-user-drag: none;
 }
 
@@ -2173,6 +2541,19 @@ body.theme-dark .rn-ar-sep-inline {
     transition: background-color 1.2s ease;
 }
 
+/* Çoklu dil (TR / OSM / AR) geçişi sonrası ilk görünür kelime 3 saniyelik geçici vurgusu */
+.lang-switch-word-highlight {
+    background-color: rgba(212, 165, 62, 0.30);
+    border-radius: 3px;
+    box-shadow: 0 0 0 1px rgba(184, 132, 34, 0.42), inset 0 -2px 0 rgba(184, 132, 34, 0.65);
+    transition: background-color 0.35s ease, box-shadow 0.35s ease;
+}
+
+body.theme-dark .lang-switch-word-highlight {
+    background-color: rgba(245, 197, 66, 0.24);
+    box-shadow: 0 0 0 1px rgba(245, 197, 66, 0.45), inset 0 -2px 0 rgba(245, 197, 66, 0.72);
+}
+
 .search-hit {
     display: inline;
     background: var(--hit-bg);
@@ -2305,6 +2686,13 @@ body.theme-dark .rn-ar-sep-inline {
     font-size: 17px;
     width: 22px;
     text-align: center;
+}
+
+.nav-item-icon-svg {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: currentColor;
 }
 
 .nav-divider {
@@ -6069,6 +6457,170 @@ body.theme-dark .nh-audio-btn.playing {
     color: #ef4444;
 }
 
+/* ==================== OKUMA SÜRELERİM ==================== */
+.perf-summary-bar {
+    gap: 8px;
+}
+
+.perf-summary-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.perf-actions-row {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+.perf-reset-btn {
+    appearance: none;
+    border: 1px solid var(--border-subtle);
+    border-radius: 8px;
+    background: var(--bg-elevated);
+    color: var(--text-primary);
+    font-size: 12.5px;
+    font-weight: 600;
+    padding: 6px 12px;
+    cursor: pointer;
+    transition: background-color 0.16s ease, border-color 0.16s ease, color 0.16s ease;
+}
+
+.perf-reset-btn:active {
+    background: rgba(180, 52, 52, 0.12);
+}
+
+.perf-reset-btn.is-confirming {
+    border-color: #c83e3e;
+    background: rgba(200, 62, 62, 0.12);
+    color: #b42323;
+}
+
+body.theme-dark .perf-reset-btn.is-confirming {
+    border-color: rgba(248, 113, 113, 0.65);
+    background: rgba(239, 68, 68, 0.18);
+    color: #fca5a5;
+}
+
+.perf-empty-state {
+    margin: 28px 10px;
+    padding: 20px 16px;
+    border-radius: 13px;
+    border: 1px solid var(--border-subtle);
+    background: var(--bg-surface);
+    text-align: center;
+    color: var(--text-secondary);
+    font-size: 13.5px;
+    line-height: 1.5;
+}
+
+.perf-summary-label {
+    font-size: 12.5px;
+    font-weight: 600;
+    color: var(--text-secondary);
+}
+
+.perf-summary-value {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--accent-crimson);
+}
+
+body.theme-dark .perf-summary-value {
+    color: var(--accent-gold);
+}
+
+.perf-items-list {
+    min-height: 0;
+}
+
+.perf-card {
+    flex-shrink: 0;
+    min-height: 50px;
+}
+
+.perf-card-accent-empty {
+    background: var(--border-subtle);
+}
+
+.perf-card-body {
+    flex: 1;
+    min-width: 0;
+    padding: 11px 13px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.perf-card-left {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    min-width: 0;
+    flex: 1;
+}
+
+.perf-card-rank {
+    min-width: 26px;
+    height: 24px;
+    padding: 0 6px;
+    border-radius: 999px;
+    background: var(--bg-elevated);
+    color: var(--text-secondary);
+    font-size: 11px;
+    font-weight: 700;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.perf-card-rank.is-active {
+    background: rgba(201, 154, 69, 0.18);
+    color: var(--accent-crimson);
+}
+
+body.theme-dark .perf-card-rank.is-active {
+    color: var(--accent-gold);
+}
+
+.perf-card-title {
+    font-size: 13.5px;
+    font-weight: 700;
+    color: var(--text-primary);
+    line-height: 1.32;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    white-space: normal;
+}
+
+.perf-card-duration {
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--accent-crimson);
+    background: var(--bg-elevated);
+    padding: 4px 10px;
+    border-radius: 999px;
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+body.theme-dark .perf-card-duration {
+    color: var(--accent-gold);
+}
+
+.perf-card-duration.is-zero {
+    font-weight: 500;
+    color: var(--text-secondary);
+    opacity: 0.78;
+}
+
 /* ==================== BÖLÜNMÜŞ EKRAN SÜRÜKLENEBİLİR TUTAMAÇ ==================== */
 .split-resize-handle {
     flex-shrink: 0;
@@ -6960,6 +7512,776 @@ body.theme-dark .gecis-viewer-open-full-btn {
     background: rgba(245, 197, 66, 0.14);
     color: #f5c542;
 }
+
+/* ==================== UYGULAMA YAZI BOYUTU (YALNIZCA ARAYÜZ — KİTAP METİNLERİ HARİÇ) ==================== */
+body[data-ui-font-scale="s1"] {
+    --ui-font-scale: 1;
+}
+
+body[data-ui-font-scale="s2"] {
+    --ui-font-scale: 1.12;
+}
+
+body[data-ui-font-scale="s3"] {
+    --ui-font-scale: 1.24;
+}
+
+body[data-ui-font-scale="s4"] {
+    --ui-font-scale: 1.36;
+}
+
+body[data-ui-font-scale="s5"] {
+    --ui-font-scale: 1.48;
+}
+
+.ui-font-switcher {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 5px;
+}
+
+.ui-font-pill {
+    padding: 7px 4px;
+    text-align: center;
+}
+
+.ui-font-caption {
+    padding: 3px 8px 2px;
+    font-size: calc(11px * var(--ui-font-scale, 1.24));
+    color: var(--text-secondary);
+    text-align: center;
+}
+
+/* Üst şerit ve yönlendirme başlıkları */
+.app-bar {
+    max-height: 136px;
+}
+
+.app-bar-title {
+    font-size: min(calc(clamp(14.5px, 4vw, 16.5px) * var(--ui-font-scale, 1.24)), 23px);
+}
+
+.app-bar-title.app-bar-title-home {
+    font-size: min(calc(clamp(13.5px, 3.8vw, 16px) * var(--ui-font-scale, 1.24)), 21.5px);
+}
+
+.app-bar-subtitle {
+    font-size: calc(11.5px * var(--ui-font-scale, 1.24));
+}
+
+.reader-lang-btn,
+.parallel-back-btn {
+    font-size: calc(12.5px * var(--ui-font-scale, 1.24));
+}
+
+/* Sol menü çekmecesi (navDrawer) */
+.nav-brand-line-top {
+    font-size: calc(11px * var(--ui-font-scale, 1.24));
+}
+
+.nav-brand-line-main {
+    font-size: calc(16px * var(--ui-font-scale, 1.24));
+}
+
+.nav-item {
+    font-size: calc(14px * var(--ui-font-scale, 1.24));
+    overflow-wrap: break-word;
+}
+
+.nav-group-label,
+.nav-accordion-label {
+    font-size: calc(11.5px * var(--ui-font-scale, 1.24));
+}
+
+.nav-add-folder-btn {
+    font-size: calc(12px * var(--ui-font-scale, 1.24));
+}
+
+.nav-folder-name {
+    font-size: calc(13.5px * var(--ui-font-scale, 1.24));
+}
+
+.nav-folder-summary {
+    font-size: calc(11.5px * var(--ui-font-scale, 1.24));
+}
+
+.nav-folder-badge,
+.nav-count-pill {
+    font-size: calc(11.5px * var(--ui-font-scale, 1.24));
+}
+
+.theme-pill {
+    font-size: calc(12.5px * var(--ui-font-scale, 1.24));
+    overflow-wrap: break-word;
+}
+
+/* Raf isimlikleri (yatay/dikey etiketler, açık/kapalı başlıklar, 3 bölmeli raf) */
+.shelf-vertical-title,
+.smart-shelf-vtab {
+    flex: 0 0 calc(28px + 6px * var(--ui-font-scale, 1.24));
+    width: calc(28px + 6px * var(--ui-font-scale, 1.24));
+}
+
+.shelf-vertical-label {
+    font-size: min(calc(12.5px * var(--ui-font-scale, 1.24)), 18.5px);
+}
+
+.shelf-accordion-bar {
+    max-height: none;
+}
+
+.shelf-carousel-unit.is-collapsible.is-expanded .shelf-accordion-bar {
+    max-height: 0;
+}
+
+.shelf-accordion-bar-title {
+    font-size: calc(14.5px * var(--ui-font-scale, 1.24));
+    overflow-wrap: break-word;
+}
+
+.smart-shelf-closed-bar {
+    max-height: none;
+}
+
+.smart-shelf-unit.is-expanded .smart-shelf-closed-bar {
+    max-height: 0;
+}
+
+.smart-shelf-htab-label {
+    font-size: min(calc(clamp(10.5px, 3vw, 13.5px) * var(--ui-font-scale, 1.24)), 18.5px);
+    white-space: normal;
+    line-height: 1.15;
+}
+
+.smart-shelf-empty-text {
+    font-size: calc(13.5px * var(--ui-font-scale, 1.24));
+}
+
+.smart-shelf-empty-hint {
+    font-size: calc(11.5px * var(--ui-font-scale, 1.24));
+}
+
+/* Sağ ayarlar çekmecesi (settingsSheet) */
+.settings-panel-title {
+    font-size: calc(15px * var(--ui-font-scale, 1.24));
+}
+
+.settings-back-btn {
+    font-size: calc(13px * var(--ui-font-scale, 1.24));
+}
+
+.settings-strip-caption {
+    font-size: calc(11.5px * var(--ui-font-scale, 1.24));
+}
+
+.settings-menu-text {
+    font-size: calc(13.5px * var(--ui-font-scale, 1.24));
+    overflow-wrap: break-word;
+}
+
+.settings-menu-sub {
+    font-size: calc(11.5px * var(--ui-font-scale, 1.24));
+}
+
+.quick-step-val {
+    font-size: calc(12px * var(--ui-font-scale, 1.24));
+}
+
+/* Sol fihrist paneli */
+.fihrist-book-title {
+    font-size: calc(15px * var(--ui-font-scale, 1.24));
+}
+
+.fihrist-stats {
+    font-size: calc(11.5px * var(--ui-font-scale, 1.24));
+}
+
+.fihrist-tab-btn {
+    font-size: calc(12px * var(--ui-font-scale, 1.24));
+}
+
+.fihrist-item-btn {
+    font-size: calc(13.5px * var(--ui-font-scale, 1.24));
+    overflow-wrap: break-word;
+}
+
+/* Alt hızlı ayarlar çubuğu, seçim çubuğu ve hızlı kaydırma balonu */
+.quick-sheet-label {
+    font-size: min(calc(11.5px * var(--ui-font-scale, 1.24)), 16.5px);
+    overflow-wrap: break-word;
+}
+
+.sel-action-btn {
+    font-size: calc(12px * var(--ui-font-scale, 1.24));
+}
+
+.fast-scroll-title {
+    font-size: calc(12.5px * var(--ui-font-scale, 1.24));
+}
+
+.fast-scroll-page {
+    font-size: calc(11.5px * var(--ui-font-scale, 1.24));
+}
+
+/* Arama, Notlarım, Okuma Sürelerim ve diyalog/kontrol yazıları */
+.search-header-title {
+    font-size: calc(16px * var(--ui-font-scale, 1));
+}
+
+.search-tab {
+    font-size: calc(13px * var(--ui-font-scale, 1));
+}
+
+.nh-total-badge {
+    font-size: calc(12px * var(--ui-font-scale, 1));
+}
+
+.nh-book-select,
+.nh-card-book {
+    font-size: calc(13.5px * var(--ui-font-scale, 1));
+}
+
+.nh-card-type-pill {
+    font-size: calc(10.5px * var(--ui-font-scale, 1));
+}
+
+.perf-summary-label {
+    font-size: calc(12.5px * var(--ui-font-scale, 1));
+}
+
+.perf-summary-value {
+    font-size: calc(13px * var(--ui-font-scale, 1));
+}
+
+.perf-reset-btn {
+    font-size: calc(12.5px * var(--ui-font-scale, 1));
+}
+
+.perf-card-title {
+    font-size: calc(13.5px * var(--ui-font-scale, 1));
+}
+
+.perf-card-duration {
+    font-size: calc(12px * var(--ui-font-scale, 1));
+}
+
+.perf-empty-state {
+    font-size: calc(13.5px * var(--ui-font-scale, 1));
+}
+
+.note-modal-title {
+    font-size: calc(15px * var(--ui-font-scale, 1));
+}
+
+.note-btn {
+    font-size: calc(13px * var(--ui-font-scale, 1));
+}
+
+.custom-shelf-book-name {
+    font-size: calc(15px * var(--ui-font-scale, 1));
+}
+
+.custom-shelf-meta {
+    font-size: calc(12.5px * var(--ui-font-scale, 1));
+}
+
+.app-toast {
+    font-size: calc(13px * var(--ui-font-scale, 1));
+}
+
+/* ==================== İLMÎ FORUM & SORU-CEVAP ==================== */
+.forum-header-actions {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.forum-header-compose-btn {
+    appearance: none;
+    border: 1px solid rgba(245, 197, 66, 0.55);
+    border-radius: 9px;
+    background: rgba(245, 197, 66, 0.18);
+    color: #f8e4b0;
+    font-size: calc(12px * var(--ui-font-scale, 1));
+    font-weight: 700;
+    padding: 6px 10px;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.forum-mod-icon-btn {
+    position: relative;
+}
+
+.forum-mod-icon-btn.is-mod-active {
+    color: #f5c542;
+}
+
+.forum-mod-badge {
+    position: absolute;
+    top: 3px;
+    right: 3px;
+    min-width: 16px;
+    height: 16px;
+    padding: 0 4px;
+    border-radius: 999px;
+    background: #c83e3e;
+    color: #fff;
+    font-size: 10px;
+    font-weight: 700;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.forum-controls-bar {
+    gap: 8px;
+}
+
+.forum-search-input,
+.forum-input,
+.forum-select,
+.forum-textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 9px 11px;
+    border-radius: 10px;
+    border: 1px solid var(--border-subtle);
+    background: var(--bg-elevated);
+    color: var(--text-primary);
+    font-family: inherit;
+    font-size: calc(13.5px * var(--ui-font-scale, 1));
+    outline: none;
+}
+
+.forum-textarea {
+    resize: vertical;
+    line-height: 1.5;
+}
+
+.forum-textarea-sm {
+    min-height: 68px;
+}
+
+.forum-filter-row {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    overflow-x: auto;
+    scrollbar-width: none;
+    padding-bottom: 2px;
+}
+
+.forum-filter-row::-webkit-scrollbar {
+    display: none;
+}
+
+.forum-filter-pill {
+    appearance: none;
+    flex: 0 0 auto;
+    padding: 6px 12px;
+    border-radius: 999px;
+    border: 1px solid var(--border-subtle);
+    background: var(--bg-elevated);
+    color: var(--text-secondary);
+    font-size: calc(12px * var(--ui-font-scale, 1));
+    font-weight: 700;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.forum-filter-pill.active {
+    border-color: var(--accent-gold);
+    background: rgba(201, 154, 69, 0.22);
+    color: var(--accent-crimson);
+}
+
+body.theme-dark .forum-filter-pill.active {
+    color: #f8e2ae;
+}
+
+.forum-mod-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.forum-status-banner {
+    font-size: calc(11.5px * var(--ui-font-scale, 1));
+    color: var(--text-secondary);
+    background: var(--bg-elevated);
+    border: 1px dashed var(--border-subtle);
+    border-radius: 8px;
+    padding: 6px 10px;
+    line-height: 1.4;
+}
+
+.forum-scroll-body {
+    flex: 1;
+    min-height: 0;
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+    padding: 12px 12px calc(var(--safe-bottom) + 28px);
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.forum-compose-card {
+    flex-shrink: 0;
+    padding: 14px;
+    border-radius: 13px;
+    border: 1px solid var(--border-subtle);
+    background: var(--bg-surface);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+}
+
+.forum-compose-head {
+    font-size: calc(14px * var(--ui-font-scale, 1));
+    font-weight: 700;
+    color: var(--accent-crimson);
+}
+
+body.theme-dark .forum-compose-head {
+    color: var(--accent-gold);
+}
+
+.forum-compose-grid,
+.forum-reply-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+}
+
+@media (max-width: 420px) {
+    .forum-compose-grid,
+    .forum-reply-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.forum-field {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    min-width: 0;
+}
+
+.forum-field-label {
+    font-size: calc(11.5px * var(--ui-font-scale, 1));
+    font-weight: 700;
+    color: var(--text-secondary);
+}
+
+.forum-compose-actions,
+.forum-reply-actions,
+.forum-mod-item-actions {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.forum-btn-primary,
+.forum-btn-ghost,
+.forum-btn-approve,
+.forum-btn-reject,
+.forum-btn-block {
+    appearance: none;
+    border-radius: 9px;
+    padding: 7px 12px;
+    font-size: calc(12.5px * var(--ui-font-scale, 1));
+    font-weight: 700;
+    cursor: pointer;
+    border: 1px solid transparent;
+}
+
+.forum-btn-sm {
+    padding: 5px 10px;
+    font-size: calc(12px * var(--ui-font-scale, 1));
+}
+
+.forum-btn-primary {
+    background: var(--accent-gold);
+    color: #2b180e;
+}
+
+.forum-btn-ghost {
+    background: var(--bg-elevated);
+    border-color: var(--border-subtle);
+    color: var(--text-primary);
+}
+
+.forum-btn-approve {
+    background: #1f7a4c;
+    color: #ffffff;
+}
+
+.forum-btn-reject {
+    background: var(--bg-elevated);
+    border-color: rgba(185, 28, 28, 0.35);
+    color: #b91c1c;
+}
+
+.forum-btn-block {
+    background: rgba(185, 28, 28, 0.14);
+    border-color: rgba(185, 28, 28, 0.4);
+    color: #b91c1c;
+}
+
+body.theme-dark .forum-btn-reject,
+body.theme-dark .forum-btn-block {
+    color: #fca5a5;
+}
+
+.forum-list-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 11px;
+}
+
+.forum-post-card,
+.forum-pending-card {
+    flex-shrink: 0;
+}
+
+.forum-post-inner {
+    flex: 1;
+    min-width: 0;
+    padding: 12px 13px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.forum-post-meta {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    flex-wrap: wrap;
+}
+
+.forum-topic-badge {
+    font-size: calc(11px * var(--ui-font-scale, 1));
+    font-weight: 700;
+    padding: 2px 8px;
+    border-radius: 999px;
+    background: rgba(201, 154, 69, 0.2);
+    color: var(--accent-crimson);
+}
+
+body.theme-dark .forum-topic-badge {
+    color: #f5c542;
+}
+
+.forum-author-name {
+    font-size: calc(12.5px * var(--ui-font-scale, 1));
+    font-weight: 700;
+    color: var(--text-primary);
+}
+
+.forum-date-text {
+    font-size: calc(11px * var(--ui-font-scale, 1));
+    color: var(--text-secondary);
+}
+
+.forum-source-chip {
+    font-size: calc(12px * var(--ui-font-scale, 1));
+    color: var(--text-secondary);
+    background: var(--bg-elevated);
+    border-left: 2.5px solid var(--accent-gold);
+    border-radius: 6px;
+    padding: 4px 8px;
+    line-height: 1.4;
+}
+
+.forum-source-chip-sm {
+    font-size: calc(11.5px * var(--ui-font-scale, 1));
+}
+
+.forum-post-body {
+    font-size: calc(14px * var(--ui-font-scale, 1));
+    line-height: 1.58;
+    color: var(--text-primary);
+    white-space: pre-wrap;
+    word-break: break-word;
+}
+
+.forum-answers-section {
+    margin-top: 4px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.forum-answers-heading {
+    font-size: calc(12px * var(--ui-font-scale, 1));
+    font-weight: 700;
+    color: var(--text-secondary);
+}
+
+.forum-answers-empty {
+    font-size: calc(12px * var(--ui-font-scale, 1));
+    color: var(--text-secondary);
+    opacity: 0.78;
+}
+
+.forum-comments-chain {
+    margin-top: 2px;
+    padding-left: 11px;
+    border-left: 2px solid var(--border-subtle);
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.forum-comment-item {
+    background: var(--bg-elevated);
+    border-radius: 9px;
+    padding: 8px 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.forum-comment-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.forum-comment-body {
+    font-size: calc(13.5px * var(--ui-font-scale, 1));
+    line-height: 1.52;
+    color: var(--text-primary);
+    white-space: pre-wrap;
+    word-break: break-word;
+}
+
+.forum-post-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    padding-top: 4px;
+    border-top: 1px solid var(--border-subtle);
+}
+
+.forum-reply-count {
+    font-size: calc(12px * var(--ui-font-scale, 1));
+    color: var(--text-secondary);
+    font-weight: 600;
+}
+
+.forum-reply-trigger {
+    appearance: none;
+    border: none;
+    background: transparent;
+    color: var(--accent-crimson);
+    font-size: calc(12.5px * var(--ui-font-scale, 1));
+    font-weight: 700;
+    padding: 4px 6px;
+    cursor: pointer;
+}
+
+body.theme-dark .forum-reply-trigger {
+    color: var(--accent-gold);
+}
+
+.forum-reply-form {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding-top: 6px;
+}
+
+.forum-empty-card {
+    padding: 24px 16px;
+    border-radius: 13px;
+    border: 1px solid var(--border-subtle);
+    background: var(--bg-surface);
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.forum-empty-title {
+    font-size: calc(14px * var(--ui-font-scale, 1));
+    font-weight: 700;
+    color: var(--text-primary);
+}
+
+.forum-empty-sub {
+    font-size: calc(12.5px * var(--ui-font-scale, 1));
+    color: var(--text-secondary);
+    line-height: 1.45;
+}
+
+.forum-mod-panel {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.forum-section-title {
+    font-size: calc(13.5px * var(--ui-font-scale, 1));
+    font-weight: 700;
+    color: var(--accent-crimson);
+}
+
+body.theme-dark .forum-section-title {
+    color: var(--accent-gold);
+}
+
+.forum-blocked-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.forum-blocked-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 9px 12px;
+    border-radius: 10px;
+    border: 1px solid var(--border-subtle);
+    background: var(--bg-surface);
+}
+
+.forum-blocked-empty {
+    font-size: calc(12.5px * var(--ui-font-scale, 1));
+    color: var(--text-secondary);
+}
+
+.forum-mod-modal {
+    max-width: 360px;
+}
+
+.forum-mod-modal-body {
+    padding: 12px 16px 4px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.forum-mod-hint {
+    margin: 0;
+    font-size: calc(12px * var(--ui-font-scale, 1));
+    color: var(--text-secondary);
+    line-height: 1.45;
+}
+
 
 
 

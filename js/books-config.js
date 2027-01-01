@@ -1921,6 +1921,7 @@
             mealIndexPath: 'kutubhane/meal/osmuhakematMealIndx.ind',
             osmanlica: null,
             coverTheme: 'gold-brown',
+            coverImage: 'covers/muhakemat.jpg',
             spineText: 'محاكمات'
         },
         {
